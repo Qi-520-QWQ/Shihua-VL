@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_72769_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答将人物墨色说成浓重、植株线条粗放且墨色淡雅并与背景融合，与参考答案中植株线条密集细长、整体墨色比人物衣身更深相反，且未命中人物衣身用线疏、色调浅等必须事实，含禁止断言式反向描述。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答不仅未能命中关键事实，还错误地将人物衣身断为浓重、植株断为淡雅粗放，触犯了植株色调比人物更浅的禁止断言。"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_139746_mingwu",
+  "artwork_id": "cma_139746",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "541d6e203ca5758eb549a8cb921e57320743a8b034910b9130e0498334f42c3e",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 13,
+  "max_new_tokens": 768,
+  "seconds": 24.3,
+  "peak_mem_gb": 13.99,
+  "answer": "这幅画中的枝端成簇生长、叶形尖长的植物是竹子。它在画面右侧，靠近右上角位置。辨认依据是竹子的细长叶片和簇状生长的形态。竹子在传统中国画中常象征坚韧、高洁和长寿，常与石、兰等植物组合，形成“竹石兰”等题材，寓意清雅和坚韧。",
+  "error": "",
+  "ts_cst": "2026-11-21 23:31:28"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149413_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "回答提到宁静和谐、生活气息等氛围，但未命中左侧开阔水面、右侧近景高树尖细枝梢、左下两艘小舟及渔人尺度小等关键事实，且编造了水面倒映山峦、松树象征坚韧、小屋活动等参考答案不支持的内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未命中方位布局及两艘小舟上的渔人等画面细节，且编造了近处小屋、水面倒映山峦等画面内容。"
+  }
+}

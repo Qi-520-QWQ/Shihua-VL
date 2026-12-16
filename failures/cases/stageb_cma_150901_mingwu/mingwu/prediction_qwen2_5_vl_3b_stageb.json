@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_150901_mingwu",
+  "artwork_id": "cma_150901",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "5d594cdd068f5944605bed41ca97d5771cfc5f6d411909e3d07ba8a7d9c7fe8c",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4920,
+  "max_new_tokens": 768,
+  "seconds": 29.2,
+  "peak_mem_gb": 10.02,
+  "answer": "左幅人物身侧向下延伸的长形物件是一把剑。它在画面中位于人物右侧，剑柄朝下，剑尖向上。根据其形状和位置，可以推测这是传统人物图像中常见的武器之一，常与武侠或古代战士形象相关联。",
+  "error": "",
+  "ts_cst": "2026-12-10 11:30:39"
+}

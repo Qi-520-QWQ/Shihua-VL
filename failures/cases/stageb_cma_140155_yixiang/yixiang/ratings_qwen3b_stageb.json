@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_140155_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 2,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到高大层叠山体及林木分布，并概括宁静深远，但未说明右侧瀑布、其从山石间垂落及下部水面平缓；另编造瀑布从山顶流下、多道瀑布及小屋、人物等画面细节。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅命中山体层叠、高大为主体等部分事实，遗漏瀑布位于右侧、下部水面平缓及成簇林木等关键位置细节，并臆造了小屋与人物等画面细节。"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_147927_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未说明面手整体浅、衣袍大面积深色及衣袍边界和暗中褶线等关键事实，并编造手指修长、线条流畅、衣褶清晰自然及整体深褐色等细节；虽表示部分细节难以分辨，但以年代褪色解释并未恰当对应无法据图确认的内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未命中面手浅色细线与衣袍大面积深色的对比等核心事实，通篇为套话和臆测，且未准确指出特定无法判断之处。"
+  }
+}

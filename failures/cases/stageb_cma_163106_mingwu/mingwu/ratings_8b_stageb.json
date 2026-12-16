@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_163106_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答仅正确指出下方左右持长柄兵器，但把器物断言为长矛，未提月牙弯刃、斧钺可能、馆方未定名及三清/紫微差异，属编造具体器名。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答将器物误判为长矛并编造了尖状矛头等错误细节，且未提及斧钺形月牙刃、主尊座台位置、人间帝王仪卫参照以及馆方不同说法等核心事实。"
+  }
+}

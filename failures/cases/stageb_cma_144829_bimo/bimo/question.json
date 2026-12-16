@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_144829_bimo",
+  "artwork_id": "cma_144829",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "山石与树木在笔触、墨色浓淡和色彩处理上有哪些可见特点，这些特点如何表现远近层次？细节不足以支持判断时，可答“无法判断”。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1969.60",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1969.60/1969.60_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1969.60"
+  },
+  "catalogue_title": "Playing the Qin in a Secluded Valley"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_140155_yixiang",
+  "artwork_id": "cma_140155",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "山体、水流与林木的安排使画面呈现出怎样的氛围或意境？请结合至少两处画面细节说明，允许提出不同的合理解读。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1964.156",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1964.156/1964.156_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1964.156"
+  },
+  "catalogue_title": "The Woodcutter of Luofu"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "stageb_met_40081_mingwu",
+  "artwork_id": "met_40081",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "8ddc64bb31c5b2810facf8b95b74368abca02a54368d24dbb6dc71728aa4b4c4",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 13,
+  "max_new_tokens": 768,
+  "seconds": 13.3,
+  "peak_mem_gb": 7.17,
+  "answer": "画中人物所处的建筑是一座典型的中国古典亭子，位于画面的中下方，靠近水边。屋顶呈曲线形，带有翘角，并配有栏杆，这些特征指向了中国传统建筑中的“亭”的形制。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:15:55"
+}

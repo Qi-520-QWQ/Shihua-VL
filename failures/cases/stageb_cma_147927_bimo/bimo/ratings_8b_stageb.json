@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_147927_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到面部较浅、衣袍较深，但称手部墨色稍重且细节更精细、衣袍线条粗犷并强调质感层次，均无参考依据；也未说明衣袍边界与褶线细节及不可判断之处。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答仅命中了面、手线条较细及整体深浅对比等部分事实，遗漏了衣袍轮廓与褶线特征，且未对图中无法判断的细微运笔与墨色层次进行恰当拒答，反而编造了手部细节与衣袍粗犷线条等细节。"
+  }
+}

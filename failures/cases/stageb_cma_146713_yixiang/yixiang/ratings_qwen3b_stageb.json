@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_146713_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "答出姿态带来的宁静感及圆形轮廓的神圣感，但未指出人物坐在山石上、圆形轮廓是头光、竹枝透过头光、馆方的解释或水纹与静坐的动静相衬；双手合十、闭目凝神及水纹暗示内心纯净均无依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "遗漏了坐在山石上、竹枝透过头光、馆方解释及动静对照等核心事实，且臆造了人物双手合十闭目凝神等未支持的细节。"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_163125_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅命中衣褶较细、衣褶墨色较淡等少数事实；声称卷曲线条较粗、墨色较浓、转折明显，与参考答案及必须事实相悖，且遗漏多项要点。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅命中衣褶线条较细、墨色较淡等部分事实，错误地断言卷曲线相对较粗且浓，且未对模糊处说明无法判断。"
+  }
+}

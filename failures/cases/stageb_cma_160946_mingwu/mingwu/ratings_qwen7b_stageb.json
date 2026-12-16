@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_160946_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "正确识别水牛并提及位于画面下方及田园题材，但未说明弯曲牛角、硕大厚重体躯和左右幅各自的具体位置与动作，还将其描述为悠闲吃草，缺乏参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "认出水牛及画面下方位置，但未分别指明两幅的具体位置与动态（臆造了动作悠闲吃草，遗漏了抵角相斗和涉水），亦未准确描述弯曲角与硕大体躯。"
+  }
+}

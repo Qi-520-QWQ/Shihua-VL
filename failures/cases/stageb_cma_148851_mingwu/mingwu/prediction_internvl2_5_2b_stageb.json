@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_148851_mingwu",
+  "artwork_id": "cma_148851",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "61ee3eee60b0bf654a16ed922fff765484c8e64c9646c6a71840b11b9747f70e",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 8.4,
+  "peak_mem_gb": 5.95,
+  "answer": "画中的主要花卉是牡丹。它们分布在画面的中上部分，中心位置有大朵粉色的牡丹，周围环绕着不同颜色的小朵牡丹和红色花朵。\n\n牡丹在中国传统绘画中常代表富贵和繁荣，是皇室和贵族的象征。它们常见于绘画和雕刻中，象征着繁荣和吉祥。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:09:08"
+}

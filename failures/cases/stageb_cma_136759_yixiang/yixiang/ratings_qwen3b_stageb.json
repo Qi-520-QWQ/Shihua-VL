@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_136759_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测编造“打伞、玩球”、扇子与球等玩具、“树下鸟儿”与“庭院建筑结构清晰可见”，均为参考未言明的具体画面细节；遗漏分成小群、模仿成人、配饰动作各异、不重叠、连贯整体、花木饰石只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到儿童众多、庭院环境及欢乐氛围，但未命中分成小群、模仿成人、配饰和动作各异、人物布局不重叠且构成连贯整体、花木与饰石等关键事实；打伞、玩球、鸟儿和建筑等细节缺乏参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "待评回答仅部分体现了人物动作不同、人物服饰/配饰多样及不拥挤（少重叠）等零星点，但未提及分成小群、模仿成人活动、连贯构图、饰石等必须事实，且编造了树下鸟儿、建筑结构等细节。"
+  }
+}

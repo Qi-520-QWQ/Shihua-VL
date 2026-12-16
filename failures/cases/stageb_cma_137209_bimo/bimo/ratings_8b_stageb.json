@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137209_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到墨色浓淡、留白及疏密空间层次，但未命中枯木曲折轮廓、枝干灰墨与浓黑短点、石块方折及小竹细线等关键事实；将前景树木山石说成浓墨密线、并泛称留白表现天空远景，缺乏参考答案支持。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答多为套话，仅泛泛提及线条粗细变化与留白层次对比，缺失枯木曲折断续、浓黑短点、右下石块方折、小竹细线及左下留白等具体特征，且虚构了画中的远景与天空。"
+  }
+}

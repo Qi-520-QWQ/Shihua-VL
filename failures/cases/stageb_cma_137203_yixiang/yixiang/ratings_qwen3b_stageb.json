@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137203_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 2,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提及山势陡峭、树枝稀疏、空白开阔及宁静意境，接近命中；但未明确左侧崖壁、中右部层叠山石和右下留白，并加入人物、题字内容及其含义等参考答案不支持的细节。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅泛泛提及疏树与清幽意境，遗漏左侧陡崖、中右部层叠山石及右下角大片留白等方位细节，且严重编造了题跋诗句和人物活动等画面内容。"
+  }
+}

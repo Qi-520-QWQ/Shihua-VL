@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_138688_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言人物“在树林中静坐”“在空地上交谈”，参考答案只言人物聚桌案附近、散置林间，静坐与交谈均无据具体归属（姿态/活动断言）；遗漏围案人物、林间散置人物及赵孟頫执笔铺纸只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到柔和色调、树林与空地以及宁静闲适的氛围，但未说明围案人物、林间散置人物和赵孟頫执笔铺纸；另将人物描述为在空地交谈、树林中静坐，缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "命中了柔和设色、林地空间对比及宁静氛围，但遗漏了桌案、赵孟頫执笔和面前铺纸等关键具体事实。"
+  }
+}

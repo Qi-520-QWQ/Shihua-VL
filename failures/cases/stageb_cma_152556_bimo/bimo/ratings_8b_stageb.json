@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_152556_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "回答提到枝干墨色较深、花瓣浅色细线、禽鸟羽毛有细线且橙白黑设色等部分相符，但未命中灰褐色枝干、枝节分叉转折、花瓣边缘线比枝干细淡、禽鸟背部细密羽纹、尾羽深色线纹、头颈深灰黑、胸腹橙褐、翼部浅白斑等关键事实，并编造花瓣淡粉色、羽毛线条流畅有光泽等参考答案不支持内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "回答仅泛泛提及粗细、深浅对比和大致颜色，遗漏了枝干灰褐色、枝节分叉转折、背部细密羽纹、尾羽深色线纹、头颈深灰黑、胸腹橙褐及翼部白斑等具体局部考据事实，且编造了花瓣辅以淡粉色。"
+  }
+}

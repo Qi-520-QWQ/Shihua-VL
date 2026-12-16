@@ -1,0 +1,39 @@
+{
+  "id": "stageb_cma_146713_yixiang",
+  "answer": "人物安坐在山石上，姿态舒缓，可使画面显得宁静安然。身后的圆形轮廓是头光，竹枝透过其中显现，可增添清幽与神圣的意味；馆方将这一细节解释为以佛理观照幻世。下方曲折的水纹与人物的静坐形成动静对照，可联想到临水而不受波动扰动的超然意境，但这并非唯一解释。",
+  "required_facts": [
+    "人物坐在山石上。",
+    "人物身后的圆形轮廓是头光。",
+    "竹枝透过头光显现。",
+    "画面下方有曲折的水纹。",
+    "馆方将竹透过头光显现的细节解释为以佛理观照幻世。",
+    "人物的安坐姿态可营造宁静感。",
+    "圆形头光可增添神圣感。",
+    "人物静坐与下方水纹可解读为动静相衬。"
+  ],
+  "forbidden_claims": [
+    "人物站立在水中，而不是坐在山石上。",
+    "身后的圆形轮廓是实景中的月亮，不是头光。",
+    "竹枝完全位于头光之外，头光中没有竹影。",
+    "人物下方画的是火焰，而不是水纹。",
+    "馆方明确将下方水纹解释为生死轮回的唯一象征。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1972.160",
+      "page": "CMA 馆方页",
+      "quote": "The figure here sits on a rocky elevation representing Potalaka in the Southern Sea, Avalokitesvara's island home."
+    },
+    {
+      "url": "https://clevelandart.org/art/1972.160",
+      "page": "CMA 馆方页",
+      "quote": "Bamboo shines through the figure's halo, a way of seeing the illusionary world through the Buddhist truth."
+    }
+  ],
+  "accepted_variants": [
+    "人物安坐于岩石，舒缓的姿态可读作安然宁静。",
+    "人物身后的圆光是头光，竹影在其中透现。",
+    "馆方将透过头光显现的竹子解释为以佛教真理观照虚幻世界。",
+    "水纹与安坐的人物相衬，可理解为动中有静、临水安然的意境。"
+  ]
+}

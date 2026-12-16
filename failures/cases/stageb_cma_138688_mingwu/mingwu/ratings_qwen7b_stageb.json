@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_138688_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅提到树下人物身前有小桌，未命中书案位置、横向案面及纸、砚、墨条、小水滴等事实，并无依据地称其为茶几或供桌、放红色盘子及用于供奉或仪式。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅答出树下人物身前有桌，但误判为茶几或供桌，并编造了红色盘子及宗教仪式等幻觉内容，遗漏文房书案及纸砚墨等关键事实。"
+  }
+}

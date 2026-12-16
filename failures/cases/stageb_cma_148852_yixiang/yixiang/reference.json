@@ -1,0 +1,48 @@
+{
+  "id": "stageb_cma_148852_yixiang",
+  "answer": "罗汉端坐，画得明显大于左侧两人，手持卷轴（可能为经卷）；左上侍者近身侍立，左下形貌狰狞的人物趋前献孔雀，形成以罗汉为中心的动静对照。身后的山水立屏和人物围绕座位的布置，使空间显得集中而有层次，可以读出庄重、静穆的敬献氛围。也可感到静中略有张力：献鸟者的狰狞面貌与趋近动作，反衬出罗汉安坐的稳定感。",
+  "required_facts": [
+    "罗汉呈端坐姿态。",
+    "罗汉的绘画体量明显大于左侧两人。",
+    "侍者位于罗汉的左上侧。",
+    "侍者呈站立姿态。",
+    "左下方人物形貌狰狞。",
+    "左下方人物向罗汉奉献孔雀。",
+    "罗汉手持卷轴。",
+    "所持卷轴可能为经卷。",
+    "罗汉身后有绘着山水的立屏。",
+    "罗汉的安坐与献鸟者的趋近形成动静对照。",
+    "人物体量与动静对照可支持庄重静穆的氛围解读。",
+    "献鸟者与罗汉的反差可支持静中略有张力的氛围解读。"
+  ],
+  "forbidden_claims": [
+    "罗汉正站立着迎接来者。",
+    "罗汉与左侧两人的绘画体量相同。",
+    "左上方侍者是正在奉献孔雀的人物。",
+    "献孔雀者位于罗汉右侧。",
+    "左下方人物向罗汉献的是仙鹤。",
+    "罗汉所持卷轴确定就是佛经。",
+    "罗汉身后的立屏没有山水画。",
+    "献孔雀者正在攻击罗汉。",
+    "画面明确叙述罗汉以法术降伏献鸟者。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1976.91",
+      "page": "CMA 馆方页",
+      "quote": "This is one painting from a larger set, with a seated arhat portrayed on a grand scale, overshadowing his own attendant as well as the ferocious figure who approaches him with an offering of a peacock."
+    },
+    {
+      "url": "https://clevelandart.org/art/1976.91",
+      "page": "CMA 馆方页",
+      "quote": "The arhat holds a rolled up scroll, likely a sutra, and is seated before a standing screen decorated with a landscape painting."
+    }
+  ],
+  "accepted_variants": [
+    "端坐的罗汉体量突出，左侧人物侍立或趋前奉献，形成稳定中心与趋近动作的对比。",
+    "左上是近身侍者，左下是向罗汉献孔雀的狰狞人物。",
+    "罗汉拿着卷起的轴子，可能是经卷。",
+    "绘有山水的立屏在罗汉背后，与座旁人物的集中布局共同构成有层次的空间。",
+    "可以感到庄严宁静的敬献气氛，也可以从人物面貌和姿态的反差中感到一丝紧张。"
+  ]
+}

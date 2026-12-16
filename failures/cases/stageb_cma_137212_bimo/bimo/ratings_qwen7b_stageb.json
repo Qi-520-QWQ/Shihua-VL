@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137212_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称远处“笔触较为粗犷”，与参考“背景山形轮廓和内部笔线较淡、较疏简”直接相悖，属具体的笔触错断；遗漏中央陡峭深墨山崖、水面沿横向展、远处山峦淡墨层次只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提及近处浓、远处淡及空间层次，但未指出具体位置、近坡点笔与纹理线，也遗漏瀑布两侧崖壁仍较重；将远处笔触说成粗犷与参考答案不符。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "未按要求结合具体位置说明（缺右下角、画幅上方及中央瀑布等位置），且遗漏纹理细节及瀑布两侧重墨崖壁的关键事实。"
+  }
+}

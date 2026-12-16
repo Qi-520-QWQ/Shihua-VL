@@ -1,0 +1,33 @@
+{
+  "id": "stageb_met_35994_yixiang",
+  "answer": "这幅明末山水中，左中部较密的树岸与右侧较空阔的水面形成疏密对照，可营造清幽、沉静的氛围。水上小舟中的渔人形象细小，置于开阔水域中，可使人联想到孤身独处、远离尘嚣。结合馆方所述独渔人主动离群、静心修养的主题，也可将其理解为宁静的内省，而不必把孤单认作悲凉。",
+  "required_facts": [
+    "此画为明末作品。",
+    "画面左中部的树岸较密。",
+    "画面右侧的水域较空阔。",
+    "舟中渔人的形象相对于周围景物显得细小。",
+    "树岸与水面的疏密对照可支持清幽的氛围解读。",
+    "馆方将独渔人描述为主动远离社会。",
+    "馆方将独渔人的主题联系到静心修身。"
+  ],
+  "forbidden_claims": [
+    "画面左侧全是空水，树岸只位于最右端。",
+    "水面上有多艘船和成群的渔人。",
+    "渔人的身形比岸边树木更大。",
+    "馆方称渔人主动返回社会、投身世俗事务。",
+    "细小的独渔人只能表示绝望悲凉，不能有宁静自省的解读。"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/35994",
+      "page": "Met 馆方页",
+      "quote": "In this lyrical painting, Qi has presented a classic theme in Chinese painting: a lone fisherman who sits contemplatively on the water, having consciously decided to turn away from society toward the quiet work of self-cultivation."
+    }
+  ],
+  "accepted_variants": [
+    "岸树较密而水面疏阔，两者对照可让人感到幽静。",
+    "小舟中的渔人相对周围景物十分细小，可使人联想到独处。",
+    "结合馆方解说，独渔人的形象可被理解为远离尘嚣、静心自省。",
+    "画面的孤单感未必是悲凉，也可以读作安静的自我修养。"
+  ]
+}

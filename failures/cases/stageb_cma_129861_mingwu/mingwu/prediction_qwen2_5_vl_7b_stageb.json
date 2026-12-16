@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_129861_mingwu",
+  "artwork_id": "cma_129861",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "be93bbdd71e6c8cb964866147dcb0babb513206ee93f523916b2b18a2da6fd79",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4992,
+  "max_new_tokens": 768,
+  "seconds": 22.2,
+  "peak_mem_gb": 9.72,
+  "answer": "画中人物手边的细长物件是长柄工具，位于画面右下角。根据其外形和持用方式，它可能对应的是古代的农具，如锄头或镰刀。这种工具通常用于田间劳作，反映了古代行旅传统中的农业活动。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:08:17"
+}

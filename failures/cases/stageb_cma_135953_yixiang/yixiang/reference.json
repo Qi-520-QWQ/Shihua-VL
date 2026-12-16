@@ -1,0 +1,28 @@
+{
+  "id": "stageb_cma_135953_yixiang",
+  "answer": "这组景物可读出开阔、清幽而又有生活气息的意境。高耸山石与大片水面形成对照，既显出山势的雄浑，也让视野显得疏朗；岸边小屋为广阔山水添入人居气息，令人联想到人与自然相依的安宁。结合馆方所述水乡城镇中的迎春节庆，也可理解为宁静之中蕴含着春日生活的生机。",
+  "required_facts": [
+    "画面中有高耸的山石。",
+    "画面中有开阔的水面。",
+    "小屋位于水岸边。",
+    "馆方描述画中城镇有迎春节庆活动。"
+  ],
+  "forbidden_claims": [
+    "画面水域狭窄闭塞，没有开阔水面。",
+    "小屋位于高山顶端，而不在水岸。",
+    "画面完全没有屋舍或人居迹象。",
+    "馆方明确认定山石、水面与小屋唯一象征弃世归隐。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1959.45",
+      "page": "CMA 馆方页",
+      "quote": "Embedded in rolling hills along lakesides and streams nestle cityscapes hosting numerous spring festivities."
+    }
+  ],
+  "accepted_variants": [
+    "山石的高峻与水面的宽展相映衬，可带来雄浑而清幽的感受。",
+    "临水小屋让广阔山水带有人居气息，可联想到人与自然相融的安宁。",
+    "结合迎春节庆的背景，也可将景象读作宁静而富有春日生机的水乡。"
+  ]
+}

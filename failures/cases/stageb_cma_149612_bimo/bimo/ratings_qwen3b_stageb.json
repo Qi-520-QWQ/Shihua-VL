@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149612_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：模型称花瓣“浓淡相间”与岩石“深沉的墨色”，与参考“花瓣设色浅淡淡粉、湖石主体灰淡、局部较深条痕墨块”相悖；遗漏荷叶深浅叶脉、荷梗粗深对比与石面笔痕只扣strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "仅笼统提到花瓣细腻、岩石粗犷，未命中浅淡设色、淡粉、荷叶深浅叶脉及荷梗与石面具体笔痕等事实；“花瓣和荷叶边缘浓淡相间”和岩石“深沉的墨色”缺乏依据，且无法判断的表述不必要但未影响已答内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "回答多为泛泛空话，未命中荷花设色淡粉、大荷叶浓淡对比与叶脉、荷梗粗深对比及湖石灰淡与笔痕等关键事实。"
+  }
+}

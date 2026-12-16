@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149390_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言“盘腿而坐、身体前倾、冥想祈祷”，其中“盘腿而坐”为无据的具体姿态断言（与 MiniCPM 35989_mingwu 盘腿先例同口径），与参考不符。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 2,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "命中坐姿、简洁线条、大片留白及静谧内省意境，但未提眉眼低敛和观音慈悲身份，并无依据地补充身体前倾、冥想或祈祷及光环象征等细节。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答识别了坐姿、光环、线条简省及留白带来的内省清静感，但未提及人物眉眼低敛的具体细节，也未点出馆方描述中观音慈悲的身份。"
+  }
+}

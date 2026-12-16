@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_136572_yixiang",
+  "artwork_id": "cma_136572",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "2db0a6fc4aaefab99619e82e4550332c00ce0ceda05d29def72ff27c46c877f3",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 19.9,
+  "peak_mem_gb": 7.04,
+  "answer": "这幅画中，中央人物的姿态端庄，双手合十，周围有光环，象征着神圣和尊贵。两侧的人物姿态也显得庄重，手持法器，似乎在辅助中央人物。周围的云气缭绕，营造出一种仙境般的氛围，给人一种超凡脱俗的感觉。这种构图和细节共同营造出一种庄严、神圣的意境，可能意在表现佛教中的神圣人物或神灵，传达出一种宁静、肃穆的氛围。",
+  "error": "",
+  "ts_cst": "2026-11-27 04:55:22"
+}

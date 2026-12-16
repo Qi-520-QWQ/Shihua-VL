@@ -1,0 +1,46 @@
+{
+  "id": "stageb_cma_156183_bimo",
+  "answer": "山体轮廓多以柔和圆转的笔线勾出，坡面可见深色线痕叠在浅色线痕之上的层次。墨色有浅淡至浓重的变化，较干的浓黑墨与较深墨色的渲染相配合，有助于区分远近。画面总体右密左疏：右侧山峰、坡线与树石较集中、墨色较重，左侧较疏淡并保留大片空阔处，形成右侧较厚实、左侧较开敞的空间对照。",
+  "required_facts": [
+    "山体轮廓的笔触柔和圆转。",
+    "坡面可见深色线痕叠于浅色线痕之上。",
+    "墨色有浅淡至浓重的层次变化。",
+    "浓黑墨的施用较干。",
+    "画面配合使用较深墨色的渲染。",
+    "画面总体呈右密左疏的安排。",
+    "右侧墨色相对较重。",
+    "左侧保留大片空阔处。",
+    "墨色浓淡的变化有助于区分远近。"
+  ],
+  "forbidden_claims": [
+    "山体轮廓全部由僵直、尖锐的折线构成。",
+    "坡面只有均匀的一层淡墨，没有深线叠在浅线上的现象。",
+    "全画墨色浓度一致，没有深浅层次。",
+    "浓黑墨全部以湿润饱满的笔触施用，没有较干的用墨。",
+    "画面左密右疏，左侧布满重墨山体，右侧则大片留空。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1992.1",
+      "page": "CMA 馆方页",
+      "quote": "This monumental landscape is drawn in softly rounded strokes with darker lines frequently applied on top of lighter ones."
+    },
+    {
+      "url": "https://clevelandart.org/art/1992.1",
+      "page": "CMA 馆方页",
+      "quote": "The artist begins by using dilute ink and builds it up to the point where it begins to look right, then uses dense, black ink, applied fairly dry, and washes of deeper-toned ink."
+    },
+    {
+      "url": "https://clevelandart.org/art/1992.1",
+      "page": "CMA 馆方页",
+      "quote": "This technique distinguishes the fields from the paths, the far from the near."
+    }
+  ],
+  "accepted_variants": [
+    "山体笔线圆润柔和。",
+    "坡面深线覆于淡线之上，呈现叠加的笔墨层次。",
+    "浅淡墨色与浓重墨色相配合，并用较干的浓黑墨和较深墨色的渲染。",
+    "右侧山体安排较密、墨色较重，左侧疏朗，空阔处较多。",
+    "以浓淡区别远近，以右密左疏形成厚实与开敞的空间对照。"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_135953_mingwu",
+  "artwork_id": "cma_135953",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "f1b9a11e2368b0449da08a1bd68cf9fd4690e365a8cd18d603b9e92f9dee0df1",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 16.4,
+  "peak_mem_gb": 7.09,
+  "answer": "画面中横跨水道的构筑物是一座桥。它位于画面的中部，连接着两岸的建筑群。这座桥的结构和风格符合中国传统建筑中的拱桥形制，通常用于跨越河流或水道，连接两岸的交通和联系。桥的设计和建造体现了中国古代桥梁工程的智慧和美学。",
+  "error": "",
+  "ts_cst": "2026-11-27 04:48:52"
+}

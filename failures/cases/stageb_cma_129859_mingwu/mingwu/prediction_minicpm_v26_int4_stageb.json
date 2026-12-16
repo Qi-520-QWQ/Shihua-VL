@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_129859_mingwu",
+  "artwork_id": "cma_129859",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c44596d63a94ff04e42949579cabe8270d802b42089c06051b62a6a04674543a",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 17.7,
+  "peak_mem_gb": 7.09,
+  "answer": "这幅画中，位于画面左下方的树木掩映的建筑是一座传统的中国建筑。它位于画面的左下方，被树木部分遮挡。从屋顶和檐口的可见细节来看，这座建筑属于中国古代的宫殿或庙宇类建筑。屋顶的曲线和檐口的装饰性细节是这类建筑的典型特征，表明它可能是一座具有重要文化或宗教意义的建筑。",
+  "error": "",
+  "ts_cst": "2026-11-27 04:41:47"
+}

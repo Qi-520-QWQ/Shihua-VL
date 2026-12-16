@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_151005_mingwu",
+  "artwork_id": "cma_151005",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画中带长尾、身上有浅色斑块的物象是什么？请指出其位置和辨认依据，并说明它与周围枝叶的组合指向哪类传统绘画题材。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1982.53",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1982.53/1982.53_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1982.53"
+  },
+  "catalogue_title": "Willow and Magpie"
+}

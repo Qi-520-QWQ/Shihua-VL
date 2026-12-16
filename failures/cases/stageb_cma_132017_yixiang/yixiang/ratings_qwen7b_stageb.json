@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_132017_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 2,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "命中高峰、林木密集、水面平静及宁静幽深等要点，但加入'倒映山峰林木''直指天际与天空融为一体'等参考答案不支持的具体画面描述，且未明确覆盖山体层叠与浓淡疏密对照，故不算全对。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "仅命中了高耸山峰、山间林木及部分氛围感受，缺失山体层叠、近景密林、水面位置与浓淡疏密对比等事实，且编造了水面“倒映着山峰和林木”。"
+  }
+}

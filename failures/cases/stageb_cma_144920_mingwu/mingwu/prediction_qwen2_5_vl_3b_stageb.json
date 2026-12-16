@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_144920_mingwu",
+  "artwork_id": "cma_144920",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "bd70829be05ecdfd9529fe2cf1286e36ee19231384db65cecd6a039a42f77ec1",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4968,
+  "max_new_tokens": 768,
+  "seconds": 14.6,
+  "peak_mem_gb": 10.97,
+  "answer": "画面下部左侧的人物头戴帽子，身穿长袍，坐在岩石上，而右侧的人物则没有明显的帽子，穿着较为宽松的衣服，坐在地上。这些细节可能关联的传统身份或服饰形制包括古代文人雅士的形象，左侧人物可能代表了文人的身份，而右侧人物可能是平民或普通百姓。",
+  "error": "",
+  "ts_cst": "2026-12-02 11:55:21"
+}

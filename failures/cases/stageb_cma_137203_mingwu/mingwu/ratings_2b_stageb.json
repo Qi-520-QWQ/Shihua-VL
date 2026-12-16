@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137203_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "命中建筑位于下方偏左及可能为茅屋的部分信息，但未说明崖脚、枯树旁、临水、横长斜坡屋顶和半围合开口；“江南水乡常见的白墙黑瓦建筑”缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅命中了建筑位于左下方，缺失了屋顶横长斜坡、半围合开口及周边环境等绝大多数事实，且臆测了不支持的江南水乡白墙黑瓦建筑。"
+  }
+}

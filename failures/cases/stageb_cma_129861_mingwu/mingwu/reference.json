@@ -1,0 +1,43 @@
+{
+  "id": "stageb_cma_129861_mingwu",
+  "answer": "该物件是人物所持的杖，位于画面右下前景、水边曲折小径上的士人手边。其细长杆状外形及持握随行的方式，可对应步行携用的行杖，并可理解为士人持杖漫步的行旅情景，但不足以确认具体材质、特殊杖式或特定典故。馆方还指出，这根杖起到视觉引导作用，将观者的视线引向远山上空的飞雁。",
+  "required_facts": [
+    "人物手边的细长物件是杖。",
+    "杖位于画面右下前景。",
+    "持杖士人行走于水边的曲折小径。",
+    "杖呈细长杆状。",
+    "其持用方式可理解为步行时携用行杖。",
+    "馆方指出，杖将观者视线引向远山上空的飞雁。"
+  ],
+  "forbidden_claims": [
+    "该物件是钓竿，人物正在水边垂钓。",
+    "该物件是一柄剑。",
+    "杖位于画面左上方的远山顶上。",
+    "可以确定这根杖由竹子制成。",
+    "杖头带有金属圆环，可确认为僧人锡杖。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1952.285",
+      "page": "CMA 馆方页",
+      "quote": "This minimalist landscape places most of the representational elements in the lower right foreground."
+    },
+    {
+      "url": "https://clevelandart.org/art/1952.285",
+      "page": "CMA 馆方页",
+      "quote": "A lone gentleman strolls along a zigzagging path by the water."
+    },
+    {
+      "url": "https://clevelandart.org/art/1952.285",
+      "page": "CMA 馆方页",
+      "quote": "With the gentleman's staff acting as a visual cue, the viewer's gaze is directed to geese flying over distant mountains."
+    }
+  ],
+  "accepted_variants": [
+    "人物手持的是手杖或行杖。",
+    "物件在画面右下部、水边曲折小径上的人物手中。",
+    "细长杆状的杖，可理解为随行携用的步行用杖。",
+    "这一细节可理解为士人持杖漫步的情景。",
+    "杖作为视觉线索，引导观者望向远山上方的飞雁。"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "stageb_met_754013_mingwu",
+  "artwork_id": "met_754013",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画中花瓣层叠、伴有阔大叶片的植物是什么？请指出其在画面中的位置和辨认细节，并说明这一物象组合可联系到何种传统绘画题材。",
+  "split": "train",
+  "source": {
+    "institution": "met",
+    "object_url": "https://www.metmuseum.org/art/collection/search/754013",
+    "image_url": "https://images.metmuseum.org/CRDImages/as/original/DP-14063-024.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (Met Open Access: object isPublicDomain=true)",
+    "rights_evidence": "https://www.metmuseum.org/art/collection/search/754013"
+  },
+  "catalogue_title": "Red lotus and fish"
+}

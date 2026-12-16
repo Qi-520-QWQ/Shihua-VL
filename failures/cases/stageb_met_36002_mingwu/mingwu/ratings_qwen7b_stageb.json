@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36002_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测将船篷说成“船只内部用于分隔空间”的船舱，与参考“罩在舟身上的弧顶分节式篷罩”（外部篷盖）不符，物象身份与功能误认；另“木板或竹子制成”无据；遗漏左下部、垂柳丛左侧、细长舟身只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "只笼统说成船舱，未指出船篷/舱篷及左下部垂柳左侧等位置，还编造木板或竹子分隔空间等画面不支持的内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答识别出与船只相关、拱形及分格线，但将船篷误答为船舱内部空间，且遗漏了左下部、垂柳丛左侧及细长舟身等关键事实。"
+  }
+}

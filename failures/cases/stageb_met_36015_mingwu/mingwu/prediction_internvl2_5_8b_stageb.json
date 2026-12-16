@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_36015_mingwu",
+  "artwork_id": "met_36015",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "365296b2fc4fd3b5e4372e0765eee4fff82448b44529ca060366027aeee6f3fd",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 9,
+  "max_new_tokens": 768,
+  "seconds": 50.7,
+  "peak_mem_gb": 11.68,
+  "answer": "这幅画中的细长物件和上方的小器物可能是一对香炉和香炉盖。它们位于画面中央偏上的位置，通过链条连接。\n\n依据形制和连接方式，这种设计可能对应于古代文人雅士在书房或庭院中使用的香炉。香炉通常用于焚香，以营造雅致的氛围，而链条则便于悬挂和移动。\n\n不确定性在于，虽然这种设计常见于古代文房四宝中，但具体用途和形制可能因地区和时代而异。",
+  "error": "",
+  "ts_cst": "2026-11-24 00:29:35"
+}

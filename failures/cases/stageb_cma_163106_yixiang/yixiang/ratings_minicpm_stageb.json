@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_163106_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答提到对称布局与秩序氛围，但未命中高台、两侧大臣、两名持械卫士、细线流动衣纹、建筑融合及馆方两说差异等关键事实，且编造了光环、宝座、屏风、跪拜等未支持细节并臆测身份，含幻觉。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅命中了对称构图和等级秩序等少数泛化事实，遗漏了高台、两名持械卫士、细线衣纹及馆方两处不同身份说法等核心事实，且臆测了屏风、光环、跪拜等未支持细节。"
+  }
+}

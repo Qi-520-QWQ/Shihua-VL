@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_149615_mingwu",
+  "artwork_id": "cma_149615",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画中细长花瓣层层展开的花卉是什么，主要分布在什么位置？请以花瓣、叶形等细节为依据，并说明它与下方物象的搭配指向哪类传统花卉题材。",
+  "split": "test",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1979.27.1.9",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1979.27.1.9/1979.27.1.9_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1979.27.1.9"
+  },
+  "catalogue_title": "Paintings after Ancient Masters: Chrysanthemum and Rock"
+}

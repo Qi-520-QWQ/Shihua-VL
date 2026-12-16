@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_148395_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：模型称人物“站着交谈”“低头沉思”及氛围“略带神秘”，参考答案的活动只有作乐、照看儿童、与宠物玩耍，“交谈/沉思/神秘”均为无依据的编造；遗漏局部成组与组间留距只扣strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到姿态多样、间距不拥挤及留空，但遗漏照看儿童、与宠物玩耍、局部成组及组间留距等关键事实，并无依据地称人物交谈、沉思且氛围略带神秘。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "仅命中了作乐（弹琴）和周围留空，漏掉了照看儿童、与宠物玩耍以及人物在局部聚成小组等关键事实，整体分析偏套话。"
+  }
+}

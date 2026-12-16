@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149956_mingwu",
+  "artwork_id": "cma_149956",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c2c403e8ef4c9065a181caaba33458e255470431053767d892bad4af88123150",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 20.8,
+  "peak_mem_gb": 6.66,
+  "answer": "这幅中国古画的左端建筑上部的几何格状构件是典型的中国古代建筑中的斗拱结构。斗拱是中国古代木结构建筑中特有的构件，具有支撑和装饰双重功能。具体位置在建筑的屋檐下方，由一系列木制构件组成，包括斗、拱、昂等部分，通过巧妙的组合形成了复杂的几何图案。\n\n斗拱结构不仅在功能上起到了支撑屋顶的作用，还在视觉上增加了建筑的层次感和美感。这种结构形式在中国古代建筑中广泛应用，尤其是在宫殿、庙宇等重要建筑中，体现了中国古代建筑的精湛技艺和艺术风格。\n\n综上所述，画面左端建筑上部的几何格状构件是斗拱，它与传统的中国古代木结构建筑形制密切相关。",
+  "error": "",
+  "ts_cst": "2026-11-23 00:33:58"
+}

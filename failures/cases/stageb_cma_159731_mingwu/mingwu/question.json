@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_159731_mingwu",
+  "artwork_id": "cma_159731",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "林木掩映处可辨认的人工构筑物是什么？请指出它在画面中的具体位置，并根据顶部轮廓等细节说明它可能对应的传统建筑形制。",
+  "split": "val",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1997.106",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1997.106/1997.106_web.jpg",
+    "accessed_at": "2026-11-16",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1997.106"
+  },
+  "catalogue_title": "Hall of Lofty Pines"
+}

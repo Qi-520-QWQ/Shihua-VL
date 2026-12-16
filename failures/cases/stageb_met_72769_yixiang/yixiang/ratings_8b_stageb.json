@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_72769_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "回答提到农田劳作、协作和乡野氛围，但未命中棚下木制设施、弯身屈膝、木制设施斜向低处延伸及馆方种稻收获主题，且编造了割稻、挑担、撑伞、山丘等参考答案不支持的具体细节。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "遗漏了棚下木制设施劳作、屈膝及馆方说明等关键事实，且编造了挑担、撑伞遮阳、山丘等非参考答案支持的画面细节。"
+  }
+}

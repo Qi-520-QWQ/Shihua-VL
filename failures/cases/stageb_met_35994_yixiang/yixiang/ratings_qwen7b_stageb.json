@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_35994_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到树岸与水域的对比、渔人细小及静谧意境，但未明确指出左中部树岸较密、右侧水域较空阔，也未涉及馆方所述远离社会与静心修身；“枝干交错、浓墨重彩”“波光粼粼、倒映”“右下角”等细节缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未提及明末时代背景与馆方关于静心修身的解说，并编造了倒影、波光及生活气息等参考材料不支持的细节。"
+  }
+}

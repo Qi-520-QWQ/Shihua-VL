@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137207_bimo",
+  "artwork_id": "cma_137207",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "14c998afd3aae42f054d390c599c1c31d6d15beef11035cdf1473ad84bd0299f",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 24.8,
+  "peak_mem_gb": 7.1,
+  "answer": "这幅画展示了中国传统的水墨画技法。枝叶和主干的用笔与墨色有明显差异。枝叶部分用笔较为细腻，墨色浓淡变化丰富，表现出松针的质感和层次感。主干则用较粗的笔触勾勒，墨色较浓，表现出树干的粗壮和坚硬。下方的物象如山石和小树则用较淡的墨色勾勒，留白较多，表现出远景的朦胧感。\n\n留白在构图中起到了平衡和突出主体的作用。大面积的留白使得画面显得空灵，增强了松树的高大和苍劲，同时也引导观者的视线集中在松树的形态和细节上。留白还增加了画面的层次感，使得松树显得更加立体和生动。",
+  "error": "",
+  "ts_cst": "2026-11-23 00:51:50"
+}

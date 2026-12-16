@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_144920_mingwu",
+  "artwork_id": "cma_144920",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "bd70829be05ecdfd9529fe2cf1286e36ee19231384db65cecd6a039a42f77ec1",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 28.9,
+  "peak_mem_gb": 7.01,
+  "answer": "这幅中国古画展示了两位人物，他们的头部形貌和装束有明显的差异。具体来说：\n\n1. 左侧人物：头部较为圆润，头发较短，可能戴着帽子或头巾。这种装束在古代中国常与士人或文人相关，象征着他们的身份和文化修养。\n\n2. 右侧人物：头部较为方正，头发较长，可能戴着宽檐帽。这种装束在古代中国常与官员或武将相关，象征着他们的权力和地位。\n\n这些细节可能关联的传统身份或服饰形制：\n\n- 左侧人物的装束可能代表文人或士人，他们通常穿着宽松的长袍，注重文雅和书卷气。\n- 右侧人物的装束可能代表官员或武将，他们通常穿着更加庄重和威严的服饰，象征着他们的权威和责任。\n\n通过这些细节，我们可以推测出这两位人物可能代表了不同的社会阶层和职业，反映了古代中国社会的多样性和等级制度。",
+  "error": "",
+  "ts_cst": "2026-11-29 08:51:51"
+}

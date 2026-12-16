@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_141200_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "只命中细长物象位于人物足下、画面下部等位置事实；将其说成拐杖或手杖并编造形态与象征含义，未提芦苇及“一苇渡江”，且把物象断为拐杖属于禁止断言。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未能识别出细长物象为芦苇及达摩“一苇渡江”的传统图像，错误推测为拐杖/手杖并编造了象征意义。"
+  }
+}

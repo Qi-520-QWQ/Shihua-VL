@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_144829_mingwu",
+  "artwork_id": "cma_144829",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "40e4d75564830950239ad7f3e71e29f792da79099182ac672f092071dccea2f9",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 18.1,
+  "peak_mem_gb": 7.01,
+  "answer": "画面下部树旁人物身前的器物是一把古琴。根据其外形和人物的姿态，可以推测这是一幅描绘古代文人雅士弹琴的场景。古琴是中国传统乐器，通常由琴身、琴弦和琴码组成，琴身多为长方形，琴弦通过琴码振动发声。画面中的人物姿态优雅，手持琴弦，显示出一种宁静、高雅的氛围，符合古代文人雅士修身养性、追求精神境界的生活方式。",
+  "error": "",
+  "ts_cst": "2026-11-29 08:50:28"
+}

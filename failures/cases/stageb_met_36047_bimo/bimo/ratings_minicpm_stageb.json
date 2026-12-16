@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36047_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "泛泛提及枝叶与石面的差异，但未命中指定部位、叶形、细枝线条、石面断续短线与点痕、石腹淡墨及干湿视觉效果；还将石面概括为线条厚重、墨色浓重，缺乏依据，也未说明实际含水量无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答通篇为空泛的套话与错误的方位描述（如左下角枝叶），未命中事实清单中的具体形态、部位浓淡对比及干湿特征，亦未指出用笔含水量无法判断。"
+  }
+}

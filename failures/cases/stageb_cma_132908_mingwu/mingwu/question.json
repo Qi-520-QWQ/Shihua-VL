@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_132908_mingwu",
+  "artwork_id": "cma_132908",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画面山间可辨认出哪些人工构筑物？请选择一处，说明它是什么、在画面何处，并结合轮廓细节判断其可能对应的传统建筑形制。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1955.36",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1955.36/1955.36_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1955.36"
+  },
+  "catalogue_title": "Landscape after Guo Zhongshu"
+}

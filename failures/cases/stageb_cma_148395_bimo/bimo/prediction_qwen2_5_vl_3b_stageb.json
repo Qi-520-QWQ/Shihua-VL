@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_148395_bimo",
+  "artwork_id": "cma_148395",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "00548a55b544c216fd8ea8c55c88d8eb50872783bacd0a6c814c879a33195ee2",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5060,
+  "max_new_tokens": 768,
+  "seconds": 84.3,
+  "peak_mem_gb": 10.23,
+  "answer": "人物轮廓与衣纹的线条、墨色深浅及构图疏密的特点如下：\n\n1. **人物轮廓**：\n   - 人物的轮廓清晰，线条流畅。\n   - 人物的姿态各异，有的站立，有的坐着，有的在弹琴。\n\n2. **衣纹的线条**：\n   - 衣纹的线条细腻，表现了衣服的褶皱和质感。\n   - 衣服的颜色层次分明，通过不同的墨色深浅来表现。\n\n3. **墨色深浅**：\n   - 墨色深浅变化丰富，从淡到浓不等。\n   - 深色部分用于突出重点，如人物的脸部、眼睛和衣物的细节。\n\n4. **构图疏密**：\n   - 构图疏密有致，人物分布均匀，既有紧密的群体场景，也有相对独立的人物。\n   - 疏松的部分可以为空间留出更多的想象空间，而密集的部分则显得紧凑有力。\n\n这些特点共同构成了画面的整体效果，使得人物形象生动逼真，富有生活气息。",
+  "error": "",
+  "ts_cst": "2026-12-10 10:49:36"
+}

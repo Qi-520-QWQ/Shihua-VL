@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149615_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：目检原图：花瓣为白色/米白，无粉色；预测断言花瓣“以白色和浅粉色为主”，其中“浅粉色”与画面不符，属具体颜色错误断言（同 2B 线 148851_mingwu 花色先例）；其余叶片墨色、石块墨色、右侧留白与左中花石对照均与参考方向一致；遗漏花瓣细线轮廓、瓣内浅淡、叶片褐色、石块弧形灰墨痕与浓黑点块只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "回答提及右侧留白与左中部花石对比，但未命中花瓣细线轮廓、内部浅淡、叶片较深、部分带褐、石块弧形灰墨痕与浓黑点块等多个必须事实，且编造白色浅粉色、岩石坚硬厚重等画面不支持内容，存在幻觉。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "命中了花瓣细线与浅色、右侧大片留白及构图对比等部分事实，但遗漏了叶片褐色、石块的弧形灰墨痕、淡墨色面及浓黑点块等核心细节。"
+  }
+}

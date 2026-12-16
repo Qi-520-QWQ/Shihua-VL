@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_145987_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：称远处线条“细腻”，与参考的“笔痕较含混”直接相悖；“远处一律淡墨”的概括与“中央主峰仍有较深墨色”不符；遗漏近处勾勒线清楚、叶丛点簇与云雾遮隔只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到近处墨色较浓、远山较淡及空间层次，但遗漏近处勾勒线清楚、叶丛密集点簇、背景笔痕含混、中央主峰仍有深墨，以及浅淡带如云雾遮隔山体；将远处线条说成细腻亦无依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "命中近景浓墨、远景淡墨及层次感等部分事实，但遗漏了叶丛点簇、中央主峰深墨及山间浅淡带如云雾遮隔等关键细节。"
+  }
+}

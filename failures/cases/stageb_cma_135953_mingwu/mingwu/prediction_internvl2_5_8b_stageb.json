@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_135953_mingwu",
+  "artwork_id": "cma_135953",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "f1b9a11e2368b0449da08a1bd68cf9fd4690e365a8cd18d603b9e92f9dee0df1",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 5,
+  "max_new_tokens": 768,
+  "seconds": 19.2,
+  "peak_mem_gb": 10.09,
+  "answer": "这幅中国古画中的横跨水道的构筑物是一座桥梁。它位于画面的中部偏左位置，连接两岸。桥梁的可见构件包括桥墩和桥面，桥墩上有明显的石雕装饰。\n\n依据可见构件，这座桥梁对应的是中国传统建筑中的“石桥”或“拱桥”。这类桥梁通常采用石材建造，具有坚固耐用的特点，常见于古代山水画中，用于连接河流两岸，方便行人和车辆通行。",
+  "error": "",
+  "ts_cst": "2026-11-21 09:30:12"
+}

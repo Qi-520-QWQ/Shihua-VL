@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_132015_mingwu",
+  "artwork_id": "cma_132015",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "7d780e3978b43dfd39a88713092e6734b5b4b9025a3d76d56974cb0e8f093b09",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 9,
+  "max_new_tokens": 768,
+  "seconds": 10.5,
+  "peak_mem_gb": 6.33,
+  "answer": "画中人物所持的细长物件是一根长棍。位于画面的中部偏下位置，人物右手握持。其形制特征细长而弯曲，可能关联的传统活动或人物图式是“访古”或“探寻”，这根长棍常用于指示探寻或考察的行为，可能象征着一种文化中的智者角色或仪式用具。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:28:43"
+}

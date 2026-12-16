@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_159731_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测将亭状建筑位置说成“画面下方偏右”，与参考相矛盾（位于画心中段偏左的下部、几株高松之间），属对位置的具体错误断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "识别出亭子这一大类，但位置说成下方偏右，与参考答案的中段偏左下部不符，且未说明松林、院落关系及顶部和柱架细节；“开放式结构”没有依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "仅识别出亭子形制，位置判断错误（误作偏右），且遗漏了屋顶轮廓细节、制式不可定及励杜纳庄园等绝大部分必须事实。"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "stageb_cma_149612_mingwu",
+  "answer": "画中体量最大的是一块直立的湖石（观赏石），位于画面中部偏左，下端邻接底部的水纹。其凹凸不规则的轮廓和纵向沟槽，可使人联想到传统园林中的湖石置景，或案头供石的观赏形制；这是外形上的联系，不能据此确定石材产地或实物尺寸。",
+  "required_facts": [
+    "画中体量最大的物象是一块湖石。",
+    "湖石呈直立形态。",
+    "湖石位于画面中部偏左。",
+    "湖石下端邻接画面底部的水纹。",
+    "湖石轮廓凹凸不规则。",
+    "湖石表面可见纵向沟槽。",
+    "其外形可联系传统园林中的湖石置景。",
+    "其外形可类比案头供石的观赏形制。"
+  ],
+  "forbidden_claims": [
+    "画中体量最大的物象是一片荷叶。",
+    "湖石位于画面右上角。",
+    "石块轮廓规整，表面光滑而没有纵向沟槽。",
+    "该石已被确定为产自太湖的太湖石。",
+    "画中可见承放该石的盆器或案桌。",
+    "该石实际尺寸很小，已经确定是一件案头供石。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1979.27.1.6",
+      "page": "CMA 馆方页",
+      "quote": "His figures and landscapes in the late albums are miniaturized, not unlike the small Chinese gardens, or the carefully selected small table rocks or old roots used for contemplation to see the world in miniature."
+    }
+  ],
+  "accepted_variants": [
+    "画面中最大的是一块竖立的观赏石。",
+    "湖石处在中央偏左，石脚靠近下方水纹。",
+    "石体外缘不规则，石面有纵向凹沟。",
+    "从外形看，可联系传统园林的赏石置景。",
+    "也可在形态上类比供案头赏玩的石景。"
+  ]
+}

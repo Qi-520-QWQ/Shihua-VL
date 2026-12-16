@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_135430_mingwu",
+  "artwork_id": "cma_135430",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "7750516dc6297d37b4efc8ee5a15d37b9634f602b151b26dfd508624c21f3b7e",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 17.4,
+  "peak_mem_gb": 7.04,
+  "answer": "两幅画中的主要形象似乎是动物，可能是老虎，因为它们的大小、形状和毛发的描绘。左侧的动物位于画的中心，而右侧的动物位于右侧，两者都位于画的中心位置。这些动物可能代表了中国艺术中常见的象征性图像，其中老虎象征着力量和勇气，而龙则象征着权力和好运。它们的并置可能暗示了自然和神话力量的和谐，这是中国艺术中常见的主题。",
+  "error": "",
+  "ts_cst": "2026-11-23 00:48:11"
+}

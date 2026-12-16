@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_136464_mingwu",
+  "artwork_id": "cma_136464",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画面中两只大小不同的动物分别是什么，各在何处？请结合角形、体态及与人物的关系，说明它们指向何种传统生活场景。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1960.41",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1960.41/1960.41_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1960.41"
+  },
+  "catalogue_title": "Man, Buffalo, and Calf"
+}

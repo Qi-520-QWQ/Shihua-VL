@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137217_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提及衣饰红绿、人物居中及动物在下方，但遗漏细暗勾线、衣纹走势、背景色、侍者位置尺度、遮叠与无法判断的笔墨细节，并无依据地称动物轮廓粗犷、莲花和云朵环绕。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "命中了主像居中、下方动物衬托及红绿色调等部分事实，但遗漏了侍者、象体外轮廓特征、遮叠关系及细部笔墨无法判断的说明，且虚构了云朵。"
+  }
+}

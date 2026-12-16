@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_163127_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答只提到高台、台阶栏杆和周围人物，未命中披袍、牙笏、两侧及较低处分布、馆方仁慈描述、身份不明等必须事实；且将牙笏误作权杖，并编造跪拜臣服、繁荣富足等画面支持不足的内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答未提及馆方评价为仁慈及身份不明确等关键事实，将牙笏误认作权杖，仅命中端坐高台及部分象征权威的描述。"
+  }
+}

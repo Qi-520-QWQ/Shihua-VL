@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36000_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：模型称近处树石笔触“粗犷”、远山笔触“细腻”且“轮廓模糊”，与参考“近处勾线清楚、叶丛点笔浓密、远山淡而概括、山脊轮廓连绵、细部笔触较疏”三处相悖；遗漏枝干勾线、石块线点、遮挡、水面疏空与皴法无法判断只扣strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答出近处较浓、远山较淡及轮廓有别，但将远山笔触称为更细腻、轮廓模糊虚化，且称近处树石笔触粗犷，均缺乏依据；未说明枝干勾线、叶点、石块线点、遮挡、水面疏空及皴法无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "遗漏了明末清初时期、叶丛点笔、石块内部线点、树石遮挡、水面疏空及皴法无法判断等关键事实，仅答出部分墨色与轮廓对比。"
+  }
+}

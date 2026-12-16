@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_145987_mingwu",
+  "artwork_id": "cma_145987",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "154d4933eee3fe884affd1ad6471431e4c7047014bef16111f998095bff3c977",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 17.3,
+  "peak_mem_gb": 10.77,
+  "answer": "这幅画中的构筑物是桥梁，位于画面的左下方。它跨越一条小溪，桥面由木板铺成，两侧有栏杆。这种桥梁传统上称为“廊桥”，常见于中国古代山水画中，通常用于连接河流两岸，具有实用和观赏双重功能。",
+  "error": "",
+  "ts_cst": "2026-11-20 22:23:28"
+}

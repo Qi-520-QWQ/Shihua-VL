@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149617_mingwu",
+  "artwork_id": "cma_149617",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c063e9b371bb4c41f05b8f726b809ff7d4dd120cb7c94cda2895c387108acd2d",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 16.7,
+  "peak_mem_gb": 7.22,
+  "answer": "这幅画中的人物手持的细长物件看起来像是一根手杖或拂尘。它位于画面的左下角，人物站立时手持在右手。这种物件在传统中国画中常用于表现文人雅士的形象，象征着他们的风雅和修养。手杖或拂尘不仅是一种实用的工具，还可以用来表达人物的气质和身份。",
+  "error": "",
+  "ts_cst": "2026-11-23 00:32:52"
+}

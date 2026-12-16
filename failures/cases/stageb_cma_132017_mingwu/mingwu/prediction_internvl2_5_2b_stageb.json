@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_132017_mingwu",
+  "artwork_id": "cma_132017",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "b7ee3c373452598b48d0d911d2d1f931fc06ecbaae1bd957b906d02da594dc81",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 5,
+  "max_new_tokens": 768,
+  "seconds": 7.1,
+  "peak_mem_gb": 5.56,
+  "answer": "画面中下部林木间可辨认出人工构筑物如房屋和桥梁。房屋位于画面中部偏右，呈现为屋顶有翘角的建筑，可能是传统的中式房屋。桥梁横跨画面下部，连接两岸，形制为拱桥，常见于古代桥梁设计，用于跨越河流或道路。这些构筑物与自然环境和谐共存，体现了人与自然的融合。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:02:29"
+}

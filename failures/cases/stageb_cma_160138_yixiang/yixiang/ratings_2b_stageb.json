@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_160138_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测将“房屋的屋顶斜面”作为观察到的细节，参考未载山居屋顶形态，属无据的具体结构断言；且“枝叶繁茂”与山脚荫树中的山居亦无对应。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到层叠山势及树木、房屋带来的宏伟宁静感，但未说明景物相对群山细小，也遗漏山居、拄杖学者与侍者开门迎客等关键细节；关于岩石见证岁月、枝叶繁茂及屋顶斜面的描述缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答仅泛泛提及山势雄伟与房屋树木的宁静气息，遗漏了拄杖学者、侍者开芦门、尺度对照及山居隐逸迎客等核心细节与事实。"
+  }
+}

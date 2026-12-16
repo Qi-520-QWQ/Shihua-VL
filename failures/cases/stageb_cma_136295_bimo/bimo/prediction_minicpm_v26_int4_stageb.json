@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_136295_bimo",
+  "artwork_id": "cma_136295",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "b5b621e075a9391e890ff8a0cbb09623025fa45a8381ec5dddba35d02a7816f0",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 20.0,
+  "peak_mem_gb": 7.05,
+  "answer": "画中动物的轮廓线与躯干内部的墨色、设色处理有以下可见特点：轮廓线清晰，勾勒出动物的形态，而躯干内部的墨色处理则较为淡雅，设色处理则较为浓重，特别是动物的鬃毛和装饰部分。具体部位的造型效果如下：马的轮廓线勾勒出肌肉线条和体态，显示出力量感；鬃毛和装饰部分的设色处理增加了视觉上的层次感和立体感。",
+  "error": "",
+  "ts_cst": "2026-11-27 04:51:43"
+}

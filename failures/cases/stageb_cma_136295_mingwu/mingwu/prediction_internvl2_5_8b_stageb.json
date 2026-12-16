@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_136295_mingwu",
+  "artwork_id": "cma_136295",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "b5b621e075a9391e890ff8a0cbb09623025fa45a8381ec5dddba35d02a7816f0",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 9,
+  "max_new_tokens": 768,
+  "seconds": 18.4,
+  "peak_mem_gb": 11.67,
+  "answer": "这幅画中的细长物件是缰绳。它位于画面中人物的右手，与马匹的头部相连。缰绳是一种用于控制和引导马匹的器具，通过连接马嚼子和缰绳，骑手可以控制马匹的方向和速度。这种缰绳在古代中国绘画中常见，反映了当时驾驭马匹的传统方式。",
+  "error": "",
+  "ts_cst": "2026-11-21 09:34:11"
+}

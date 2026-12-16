@@ -1,0 +1,19 @@
+{
+  "id": "stageb_met_36149_mingwu",
+  "artwork_id": "met_36149",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c4a67a668c8454e73b1837ab86fb402eb66d13f27d57a0006656375852dded1e",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 11,
+  "max_new_tokens": 768,
+  "seconds": 11.6,
+  "peak_mem_gb": 6.72,
+  "answer": "画面中树丛旁由细线勾出的成组物象是几棵树和一座塔。它们位于画面的下半部分，靠近左侧。这些物象勾线细腻，属于典型的传统山水画形制。",
+  "error": "",
+  "ts_cst": "2026-11-19 10:34:16"
+}

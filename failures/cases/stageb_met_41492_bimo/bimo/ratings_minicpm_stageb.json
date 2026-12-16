@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_41492_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答概括了粗细浓淡差异，但未命中多数必须事实（如右上细淡勾线、叶片宽灰墨面与深线、斜线留白、下部浓墨点块与浅空隙），且编造斜线较粗浓、下部疏密变化不大等不支持内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "仅泛化提及右上较细较淡，遗漏了绝大部分叶片、长线与下部块面的具体特征，且断言斜线较粗较浓、下部疏密变化不大，与事实清单不符。"
+  }
+}

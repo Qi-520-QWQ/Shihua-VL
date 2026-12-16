@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_111789_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测确定断言部分人马“驻足”“交流”，为参考答案未言明的具体动作事实；并称背景有“天空”，与参考“背景以淡淡起伏的坡线为主”不符；遗漏右下聚集、左侧分散、左上奔马等只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "概括了聚散、动态与空旷感，但未指出右下聚集、左侧分散及左上奔马等关键细节；还编造了驻足、交流、天空等未获支持的内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答多为套话泛谈，未能指明右下人马成群、左侧分散、左上坐骑奔跑等具体方位细节，仅模糊提及空间空旷与起伏山峦。"
+  }
+}

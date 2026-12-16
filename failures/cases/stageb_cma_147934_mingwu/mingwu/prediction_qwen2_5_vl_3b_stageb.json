@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_147934_mingwu",
+  "artwork_id": "cma_147934",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "e357cfba3c36867b3f375807bb4ed31f3ad82862fcb86cddf7dde4784bbec1f1",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5076,
+  "max_new_tokens": 768,
+  "seconds": 14.3,
+  "peak_mem_gb": 11.13,
+  "answer": "画面下部的粉红色花瓣状承托物是莲花座。它位于佛像下方，呈圆形，由许多小莲花组成。这种形制与佛教造像传统有关，常见于佛像的底座或莲花座上，象征着纯洁和神圣。",
+  "error": "",
+  "ts_cst": "2026-12-02 12:01:02"
+}

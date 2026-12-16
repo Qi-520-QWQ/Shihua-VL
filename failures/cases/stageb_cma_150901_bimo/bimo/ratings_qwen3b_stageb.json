@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_150901_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到墨色浓淡、空白对比及层次，但漏掉衣纹细而曲折、粗细变化、树枝细线与枝叶短笔等多项事实，并无依据地称树石线条简洁有力、空白为天空和地面及画面具有空间感。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "遗漏了衣纹细曲及粗细深浅变化、树枝细线、簇状短笔等大量具体特征，未指出难以辨清的部分，且臆测了天空地面等背景内容。"
+  }
+}

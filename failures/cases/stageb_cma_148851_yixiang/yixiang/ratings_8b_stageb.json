@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_148851_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答提到白、红、紫花、盛花与花蕾、枝叶自然布局，但未命中淡粉色、层叠绿叶、枝条向上伸展、花中之王、晚春、接待厅、财富繁荣等关键事实，并编造季节象征等参考答案不支持的内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答仅命中了盛花、未完全开放的花蕾以及部分花色（白、红、紫），但遗漏了十三世纪晚期、淡粉色、绿叶层叠、枝条向上伸展、花中之王、晚春、接待厅及财富繁荣等核心事实，且自行编造了红白紫象征夏冬秋三季交替等参考答案不支持的解读。"
+  }
+}

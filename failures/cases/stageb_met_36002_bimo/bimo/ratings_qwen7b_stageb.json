@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36002_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答称近树墨色较淡、远山墨色较浓、远山用笔粗犷，与参考答案及事实清单相反，且未命中多数必须事实，属于编造/禁止断言式错误。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答将近树与远山的墨色浓淡关系完全颠倒，触犯了‘远处山体的墨色整体比近树更浓重’的禁止断言，且缺失了枝叶线条等绝大部分核心事实。"
+  }
+}

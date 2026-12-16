@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137217_yixiang",
+  "artwork_id": "cma_137217",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "dfd7889adca1c5616a191af690ad9af0a70cab0d7a2921b689a1164033bd6c7f",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 19.8,
+  "peak_mem_gb": 7.05,
+  "answer": "这幅画展示了一位佛教菩萨，通常象征着慈悲与智慧。主像的姿态端庄，双手合十，象征着祈祷或祝福。周围的莲花象征纯洁和神圣，表明这位菩萨的神圣地位。背景的云朵和莲花进一步强调了神圣和超凡脱俗的氛围。整体氛围庄重而神圣，传达出一种宁静和崇敬的感觉。不同的解读可能包括对菩萨慈悲心的强调，或对佛教教义的象征性表达。",
+  "error": "",
+  "ts_cst": "2026-11-27 05:08:28"
+}

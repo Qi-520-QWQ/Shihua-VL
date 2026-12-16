@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_137125_bimo",
+  "artwork_id": "cma_137125",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "画中的山石、树木与人物在勾线、墨色和设色上有哪些可见差异？请结合具体局部比较，难以辨认的细节可答“无法判断”。",
+  "split": "val",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1961.90",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1961.90/1961.90_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1961.90"
+  },
+  "catalogue_title": "Xu Jingyang Moving His Family"
+}

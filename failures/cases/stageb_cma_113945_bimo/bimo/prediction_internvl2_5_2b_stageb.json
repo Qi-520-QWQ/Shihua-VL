@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_113945_bimo",
+  "artwork_id": "cma_113945",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "7b19896e7cbea12187cf1f37293e20363364a6937ded514fb92066eb1f74adeb",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 8.6,
+  "peak_mem_gb": 5.95,
+  "answer": "近景的山石用笔细腻，墨色浓重，表现厚重质感和立体感。远景的山石则用淡淡的墨色，表现出朦胧的远景效果，营造出空间层次感。近景的树木和河流用较重的墨色，表现细节，而远景的树木和河流则用较淡的墨色，表现出模糊的轮廓，从而组织出空间层次。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:25:42"
+}

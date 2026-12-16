@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_132015_mingwu",
+  "artwork_id": "cma_132015",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "7d780e3978b43dfd39a88713092e6734b5b4b9025a3d76d56974cb0e8f093b09",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4992,
+  "max_new_tokens": 768,
+  "seconds": 23.7,
+  "peak_mem_gb": 9.72,
+  "answer": "画中人物所持的细长物件是拐杖。它位于人物右手，呈弯曲状，末端尖锐。人物手持拐杖，行走于山间，可能象征着行旅或游历。这种传统图式常见于表现文人雅士的山水画中，暗示了人物的悠闲与自然的融合。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:10:48"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_143462_mingwu",
+  "artwork_id": "cma_143462",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "3b1538f8a47a3b671396df97843d942a104f5737d72df1f4544bced4718b7126",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5040,
+  "max_new_tokens": 768,
+  "seconds": 15.1,
+  "peak_mem_gb": 11.08,
+  "answer": "画面中花瓣外卷、花蕊细长的花卉可能是水仙。它位于画面左侧，根据其独特的花瓣形态和花蕊特征可以辨认出来。枝叶的呈现方式与传统的折枝花卉画形制相近，这种画法通常以简洁的线条勾勒出花朵的轮廓，强调花朵的姿态和细节。",
+  "error": "",
+  "ts_cst": "2026-12-02 11:52:11"
+}

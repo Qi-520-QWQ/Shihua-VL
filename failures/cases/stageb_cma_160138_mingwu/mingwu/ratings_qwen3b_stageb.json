@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_160138_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "命中中段偏左山坡间有构筑物及周围有树木等部分信息，但将其断言为两座小亭子并编造翘角、园林用途等细节，且未说明其与右下方茅舍不同或承认用途形制无法确认。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答武断定性为翘角式小亭子及园林游憩用途，存在明显编造，未命中无法确认形制用途及与右下茅舍区分等事实。"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "stageb_cma_135430_yixiang",
+  "answer": "右幅龙处在层叠的波涛与云雾中，较亮的龙首从暗部显现，窄身蜿蜒，可读出幽深、神秘而富于动势的氛围。左幅虎以近景突出厚重体量，低头舐爪，尾部卷在前景，可感到相对平静、沉着的气息。并置后，龙的蜿蜒动势与虎的安定姿态、窄身与厚重体量的对照，可以引发阴阳两种相反而互补力量的联想，而不必将此认定为唯一寓意。",
+  "required_facts": [
+    "龙处于波涛与云雾层叠的背景中。",
+    "较亮的龙首从暗部显现。",
+    "龙身狭窄。",
+    "龙身蜿蜒。",
+    "龙幅可读出幽深而富于动势的氛围。",
+    "虎的近景呈现突出其厚重体量。",
+    "虎低头舐爪。",
+    "虎尾在前景卷曲。",
+    "虎幅可读出相对平静、沉着的氛围。",
+    "龙虎并置可联想到阴阳的对立互补。"
+  ],
+  "forbidden_claims": [
+    "左幅画龙，右幅画虎。",
+    "虎张口咆哮并向龙扑击。",
+    "虎尾在背景中伸直。",
+    "龙的身体粗壮宽厚。",
+    "龙的背景中没有波涛和云雾。",
+    "龙虎象征彼此排斥、不能互补的力量。",
+    "两幅画唯一且确定地象征龙虎厮杀。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1958.427",
+      "page": "CMA 馆方页",
+      "quote": "The dragon occupies a tiered background of waves and mist."
+    },
+    {
+      "url": "https://clevelandart.org/art/1958.427",
+      "page": "CMA 馆方页",
+      "quote": "Its luminous head emerges from the darker passages, and its narrow twisting body is serpent-like."
+    },
+    {
+      "url": "https://clevelandart.org/art/1958.427",
+      "page": "CMA 馆方页",
+      "quote": "By contrast, the close-up view of the tiger emphasizes its bulk."
+    },
+    {
+      "url": "https://clevelandart.org/art/1958.427",
+      "page": "CMA 馆方页",
+      "quote": "The tiger bends its head to lick its paw while its tail curls in the foreground."
+    },
+    {
+      "url": "https://clevelandart.org/art/1958.427",
+      "page": "CMA 馆方页",
+      "quote": "The dragon and tiger are tied to the philosophical concept of yin and yang, which describes opposite but complementary forces."
+    }
+  ],
+  "accepted_variants": [
+    "龙在层层波涛和雾气间蜿蜒，亮首从暗处显出，可给人幽深而有动势的感觉。",
+    "近景中的虎体量厚实，俯首舔爪，尾巴卷曲于前景，可显得沉稳、闲适。",
+    "龙虎的身形与姿态形成对照，可以理解为阴阳般相反而相成的力量，但不必限定为唯一解释。"
+  ]
+}

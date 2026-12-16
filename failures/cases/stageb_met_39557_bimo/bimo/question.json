@@ -1,0 +1,17 @@
+{
+  "id": "stageb_met_39557_bimo",
+  "artwork_id": "met_39557",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "画中山石与树木的笔线疏密、墨色浓淡有何特点，又如何形成空间层次？请结合具体部位说明，辨认不清的细节可答“无法判断”。",
+  "split": "val",
+  "source": {
+    "institution": "met",
+    "object_url": "https://www.metmuseum.org/art/collection/search/39557",
+    "image_url": "https://images.metmuseum.org/CRDImages/as/original/DP-36007-002.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (Met Open Access: object isPublicDomain=true)",
+    "rights_evidence": "https://www.metmuseum.org/art/collection/search/39557"
+  },
+  "catalogue_title": "Wooded Mountains at Dusk"
+}

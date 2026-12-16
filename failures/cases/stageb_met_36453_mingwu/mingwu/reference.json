@@ -1,0 +1,31 @@
+{
+  "id": "stageb_met_36453_mingwu",
+  "answer": "画中这处构筑物可辨作一座跨溪的小桥。它位于画面中下部的溪面上，在左侧前景大树的后上方、右侧松石的左侧。桥身以近于平直的横线及短竖线勾出，可见形态与传统简易的平梁式溪桥相符，但不足以确定具体用材。",
+  "required_facts": [
+    "该构筑物可辨作一座跨溪的小桥。",
+    "小桥位于画面中下部的溪面上。",
+    "小桥位于左侧前景大树的后上方。",
+    "小桥位于右侧松石的左侧。",
+    "桥身的可见轮廓近于平直。",
+    "桥体可见短竖向线条。",
+    "其可见形态与传统简易平梁式溪桥相符。"
+  ],
+  "forbidden_claims": [
+    "该构筑物是一座多层楼阁。",
+    "该构筑物位于画面上部题诗旁。",
+    "桥身高高拱起，呈半圆形拱券。",
+    "画面足以确定此桥由砖石砌筑。"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/36453",
+      "page": "Met 馆方页",
+      "quote": "The painting shows him working in the dry, linear style typical of a number of late Ming painters, with angular rock formations and craggy pines loosely organized along a serpentine stream."
+    }
+  ],
+  "accepted_variants": [
+    "这是一座位于中下部树石之间的溪桥。",
+    "小桥在左侧近景大树后上方、右侧松石左边。",
+    "桥身大致平直，形态似简易梁式平桥。"
+  ]
+}

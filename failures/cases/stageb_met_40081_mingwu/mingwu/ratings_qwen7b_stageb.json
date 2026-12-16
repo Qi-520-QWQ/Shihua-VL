@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_40081_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 2.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测确定断言“歇山顶式亭子”，为参考未言明的具体屋顶形制分类（参考仅言屋顶呈坡面、檐角上翘），属无据的具体事实断言；亭子辨认、坡顶、翘檐、栏杆与参考相合，位置“中央偏左”与“左侧中部”略有出入，遗漏临近水岸、柱间敞开只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 2,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "回答命中亭子、坡屋顶、翘檐、栏杆及水边等多数事实，但将位置说成“画面中央偏左”而非“左侧中部”，并编造“歇山顶式”等参考答案不支持的具体形制，故不能全命中且有幻觉。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 2,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "命中了亭子、偏左位置、坡顶、檐角上翘和栏杆等主要特征，但遗漏了建筑临近水岸及柱间敞开的事实要求。"
+  }
+}

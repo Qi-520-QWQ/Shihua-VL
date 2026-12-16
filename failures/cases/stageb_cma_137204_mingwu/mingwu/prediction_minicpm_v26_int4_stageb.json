@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137204_mingwu",
+  "artwork_id": "cma_137204",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "8ccc105471c13cc148b314cd2d864d89648d1464deb77bbe30b4f1837dd064cc",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 23.2,
+  "peak_mem_gb": 7.08,
+  "answer": "这幅画中的建筑物看起来像是一座传统的中国建筑，可能是古代的民居或小型的公共建筑，如亭子或庙宇。它的屋顶是典型的中国建筑风格，有着弯曲的边缘和翘起的檐角，这在古代中国建筑中很常见，尤其是在用于重要场合或具有文化意义的建筑中。开口处的窗户和门也符合传统设计，表明这座建筑可能位于一个风景如画的地方，可能是为了居住或作为供奉之用。建筑的简约和与自然环境的和谐融合是传统中国园林设计的特点，旨在创造一种宁静和与自然和谐共处的感觉。",
+  "error": "",
+  "ts_cst": "2026-11-27 04:58:16"
+}

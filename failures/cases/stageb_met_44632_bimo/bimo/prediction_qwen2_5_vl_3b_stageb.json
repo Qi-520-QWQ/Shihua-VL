@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_44632_bimo",
+  "artwork_id": "met_44632",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "cb916f519a481bad88a9b4fb901e99981b2d4b9fa481e5cc1e358c446c524cf0",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4920,
+  "max_new_tokens": 768,
+  "seconds": 18.6,
+  "peak_mem_gb": 10.89,
+  "answer": "动物轮廓与周围草石的线条在粗细、转折和疏密上存在明显的差异。动物轮廓较为清晰，线条较粗，而周围的草石线条则较为细碎，转折较多，疏密不一。墨色层次也较为明显，动物的毛发和草地的阴影都通过不同的墨色表现出来。\n\n结论：动物轮廓与周围草石的线条在粗细、转折和疏密上有明显的差异，墨色层次也较为明显。",
+  "error": "",
+  "ts_cst": "2026-12-01 21:49:57"
+}

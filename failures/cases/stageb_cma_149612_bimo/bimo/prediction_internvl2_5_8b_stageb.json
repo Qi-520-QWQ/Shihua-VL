@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149612_bimo",
+  "artwork_id": "cma_149612",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "12e3230b7c500da04633c7177477be6d16bdd39971fd7fc4c746944700bd2d4d",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 10,
+  "max_new_tokens": 768,
+  "seconds": 90.3,
+  "peak_mem_gb": 12.2,
+  "answer": "这幅中国古画通过线条的粗细、墨色的浓淡与设色的配合，巧妙地表现了不同物象的质感。\n\n1. **线条的粗细**：\n   - 画中的岩石部分使用了粗重的线条，表现出其坚硬和稳固的质感。\n   - 荷叶和莲花的线条较为纤细，表现出其轻盈和柔软的质感。\n\n2. **墨色的浓淡**：\n   - 岩石部分使用了浓墨，表现出其厚重和沉稳的质感。\n   - 荷叶和莲花部分使用了淡墨，表现出其轻盈和通透的质感。\n\n3. **设色**：\n   - 岩石部分没有设色，仅用墨色表现，增强了其沉稳感。\n   - 荷叶和莲花部分使用了淡粉色和淡绿色，增加了其柔和和自然的感觉。\n\n这些技法共同作用，使得画面中的不同物象在质感上形成了鲜明的对比，增强了画面的层次感和立体感。",
+  "error": "",
+  "ts_cst": "2026-11-22 16:29:07"
+}

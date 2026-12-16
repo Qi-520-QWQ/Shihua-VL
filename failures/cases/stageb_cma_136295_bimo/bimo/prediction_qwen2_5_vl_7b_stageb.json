@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_136295_bimo",
+  "artwork_id": "cma_136295",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "b5b621e075a9391e890ff8a0cbb09623025fa45a8381ec5dddba35d02a7816f0",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4896,
+  "max_new_tokens": 768,
+  "seconds": 27.5,
+  "peak_mem_gb": 9.57,
+  "answer": "画中动物的轮廓线清晰，边缘分明。马的轮廓线简洁流畅，马的躯干内部使用淡墨渲染，表现出毛发的质感。马的四肢和鬃毛部分则使用深色墨线勾勒，形成对比，使马的形象更加立体。人物的轮廓线同样清晰，但内部设色较为简单，主要以淡彩描绘，突出人物的面部特征和服饰细节。整体来看，这种处理方式使得画面既有层次感，又保持了画面的统一性。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:18:27"
+}

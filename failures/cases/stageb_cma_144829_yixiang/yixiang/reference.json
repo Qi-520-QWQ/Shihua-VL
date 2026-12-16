@@ -1,0 +1,42 @@
+{
+  "id": "stageb_cma_144829_yixiang",
+  "answer": "层叠高起的山石占据画面主体，溪瀑沿岩隙向下延伸，极小、难辨的人物置身山林溪谷之中，这种布局可使人感到幽深、清寂而又雄峻。山体与人物的尺度反差既可引出自然宏阔、人在其中显得渺小的感受，也可理解为远离尘嚣、清心自适。题诗写飞瀑涤荡尘心，并表达愿以琴曲回应松风的愿望，因此人与自然相和、借山水净心也是合理的意境解读，不必只读成孤独。",
+  "required_facts": [
+    "山石层叠高起。",
+    "山石占据画面主体。",
+    "溪瀑沿山石间的岩隙下落。",
+    "人物相对山体极小。",
+    "人物置身山林溪谷之中。",
+    "题诗以飞瀑涤荡尘心。",
+    "题诗表达愿以琴曲回应松风的愿望。"
+  ],
+  "forbidden_claims": [
+    "人物占据大半画幅，山石只是微小的陪衬。",
+    "人物站在画面上方最高山峰的顶端。",
+    "画中没有溪瀑，只有开阔平静的湖面。",
+    "题诗描写琴音压倒松风，表现人与自然的对抗。",
+    "微小人物只能表达绝望孤独，不能理解为清心自适或与自然相和。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1969.60",
+      "page": "CMA 馆方页",
+      "quote": "Ten thousand layered lofty mountains are presented to the cultivated eye, A thousand feet of cascading falls cleanse the dusty heart."
+    },
+    {
+      "url": "https://clevelandart.org/art/1969.60",
+      "page": "CMA 馆方页",
+      "quote": "May the harmonies of my red-stringed tune Be the humble answer to the pine wind's ancient song."
+    },
+    {
+      "url": "https://clevelandart.org/art/1969.60",
+      "page": "CMA 馆方页",
+      "quote": "In paintings, Chinese literati often play the instrument in a landscape setting, as the sound of the *qin* symbolizes harmony between man and nature."
+    }
+  ],
+  "accepted_variants": [
+    "重叠的高岩与细小人物形成鲜明的尺度对照，可读出山谷的深幽与自然的雄伟。",
+    "微小人物融入广阔山水，既可令人感到人的渺小，也可理解为清静自适。",
+    "飞瀑涤尘、愿以琴音应和松风的诗句，支持净心以及人与自然相和的读法。"
+  ]
+}

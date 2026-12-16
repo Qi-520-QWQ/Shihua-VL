@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_140155_mingwu",
+  "artwork_id": "cma_140155",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画中林木掩映处的人工构筑物是什么，具体位于何处？请根据其可见的轮廓与结构细节，说明它可能对应哪类传统建筑或设施形制。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1964.156",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1964.156/1964.156_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1964.156"
+  },
+  "catalogue_title": "The Woodcutter of Luofu"
+}

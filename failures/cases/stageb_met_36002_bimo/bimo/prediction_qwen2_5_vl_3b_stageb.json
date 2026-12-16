@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_36002_bimo",
+  "artwork_id": "met_36002",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "22296652d7c2e66c40b3bdd7a9dfce445f011562fb1f58b9ddba060e363c9d30",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4896,
+  "max_new_tokens": 768,
+  "seconds": 21.0,
+  "peak_mem_gb": 10.86,
+  "answer": "1. **用笔**：\n   - 近处的树木用笔较为细致，线条流畅，显示出细腻的笔触。\n   - 远处的山体用笔较为粗犷，线条较为粗重。\n\n2. **墨色浓淡**：\n   - 近处的树木墨色较淡，显得清新自然。\n   - 远处的山体墨色较浓，显得厚重沉稳。\n\n3. **轮廓处理**：\n   - 近处的树木轮廓较为清晰，边缘分明。\n   - 远处的山体轮廓较为模糊，显得层次感较强。\n\n4. **不确定之处**：\n   - 无法判断远处山体的具体形状和细节。",
+  "error": "",
+  "ts_cst": "2026-12-01 22:15:48"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_141200_mingwu",
+  "artwork_id": "cma_141200",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "人物足下的细长物象可能是什么？请指出其具体位置与形态细节，并讨论它可能关联的传统图像或形制。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1964.44",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1964.44/1964.44_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1964.44"
+  },
+  "catalogue_title": "Bodhidharma Crossing the Yangzi on a Reed"
+}

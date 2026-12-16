@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_137217_yixiang",
+  "artwork_id": "cma_137217",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "主像的姿态、与周围形象的关系及背景安排，让你感受到怎样的氛围或象征意味？请结合可见细节说明依据，也可提出不同的合理解读。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1962.161",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1962.161/1962.161_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1962.161"
+  },
+  "catalogue_title": "Samantabhadra"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137206_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "概括提到近处墨色较重、远山较淡及留白带来层次，但遗漏多项具体笔触和留白作用，并无依据地称空白突出了建筑；对可判断内容无端表示无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅泛泛提及近浓远淡和留白营造层次感，遗漏了纵向线条、短横笔、细斜线及设色等核心事实，且编造了参考答案未提及的“建筑”并无端拒绝未问内容。"
+  }
+}

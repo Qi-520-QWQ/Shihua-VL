@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_132015_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测将行杖位置断言为“右下角”，与必须事实“画面中下部人物身前、由左下向右上斜持”不符；“人物右手持杖”为无据的具体归属（参考答案未言明哪只手）；遗漏杖身近直、材质无法确认、馆方林逋月下赏梅只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答出手杖及其与隐士文人的联系，但错误地称其位于右下角，未说明其在人物身前、由左下向右上斜持及材质无法确认，并编造人物右手持杖、山林隐居等参考答案不支持的信息。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "识别出手杖及隐士图式，但遗漏了杖身近直、左下向右上斜持等形制特征，且缺失了材质无法确认及馆方林逋月下赏梅等关键事实。"
+  }
+}

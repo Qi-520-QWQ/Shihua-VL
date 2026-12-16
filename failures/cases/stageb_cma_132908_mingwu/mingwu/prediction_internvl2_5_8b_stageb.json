@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_132908_mingwu",
+  "artwork_id": "cma_132908",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "91f75e9ea84d4c52a3fca1b386cc226b34496f7b1fad3b54d1aac8fe395423df",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 11,
+  "max_new_tokens": 768,
+  "seconds": 20.8,
+  "peak_mem_gb": 12.74,
+  "answer": "在这幅中国古画中，山间可以辨认出一座建筑。它位于画面中部的山腰位置，周围被树木环绕。从轮廓和细节来看，这座建筑可能是一座传统的中国寺庙或道观。其屋顶呈现出典型的歇山顶或单檐歇山顶形式，屋檐翘起，与周围的自然环境和谐融合。",
+  "error": "",
+  "ts_cst": "2026-11-21 09:25:34"
+}

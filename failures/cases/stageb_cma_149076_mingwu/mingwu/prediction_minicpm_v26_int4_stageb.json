@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149076_mingwu",
+  "artwork_id": "cma_149076",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "d65598b62d960078291f6ee2bc1d07cd3857d8bd7848c64a5b77b6cd6e88d6bd",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 18.9,
+  "peak_mem_gb": 7.01,
+  "answer": "这幅画中的动物是一头水牛，它位于画面的右侧，正在低头饮水。相伴的人物站在水牛旁边，似乎在照料或引导它。这种组合指向了传统中国农村生活场景，特别是与农业相关的题材。水牛在中国农业社会中扮演着重要角色，常用于耕地和运输。人物的动作和水牛的活动表明了人与动物之间的和谐关系，反映了农民与他们的牲畜共同劳作的日常生活。这种场景在古代中国艺术中很常见，体现了人与自然和谐共处的理念。",
+  "error": "",
+  "ts_cst": "2026-11-29 09:02:03"
+}

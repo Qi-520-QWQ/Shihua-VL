@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_156183_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答提到墨色浓淡变化和疏密组织，但未命中柔和圆转轮廓、深线叠浅线、较干浓黑墨、右密左疏等关键事实，且将疏密方向说成左密右疏，与参考答案相反，并编造了主峰高耸、近景远景笔触等细节。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "命中了墨色浓淡变化与区分远近等部分事实，但遗漏了深浅线痕叠加、较干浓黑墨等关键细节，且将疏密关系误判为左密右疏，触发了禁止断言。"
+  }
+}

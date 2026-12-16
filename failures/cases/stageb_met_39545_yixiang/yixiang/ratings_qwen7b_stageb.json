@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_39545_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "回答仅泛泛提到树木、人物动作和刘晨阮肇故事，未命中伸臂示意、相向交谈、筐篮、淡墨山石、疏空背景及赵苍云宋宗室等关键事实，且编造了‘手持农具田间劳作’和‘画面右侧文字’等不支持细节。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "严重偏离参考答案，编造人物手持农具田间劳作及画面右侧文字等细节，遗漏了绝大部分画面事实与作者/背景考据。"
+  }
+}

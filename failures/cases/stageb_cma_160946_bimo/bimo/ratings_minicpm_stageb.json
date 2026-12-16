@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_160946_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答仅笼统描述'粗犷''细腻''由浓到淡'，未命中任何具体必须事实，且编造了线条质感与墨色过渡等参考答案不支持的内容，也未说明细节无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答多为泛泛套话，未结合具体部位指出线条与墨色特征，未命中事实清单，且遗漏了无法判断的细节说明。"
+  }
+}

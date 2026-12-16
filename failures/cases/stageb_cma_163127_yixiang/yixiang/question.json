@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_163127_yixiang",
+  "artwork_id": "cma_163127",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "端坐人物与周围人物、台阶栏杆的布局营造了怎样的氛围或象征意味？请结合具体画面细节阐释你的解读，不必追求唯一答案。",
+  "split": "test",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/2004.1.29",
+    "image_url": "https://openaccess-cdn.clevelandart.org/2004.1.29/2004.1.29_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/2004.1.29"
+  },
+  "catalogue_title": "Album of Daoist and Buddhist Themes: Kings of Hells: Leaf 29"
+}

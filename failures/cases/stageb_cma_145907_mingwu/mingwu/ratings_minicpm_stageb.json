@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_145907_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅提到下部大石，未命中偏右、深色斑驳凹陷、鹡鸰立石顶、赏石传统及无法确认太湖石/馆方未说明叠山等关键事实，且编造了假山石用于园林庭院装饰等断言。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅指认出下部有凹凸大石，遗漏偏右位置、石顶鹡鸰及无法确认太湖石/馆方未说明叠山等审慎考据事实，并编造了假山石造景象征意义。"
+  }
+}

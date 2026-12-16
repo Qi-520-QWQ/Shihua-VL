@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_148671_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测确定断言“双手持物”“赤裸上身”，为参考答案未言明的具体画面事实；参考答案明言“飘动的衣袍”，赤裸上身与之相悖，属无据的具体事实断言，非泛泛视觉描述。未点明钟离权及其八仙身份只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 2,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "回答合理描述了直立、目光专注、衣带飘扬、波涛汹涌及动势与超然意境，但未点明人物是钟离权及其八仙身份，未命中全部必须事实；'双手持物''赤裸上身'等细节缺乏参考答案支持，属编造。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "命中了人物直立于海浪、神情专注、衣袍飘动及海浪汹涌等画面描述，但未指出人物是八仙之一的钟离权，且遗漏了衣袍与海浪呼应增强画面动感的事实。"
+  }
+}

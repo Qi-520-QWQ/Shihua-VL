@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_140155_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答未命中任何必须事实，且将山石概括为粗犷浓墨、树木细腻淡墨，与参考答案的岩壁细长纹理、树丛浓墨短笔等具体描述相悖，属编造性概括。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答未结合具体部位说明，且泛泛断言山石墨浓、树木墨淡，与事实清单不符且说反，未命中任何必须事实。"
+  }
+}

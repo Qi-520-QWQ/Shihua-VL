@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137207_yixiang",
+  "artwork_id": "cma_137207",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "14c998afd3aae42f054d390c599c1c31d6d15beef11035cdf1473ad84bd0299f",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 36.2,
+  "peak_mem_gb": 10.77,
+  "answer": "这幅画描绘了一棵松树，树干扭曲，枝叶稀疏，背景是山石和远处的树木。画面中松树的姿态和空白分布营造出一种孤高、坚韧的意境。\n\n1. **孤高与坚韧**：松树在风雪中屹立不倒，象征着坚韧不拔的精神。空白部分强调了松树的孤独，但同时也突显了其顽强的生命力。\n\n2. **自然与人文**：松树与山石、树木形成对比，表现了自然与人文的和谐。空白部分可能象征着无限的空间和时间的延续，给人以遐想的空间。\n\n3. **禅意与空灵**：松树的姿态和空白分布可能传达出禅宗的“空”与“静”，强调内心的平和与超脱。\n\n这些解读基于画面中的松树形象和空白分布，但具体意境可能因人而异，具有一定的不确定性。",
+  "error": "",
+  "ts_cst": "2026-11-21 08:09:51"
+}

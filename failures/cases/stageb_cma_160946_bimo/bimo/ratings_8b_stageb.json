@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_160946_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答泛泛而谈，未命中树干曲折、右幅浓墨叶簇、坡岸长而平缓、水牛圆浑背腹与侧腹浅墨等关键事实，且添加了树叶淡墨、毛发质感等无依据细节，未说明细小笔痕无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答多为套话泛谈，丢失了曲折树干、浓墨叶团、平缓长轮廓线、圆浑水牛腹背等大量具体考据事实，并编造了动物毛发细节，亦未对辨识不清的细节作无法判断说明。"
+  }
+}

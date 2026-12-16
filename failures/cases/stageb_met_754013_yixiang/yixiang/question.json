@@ -1,0 +1,17 @@
+{
+  "id": "stageb_met_754013_yixiang",
+  "artwork_id": "met_754013",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "花朵的开合姿态、叶片的聚散及周围空白带来怎样的氛围或意境？请结合具体画面细节提出一种或多种合理解读，不必认定唯一寓意。",
+  "split": "train",
+  "source": {
+    "institution": "met",
+    "object_url": "https://www.metmuseum.org/art/collection/search/754013",
+    "image_url": "https://images.metmuseum.org/CRDImages/as/original/DP-14063-024.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (Met Open Access: object isPublicDomain=true)",
+    "rights_evidence": "https://www.metmuseum.org/art/collection/search/754013"
+  },
+  "catalogue_title": "Red lotus and fish"
+}

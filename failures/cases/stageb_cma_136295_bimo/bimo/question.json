@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_136295_bimo",
+  "artwork_id": "cma_136295",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "画中动物的轮廓线与躯干内部的墨色、设色处理有何可见特点？请结合具体部位说明其造型效果，细节不清处可答“无法判断”。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1960.181",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1960.181/1960.181_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1960.181"
+  },
+  "catalogue_title": "Three Horses and Four Grooms"
+}

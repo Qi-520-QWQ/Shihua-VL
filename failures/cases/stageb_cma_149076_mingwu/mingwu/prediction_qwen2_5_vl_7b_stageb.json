@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149076_mingwu",
+  "artwork_id": "cma_149076",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "d65598b62d960078291f6ee2bc1d07cd3857d8bd7848c64a5b77b6cd6e88d6bd",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5076,
+  "max_new_tokens": 768,
+  "seconds": 24.7,
+  "peak_mem_gb": 9.85,
+  "answer": "这幅画中，有角的动物是牛，相伴的人物可能是一位牧童。牛位于画面右下侧，人物则在牛的左侧，靠近画面底部。\n\n根据牛的外形和人物的动作，可以推测这是一个传统的放牛归家场景。牧童牵着牛回家，这是古代农村生活中常见的生活场景之一。",
+  "error": "",
+  "ts_cst": "2026-12-01 13:23:28"
+}

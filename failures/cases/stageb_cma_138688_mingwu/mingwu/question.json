@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_138688_mingwu",
+  "artwork_id": "cma_138688",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "请辨认树下人物身前的一件器物，说明它是什么、位于画面何处，并结合外形与使用情境判断它指向哪种传统器用形制。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1963.102",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1963.102/1963.102_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1963.102"
+  },
+  "catalogue_title": "Zhao Mengfu Writing the Heart (Hridaya) Sutra in Exchange for Tea"
+}

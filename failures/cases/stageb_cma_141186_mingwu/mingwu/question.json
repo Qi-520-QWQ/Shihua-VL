@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_141186_mingwu",
+  "artwork_id": "cma_141186",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画中所绘的是何种树木？请指出支持辨认的细节及其画面位置，并说明这些特征与哪种传统树木造型图式相联系。",
+  "split": "test",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1964.43",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1964.43/1964.43_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1964.43"
+  },
+  "catalogue_title": "Old Pine Tree"
+}

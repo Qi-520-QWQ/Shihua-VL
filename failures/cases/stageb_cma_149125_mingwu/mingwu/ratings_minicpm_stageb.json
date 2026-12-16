@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149125_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "仅泛称鱼并命中鱼藻题材，缺失鲤鱼、位置、头朝左、弯身、圆眼、张口、鳞纹、展鳍、宽尾、群鱼、菱角及鲤跃龙门等关键事实，且编造石头及吉祥富贵寓意。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅泛化识别出鱼、水草与鱼藻图题材，未指出为鲤鱼及其具体朝向姿态与特征细节，遗漏了小鱼、菱角推测以及跃龙门与拜天的解读，并编造了画面中有石头。"
+  }
+}

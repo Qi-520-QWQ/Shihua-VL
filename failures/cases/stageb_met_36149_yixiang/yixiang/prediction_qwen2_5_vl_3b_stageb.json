@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_36149_yixiang",
+  "artwork_id": "met_36149",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c4a67a668c8454e73b1837ab86fb402eb66d13f27d57a0006656375852dded1e",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4968,
+  "max_new_tokens": 768,
+  "seconds": 58.9,
+  "peak_mem_gb": 10.09,
+  "answer": "这幅画通过层层叠叠的山势和若隐若现的景物，营造出一种宁静而神秘的氛围。山峦连绵起伏，云雾缭绕，给人一种深邃和悠远的感觉。这种自然景观常常让人联想到仙境或者隐逸的生活方式。\n\n具体来说，画面中的山峰层次分明，仿佛在诉说着岁月的变迁和自然的壮丽。云雾的出现增加了画面的神秘感，仿佛隐藏着未知的秘密。这样的景象可能会引发人们对自然界的敬畏之情，以及对隐居生活的向往。\n\n然而，由于画面中没有明确的人物形象或其他具体的象征性元素，这些解读只能是基于画面的视觉效果进行的推测。具体寓意可能因观者的个人经历和文化背景而有所不同。",
+  "error": "",
+  "ts_cst": "2026-12-10 12:33:33"
+}

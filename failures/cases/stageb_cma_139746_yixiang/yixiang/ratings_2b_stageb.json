@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_139746_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言竹子“挺拔的姿态”，与参考相矛盾（馆方强调竹“弯而不折”，姿态为弯曲而非挺拔）；且将画作称为“书法作品”，与右端画心竹兰石的绘画性质不符。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到竹与岩石相邻、留白带来宁静氛围及形态对比，但未提兰叶细长、兰的谦逊与学养、竹的正直和忠诚及石为微型山岳；将竹叶说成挺拔且赋予稳定、永恒等寓意，缺乏题给依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答完全遗漏了画中的“兰”这一关键物象及其象征（谦逊、学养），且未提及馆方对竹“弯而不折”的具体道德寓意（正直、忠诚）及石为微型山岳的考据点，仅命中了竹石相邻、坚韧寓意及留白的宁静感。"
+  }
+}

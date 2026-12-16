@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_136668_bimo",
+  "artwork_id": "cma_136668",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "3f05b4b8c9981b424989875d30fe1dfdad470e5704c39bdb9713a092265aa8c2",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 3872,
+  "max_new_tokens": 768,
+  "seconds": 21.1,
+  "peak_mem_gb": 9.48,
+  "answer": "人物轮廓和衣褶的用线、墨色浓淡以及人物间的疏密安排，有以下可见特点：\n\n1. **人物轮廓**：\n   - 人物轮廓清晰，线条流畅。\n   - 人物的姿态各异，有的持物，有的奔跑，有的站立。\n\n2. **衣褶**：\n   - 衣褶线条细腻，表现了衣服的质感和动态。\n   - 衣服的褶皱层次分明，增加了画面的立体感。\n\n3. **墨色浓淡**：\n   - 墨色使用较为丰富，从深到浅不一，突出了人物的立体感和空间感。\n   - 某些部分的墨色较重，强调了人物的动作和表情。\n\n4. **人物间疏密安排**：\n   - 人物分布较为均匀，但有些人物靠近画面边缘，显得较为突出。\n   - 人物之间的距离适中，避免了画面过于拥挤或空旷的感觉。\n\n这些特点共同构成了画面的整体效果，使得人物形象生动且富有表现力。",
+  "error": "",
+  "ts_cst": "2026-12-01 22:04:27"
+}

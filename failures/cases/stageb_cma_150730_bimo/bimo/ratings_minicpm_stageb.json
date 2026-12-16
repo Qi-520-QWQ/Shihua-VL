@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_150730_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测编造“左上角的山石”及前景、背景结构，参考山体在中段偏左，位置与结构均错。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答仅笼统提及墨色浓淡与疏密，未命中从右端起叙事、树冠深墨密集、枝干细线、山石转折轮廓与内部笔迹疏散、水面笔迹少于树丛等关键事实，且编造左上角山石、右中部树木及前景远景等参考答案不支持的具体描述，也未承认细部笔触与皴法无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "回答多为泛化的套话，遗漏了卷轴自右向左的叙事方向、中段偏左具体山石特征及水面与树石的疏密对比，且未指出皴法与起收笔无法判断。"
+  }
+}

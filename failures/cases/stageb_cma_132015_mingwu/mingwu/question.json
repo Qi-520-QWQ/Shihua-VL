@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_132015_mingwu",
+  "artwork_id": "cma_132015",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画中人物所持的细长物件是什么？请指出它在画面中的位置与形制特征，并结合持用姿态，解释其可能关联的传统活动或人物图式。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1954.582",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1954.582/1954.582_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1954.582"
+  },
+  "catalogue_title": "The Poet Lin Bu Wandering in the Moonlight"
+}

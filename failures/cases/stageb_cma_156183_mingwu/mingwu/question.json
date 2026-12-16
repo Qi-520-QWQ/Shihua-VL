@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_156183_mingwu",
+  "artwork_id": "cma_156183",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "请辨认坡脚林间的一处小型构筑物，说明它是什么、具体位于画面何处，并依据可见的外形细节指出其可能对应的传统建筑形制。",
+  "split": "val",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1992.1",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1992.1/1992.1_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1992.1"
+  },
+  "catalogue_title": "Summer Mountains (after Dong Yuan [active c. 937–75])"
+}

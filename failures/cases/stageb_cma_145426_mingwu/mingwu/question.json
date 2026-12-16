@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_145426_mingwu",
+  "artwork_id": "cma_145426",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画面右下临水屋舍的屋顶或支撑部分有哪些可辨认的形制细节？请选择一项，说明它是什么、位于何处，并据此指出相关的传统建筑形制。",
+  "split": "val",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1970.76",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1970.76/1970.76_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1970.76"
+  },
+  "catalogue_title": "River Village in a Rainstorm"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "stageb_met_49448_bimo",
+  "artwork_id": "met_49448",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "枝干与花瓣在笔触、墨色浓淡上有哪些可见差异？请结合具体部位说明，图像不足以支持的判断可答“无法判断”。",
+  "split": "train",
+  "source": {
+    "institution": "met",
+    "object_url": "https://www.metmuseum.org/art/collection/search/49448",
+    "image_url": "https://images.metmuseum.org/CRDImages/as/original/DT8379.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (Met Open Access: object isPublicDomain=true)",
+    "rights_evidence": "https://www.metmuseum.org/art/collection/search/49448"
+  },
+  "catalogue_title": "Apricot"
+}

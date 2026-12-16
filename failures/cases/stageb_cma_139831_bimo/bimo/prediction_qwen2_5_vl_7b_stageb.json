@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_139831_bimo",
+  "artwork_id": "cma_139831",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "e69181a9a8ef9401190656e550c3fe9e57ac0a6e476ce7e51ffb8bc76789faf2",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4992,
+  "max_new_tokens": 768,
+  "seconds": 30.5,
+  "peak_mem_gb": 9.72,
+  "answer": "画中山石与树木的线条通过浓淡变化出深浅，墨色浓处表现山石的主体部分，淡处则为山石的边缘或阴影。树木的线条则相对细密，以表现其密集的树冠。画面中，山石的线条与树木的线条相互交织，利用浓淡和疏密的变化，形成了画面的前后层次感。山石的浓墨部分位于画面的中心和背景，而树木则在前景和中景处，通过留白和线条的疏密变化出空间感。整体上，这种配合使得画面具有立体感和深度。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:41:55"
+}

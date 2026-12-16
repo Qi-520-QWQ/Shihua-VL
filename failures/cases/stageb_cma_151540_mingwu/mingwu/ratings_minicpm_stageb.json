@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_151540_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答将器物误判为桌子/书桌，并编造书籍、文房四宝、右侧站立者递物及学习讨论场景，未命中古琴、抚琴听琴等任何必须事实，且含禁止断言类错误。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "器物误判为桌子，完全未识别出古琴及抚琴听琴活动，且虚构了文房四宝与学习讨论等场景。"
+  }
+}

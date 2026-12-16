@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36002_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言远山“笔触较为粗犷、轮廓较为模糊”，与参考相矛盾（远山较淡成片墨色、细部笔线较少、山脊仍可见勾线），属对笔触与轮廓的具体错误断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "命中近树墨色较深、轮廓较清及远山较淡等部分事实，但未提近树枝干勾线、叶片细长弯曲、远山片状墨色与山脊勾线；将远山说成粗犷、轮廓模糊且细节难辨，属参考答案不支持的断言。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "命中了墨色浓淡对比与近树轮廓清晰，但遗漏了枝干与细长弯垂叶片的具体勾画特征，以及远山片状墨色与山脊勾线等关键事实。"
+  }
+}

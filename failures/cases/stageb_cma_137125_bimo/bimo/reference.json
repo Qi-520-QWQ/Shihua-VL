@@ -1,0 +1,48 @@
+{
+  "id": "stageb_cma_137125_bimo",
+  "answer": "山石主要以细而略有颤动的轮廓线定形，石面淡青绿色与边缘、石隙较深的墨线相衬，整体重勾线而非密集纹理。下半部大树的浅色曲折枝干也用线勾出，树冠则以密集小笔触聚成较深的青绿叶簇，石树局部的亮暗错落呈现闪烁感。中部人物的衣纹线较细淡，红衣人物的红色色块尤其醒目，其余人物衣饰多较浅淡，与树冠的细密笔触形成差异。人物衣纹的具体起收笔在此图中难以辨认，无法判断。",
+  "required_facts": [
+    "山石造型侧重轮廓勾线而非纹理刻画。",
+    "山石轮廓线略有颤动感。",
+    "山石可见淡青绿色设色。",
+    "山石边缘与石隙局部墨色较深。",
+    "下半部大树的枝干以线勾出曲折形态。",
+    "下半部大树的树冠由密集细小笔触构成。",
+    "下半部大树的树冠颜色深于枝干。",
+    "石树局部可见闪烁般的明暗变化。",
+    "中部人物衣纹线较细淡。",
+    "中部红衣人物的红色色块醒目。",
+    "其余人物衣饰多较浅淡。",
+    "人物衣纹的具体起收笔无法从此图辨清。"
+  ],
+  "forbidden_claims": [
+    "山石主要靠密集纹理塑形，轮廓线并不突出。",
+    "画中山石和树木没有青绿色设色。",
+    "下半部大树的树冠比枝干更浅。",
+    "树冠是没有细小叶簇笔触的均匀墨块。",
+    "中部人物衣服全部为红色。",
+    "中部没有红衣人物。",
+    "可以从此图清楚确定人物衣纹的具体起收笔方法。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1961.90",
+      "page": "CMA 馆方页",
+      "quote": "Typical of the pre-Song dynasty landscape tradition, there is the use of blue and green colors and an emphasis on outline rather than texture."
+    },
+    {
+      "url": "https://clevelandart.org/art/1961.90",
+      "page": "CMA 馆方页",
+      "quote": "While the trembling outlines are reminiscent of earlier painters, the flickering light on rocks and trees is a stylistic feature of Cui's own time."
+    }
+  ],
+  "accepted_variants": [
+    "山石偏重勾勒外轮廓，纹理刻画不是主要造型手段。",
+    "山石勾线带有轻微颤动的线感。",
+    "山石的淡青绿与石隙较深的墨色形成对照。",
+    "下半部树木的叶簇笔触细密，颜色比浅色枝干更深。",
+    "石面和树木的亮暗斑驳，可说具有闪烁感。",
+    "人物衣纹用线较细淡，红衣人物以醒目的红色突出。",
+    "这张图不足以辨清人物衣纹的具体起收笔。"
+  ]
+}

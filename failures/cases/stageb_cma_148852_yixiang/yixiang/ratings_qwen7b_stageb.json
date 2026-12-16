@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_148852_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到端坐者与左侧人物及庄重氛围，但遗漏罗汉、侍者和献孔雀者的具体身份姿态、卷轴与山水立屏等关键细节，并无依据地描述华丽建筑、暗色调、下方卷轴装饰及师徒关系。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答未识别出献孔雀、面貌狰狞、手持卷轴、山水立屏及体量对比等核心细节，且虚构了华丽建筑装饰等画面内容。"
+  }
+}

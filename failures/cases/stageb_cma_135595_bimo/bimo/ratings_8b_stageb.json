@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_135595_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "命中图文分区和留白等部分特点，但编造了墨色浓淡变化及左图右文等具体布局，未说明白描、书法性、十一节及插图后接诗句，且对无法判断的细节未恰当承认不确定。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅命中了线条细腻及图文分区留白等部分内容，遗漏书法性、全卷分节等关键事实，且在小图无法看清墨色层次的情况下编造了墨色浓淡表现立体感光影的幻觉内容。"
+  }
+}

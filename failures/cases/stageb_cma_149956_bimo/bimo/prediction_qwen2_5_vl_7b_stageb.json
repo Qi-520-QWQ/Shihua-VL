@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149956_bimo",
+  "artwork_id": "cma_149956",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c2c403e8ef4c9065a181caaba33458e255470431053767d892bad4af88123150",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 3796,
+  "max_new_tokens": 768,
+  "seconds": 21.3,
+  "peak_mem_gb": 8.1,
+  "answer": "画中人物的线条细腻，尤其是女性角色，线条流畅且富有表现力。树木的线条较为粗犷，墨色以淡墨为主，部分树干处使用深墨勾勒，形成对比。坡地上的人物和动物线条较为简略，墨色以淡墨为主，部分地方使用重墨勾勒，以突出山石的质感。整体画面色彩以淡雅为主，人物服饰颜色较单一，多为浅色系。",
+  "error": "",
+  "ts_cst": "2026-11-30 22:14:51"
+}

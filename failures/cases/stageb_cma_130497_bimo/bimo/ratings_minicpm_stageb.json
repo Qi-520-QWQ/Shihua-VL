@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_130497_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未提及规定的左部偏下墨块、中段石形及鱼石留白关系，反而编造飞鸟翅膀和轮廓等画面细节，也未对细节不清处说明无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "待评回答泛泛而谈，编造了画面中不存在的“飞鸟”，完全未命中参考答案中的具体部位分析与必须事实。"
+  }
+}

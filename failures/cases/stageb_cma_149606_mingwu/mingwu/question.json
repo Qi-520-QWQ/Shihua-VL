@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_149606_mingwu",
+  "artwork_id": "cma_149606",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画中叶片细长、成簇展开的植物是什么，位于画面何处？请结合其枝叶形态及与周围物象的搭配，指出可能关联的传统题材或组合形制。",
+  "split": "test",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1979.27.1.10",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1979.27.1.10/1979.27.1.10_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1979.27.1.10"
+  },
+  "catalogue_title": "Paintings after Ancient Masters: Landscape in the Style of Ni Zan"
+}

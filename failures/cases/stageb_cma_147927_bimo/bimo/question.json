@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_147927_bimo",
+  "artwork_id": "cma_147927",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "人物面部、手部与衣袍的用线和墨色处理有何异同？请结合可见细节作答，难以辨认之处可答“无法判断”。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1974.29",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1974.29/1974.29_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1974.29"
+  },
+  "catalogue_title": "Portrait of Priest Dazhi (1048–1116), Master of Law"
+}

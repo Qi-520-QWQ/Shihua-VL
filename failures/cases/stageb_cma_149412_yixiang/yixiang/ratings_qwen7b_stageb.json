@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149412_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称“枝叶繁茂”“密集分布”，与参考“高树细枝疏展”直接相悖；“地面淡雅颜色”亦无据；其余左侧集中、右侧留白、宁静开阔与参考相合，遗漏墨色浓淡对照、萧疏与清劲生意只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答提及左侧竹树较密、右侧留白及宁静开阔感，但未命中细枝疏展、墨色浓淡对比、萧疏与清劲生意等关键事实，且'枝叶繁茂''密集分布''地面淡雅颜色'等为参考答案不支持的编造描述。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "命中左侧景物密集、右侧留白及空阔、生机等部分意境，但遗漏了石的分布、竹叶与石面的墨色对比、细枝疏展及萧疏感等关键事实。"
+  }
+}

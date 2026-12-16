@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_137208_yixiang",
+  "artwork_id": "cma_137208",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "画面给你怎样的氛围或意境感受？请结合景物布局、疏密或虚实等可见依据说明，可提出多种合理解读。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1962.157.5",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1962.157.5/1962.157.5_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1962.157.5"
+  },
+  "catalogue_title": "Landscapes in Various Styles after Old Masters"
+}

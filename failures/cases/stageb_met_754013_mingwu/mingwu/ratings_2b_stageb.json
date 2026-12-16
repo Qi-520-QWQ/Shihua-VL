@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_754013_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "正确辨认为荷花并提到花瓣层叠、叶片宽大，但位置不符且未说明红莲、叶脉、小鱼、莲鱼题材及年年有余的新年寓意；另加入清雅高洁和水墨题材等参考答案不支持的说法。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "命中了荷花及花瓣层叠、叶阔大，但遗漏了具体位置分布、颜色、叶脉细节、游鱼以及“年年有余”等核心考据事实，且将题材寓意自行编造为清雅高洁。"
+  }
+}

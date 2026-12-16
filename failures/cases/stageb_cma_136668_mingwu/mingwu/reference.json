@@ -1,0 +1,31 @@
+{
+  "id": "stageb_cma_136668_mingwu",
+  "answer": "可辨认的一件器物是外覆牛皮的折椅，由队列中的一人携带。按自右向左的次序，携椅者位于持械者之后、携琴书笔砚者之前。椅体收折、外覆牛皮的形态，支持将它辨为可以随行携带的折叠坐具，不足以进一步断定某一特定时代或产地的椅式。",
+  "required_facts": [
+    "所选器物是一件折椅。",
+    "折椅外覆牛皮。",
+    "椅体处于收折状态。",
+    "折椅由队列中的一人携带。",
+    "按自右向左的次序，携折椅者位于持械者之后。",
+    "按自右向左的次序，携折椅者位于携琴书笔砚者之前。"
+  ],
+  "forbidden_claims": [
+    "折椅覆盖的是虎皮。",
+    "所选折椅已经展开，正供钟馗坐用。",
+    "按自右向左的次序，携折椅者位于携琴书笔砚者之后。",
+    "折椅位于画面最右端，由击鼓者携带。",
+    "牛皮覆盖的细节足以证明此椅是明代宫廷龙椅。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1961.206",
+      "page": "CMA 馆方页",
+      "quote": "From right to left, a demonic figure leads the procession and beats a drum; another lifts a large rock; one stands on his hands trying to drink; one balances a jar on his elbow; three hold and wield weapons; one carries a folded chair covered by a cow's skin; another holds Zhong Kui's qin (zither), books, brush, and inkstone."
+    }
+  ],
+  "accepted_variants": [
+    "牛皮覆盖的折叠椅。",
+    "携椅者在持械人物的左侧、携琴书笔砚者的右侧。",
+    "其收折并由人物携带的状态，指向便于随行携带的折叠坐具形制。"
+  ]
+}

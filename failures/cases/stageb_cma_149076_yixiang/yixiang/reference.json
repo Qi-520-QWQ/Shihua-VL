@@ -1,0 +1,41 @@
+{
+  "id": "stageb_cma_149076_yixiang",
+  "answer": "画面可读作宁静、闲适的牧养小景：右下方的水牛低头临水，左侧的水牛在池中洗浴，配合馆方所述牧童给牛饮水的情节，令人联想到人与动物相处的从容日常。大片疏简的水面与空处，以及集中于左侧的树木，使场景显得空阔而安静。单幅牧牛图像也可能被读作禅宗求悟过程的隐喻，但这只是另一种理解，不是唯一确定的寓意。",
+  "required_facts": [
+    "右下方的水牛低头临水。",
+    "左侧的水牛在池中洗浴。",
+    "馆方描述一头水牛由牧童给水饮用。",
+    "画面有大片疏简的水面与空处。",
+    "树木集中于画面左侧。",
+    "此景可被解读为宁静闲适的牧养日常。",
+    "单幅牧牛图像可能被读作禅宗求悟过程的隐喻。"
+  ],
+  "forbidden_claims": [
+    "画面中有三头水牛。",
+    "左侧水牛在岸上饮水，右下方水牛在池中洗浴。",
+    "画面清楚表现牧童扬鞭追赶奔跑的水牛。",
+    "画面的人物和动物密集拥挤，周围没有开阔空间。",
+    "此画确定且唯一地表现禅宗开悟过程，不能理解为日常牧养场景。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1977.200",
+      "page": "CMA 馆方页",
+      "quote": "Here, a buffalo is watered by a boy, another takes a bath in the pond."
+    },
+    {
+      "url": "https://clevelandart.org/art/1977.200",
+      "page": "CMA 馆方页",
+      "quote": "A single image may be read as a metaphorical representation of the Chan process of attaining enlightenment, the difficulty of which was likened to that of finding a strayed buffalo."
+    }
+  ],
+  "accepted_variants": [
+    "右下的牛垂首靠近水面。",
+    "左边一头牛正在池中洗浴。",
+    "据馆方描述，牧童在给一头水牛饮水。",
+    "大片少着笔的水面和空处增强了开阔感。",
+    "树木主要聚集在左边。",
+    "画面可以让人感到安宁、悠闲的牧养生活气息。",
+    "牧牛也可被理解为禅宗求悟的可能隐喻，而非唯一确定的寓意。"
+  ]
+}

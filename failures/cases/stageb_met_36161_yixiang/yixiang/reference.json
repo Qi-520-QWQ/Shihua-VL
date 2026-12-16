@@ -1,0 +1,44 @@
+{
+  "id": "stageb_met_36161_yixiang",
+  "answer": "粉红花朵在扇面左侧偏下饱满盛放，绿叶向右铺展，部分叶尖下垂，花叶的走势与扇面弧形相协调。花朵处和中上部叶丛较密，叶间及叶丛下方则露出未绘的底色，疏密对照可让人感到丰润明丽而又舒展疏朗。饱满的花朵可与馆方所述的物质丰盈、好运寓意相呼应；若侧重垂叶与留白，也可读出柔和静雅的气氛。",
+  "required_facts": [
+    "花朵呈粉红色。",
+    "花朵位于扇面左侧偏下。",
+    "花朵呈饱满盛放的姿态。",
+    "叶片呈绿色。",
+    "叶丛向右铺展。",
+    "部分叶尖下垂。",
+    "中上部叶丛较密集。",
+    "叶间露出未绘的底色。",
+    "叶丛下方留有未绘的底色。",
+    "花叶形态与扇面弧形相协调。",
+    "馆方描述此花意象寓含物质丰盈。",
+    "馆方描述此花意象寓含好运。"
+  ],
+  "forbidden_claims": [
+    "主花位于扇面右侧，叶丛主要向左展开。",
+    "所有叶片都直立向上，没有下垂的叶尖。",
+    "花叶均匀填满扇面，叶间和下方没有未绘底色。",
+    "馆方将此花的寓意解释为物质匮乏与厄运。",
+    "下垂叶片只能表示凋败悲伤，画面不容其他意境解释。"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/36161",
+      "page": "Met 馆方页",
+      "quote": "The forms of the blossom, leaves, and stem are artfully integrated with the curving shape of the fan."
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/36161",
+      "page": "Met 馆方页",
+      "quote": "Peony, an image that connotes material prosperity and good fortune, introduces the boldness and simplicity of seal carving and early stone-carved scripts to painting."
+    }
+  ],
+  "accepted_variants": [
+    "左下方的粉红花与向右铺展的绿叶，可给人丰润舒展之感。",
+    "密集叶丛与叶间、叶丛下方的留白相对，可形成繁盛中有疏朗的感受。",
+    "花叶的安排与弧形扇面相呼应。",
+    "从垂叶和留白出发，也可把氛围理解为柔和而静雅。",
+    "花朵的丰盛感可呼应馆方所说的富足与好运。"
+  ]
+}

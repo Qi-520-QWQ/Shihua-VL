@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_145907_mingwu",
+  "artwork_id": "cma_145907",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "460cd3b4fa68264810b404a5eca5cfd46d08b63f7d9bf10928de56c9a6da70a5",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5016,
+  "max_new_tokens": 768,
+  "seconds": 24.0,
+  "peak_mem_gb": 9.76,
+  "answer": "画面中轮廓凹凸、体量较大的物象是岩石。它位于画面下方偏右的位置，形态为不规则的椭圆形，表面有明显的纹理和凹凸感。这些特征可能指向中国传统园林中的假山造景传统，这种造景形式强调自然与人工结合，追求自然美与艺术美的统一。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:53:26"
+}

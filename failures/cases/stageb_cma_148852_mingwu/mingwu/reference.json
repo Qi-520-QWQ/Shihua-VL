@@ -1,0 +1,37 @@
+{
+  "id": "stageb_cma_148852_mingwu",
+  "answer": "画中的圆形轮廓可辨为坐罗汉的头光（光环），位于画心中部偏右、罗汉头部后方，以细线勾成近圆形并围绕其头部。结合馆方说明罗汉是佛陀的弟子，这种与头部相对应的圆形光环可能指向佛教罗汉图像中的头光传统。",
+  "required_facts": [
+    "圆形轮廓可辨为头光（光环）。",
+    "圆形轮廓位于画心中部偏右。",
+    "圆形轮廓位于坐罗汉的头部后方。",
+    "圆形轮廓由细线勾成近圆形。",
+    "罗汉是佛陀的弟子。",
+    "这处头光可能与佛教罗汉图像传统有关。"
+  ],
+  "forbidden_claims": [
+    "圆形轮廓是罗汉手持的一面圆镜。",
+    "光环位于画心左下方献孔雀人物的头后。",
+    "圆形轮廓是山水立屏的圆形外框。",
+    "这一光环证明坐像是佛陀本人而非罗汉。",
+    "这一光环可以确定为某种禅宗专用样式。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1976.91",
+      "page": "CMA 馆方页",
+      "quote": "Arhat, or Lohan (羅漢 in Chinese), were the disciples of the historical Buddha."
+    },
+    {
+      "url": "https://clevelandart.org/art/1976.91",
+      "page": "CMA 馆方页",
+      "quote": "This is one painting from a larger set, with a seated arhat portrayed on a grand scale, overshadowing his own attendant as well as the ferocious figure who approaches him with an offering of a peacock."
+    }
+  ],
+  "accepted_variants": [
+    "坐罗汉头后的圆圈可称为圆形头光或光环。",
+    "光环在画心中部靠右，处于罗汉头部后方。",
+    "近圆形的细线轮廓围绕罗汉头部。",
+    "结合罗汉的佛弟子身份，这一头光可能呼应佛教罗汉的图像传统。"
+  ]
+}

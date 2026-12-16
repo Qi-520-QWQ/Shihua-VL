@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_143776_mingwu",
+  "artwork_id": "cma_143776",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "3123e4eb2592bb64d17eff56a7cf268f54ce17bb5d4606f323220abc750bec13",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 11,
+  "max_new_tokens": 768,
+  "seconds": 10.9,
+  "peak_mem_gb": 6.72,
+  "answer": "画中的水上交通工具是船，位于画面下方偏中间的位置。船上有一人。根据船的形状、帆的样式和桨的配置，它指向传统的木船形制。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:47:25"
+}

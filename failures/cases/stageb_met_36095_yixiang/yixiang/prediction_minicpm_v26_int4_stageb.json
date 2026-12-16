@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_36095_yixiang",
+  "artwork_id": "met_36095",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "0e11c992f7cef8be79cf849f50d59893d65ac89d0868d65021124d2ec8541022",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 18.9,
+  "peak_mem_gb": 6.96,
+  "answer": "这幅画营造出一种宁静与和谐的氛围，反映了中国山水画中常见的意境。树林的浓密与蜿蜒山路的曲折相互映衬，暗示了自然的广阔与人类活动的微小。建筑的存在，尤其是亭子，暗示了人类与自然的和谐共处，邀请观者思考人类在自然环境中的位置。山路上的人物活动增添了生活气息，暗示了人类与自然的互动。这种解读是基于画中元素的象征意义，如树木代表生命与永恒，建筑象征人类的庇护，蜿蜒山路代表旅程与探索。",
+  "error": "",
+  "ts_cst": "2026-12-10 14:55:06"
+}

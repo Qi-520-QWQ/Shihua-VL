@@ -1,0 +1,50 @@
+{
+  "id": "stageb_cma_173756_mingwu",
+  "answer": "画中两只禽鸟均为鹰：一只位于画面左上部，另一只在其右下方、画面中部偏左处，均栖于岩石高处。两鸟喙端钩曲，足爪抓握栖处，翼羽层叠排列且羽缘较浅，这些可见细节与馆方所称的鹰相互印证。其形象可联系传统花鸟画中的鹰图、双鹰题材；两鹰高处安栖的姿态，或可理解为贤明帝后的理想化形象，这是馆方提出的一种可能寓意。",
+  "required_facts": [
+    "画中两只禽鸟均为鹰。",
+    "一只鹰位于画面左上部。",
+    "另一只鹰位于画面中部偏左。",
+    "两鹰均栖于岩石高处。",
+    "两鹰的喙端呈钩曲状。",
+    "两鹰的足爪抓握栖处。",
+    "两鹰的翼羽层叠排列。",
+    "两鹰的翼羽边缘较浅。",
+    "两鹰呈安然栖息的姿态。",
+    "画中禽鸟形象可联系传统鹰图题材。",
+    "贤明帝后的理想化形象是馆方提出的一种可能寓意。"
+  ],
+  "forbidden_claims": [
+    "画中两只禽鸟是孔雀。",
+    "画面中有三只鹰。",
+    "两只鹰均位于画面右下方。",
+    "两鹰正在展翅飞翔。",
+    "两鹰的喙平直而不钩曲。",
+    "此画双鹰确定且唯一地象征贤明帝后。",
+    "画中两鹰的性别已被确认为一雄一雌。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1915.710",
+      "page": "CMA 馆方页",
+      "quote": "Two eagles, painted in fine brushwork, perch on top of rocks surrounded by water, flowering camellia, and other vegetation, brushed in sweeping and broad strokes."
+    },
+    {
+      "url": "https://clevelandart.org/art/1915.710",
+      "page": "CMA 馆方页",
+      "quote": "Among birds, a favorite subject in Chinese painting, depictions of eagles can be traced back to at least the fourth century."
+    },
+    {
+      "url": "https://clevelandart.org/art/1915.710",
+      "page": "CMA 馆方页",
+      "quote": "In this painting, the two eagles are depicted peacefully resting in a lofty position, perhaps an idealistic image for a wise emperor and empress."
+    }
+  ],
+  "accepted_variants": [
+    "两只都是鹰，上方一只在画面左上，另一只在中部偏左、前者的右下方。",
+    "两鹰高踞岩石，呈安静栖止的状态。",
+    "可见钩曲的喙、抓扣栖处的爪，以及层叠而羽缘较浅的翼羽。",
+    "可归入传统花鸟画中的双鹰题材。",
+    "双鹰或可理解为贤明帝后的理想化表现，但这一寓意并非定论。"
+  ]
+}

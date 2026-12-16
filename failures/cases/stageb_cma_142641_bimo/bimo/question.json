@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_142641_bimo",
+  "artwork_id": "cma_142641",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "画面上部山石与下部林木在用笔、墨色和疏密安排上有哪些可见差异，这些差异如何影响空间层次？请依据具体痕迹作答，细节不清处可答“无法判断”。",
+  "split": "test",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1966.366",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1966.366/1966.366_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1966.366"
+  },
+  "catalogue_title": "The Mountain of Five Cataracts"
+}

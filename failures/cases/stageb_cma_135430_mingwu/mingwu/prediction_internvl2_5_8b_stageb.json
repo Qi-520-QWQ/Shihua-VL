@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_135430_mingwu",
+  "artwork_id": "cma_135430",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "7750516dc6297d37b4efc8ee5a15d37b9634f602b151b26dfd508624c21f3b7e",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 36.3,
+  "peak_mem_gb": 10.77,
+  "answer": "两幅画心中的主要形象分别是猫和龙。\n\n1. **左边的画**：\n   - 主要形象：猫\n   - 位置：画面中央\n   - 细节：头部和躯体清晰可见，猫蜷缩在草丛中。\n\n2. **右边的画**：\n   - 主要形象：龙\n   - 位置：画面中央\n   - 细节：龙的身体蜿蜒，头部和部分躯体可见，龙在云雾中盘旋。\n\n**联系**：\n- 猫和龙并置可能联系到“龙凤呈祥”的传统图像组合。在中国传统文化中，龙和凤象征吉祥和幸福，而猫有时也被视为吉祥物。这种组合可能象征着和谐与美好。\n\n不确定性：\n- 由于图像细节有限，无法完全确定猫和龙的具体种类或具体象征意义。",
+  "error": "",
+  "ts_cst": "2026-11-21 08:03:20"
+}

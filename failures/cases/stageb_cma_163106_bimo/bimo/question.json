@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_163106_bimo",
+  "artwork_id": "cma_163106",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "人物衣纹与建筑轮廓的用线有何异同，墨色浓淡是否形成层次？请结合可见细节说明，难以辨清的部分可答“无法判断”。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/2004.1.1",
+    "image_url": "https://openaccess-cdn.clevelandart.org/2004.1.1/2004.1.1_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/2004.1.1"
+  },
+  "catalogue_title": "Album of Daoist and Buddhist Themes: Procession of Daoist Deities: Leaf 1"
+}

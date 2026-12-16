@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_149390_bimo",
+  "artwork_id": "cma_149390",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "6afe2a205f3673654d9bfba76a32625039839b6a48fd8f9231f8dfa76fca5944",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 11,
+  "max_new_tokens": 768,
+  "seconds": 12.5,
+  "peak_mem_gb": 6.73,
+  "answer": "这幅画的人物衣褶线条细长、流畅，面部线条简洁，以细线勾勒出五官，表现出人物的宁静。\n\n题字使用的是比较粗犷的线条，与人物线条形成对比，题字部分墨色浓淡变化丰富，增强了视觉层次感。留白部分在人物头部和肩部，使得画面更加透气，增强了整体的宁静氛围。\n\n无法判断。",
+  "error": "",
+  "ts_cst": "2026-11-19 10:14:26"
+}

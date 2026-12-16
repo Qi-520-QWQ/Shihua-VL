@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_40080_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到花朵疏落、氛围宁静及枝干与花朵的对照，但未说明主枝由上部曲折下伸、细枝向两侧展开、局部成簇、枝间及右侧留白，也未涉及馆方所述的纯洁与坚忍；“从中央向四周扩散”、色彩对比等细节缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "遗漏了枝干由上向下延伸、画面右侧及枝间留白、馆方关于逆境中纯洁坚忍的解读等多个必须事实，且将枝条走势错误描述为从画面中央向四周扩散。"
+  }
+}

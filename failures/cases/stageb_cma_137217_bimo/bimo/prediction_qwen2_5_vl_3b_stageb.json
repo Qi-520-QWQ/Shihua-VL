@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137217_bimo",
+  "artwork_id": "cma_137217",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "dfd7889adca1c5616a191af690ad9af0a70cab0d7a2921b689a1164033bd6c7f",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5100,
+  "max_new_tokens": 768,
+  "seconds": 19.3,
+  "peak_mem_gb": 11.17,
+  "answer": "人物衣纹与下部动物轮廓的线条、色彩浓淡有明显的对比。人物的衣纹线条较为细腻，颜色较淡，而动物的轮廓线条较为粗犷，颜色较深。画面中人物居于中心位置，显得突出，而动物则位于人物的下方，作为背景衬托。这种安排使得人物成为画面的主要焦点，而动物则起到辅助作用，增强了画面的层次感。\n\n由于部分笔墨细节无法辨清，具体描述可能有所偏差。但总体来说，画面通过人物和动物的对比，以及它们在画面中的位置安排，成功地营造出了一种和谐而富有层次感的视觉效果。",
+  "error": "",
+  "ts_cst": "2026-12-02 11:44:10"
+}

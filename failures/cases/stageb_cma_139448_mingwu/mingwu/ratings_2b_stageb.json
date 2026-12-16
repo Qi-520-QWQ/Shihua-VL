@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_139448_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅辨认出亭子并提及飞檐；位置与参考不符，且“尖顶”和“典型传统建筑特征”缺乏依据，未说明坡顶、开敞及无完整实墙围合。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "位置判断错误（答成右侧中部），遗漏了开敞、无实墙围合及茅亭等核心事实，并编造了飞檐等细节。"
+  }
+}

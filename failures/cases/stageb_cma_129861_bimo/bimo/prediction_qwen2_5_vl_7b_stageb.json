@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_129861_bimo",
+  "artwork_id": "cma_129861",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "be93bbdd71e6c8cb964866147dcb0babb513206ee93f523916b2b18a2da6fd79",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4992,
+  "max_new_tokens": 768,
+  "seconds": 24.0,
+  "peak_mem_gb": 9.72,
+  "answer": "近岸的用笔细腻，墨色淡雅，布局紧凑。远山则用笔粗犷，墨色深重，布局疏朗。周围留空通过虚实对比，使画面更有层次感，同时引导观者的视线向画面深处延伸。具体留空部分的细节无法清晰辨认。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:08:41"
+}

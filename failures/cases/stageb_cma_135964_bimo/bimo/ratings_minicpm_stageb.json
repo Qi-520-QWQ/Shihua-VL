@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_135964_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言坡面墨痕“相对较为均匀”，与必须事实“坡面墨痕疏密不一”直接相悖；“远处朦胧、近处清晰”亦无依据；遗漏轮廓弯转起伏、留白位于山峦与近岸之间及其水面或空间间隔含义、细小墨痕起收无法判断只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到轮廓粗细、浓淡变化及留白的层次作用，但误称坡面墨痕较为均匀，且未说明轮廓弯转起伏、留白位于山峦与近岸之间及其水面或空间间隔含义，也未承认细小墨痕起收无法判断；关于远近清晰度等表述缺乏参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "命中轮廓线粗细浓淡及坡面浓淡等部分事实，但遗漏了线条弯折起伏、山峦与近岸留白及斜向构图等关键点，且未指出细小墨痕起收无法判断。"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "stageb_cma_150728_yixiang",
+  "answer": "竹干高耸，叶丛都被微风牵向同一侧；竹竿与叶丛间的留白衬出空气流动的感觉，营造疏朗、清幽而又有动势的氛围。右侧石头提示园林环境，也可把画面理解为园中微风拂竹的一瞬。竹四季常青，可引发持续生机的联想；高竿与顺风叶丛的对照也可令人想到柔韧、顺势而动，但这些只是合理解读，并非唯一确定的寓意。",
+  "required_facts": [
+    "画中竹干高耸。",
+    "竹叶受风吹拂，都向同一侧牵曳。",
+    "竹竿与叶丛之间可见留白。",
+    "右侧石头提示园林环境。",
+    "竹四季常青。",
+    "同向叶势与留白可营造疏朗而有动势的氛围。",
+    "竹的常青特征可引发持续生机的联想。",
+    "高竿与顺风叶丛的对照可引发柔韧的联想。"
+  ],
+  "forbidden_claims": [
+    "画中竹干低矮，全部贴地倒伏。",
+    "竹叶向四面散开，没有一致的走向。",
+    "提示园林环境的石头位于画面左侧。",
+    "竹竿与叶丛之间没有留白，画面完全被枝叶填满。",
+    "竹四季都会枯黄落叶，因此此画确定象征生命衰败。",
+    "馆方已明确认定此画唯一的象征是忠贞君子。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1982.150.1",
+      "page": "CMA 馆方页",
+      "quote": "The painting depicts high bamboo stems in a breeze with leaves all torn in one direction."
+    },
+    {
+      "url": "https://clevelandart.org/art/1982.150.1",
+      "page": "CMA 馆方页",
+      "quote": "The rock on the right suggests a garden setting."
+    },
+    {
+      "url": "https://clevelandart.org/art/1982.150.1",
+      "page": "CMA 馆方页",
+      "quote": "Bamboo remains green throughout the year; new shoots emerge every spring and are a Chinese delicacy."
+    }
+  ],
+  "accepted_variants": [
+    "高竹迎着微风，叶丛一致偏向一边，枝叶间的空处使画面疏朗而不失动感。",
+    "右侧岩石暗示这里可能是庭园环境。",
+    "四季常青的竹可使人联想到绵延的生机。",
+    "竹干高立而叶片顺风牵动，可以被读作柔韧或顺势而动。",
+    "也可以仅欣赏微风拂竹的清幽意趣，不必认定它具有唯一的人格象征。"
+  ]
+}

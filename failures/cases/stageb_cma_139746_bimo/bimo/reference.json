@@ -1,0 +1,36 @@
+{
+  "id": "stageb_cma_139746_bimo",
+  "answer": "右端画心中，石块轮廓用笔干涩，笔迹有断续露白的飞白效果；竹兰以疾笔绘写，细长枝叶线与竹叶较宽的笔痕形成粗细对比。墨色上，部分石块线条较淡，竹叶成簇处较深。疏密上，枝叶交叠处较密，枝条之间留白较多；所附画心很小，单片叶子的细微笔锋无法判断。",
+  "required_facts": [
+    "石块轮廓以干笔描绘。",
+    "石块笔迹呈飞白效果。",
+    "竹以疾笔绘写。",
+    "兰以疾笔绘写。",
+    "竹叶较宽的笔痕与细长枝叶线形成粗细对比。",
+    "部分石块线条的墨色较淡。",
+    "竹叶成簇处可见较深的墨迹。",
+    "枝叶交叠处的线条较密。",
+    "枝条之间留白较多。",
+    "所附图中单片叶子的细微笔锋无法判断。"
+  ],
+  "forbidden_claims": [
+    "石块笔迹饱满湿润、连续不露白，没有干笔飞白效果。",
+    "竹叶与枝叶线条处处等粗，没有粗细变化。",
+    "右端画心的墨色完全一致，没有浓淡对照。",
+    "枝条之间填满密集笔迹，画心没有留白。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1963.515",
+      "page": "CMA 馆方页",
+      "quote": "While the rocks are delineated in chalky, dry strokes showing the effect of flying white (*feibai*), the bamboo and orchids are drawn with a swift brush demonstrating the virtuosity of the artist."
+    }
+  ],
+  "accepted_variants": [
+    "石块用干涩的线条勾画，带有断续露白的飞白效果。",
+    "竹兰用笔迅疾，较宽的竹叶笔痕与细长枝叶线构成宽窄变化。",
+    "石块部分墨线偏淡，竹叶聚集处墨色较深。",
+    "枝叶交叠的地方密，枝条间较疏并有留白。",
+    "图中画心太小，单叶的细微笔锋无法辨认。"
+  ]
+}

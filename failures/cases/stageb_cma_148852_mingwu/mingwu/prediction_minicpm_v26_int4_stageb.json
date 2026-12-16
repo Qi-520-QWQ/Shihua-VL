@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_148852_mingwu",
+  "artwork_id": "cma_148852",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "6baa940af8a52c8d46bf1468079b8bbb796339678362d560c4c9c9629b9cc92c",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 16.4,
+  "peak_mem_gb": 7.01,
+  "answer": "这幅画中与人物相联系的圆形轮廓是光环，通常在东亚艺术中用来表示神圣或超凡的人物，如佛陀或菩萨。光环在佛教图像中特别常见，用来表示人物的神圣性或智慧。光环位于人物头部上方，这是佛教艺术中表示神圣人物的传统方式。这种图像传统表明人物可能是佛教图像，可能是一位佛陀或菩萨，因为光环是这类图像中常见的特征。",
+  "error": "",
+  "ts_cst": "2026-11-29 09:00:53"
+}

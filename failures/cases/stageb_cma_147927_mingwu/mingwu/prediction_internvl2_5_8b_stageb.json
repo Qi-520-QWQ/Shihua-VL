@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_147927_mingwu",
+  "artwork_id": "cma_147927",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "ef992c1f4b2085ac50aa1e10074b742051f5f9d96db3cdda4ad2c1f5de6422b8",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 11,
+  "max_new_tokens": 768,
+  "seconds": 32.7,
+  "peak_mem_gb": 12.75,
+  "answer": "这幅画中的长杆状物件可能是“如意”。它位于画面中央偏右的位置，人物右手握持。如意是一种传统器物，常用于装饰或象征吉祥。其端部通常呈云状或灵芝状，杆身细长，握持方式与图中一致。",
+  "error": "",
+  "ts_cst": "2026-11-22 08:36:22"
+}

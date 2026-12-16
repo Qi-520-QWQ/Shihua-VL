@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_129861_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言岸边人物“静止”，与必须事实“士人持杖沿水边曲径独行”直接相悖；“天人合一”为通用表述不计；遗漏景物右下分布、曲径、手杖引向飞雁、沼泽特征、馆方引诗只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到飞鸟、空阔背景及人物悠闲姿态带来的宁静悠远感，但未命中景物位置、曲径、手杖引向飞雁、沼泽与馆方诗句等多项事实；“人物静止”及“天人合一”缺乏参考答案支持。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "仅命中了空阔背景这一事实，其余关于景物右下分布、持杖独行引向飞雁、沼泽特征及馆方引诗等画面依据均未提及，分析多为泛泛空谈。"
+  }
+}

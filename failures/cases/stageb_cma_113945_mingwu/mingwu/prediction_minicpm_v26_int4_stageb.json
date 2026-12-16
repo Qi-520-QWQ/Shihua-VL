@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_113945_mingwu",
+  "artwork_id": "cma_113945",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "7b19896e7cbea12187cf1f37293e20363364a6937ded514fb92066eb1f74adeb",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 13.8,
+  "peak_mem_gb": 6.97,
+  "answer": "画面水域中的细小深色物象位于画面的右下角，看起来像是一艘小船。根据其轮廓和结构，这艘小船指向传统的中国画中常见的“扁舟”形制，这种形制通常用于表现山水画中的小船，象征着画家对自然的向往和对隐居生活的向往。",
+  "error": "",
+  "ts_cst": "2026-11-27 04:40:51"
+}

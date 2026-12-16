@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_754013_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称“还有一朵半开”，为参考花朵开合清单（中下部偏右舒展、上部及下方小花苞收拢）之外的新增状态，无据；遗漏荷叶交叠、馆方谐音寓意只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "概括了花朵姿态差异、留白带来的宁静感，但未指出具体位置、荷叶交叠及馆方谐音寓意，并将半开花朵及其象征意义作为画面事实加以发挥，缺乏参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答仅泛泛提及荷花开合与空白带来的生机和宁静感，缺少具体方位细节，且完全遗漏了馆方关于莲鱼谐音“年年有余”的吉祥寓意。"
+  }
+}

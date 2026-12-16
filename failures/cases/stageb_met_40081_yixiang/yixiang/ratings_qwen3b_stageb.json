@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_40081_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到人物在亭内面向水面及留白带来的静谧感，但未指出面向右侧鹅、亭左大树与亭后垂枝，也遗漏艺术启发及非写实空间的历史解读；将右侧树木、对岸景致及期待未来作为画面依据，缺乏参考支持。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅命中了人物在亭内、水面留白及营造安静氛围等极少部分事实，遗漏了观鹅、王羲之典故、艺术启发及馆方断裂感等核心象征解读，并出现了右侧柳树、对岸景致等编造内容。"
+  }
+}

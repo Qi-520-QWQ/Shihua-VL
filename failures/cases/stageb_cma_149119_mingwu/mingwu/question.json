@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_149119_mingwu",
+  "artwork_id": "cma_149119",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画面中屋舍的屋顶或支撑构件有哪些可辨认的形制细节？任选一项，指出它是什么、位于何处，并据可见特征判断它可能对应的传统建筑做法。",
+  "split": "test",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1977.5",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1977.5/1977.5_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1977.5"
+  },
+  "catalogue_title": "Sericulture (The Process of Making Silk)"
+}

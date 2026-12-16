@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_149414_bimo",
+  "artwork_id": "cma_149414",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "cd14ac000bbf115a6b50354dda37c7e5d090f8162cea51f14cad1e8664354e21",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 13,
+  "max_new_tokens": 768,
+  "seconds": 15.4,
+  "peak_mem_gb": 7.17,
+  "answer": "这幅画中的树石线条柔和，墨色浓淡变化丰富，色彩运用以淡雅为主，表现出自然的宁静与和谐。树干和岩石的线条流畅，富有韵律感，体现了画家的细致观察和巧妙用笔。墨色的浓淡变化增强了画面的层次感，从前景到背景的景物层次分明，营造出深远的空间感。\n\n画面依据是传统中国画技法，通过对线条、墨色和色彩的巧妙运用，表现出自然景物的生动与立体感。不确定性在于一些细节可能由于画面限制而无法完全判断。",
+  "error": "",
+  "ts_cst": "2026-11-19 08:29:40"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "stageb_cma_149390_yixiang",
+  "answer": "人物安然静坐，眉眼低敛、神情平和，衣袍以寥寥墨线勾勒，头后有淡淡的圆形光环。周围的大片留白淡化了具体环境，使画面显得清寂、疏朗，仿佛让注意力集中到人物的内在安定上。这样的姿态可引出沉思、内省的联想，也可结合观音的慈悲身份感受到温和安宁的气息，而不必把留白认定为某种确切景物。",
+  "required_facts": [
+    "人物呈坐姿。",
+    "人物眉眼低敛。",
+    "人物头后有圆形光环。",
+    "人物以少量墨线绘出。",
+    "人物周围保留大片空白。",
+    "大片留白可使画面显得清寂。",
+    "低眉静坐的姿态可引出内省的联想。",
+    "馆方描述观音为具有无尽慈悲的菩萨。"
+  ],
+  "forbidden_claims": [
+    "人物站立行走。",
+    "人物怒目圆睁，表情暴怒。",
+    "人物周围密布山石树木，几乎没有空白。",
+    "人物头后没有圆形光环。",
+    "人物衣袍以厚重的明暗层层塑造。",
+    "大片留白明确描绘了普陀岛的海面。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1978.47.1",
+      "page": "CMA 馆方页",
+      "quote": "Here, the figure was swiftly drawn in only a few ink lines."
+    },
+    {
+      "url": "https://clevelandart.org/art/1978.47.1",
+      "page": "CMA 馆方页",
+      "quote": "Guanyin, the bodhisattva of infinite compassion (Avalokiteshvara, in Sanskrit), reveals himself in many forms."
+    }
+  ],
+  "accepted_variants": [
+    "人物安静地坐着，眉眼低垂。",
+    "简省的墨线与大片留白使画面显得疏朗清静。",
+    "低眉静坐的形象可让人联想到沉思与内省。",
+    "结合观音的慈悲身份，也可感受到温和安宁的氛围。"
+  ]
+}

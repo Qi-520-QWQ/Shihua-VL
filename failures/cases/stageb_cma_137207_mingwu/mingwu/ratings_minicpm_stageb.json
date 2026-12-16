@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137207_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "识别松树、枝条横展、主干曲折及山石和山水题材基本正确，但错误称主干位于画面左侧，且未说明针状叶与松石题材。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "触发禁止断言‘位于画面的左侧’，且遗漏叶呈针状、枝条向左横展以及明确指向‘松石题材’等要点。"
+  }
+}

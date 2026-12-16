@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_160133_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称植物枝叶“墨色较为均匀，没有明显的浓淡变化”，与参考“石旁狭长叶的叶面墨色有深有浅”直接相悖。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "仅笼统提及羽毛线条和浓淡变化，未命中多项具体部位与纹理事实；且称枝叶墨色均匀、岩石以粗细线条勾勒等与参考答案不符或无依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "待评回答仅泛泛提及左上飞鸟细腻线条及墨色变化，遗漏了下部禽鸟羽毛细短线与点状斑纹、中部枝条连贯墨线、石旁狭长叶尖细轮廓线及叶面浓淡、多孔石体不规则墨斑与孔洞边缘浓墨等绝大部分关键事实，且植物枝叶墨色描述与事实有偏差。"
+  }
+}

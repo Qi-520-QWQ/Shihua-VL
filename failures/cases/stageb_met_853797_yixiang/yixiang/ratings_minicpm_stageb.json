@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_853797_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "回答只泛泛提到枝干盘曲、留白和禽鸟，未命中松干斜伸、三鸟左侧错落、左上大片留白等关键事实，且编造“有的在空中飞翔”，也未说明仿古对象不一及读法非唯一。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答多为泛泛而谈的套话，漏掉了三只鸟、左侧高低栖停、左上方留白等关键细节，且编造了鸟在空中飞翔的虚假细节。"
+  }
+}

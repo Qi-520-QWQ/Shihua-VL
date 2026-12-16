@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_35994_yixiang",
+  "artwork_id": "met_35994",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "7e63fe3185051e8a6cbf3e43e4ffb45babc310b4b9a39c26c55b6472be4a690e",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4992,
+  "max_new_tokens": 768,
+  "seconds": 33.6,
+  "peak_mem_gb": 9.72,
+  "answer": "这幅画通过树岸的密集与水域的宁静形成对比，营造出一种静谧而深邃的氛围。树岸上的枝干交错，浓墨重彩，给人一种厚重而古老的感觉，仿佛在诉说着时间的流逝。而水面则以淡雅的笔触描绘，波光粼粼，倒映着岸边的景象，给人一种宁静致远的感觉。画面右下角的小舟与渔人，虽小如点，却为画面增添了生动的气息，仿佛在静谧的湖面上轻轻摇曳，增添了一丝生活气息。这种静中有动，动中有静的布局，使得整幅画作既有自然的壮丽，又有生活的温馨，营造出一种既悠然自得又充满生机的意境。",
+  "error": "",
+  "ts_cst": "2026-12-01 13:59:20"
+}

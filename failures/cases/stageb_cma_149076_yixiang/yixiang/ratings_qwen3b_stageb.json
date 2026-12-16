@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149076_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到宁静和空旷感，但未命中牛临水、池中洗浴、牧童给水及左侧树木等关键细节，并编造人物沉思静坐、牛吃草、天空山峦等画面内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未能命中任何必须事实，且凭空编造了人物静坐冥想、动物低头吃草、背景为远山天空等错误细节。"
+  }
+}

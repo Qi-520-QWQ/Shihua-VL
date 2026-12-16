@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_143776_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言树木枝叶“淡墨”，与参考相矛盾（中部叶丛点状短线墨痕、密集树冠墨色较浓），属方向性错误的具体事实断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅泛泛提到山石、树木和水面的线墨变化，未命中具体部位及枝叶、波纹特征；将树木说成挺拔、树叶轻盈流动等缺乏依据，且未说明具体皴法无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "未指出具体部位（如右上崖壁、中下部近岸、左下河道），遗漏曲折分叉、点状短线墨痕、皴法无法判断等多项必须事实，且树叶墨色描述有偏差。"
+  }
+}

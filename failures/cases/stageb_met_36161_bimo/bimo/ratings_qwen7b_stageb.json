@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36161_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称花瓣“色彩较为均匀”，与参考“花心周围较浓、上方外瓣较淡”的浓淡分布直接相悖。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅笼统提到叶脉清晰及花叶边缘差异，未命中多数具体部位、浓淡和边缘事实；“色彩较为均匀”“立体感”等说法缺乏参考答案支持，且未说明具体设色技法无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "回答泛泛而谈，未能结合具体部位说明色彩浓淡与笔触差异，遗漏了花心与外瓣的浓淡对比、叶片具体部位及走向特征，且未指出具体技法无法判断及赵之谦的书法性用笔。"
+  }
+}

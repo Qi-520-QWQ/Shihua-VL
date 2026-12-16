@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_143462_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言“左侧的花朵较为纤细，右侧的花朵则较为丰满”，与参考相矛盾（左侧细长的是叶片而非花朵；右侧为俯垂花头与外翻花瓣，并非丰满），属对花朵形态的具体错误断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到两组花卉间有空白及宁静空灵的感受，但未命中长叶弧形舒展、俯垂花头、外翻花瓣及细线淡墨等事实；将左右花朵描述为纤细与丰满并赋予象征意义缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "仅泛泛提及两组花卉间的空白与意境，完全缺失左侧叶片细长舒展、右侧花头俯垂花瓣外翻及勾线淡墨等具体画面细节。"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_145426_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：将村舍置于远景并称模糊不清，与参考的“近岸村舍比远景清楚”直接相悖；“人类文明不可替代”为象征解读不另计；遗漏斜向雨幕与人居渺小联想只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到树木倾斜带来的动荡感及远景模糊，但未说明雨幕斜向、近岸村舍比远景清楚，也未提及人居面对自然力量的渺小；将建筑称为远景并赋予人类文明不可替代的地位，缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "仅命中树木倾斜带来动荡感及远景模糊等部分要点，遗漏斜向雨幕、近岸村舍更清楚等关键画面细节，未体现风雨中人居渺小的联想。"
+  }
+}

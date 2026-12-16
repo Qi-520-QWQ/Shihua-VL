@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_139746_mingwu",
+  "artwork_id": "cma_139746",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "541d6e203ca5758eb549a8cb921e57320743a8b034910b9130e0498334f42c3e",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 13,
+  "max_new_tokens": 768,
+  "seconds": 13.6,
+  "peak_mem_gb": 7.19,
+  "answer": "绘画部分中，枝端成簇生长、叶形尖长的植物是竹子。它在画面中的位置位于右侧，依据是画作右侧的竖幅题字，提到“竹石”。其外形或与邻近物象的组合指向中国传统题材或造型惯例，即以植物为主题的文人画常见元素。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:42:44"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_167661_mingwu",
+  "artwork_id": "cma_167661",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "两侧画幅中主像下方的动物分别是什么？请说明各自的位置、可辨特征，以及它们指向何种图像传统。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/2009.342",
+    "image_url": "https://openaccess-cdn.clevelandart.org/2009.342/2009.342_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/2009.342"
+  },
+  "catalogue_title": "Shakyamuni Triad: Buddha Attended by Manjushri and Samantabhadra"
+}

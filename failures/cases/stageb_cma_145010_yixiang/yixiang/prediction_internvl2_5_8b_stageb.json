@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_145010_yixiang",
+  "artwork_id": "cma_145010",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "21897a7d2eb8450a07cee831d113cf4112324f9e30c65b4513ceeeaea3f3efd7",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 11,
+  "max_new_tokens": 768,
+  "seconds": 44.2,
+  "peak_mem_gb": 12.73,
+  "answer": "这幅中国古画描绘了一位人物，神情宁静，姿态优雅，周围空间营造出一种静谧、淡然的氛围。\n\n1. **神情**：人物面容平和，目光低垂，似乎在沉思或冥想。这种神情传达出一种内心的宁静与平和，仿佛与外界隔绝，专注于内心的世界。\n\n2. **姿态**：人物双手轻握，身体微微前倾，姿态自然放松。这种姿态表现出一种从容不迫的态度，仿佛在享受当下的宁静时光。\n\n3. **周围空间**：画面背景简洁，没有多余的装饰，仅以淡墨勾勒出人物的轮廓，营造出一种空灵、纯净的氛围。这种简洁的背景使人物成为画面的焦点，突显出其内心的宁静与专注。\n\n综合来看，这幅画通过人物的宁静神情、优雅姿态和简洁的背景，营造出一种静谧、淡然的意境，仿佛在传达一种超脱世俗、回归内心的哲理。这种意境可能与古代文人追求的精神境界有关，强调内心的平和与自我反省。",
+  "error": "",
+  "ts_cst": "2026-11-21 08:11:12"
+}

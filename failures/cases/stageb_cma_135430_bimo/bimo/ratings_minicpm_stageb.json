@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_135430_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "泛称主体线条细腻、主体边缘清晰且背景边缘模糊，未命中虎的条纹与体面差异、躯干融背景、龙首明暗、龙身隐雾、波涛弧线、云雾墨色变化及绢色变暗；还作出了参考答案不支持的细节断言。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答完全为泛化的模板套话，未结合虎额、卷尾、龙首、波涛、云雾等任何具体部位说明，未能命中任何必须事实，且断言主体边缘清晰与实际边缘虚实特征相悖。"
+  }
+}

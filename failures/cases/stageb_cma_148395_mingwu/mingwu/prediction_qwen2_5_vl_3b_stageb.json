@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_148395_mingwu",
+  "artwork_id": "cma_148395",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "00548a55b544c216fd8ea8c55c88d8eb50872783bacd0a6c814c879a33195ee2",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5060,
+  "max_new_tokens": 768,
+  "seconds": 13.1,
+  "peak_mem_gb": 11.11,
+  "answer": "画中人物头部的深色造型可以辨认为“高髻”。对应的人物是第四个从左数起的女子。她穿着长裙，腰间系有腰带，这种传统装束形制在古代中国女性服饰中较为常见。",
+  "error": "",
+  "ts_cst": "2026-12-10 10:44:15"
+}

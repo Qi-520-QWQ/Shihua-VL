@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_163125_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅提到衣褶较细，未命中弧线、折角、回旋及模糊处无法判断等事实；将卷曲线说成粗犷浓重、墨色均匀，属于禁止断言。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答误将周围卷曲线描述为粗犷和浓重，遗漏了绝大部分转折特征，违背了无浓淡变化的禁止断言，且未对模糊处进行恰当拒答。"
+  }
+}

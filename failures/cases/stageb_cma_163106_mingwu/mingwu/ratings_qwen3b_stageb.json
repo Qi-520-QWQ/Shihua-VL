@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_163106_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅提到下方两侧人物持斧类器物，未说明其位于主尊座台正前下方、长柄近乎竖直及弯月形侧刃，也遗漏专名未定、仪卫参照和馆方对主尊的不同说法；将形状及砍伐用途作为确定描述，缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅模糊提及斧头/武器，遗漏具体位置关系、月牙形刃片、帝王仪卫参照及馆方两处主尊名称差异等多项核心事实，且编造了砍伐树木、劳动人民智慧及形状差异等与参考答案不符的内容。"
+  }
+}

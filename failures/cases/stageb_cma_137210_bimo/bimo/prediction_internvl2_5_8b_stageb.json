@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137210_bimo",
+  "artwork_id": "cma_137210",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "342b5151a628cf21ee04359cf076c1c93f248600d4290ff56fe542e96d2b0674",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 39.0,
+  "peak_mem_gb": 10.76,
+  "answer": "这幅中国古画展示了近处与远处山体的笔线疏密、墨色浓淡及设色的差异，从而形成空间层次。\n\n1. **笔线疏密**：\n   - 近处山体：笔线较为密集，线条清晰，细节丰富。\n   - 远处山体：笔线较为稀疏，线条较为模糊，细节较少。\n\n2. **墨色浓淡**：\n   - 近处山体：墨色较浓，颜色较深，对比度高。\n   - 远处山体：墨色较淡，颜色较浅，对比度低。\n\n3. **设色**：\n   - 近处山体：设色较为鲜艳，色彩丰富。\n   - 远处山体：设色较为柔和，色彩较淡。\n\n这些差异通过透视和层次处理，使画面具有深度和立体感。近处山体细节丰富，色彩鲜明，而远处山体则通过淡化处理，营造出远近的空间感。",
+  "error": "",
+  "ts_cst": "2026-11-21 14:28:52"
+}

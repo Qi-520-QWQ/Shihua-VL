@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_163106_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称“墨色浓淡并未明显形成层次感，没有明显的深浅变化”，与参考“发髻及局部密集线纹显得较深，形成轻微的深浅层次”直接相悖。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "命中两类线条均细、整体墨色偏淡等部分事实，但误称线条均匀且全画没有明显深浅变化，否认发髻及局部密集线纹较深所形成的轻微层次，也未说明细微渲染无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "命中了两者均用细线勾勒的共性，但遗漏了用线形态差异、发髻偏深带来的轻微层次感，且未对细微浓淡渲染恰当表达无法判断。"
+  }
+}

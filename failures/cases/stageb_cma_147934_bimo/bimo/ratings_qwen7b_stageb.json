@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_147934_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言衣袍“主要以黑色勾勒，线条细密且均匀”，与参考“面部、手部轮廓线较细；衣片褶线成组弧曲；衣袍以红色和暗绿色为主”直接相悖（黑色勾勒与均匀细密均为具体错断）；遗漏衣片下垂、衣缘装饰只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到红色衣袍及线条与设色的配合，也承认细小笔墨细节难以辨认；但未命中面部、手部细线及局部弧曲褶线，并无依据地称线条主要为黑色、细密均匀且举出佛像和两侧菩萨的服饰。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "仅命中了红色衣袍与线条可辨，遗漏了面部与手部细线、中央人物衣片与下裳的弧曲褶线以及暗绿色设色等核心事实。"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_134789_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答只笼统提到庄重肃穆与朝向，未命中间隔、双雉羽冠、香炉、15随从共16人、服饰宗教差异及朝贡题材等关键事实，且编造了师徒关系、知识传承、法理象征等参考答案不支持的内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "待评回答仅泛泛提及庄重肃穆、朝向和间距，完全遗漏了佛陀、莲座、双雉羽冠、香炉、15名随从共16人、使节朝贡题材等核心事实，且臆测了“师徒关系、其他人物穿着朴素”等与参考事实不符的幻觉内容。"
+  }
+}

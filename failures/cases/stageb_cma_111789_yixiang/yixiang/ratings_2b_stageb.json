@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_111789_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测将右下人马断言为“休息或交流”、背景断言为“山川或天空”及“淡雅与鲜艳色彩对比”，均为无据的具体事实断言；遗漏左上奔马与淡淡坡线只扣strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 2,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "命中左右人马分布及开阔空间、动静相映，但未提左上奔马和淡淡坡线；将右侧人马说成休息交流、背景说成山川或天空及色彩对比均缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答理解了动静相映与聚散分布的大体意境，但未明确指出左上奔马、右下方位以及背景淡淡起伏的坡线等具体事实。"
+  }
+}

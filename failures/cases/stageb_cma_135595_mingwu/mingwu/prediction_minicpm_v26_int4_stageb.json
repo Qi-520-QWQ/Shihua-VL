@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_135595_mingwu",
+  "artwork_id": "cma_135595",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "0ad247c6661b819e67c9c070dfc5f00a7db418a9ec12100410ef8c5cee0aed12",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 14.8,
+  "peak_mem_gb": 6.43,
+  "answer": "在第四个面板中，有一个可辨认的形制细节，即一个手持乐器的人物。这个人物穿着长袍，袖口宽大，这是中国古代服饰的典型特征，尤其是在汉代和唐代。乐器的形状类似于琵琶，这表明这个人物可能代表了一个音乐家或与音乐相关的文化人物。琵琶是中国传统乐器，表明这个人物可能与古代中国的文化或艺术传统有关。",
+  "error": "",
+  "ts_cst": "2026-11-27 04:48:00"
+}

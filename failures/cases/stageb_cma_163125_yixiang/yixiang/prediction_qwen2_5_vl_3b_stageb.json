@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_163125_yixiang",
+  "artwork_id": "cma_163125",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "d8e3a77da9efd5550170c7b8e79f130fdece89b94916d8bca0307039bfd2d407",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4884,
+  "max_new_tokens": 768,
+  "seconds": 63.9,
+  "peak_mem_gb": 9.96,
+  "answer": "这幅画通过上方端坐的人物、下方姿态各异的形象以及中间的卷曲轮廓，共同营造了一种神秘而庄严的氛围。上方的人物可能象征着权威或神灵，他们的端坐姿态显示出一种威严和神圣感。下方的姿态各异的形象则表现出一种动态和活力，可能是对人间生活的描绘，给人一种生机勃勃的感觉。\n\n中间的卷曲轮廓可能代表某种无形的力量或能量流动，增加了画面的神秘感和深度。整体布局上，上方的静态与下方的动态形成对比，使得画面既有庄重感又不失生动活泼。这种布局方式可能意在表达宇宙间不同力量之间的平衡与和谐。\n\n然而，由于这是一幅古画，具体寓意可能会因时代背景和个人理解的不同而有所差异。因此，以上解读仅供参考，实际含义可能更为复杂和多元。",
+  "error": "",
+  "ts_cst": "2026-12-10 12:04:20"
+}

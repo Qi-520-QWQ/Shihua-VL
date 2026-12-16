@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_134789_yixiang",
+  "artwork_id": "cma_134789",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "a3b96b7b59baa9f6ccc76ed13dba432b14d49f0cf20f7cc53b95cdb020459d5d",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5088,
+  "max_new_tokens": 768,
+  "seconds": 37.2,
+  "peak_mem_gb": 9.87,
+  "answer": "端坐者与右侧人物群的姿态、朝向及间距营造了一种庄重肃穆的氛围。端坐者的姿态显得稳重而威严，似乎在主持某种仪式或传授教诲。他周围的人物则面向他，显示出对他的尊敬和聆听的姿态。这种布局不仅体现了佛教中师徒关系的尊卑秩序，也象征着知识的传承和信仰的传播。\n\n画面中的细节如人物的服饰、姿态以及所坐的位置都强化了这一氛围。例如，端坐者的服饰华丽且庄重，显示出其身份的重要性。而其他人物则穿着较为朴素，但同样表现出对端坐者的尊重。此外，人物间的距离适中，既保证了空间的层次感，又突出了中心人物的地位。\n\n这种构图方式也可能象征着佛教教义中的“法”或“理”，即真理和法则。通过这种方式表现出来，传达出一种严肃而神圣的感觉，强调了佛教教义的重要性和权威性。",
+  "error": "",
+  "ts_cst": "2026-11-30 21:58:36"
+}

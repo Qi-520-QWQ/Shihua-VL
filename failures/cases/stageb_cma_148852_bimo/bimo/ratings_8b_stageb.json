@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_148852_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答泛泛描述衣纹柔和流畅、色彩鲜艳且背景设色单一，未命中罗汉膝前袍角弯折深色衣纹线、浅褐与深暗色块、屏框座台横竖方折、青绿线带与暗红设色等关键事实，也未承认图像暗弱导致墨色浓淡和笔触干湿无法判断，并含参考答案不支持的编造细节。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "待评回答仅泛泛提及背景线条呈直线和角度，编造了人物衣物含蓝绿色鲜艳设色、背景墨色浅等内容，且未按要求对墨色浓淡及干湿笔触指出无法判断。"
+  }
+}

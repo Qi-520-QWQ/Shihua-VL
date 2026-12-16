@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_129859_mingwu",
+  "artwork_id": "cma_129859",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c44596d63a94ff04e42949579cabe8270d802b42089c06051b62a6a04674543a",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4896,
+  "max_new_tokens": 768,
+  "seconds": 19.2,
+  "peak_mem_gb": 9.57,
+  "answer": "画中有一处树木掩映的建筑，位于画面左侧偏下方。根据屋顶和檐口的细节来看，这些建筑属于传统的亭式建筑形制。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:07:08"
+}

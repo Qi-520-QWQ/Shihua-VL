@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_137207_yixiang",
+  "artwork_id": "cma_137207",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "14c998afd3aae42f054d390c599c1c31d6d15beef11035cdf1473ad84bd0299f",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 12.7,
+  "peak_mem_gb": 5.95,
+  "answer": "这幅画描绘了一株苍劲的松树，枝干向上延伸，松针稀疏，背景是山石和松林。松树的姿态是向上生长，象征着坚韧与不屈，枝干延展，可能象征着生命的力量与不屈不挠的精神。\n\n松树与山石的关系紧密，山石稳重，与松树的轻盈形成对比，可能象征着大自然的力量与生命力的平衡。松林的布局则进一步增强了画面的层次感，营造出一种静谧而深邃的意境。\n\n空白的分布则可能营造出一种空灵、宁静的意境，给人一种无限遐想的感觉。空白部分可能象征着生命的未知与无限，或是一种对自然与生命的敬畏与思考。\n\n不确定性方面，松树的姿态和细节可能因不同观者的解读而变化，而空白部分则更多依赖观者的主观感受与联想。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:06:55"
+}

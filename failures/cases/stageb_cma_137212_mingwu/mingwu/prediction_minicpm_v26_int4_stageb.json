@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137212_mingwu",
+  "artwork_id": "cma_137212",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "d58f8da733af611f414c30ee6c6e89d6493704372539f6b90c64962bea21cbb4",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 20.4,
+  "peak_mem_gb": 7.09,
+  "answer": "画中横跨水面的细长构筑物看起来像是一座桥梁。根据其轮廓和支撑结构，它可能属于传统的中国拱桥形制。拱桥在中国古代建筑中非常常见，通常用于跨越河流或峡谷，以方便交通和运输。这座桥梁的结构简单，但具有典型的拱桥特征，如弧形的桥面和支撑桥面的拱形结构。桥梁的两端似乎连接着山体，这表明它可能是为了连接两岸的交通而设计的。",
+  "error": "",
+  "ts_cst": "2026-11-27 05:05:52"
+}

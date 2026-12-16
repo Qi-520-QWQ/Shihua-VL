@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_139746_mingwu",
+  "artwork_id": "cma_139746",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "绘画部分中，枝端成簇生长、叶形尖长的植物是什么？请说明它在画面中的位置、辨认依据，以及其外形或与邻近物象的组合指向何种传统题材或造型惯例。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1963.515",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1963.515/1963.515_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1963.515"
+  },
+  "catalogue_title": "Bamboo, Rocks, and Lonely Orchids"
+}

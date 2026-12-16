@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_40081_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到水面留白与宁静氛围，但误称人物站在平台上、树木两侧对称且右侧有竹林，并编造白鸟及人与自然和谐等内容；未交代人物在亭内侧身朝向右侧鹅、亭后垂枝或观鹅寻求艺术启发及相关空间寓意。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "待评回答将临水亭误写为平台，将鹅误认为白鸟，编造了右侧竹林对称分布等非参考事实，完全遗漏了王羲之典故、艺术启发及宋室倾覆断裂感等馆方关键事实，仅命中左侧大树和水面留白营造宁静氛围等少量零星要素。"
+  }
+}

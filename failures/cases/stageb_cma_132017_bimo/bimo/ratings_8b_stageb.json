@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_132017_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答泛泛谈用线墨色，未命中任何具体必须事实（连贯轮廓、顺坡细线、松树干枝长线、叶丛短线点墨、主峰左缘重墨、右下松叶浓墨、右上远峰轻淡等），且含与参考答案相反的‘树叶墨色较淡’及山石线条粗犷等无据断言，未承认具体笔法/设色无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答通篇为套话编造，未结合画面具体局部（如右下松树、右上远峰、主峰左缘），且将树叶墨色断言为较淡，与事实严重不符。"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137203_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言屋顶轮廓为“弧形”，与必须事实“屋顶横长而有斜坡”不符，属具体形状错安；“园林用途”为通用表述不另计；遗漏崖脚、枯树旁、临水、横长斜坡屋顶及半围合状态只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "命中左下位置及亭子类的大致判断，但未说明崖脚、枯树旁、临水、横长斜坡屋顶及半围合特征；“弧形屋顶”和园林用途等说法缺乏参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "仅命中了位置在左下角以及可能是亭子，遗漏了崖脚、枯树、水岸、横长斜坡屋顶及局部围板呈半围合状态等绝大部分关键事实。"
+  }
+}

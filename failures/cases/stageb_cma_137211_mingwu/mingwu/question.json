@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_137211_mingwu",
+  "artwork_id": "cma_137211",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "水面上以细线勾出的微小物象是什么，位于画面何处？请依据其轮廓与构件，说明它指向何种传统形制。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1962.157.8",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1962.157.8/1962.157.8_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1962.157.8"
+  },
+  "catalogue_title": "Landscapes in Various Styles after Old Masters"
+}

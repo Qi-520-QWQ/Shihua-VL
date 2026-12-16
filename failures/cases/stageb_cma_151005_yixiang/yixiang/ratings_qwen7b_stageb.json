@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_151005_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言“枝叶稀疏，只有几片叶子点缀其间”，与参考“左上枝叶较密”直接相悖，属具体数量/疏密错述。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到单鸟栖枝、疏叶、大片留白及宁静孤独感，但未说明喜鹊、斜柳枝、收拢双翼、尾部方向、枝叶疏密分布或馆方所述雨雾效果；将画意扩展为超脱世俗、悠然自得及特定主题，缺乏参考答案支持。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "仅泛泛提及单鸟栖枝与留白孤独感，缺失了喜鹊、斜柳、敛翼垂尾、左上密下疏分布及馆方雨雾效果等关键事实细节。"
+  }
+}

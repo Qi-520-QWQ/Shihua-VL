@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_167661_bimo",
+  "artwork_id": "cma_167661",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "a36ba73ef0deeda4eb49ac25484e5e8f7b07a2ec535f4a7f924599b6f9d0ab81",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 19.4,
+  "peak_mem_gb": 7.12,
+  "answer": "人物衣纹与周围云气的线条、色彩处理有明显差别。人物衣纹线条清晰，勾勒出衣物的褶皱和立体感，色彩丰富，主要以红色、绿色和金色为主，显得鲜艳夺目。而周围云气的线条则较为柔和，色彩较为淡雅，主要以灰色和白色为主，营造出一种轻盈飘渺的氛围。这种处理手法使得人物形象更加突出，而云气则作为背景衬托，增强了画面的层次感和空间感。",
+  "error": "",
+  "ts_cst": "2026-11-29 09:25:59"
+}

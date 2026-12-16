@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_163106_mingwu",
+  "artwork_id": "cma_163106",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画面下方两侧人物手中的长柄器物是什么？请指出其具体位置，结合头部形状等可见细节，说明它们可能对应的器物形制或文化传统。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/2004.1.1",
+    "image_url": "https://openaccess-cdn.clevelandart.org/2004.1.1/2004.1.1_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/2004.1.1"
+  },
+  "catalogue_title": "Album of Daoist and Buddhist Themes: Procession of Daoist Deities: Leaf 1"
+}

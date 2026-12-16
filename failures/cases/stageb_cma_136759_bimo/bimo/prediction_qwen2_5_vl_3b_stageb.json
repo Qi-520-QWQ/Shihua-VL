@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_136759_bimo",
+  "artwork_id": "cma_136759",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "edbefbc60be9f1381a22f1c1f9a1fd2e33e64bf4c7d1280be15290e3da0b3cfc",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4992,
+  "max_new_tokens": 768,
+  "seconds": 23.0,
+  "peak_mem_gb": 11.0,
+  "answer": "人物衣纹与树石的用线、墨色及设色各有以下特点：\n\n1. **人物衣纹**：\n   - 人物的衣纹线条流畅，富有动感。衣纹的线条多为细长而有力，表现出人物的动态和姿态。\n   - 衣纹的颜色以红色、黄色为主，显示出人物的身份和地位。\n\n2. **树石**：\n   - 树石的线条较为粗重，具有明显的轮廓感。树石的墨色深沉，表现出树木的质感和立体感。\n   - 设色方面，树石的墨色多为黑色或深棕色，部分地方有淡墨晕染，增加了层次感。\n\n3. **不确定部分**：\n   - 无法判断的具体部位包括人物的细节如面部表情、服饰上的花纹等，以及树石的某些局部特征。\n\n综上所述，人物衣纹的线条流畅有力，颜色鲜艳；树石的线条粗重，墨色深沉，具有明显的轮廓感。",
+  "error": "",
+  "ts_cst": "2026-12-02 11:34:31"
+}

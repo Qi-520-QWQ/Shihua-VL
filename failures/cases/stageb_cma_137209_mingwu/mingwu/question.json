@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_137209_mingwu",
+  "artwork_id": "cma_137209",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画中细长叶片交错成簇的植物是什么，位于画面何处？请依据其枝叶形态，指出它关联的传统绘画母题或表现形制。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1962.157.6",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1962.157.6/1962.157.6_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1962.157.6"
+  },
+  "catalogue_title": "Landscapes in Various Styles after Old Masters"
+}

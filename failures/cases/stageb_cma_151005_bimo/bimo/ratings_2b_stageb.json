@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_151005_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言“鸟的轮廓用浓墨勾勒”，与参考相矛盾（喜鹊背翼为较浓的成片墨色、鸟身中部有浅色斑块，浓墨在背翼块面而非轮廓勾线），属对墨色位置的具体错误断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "只概括了鸟与枝叶的墨色对比及空白的平衡作用，未说明背翼成片浓墨、鸟身浅色斑块、枝叶线形与浓淡变化、具体留白位置或雨雾效果；“鸟的轮廓用浓墨勾勒”缺乏参考答案支持。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "仅笼统提及枝叶墨色较淡和空白的构图平衡作用，遗漏了绝大部分具体事实（如鸟背翼浓墨块面、中部浅色斑块、柳枝形态及馆方雨雾说明），且未对细部笔墨做出无法判断的恰当声明。"
+  }
+}

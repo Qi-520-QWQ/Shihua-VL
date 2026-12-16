@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_152555_bimo",
+  "artwork_id": "cma_152555",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "6bd460a60e23d8495d872337de3127abc8c7263270a687241bdc4ec3a34d0e49",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4944,
+  "max_new_tokens": 768,
+  "seconds": 26.8,
+  "peak_mem_gb": 9.64,
+  "answer": "近处的树石用笔细腻，墨色较淡，轮廓清晰。远处的山峦则用笔粗犷，墨色较浓，轮廓模糊。这种处理方式通过近处的细节和远处的朦胧感，表现了空间的深度和层次感。具体来说，近处的细笔描绘使得景物更加真实具体，而远处的粗笔则营造出一种虚幻的感觉，使观者能够感受到画面中的空间距离。",
+  "error": "",
+  "ts_cst": "2026-12-01 13:43:54"
+}

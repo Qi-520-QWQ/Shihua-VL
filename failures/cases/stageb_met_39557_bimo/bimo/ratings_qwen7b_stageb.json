@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_39557_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "回答只笼统区分近远疏密浓淡，未命中具体部位事实（如下部右侧山石、左后远峰、浅淡空隙与遮叠），且将远山一概说成线条稀疏、墨色淡，含参考答案不支持的笼统编造。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "回答通篇泛泛而谈，未按要求结合具体部位（如下部右侧山石、主峰、左后远峰等），遗漏绝大多数必须事实，且编造了参考答案中不存在的‘远处的树枝’。"
+  }
+}

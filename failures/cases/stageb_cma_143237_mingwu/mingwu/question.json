@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_143237_mingwu",
+  "artwork_id": "cma_143237",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画面中的主要花卉是什么，分别位于哪些位置？请结合花叶细节和茎枝的呈现方式说明辨认依据，并判断其指向何种传统花卉画形制。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1967.192",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1967.192/1967.192_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1967.192"
+  },
+  "catalogue_title": "Herbaceous Peony"
+}

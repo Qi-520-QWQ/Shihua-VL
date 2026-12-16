@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_39557_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答提及山峦层叠、树木茂密、淡色空隙的朦胧感，但未命中行脚者坐憩石桥下、休憩与内省联想等关键事实，且加入建筑人物、云雾光影等参考答案不支持的细节，故不算严格命中并有幻觉。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答指出了山峦茂密、淡色空隙及朦胧氛围，但遗漏了馆方所述石桥下坐憩行脚者、跋涉休憩及向内自省等核心考据事实，并虚构了谷地建筑与开发利用等画面细节。"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149791_mingwu",
+  "artwork_id": "cma_149791",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "87418623b7c532b2f9099336fb772565f78b9dd493448409824d9d2b71b39f20",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 8,
+  "n_tiles": 4,
+  "max_new_tokens": 768,
+  "seconds": 66.6,
+  "peak_mem_gb": 9.86,
+  "answer": "这幅画中的小型构筑物位于画面中央偏上的位置，位于山丘的顶部。从可见的轮廓和结构来看，它可能属于中国传统建筑中的“亭”或“楼阁”。\n\n1. **位置**：位于画面中央偏上的山丘顶部。\n2. **建筑形制**：\n   - **亭**：通常为开放式的建筑，四周有柱支撑，顶部为顶盖，常见于园林中供人休息或观赏风景。\n   - **楼阁**：多层建筑，有明显的层叠结构，可能用于观景或居住。\n\n由于画作细节有限，具体是亭还是楼阁难以确定，但两者都符合其位置和结构特征。",
+  "error": "",
+  "ts_cst": "2026-11-26 04:01:00"
+}

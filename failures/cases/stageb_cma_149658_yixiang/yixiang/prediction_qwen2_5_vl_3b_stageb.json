@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149658_yixiang",
+  "artwork_id": "cma_149658",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "0d107b0ec103fb1b8667df7e4c581938cdc5e5d392215b25f80f11d29812a331",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4896,
+  "max_new_tokens": 768,
+  "seconds": 43.1,
+  "peak_mem_gb": 9.98,
+  "answer": "画中人物与周围山石、水流的关系营造出一种宁静、悠远的氛围。人物站在高处，似乎在俯瞰下方的山水，给人一种超脱尘世的感觉。山石错落有致，水流蜿蜒曲折，仿佛在诉说着自然的韵律和生命的流动。整体色调柔和，淡雅的色彩与细腻的笔触相结合，给人一种平和、安详的感觉。这种氛围让人感受到大自然的宁静与和谐，仿佛置身于一个远离喧嚣的世界。",
+  "error": "",
+  "ts_cst": "2026-12-10 11:17:36"
+}

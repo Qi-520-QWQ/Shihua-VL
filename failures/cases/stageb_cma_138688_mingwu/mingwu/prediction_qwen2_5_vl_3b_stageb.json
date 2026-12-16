@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_138688_mingwu",
+  "artwork_id": "cma_138688",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "b2a3dbc5b39b1b336f0deea0b57613b8f7cc226c0f841f50d9d1fc1ac9cbbbe3",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4872,
+  "max_new_tokens": 768,
+  "seconds": 15.1,
+  "peak_mem_gb": 10.82,
+  "answer": "树下人物身前的器物是一把扇子。它位于画面中央偏右的位置，靠近人物的头部。根据其形状和使用情境，可以判断这把扇子是古代常用的扇子形制，通常用于遮阳或降温。扇子在古代文化中具有重要的象征意义，常作为文人雅士的随身物品，体现了他们的身份和品味。",
+  "error": "",
+  "ts_cst": "2026-12-02 11:44:57"
+}

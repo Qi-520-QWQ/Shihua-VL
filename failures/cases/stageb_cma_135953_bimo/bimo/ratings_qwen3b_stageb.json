@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_135953_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称水面为“留白处理”，与参考“大片水面色调浅淡”（淡墨渲染、非留白）直接相悖，属具体的技法错断；“透视效果、视觉冲击力”为无据的附加解读；遗漏轮廓线细而弯转、成组层叠曲线纹理、整体设色清淡与干湿无法判断只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到了山石深浅对比、水面疏朗及两岸景物较密，但未说明轮廓线较细且随形弯转、内部成组层叠的曲线纹理、整体设色清淡及细部干湿无法判断；将水面说成留白并添加透视效果、视觉冲击力等无依据内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "命中了水面疏朗与两岸密集对比及墨色深浅等部分事实，但遗漏了线条弯转、成组曲线纹理以及对笔触干湿无法判断的恰当说明。"
+  }
+}

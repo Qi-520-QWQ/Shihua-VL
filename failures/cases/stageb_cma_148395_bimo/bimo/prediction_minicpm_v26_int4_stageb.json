@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_148395_bimo",
+  "artwork_id": "cma_148395",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "00548a55b544c216fd8ea8c55c88d8eb50872783bacd0a6c814c879a33195ee2",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 21.6,
+  "peak_mem_gb": 6.89,
+  "answer": "这幅画展示了中国古画中人物轮廓与衣纹的线条、墨色深浅及构图疏密的可见特点。人物的轮廓线条流畅，勾勒出人物的形态，衣纹的线条则表现出轻盈飘逸的感觉。墨色深浅变化丰富，从淡墨到浓墨，表现出不同的层次感和立体感。构图上，人物分布疏密有致，有的人物在前景，有的在背景，形成了空间的层次感。具体来说，前景人物的衣纹线条较为清晰，墨色较深，而背景人物的衣纹线条则较为淡雅，墨色较浅。这种处理手法不仅增强了画面的立体感，也使得人物形象更加生动。",
+  "error": "",
+  "ts_cst": "2026-11-29 08:59:16"
+}

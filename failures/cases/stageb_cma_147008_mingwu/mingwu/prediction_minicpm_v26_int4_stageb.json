@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_147008_mingwu",
+  "artwork_id": "cma_147008",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "7bf3a55210403d8ed412764dafe397b7d11ec18528bb99fd0e4718feac3208cf",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 15.2,
+  "peak_mem_gb": 7.02,
+  "answer": "画中主要人物穿着传统的中国服饰，包括宽袖长袍和腰带。这些细节表明人物可能代表了中国历史上的某个时期，可能是唐朝或宋朝，这些时期以这种服饰风格而闻名。人物的坐姿和服饰暗示了与道教或禅宗僧侣的关联，这些宗教在东亚历史上对艺术和哲学产生了深远影响。",
+  "error": "",
+  "ts_cst": "2026-11-29 08:55:10"
+}

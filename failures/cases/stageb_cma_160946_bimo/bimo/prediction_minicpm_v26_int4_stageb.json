@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_160946_bimo",
+  "artwork_id": "cma_160946",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "1eeaad9a654c06bd8e28f57a38f927c27ffe1cd9bf107d005e08a4c9d28cdf64",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 18.3,
+  "peak_mem_gb": 7.1,
+  "answer": "树木、坡岸与动物的线条和墨色浓淡有明显差异。树木的线条较为粗犷，墨色浓淡变化不大，表现出一种苍劲有力的质感。坡岸的线条较为柔和，墨色由浓到淡，表现出一种自然的过渡效果。动物的线条较为细腻，墨色由浓到淡，表现出一种立体感和动态感。这些线条和墨色的差异使得画面具有层次感和立体感，增强了画面的视觉效果。",
+  "error": "",
+  "ts_cst": "2026-11-29 09:21:34"
+}

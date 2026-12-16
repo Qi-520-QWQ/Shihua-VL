@@ -1,0 +1,29 @@
+{
+  "id": "stageb_cma_147934_mingwu",
+  "answer": "画面下部的粉红色花瓣状承托物是莲花座（莲台），位于中央阿弥陀佛及左右两位胁侍立像的足下。这种以莲瓣承托人物的形制与佛教造像中的莲台传统有关，本图所绘为阿弥陀佛、观音和大势至三尊。",
+  "required_facts": [
+    "粉红色花瓣状承托物是莲花座（莲台）。",
+    "莲花座位于画面下部三尊立像的足下。",
+    "莲台形制与佛教造像传统有关。",
+    "画中三尊为阿弥陀佛、观音和大势至。"
+  ],
+  "forbidden_claims": [
+    "粉红色承托物是牡丹花座。",
+    "所问承托物位于三尊人物头顶，而非足下。",
+    "只有中央阿弥陀佛足下有莲座，左右胁侍足下没有。",
+    "这种形制在本图中属于道教三清造像传统。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1974.35",
+      "page": "CMA 馆方页",
+      "quote": "The supreme deities that rule over the Western Paradise—Amitābha (阿彌陀 in Chinese), Avalokiteśvara (Guanyin 觀音), and Mahāsthāmaprāpta (Dashizhi 大勢至)—are here enclosed within a circle of light."
+    }
+  ],
+  "accepted_variants": [
+    "下方粉红色的花形承托座可称为莲台或莲花座。",
+    "莲座承托中央佛像及两旁胁侍的双足。",
+    "这种形式与佛教佛、菩萨造像中的莲座传统相联系。",
+    "本图表现阿弥陀佛与观音、大势至两位胁侍。"
+  ]
+}

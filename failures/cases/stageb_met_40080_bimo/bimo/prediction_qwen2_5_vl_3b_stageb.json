@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_40080_bimo",
+  "artwork_id": "met_40080",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "2236a5eed7122a837476991cfa37d8d3bcb9de3014bbadab2b351ee42c1d74dc",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5096,
+  "max_new_tokens": 768,
+  "seconds": 47.7,
+  "peak_mem_gb": 10.29,
+  "answer": "根据描述，可以观察到以下差异：\n\n1. **粗干**：\n   - 用笔较为粗重，墨色浓重。\n   - 位于画面的左侧，树干部分。\n\n2. **细枝**：\n   - 用笔较为细腻，墨色较淡。\n   - 位于画面的右侧，树枝部分。\n\n3. **花朵**：\n   - 用笔较为细致，墨色较淡。\n   - 位于画面的中部，花朵部分。\n\n这些差异主要体现在用笔的粗细和墨色的浓淡上。",
+  "error": "",
+  "ts_cst": "2026-12-10 12:38:17"
+}

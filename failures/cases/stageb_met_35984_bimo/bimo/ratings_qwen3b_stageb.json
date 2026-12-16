@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_35984_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：模型称山石“以浓重为主”且“树木在前景、山石在背景”，与参考“右侧山石成片灰褐色淡染、树丛屋舍与坡石遮叠形成前后层次”相悖；遗漏树叶细短笔触、干身浅赭褐与皴法无法判断只扣strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "只笼统提及树木疏密与层次，未命中指定的树叶、树干及山石色墨细节；并无依据地断言山石以浓重墨色为主、树木在前景而山石在背景，且未说明皴法无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "回答通篇为泛化套话，未命中颜色、细短笔触、山石淡染及遮叠等具体事实，且未对皴法等细节做恰当的不确定说明。"
+  }
+}

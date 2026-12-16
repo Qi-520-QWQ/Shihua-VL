@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_149615_bimo",
+  "artwork_id": "cma_149615",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "花瓣、叶片与下方大块物象在用线、墨色或设色上有哪些可见差异，右侧留白怎样参与构图？请依据图像作答，无法辨清的技法可答“无法判断”。",
+  "split": "test",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1979.27.1.9",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1979.27.1.9/1979.27.1.9_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1979.27.1.9"
+  },
+  "catalogue_title": "Paintings after Ancient Masters: Chrysanthemum and Rock"
+}

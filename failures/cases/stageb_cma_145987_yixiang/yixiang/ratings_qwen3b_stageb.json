@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_145987_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：为桥上极小点景人物编造具体姿态（从容不迫）与心境（思考人生意义），点景人物体量极小、无从辨认姿态心境；遗漏人物体量极小与尺度反差只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 2,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到高耸山峰、云雾和桥上人物，并给出宁静神秘的意境，但未说明云雾环绕山腰、山谷并遮掩部分山体，也未指出人物相对山峰很小；“山峰高耸入云”及人物姿态、心境等细节缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "虽然意境解读合理并提到了高耸山峰、云雾及桥上人物，但遗漏了云雾环绕山腰与谷间遮掩山体、人物位于画面左下方且体量极小等关键画面细节。"
+  }
+}

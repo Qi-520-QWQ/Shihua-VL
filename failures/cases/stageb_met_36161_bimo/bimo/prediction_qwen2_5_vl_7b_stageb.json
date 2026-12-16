@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_36161_bimo",
+  "artwork_id": "met_36161",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "3fa8aeb4bb0b4d0715f54e0274077aab65de523c528a8c8d9cdd8c15f75f5ffe",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5000,
+  "max_new_tokens": 768,
+  "seconds": 27.3,
+  "peak_mem_gb": 9.73,
+  "answer": "花瓣与叶片在笔触、色彩浓淡和边缘处理上有明显差异。花瓣部分使用了较为柔和的笔触，色彩较为均匀，边缘处理较为柔和，呈现出自然的过渡效果。叶片部分则采用了更为细致的笔触，色彩更加丰富，尤其是叶脉部分，线条清晰且有明显的深浅变化，边缘处理较为锐利，显示出叶片的立体感。这些差异体现了画家在不同部位使用了不同的绘画技巧来表现不同的质感和形态。",
+  "error": "",
+  "ts_cst": "2026-12-01 14:06:07"
+}

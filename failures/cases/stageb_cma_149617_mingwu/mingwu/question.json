@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_149617_mingwu",
+  "artwork_id": "cma_149617",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画中人物手持的细长物件是什么？请指出它在画面何处，并结合形态与持握方式，说明它所指向的传统用途或人物形象。",
+  "split": "test",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1979.27.2.12",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1979.27.2.12/1979.27.2.12_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1979.27.2.12"
+  },
+  "catalogue_title": "Paintings after Ancient Masters: Mr. Five Willows (Wuliu), Tao Yuanming"
+}

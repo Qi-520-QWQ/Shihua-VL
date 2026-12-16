@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_141186_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测将树木位置断言为“主要分布在中央和右侧”，与参考“粗壮盘曲树干在左部至中部”相矛盾（同 2B 线 147906_mingwu 位置误判先例）；遗漏藤蔓、龙喻图式、题诗只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "答对是松树且提到针叶，但未命中藤蔓缠绕、左中位置盘曲树干、龙形喻松图式及题诗'龙须如戟林'等关键事实，并将树木位置误说为中央和右侧，属小错误与缺失。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "识别出松树、针叶及扭曲树干，但遗漏了缠藤、具体位置对应、以龙喻松图式及题诗等关键事实。"
+  }
+}

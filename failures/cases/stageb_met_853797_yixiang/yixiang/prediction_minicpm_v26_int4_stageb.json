@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_853797_yixiang",
+  "artwork_id": "met_853797",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "faa9450633216c7d952ba5da31291fba49e03e8d69f840a976a64a0c6ca004b5",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 22.9,
+  "peak_mem_gb": 7.07,
+  "answer": "这幅中国古画通过树木的伸展、禽鸟的分布以及留白，营造出一种宁静、悠远的氛围。画面中的树木枝干盘曲，枝叶繁茂，给人一种生机勃勃的感觉，而留白部分则增加了画面的空灵感，仿佛置身于一个宁静的自然环境中。此外，画中的禽鸟分布合理，有的栖息在树枝上，有的在空中飞翔，这些细节不仅丰富了画面的层次感，还传达出一种和谐与自由的寓意。总的来说，这幅画通过巧妙的构图和留白，成功地营造出了一种宁静、悠远的氛围，给人以心灵上的宁静和美的享受。",
+  "error": "",
+  "ts_cst": "2026-11-29 09:43:05"
+}

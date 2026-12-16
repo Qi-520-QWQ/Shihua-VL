@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_143776_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称树线“稀疏”、墨色浅淡，与参考树冠密集、墨色较深直接相悖。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答只笼统提到山石重、树木轻、水面淡等大意，却把树木说成轻墨细线、线条稀疏，与参考答案中干枝曲折分叉、叶丛点状短线、密集树冠墨色较浓不符，且未指出具体部位，也未说明皴法无法判断，含有编造性描述。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "未按题目要求指出具体部位依据，遗漏了大部分事实清单内容（如具体位置分布、点叶特征、用笔劲健及皴法无法判断等），且对树木墨色的概括不准确。"
+  }
+}

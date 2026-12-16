@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149076_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言“一头牛”，画中实为两头水牛，物象数目错误。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答仅泛泛描述一人一牛与空旷环境，未命中右下牛低头临水、左侧牛池中洗浴、馆方牧童饮水、树木集中左侧、禅宗隐喻等核心事实，且称只有一头牛与画面事实不符。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "未能指出两头水牛的具体姿态（临水、洗浴）及左侧树木等核心画面细节，也未提及禅宗求悟隐喻，仅答出空旷与宁静氛围，内容多为泛泛空话。"
+  }
+}

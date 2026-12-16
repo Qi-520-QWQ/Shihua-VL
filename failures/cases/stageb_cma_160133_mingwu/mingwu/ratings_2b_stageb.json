@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_160133_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "识别到曲折带孔的石状物并描述了大致位置，但未指出其为湖石，位置不符，且关于石笋、石芽及宋元石景题材的说法无参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "物象误判为石笋或石芽，遗漏竹丛前方位置及湖石式形制，且臆测了宋元石景画题材。"
+  }
+}

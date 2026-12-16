@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_132017_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到亭子、房屋和桥梁等部分构筑物，但未准确指出亭阁出檐及檐下支柱、右侧房舍的坡顶、房舍左下带栏曲折通道和左下跨水小桥；关于瓦片、翘角、道路及传统园林寓意的说法缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅笼统提及亭子、房屋和桥，遗漏了出檐、支柱、坡屋顶、带栏曲折桥道等核心细节，且编造了车辆通行道路及翘角等未支持内容。"
+  }
+}

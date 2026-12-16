@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_160946_bimo",
+  "artwork_id": "cma_160946",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "树木、坡岸与动物的线条和墨色浓淡有哪些可见差异？请结合具体部位说明其塑形效果，辨识不清的细节可答“无法判断”。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1999.216",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1999.216/1999.216_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1999.216"
+  },
+  "catalogue_title": "Herdboys and Buffalo in Landscapes"
+}

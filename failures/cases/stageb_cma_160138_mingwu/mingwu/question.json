@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_160138_mingwu",
+  "artwork_id": "cma_160138",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画面中段偏左、山坡间的一组人工构筑物是什么？请说明它们的具体位置，并据可见结构细节判断其形制或关联的营建传统。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1997.96",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1997.96/1997.96_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1997.96"
+  },
+  "catalogue_title": "Streams and Mountains"
+}

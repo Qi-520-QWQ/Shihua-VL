@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_148671_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到水势汹涌及其与人物状态的对照，但遗漏人物直立、双目圆睁、衣袍飘动和钟离权身份等事实，并编造佛珠、云间漫步、踏云等画面细节。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答未命中绝大部分必须事实（如钟离权身份、双目圆睁、直立于海浪间、衣袍飘动等），且严重幻视人物手握佛珠、脚踏云雾、在云间漫步，存在大量编造内容。"
+  }
+}

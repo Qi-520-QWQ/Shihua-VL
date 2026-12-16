@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_72769_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "识别为水车且提到灌溉用途，但位置与参考答案不符，未说明脚踏翻车、链板结构及可见依据，并无依据地称其用于抽取地下水。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅笼统答出水车与灌溉，遗漏了翻车/龙骨水车、链板式提水、脚踏、棚架下、向右下延伸、板状构件等绝大部分关键事实，且编造了'抽取地下水'的幻觉内容。"
+  }
+}

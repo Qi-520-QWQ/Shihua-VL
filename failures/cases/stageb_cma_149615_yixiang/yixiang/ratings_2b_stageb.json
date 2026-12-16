@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149615_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言花卉“被安排在岩石的顶部”，与参考相矛盾（菊花在中上部、湖石上方并向左侧展开，湖石在菊花下方，花并不在岩石顶部），属对位置关系的具体错误断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "仅笼统提到花卉、岩石及宁静稳定，未指出菊花、花瓣与枝叶姿态、湖石在下方、右侧留白或陶渊明联想；还误称花卉位于岩石顶部，且关于生命循环、人类责任等象征缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "未指出画中植物为菊花，且遗漏了右侧留白、陶渊明隐逸情怀等绝大部分必须事实，回答多为泛化套话。"
+  }
+}

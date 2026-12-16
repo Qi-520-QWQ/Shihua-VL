@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137205_mingwu",
+  "artwork_id": "cma_137205",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "cb469b28c2f23237477131b9c064c23de3f09ed4cc2db2cbc46b6072bffe17a9",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 19.6,
+  "peak_mem_gb": 10.77,
+  "answer": "这幅画中的长条状建筑位于画面中部偏右的位置。它有顶盖和成排立柱，屋顶为曲线形，支撑结构为柱状，连接方式为连续的梁架。这种建筑形制可能对应于中国传统建筑中的“廊”或“长廊”，通常用于连接建筑群或作为园林中的步道。",
+  "error": "",
+  "ts_cst": "2026-11-20 22:14:03"
+}

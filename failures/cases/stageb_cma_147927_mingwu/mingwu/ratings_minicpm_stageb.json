@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_147927_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答只泛称拐杖/手杖，未识别为僧杖，也未命中持钵、观者左侧、右手握持、杖头环状结构等关键事实，并加入身份象征等无据推断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未能识别出僧杖、行脚僧及持钵传统，遗漏画面方位与右手持杖等所有关键事实，并凭空泛化推测为年长者拐杖。"
+  }
+}

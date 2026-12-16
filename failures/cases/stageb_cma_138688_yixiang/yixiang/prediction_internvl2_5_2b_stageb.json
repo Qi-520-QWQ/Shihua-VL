@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_138688_yixiang",
+  "artwork_id": "cma_138688",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "b2a3dbc5b39b1b336f0deea0b57613b8f7cc226c0f841f50d9d1fc1ac9cbbbe3",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 8.3,
+  "peak_mem_gb": 5.95,
+  "answer": "这幅画通过人物的分布和树林的空旷，营造出一种宁静而悠远的氛围。人物分散在空地上，有的在活动，有的静立，似乎在享受自然。树林的疏密和远近关系，使得画面具有深度感，同时色调柔和，给人一种宁静悠远的感觉。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:41:38"
+}

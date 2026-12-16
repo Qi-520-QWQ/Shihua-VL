@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_149791_mingwu",
+  "artwork_id": "cma_149791",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "87418623b7c532b2f9099336fb772565f78b9dd493448409824d9d2b71b39f20",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 13,
+  "max_new_tokens": 768,
+  "seconds": 13.9,
+  "peak_mem_gb": 7.17,
+  "answer": "画中林木间露出的小型构筑物位于画面中部偏下位置，看起来像是一个亭子或小庙。它的具体位置可以通过其屋顶的轮廓和结构来确认。它可能属于传统的中国建筑形制，如亭子或小庙，因为其布局与这些建筑在林间小道两旁常见的样式相符。",
+  "error": "",
+  "ts_cst": "2026-11-19 10:18:12"
+}

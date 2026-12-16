@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_173756_mingwu",
+  "artwork_id": "cma_173756",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "9efe8f87d32982b5ebab622b34f08f8167454386e19af160e548272c7706ef2e",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 20.8,
+  "peak_mem_gb": 7.08,
+  "answer": "画中的两只禽鸟看起来像是鹰或隼，它们通常出现在中国艺术中，象征着力量和自由。左边的鸟位于画面的左侧，站在树枝上，它的喙尖锐，爪子锋利，羽毛上有明显的斑点和条纹，这些都是鹰类的特征。右边的鸟位于画面的右侧，也站在树枝上，它的喙和爪子与左边的鸟相似，羽毛上的图案也表明它可能是一种鹰或隼。这些鸟的形象可能与传统的中国题材有关，比如“鹰击长空”，象征着力量和自由，或者与“鹰隼”相关的神话故事和传说。",
+  "error": "",
+  "ts_cst": "2026-11-29 09:26:54"
+}

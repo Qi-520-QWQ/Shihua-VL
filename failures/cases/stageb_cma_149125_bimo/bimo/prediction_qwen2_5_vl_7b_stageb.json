@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149125_bimo",
+  "artwork_id": "cma_149125",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "5e9892102c6cf19e441ffbfce09d9c031e79b248ec679965a76321ab07652472",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4888,
+  "max_new_tokens": 768,
+  "seconds": 20.8,
+  "peak_mem_gb": 9.56,
+  "answer": "主体的轮廓用线描表现，线条简洁流畅，墨色均匀。内部纹理部分使用淡墨渲染，层次分明，表现出鱼鳞的细腻质感。下\n\n addCriterion",
+  "error": "",
+  "ts_cst": "2026-12-01 13:25:25"
+}

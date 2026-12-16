@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_141186_bimo",
+  "artwork_id": "cma_141186",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "fe77da61b44375b8501cfbd899d113b56bbc754722e8ccc078616ea08042cb2d",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 21.4,
+  "peak_mem_gb": 7.05,
+  "answer": "这幅中国古画展示了枝干与叶簇的线条和墨色浓淡的明显差异。枝干线条粗细不一，墨色由浓到淡，表现出远近和层次感。浓墨勾勒出枝干的主干和主要脉络，而淡墨则用于描绘细枝和次要脉络，使得画面具有立体感和深度。叶簇的线条较为密集，墨色较浓，形成了画面的焦点和密集部分，与稀疏的枝干形成对比，增强了画面的层次感和疏密对比。这种处理手法使得画面既有整体的和谐感，又不失细节的丰富性。",
+  "error": "",
+  "ts_cst": "2026-11-23 00:23:37"
+}

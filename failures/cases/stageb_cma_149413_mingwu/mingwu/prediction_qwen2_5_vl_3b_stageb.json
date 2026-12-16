@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149413_mingwu",
+  "artwork_id": "cma_149413",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "e6db1e9bcbb518e6752f7310907cfd1d40f0a4e625d10c68ac24471f599adc96",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5040,
+  "max_new_tokens": 768,
+  "seconds": 15.9,
+  "peak_mem_gb": 11.08,
+  "answer": "画中承载人物的细长物体是船。具体来说，有两艘船，一艘在画面左侧，另一艘在画面右侧。这些船的外形与人物的动作可以联想到传统的划桨活动。",
+  "error": "",
+  "ts_cst": "2026-12-01 22:12:12"
+}

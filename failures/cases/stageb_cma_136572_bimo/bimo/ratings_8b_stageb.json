@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_136572_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到衣纹流畅及红色、云气弯曲等部分特点，但遗漏关键部位、浅黄褐色细线和云气具体配色，并编造线条粗细变化、深绿与金色、渐变及立体感等细节，且未说明无法判断提按与墨色层次。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答多为泛泛的套话，未明确结合具体部位命中必须事实（如两侧与中央人物、浅黄褐色细线、层叠回卷曲线、灰青相间等），且未按要求对难以辨明的笔墨细节说明无法判断，反而主观断言了粗细变化。"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137210_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测将留白确定解释为“广阔的天空”，与参考“山岸间宽阔水面留白”直接相悖，属具体所指错认；遗漏石砌水门、堤岸成段、层叠山峦、人物尺度对比、江流与山岸对照只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答出宁静、悠远及开阔感，但将留白解读为天空而非山岸间的宽阔水面，且未说明近岸与远山的疏密对照；云雾缭绕、壮丽及超脱尘世等说法缺乏给定依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "命中了悠远、开阔和宁静等意境感受，但遗漏了留白位于山岸之间、可理解为宽阔水面以及近岸与远山笔墨疏密对比等关键画面依据。"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_139746_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 2,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "正确辨认竹及其尖长、成簇的叶形，并提到与石、兰的组合；位置未说明在长卷右端的小幅画心中，且补充了参考答案不支持的长寿寓意，未说明馆方所述的正直、坚忍与忠诚。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "识别出竹子及其叶形、簇状特征和与石兰组合的题材，但遗漏了长卷右端小幅画心的准确位置，缺失了馆方关于竹弯而不折象征正直、忠诚及士大夫德性的解释，并掺入了非参考答案支持的“长寿”象征。"
+  }
+}

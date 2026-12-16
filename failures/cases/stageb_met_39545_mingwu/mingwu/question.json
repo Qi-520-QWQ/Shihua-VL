@@ -1,0 +1,17 @@
+{
+  "id": "stageb_met_39545_mingwu",
+  "artwork_id": "met_39545",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "人物所携、表面有密集竖线的器物是什么？请说明它在画面中的位置，并依据外形与携带方式判断其所属形制或相关传统活动。",
+  "split": "val",
+  "source": {
+    "institution": "met",
+    "object_url": "https://www.metmuseum.org/art/collection/search/39545",
+    "image_url": "https://images.metmuseum.org/CRDImages/as/original/DP213950_CRD.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (Met Open Access: object isPublicDomain=true)",
+    "rights_evidence": "https://www.metmuseum.org/art/collection/search/39545"
+  },
+  "catalogue_title": "Liu Chen and Ruan Zhao Entering the Tiantai Mountains"
+}

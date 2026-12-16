@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_129859_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "命中高耸山峰、林木掩映屋舍及清幽远尘的意境，但未提右侧开阔水面、屋舍旁聚集人物和桃花源故事；关于小船、帆影、隐士或修行者居所等内容缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "命中群峰高耸、林木掩映屋舍等部分事实，但缺失右侧开阔水面、人物聚集及桃花源故事等多个必须事实，且编造了水面小船与帆影等幻觉细节。"
+  }
+}

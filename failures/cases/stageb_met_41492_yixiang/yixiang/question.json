@@ -1,0 +1,17 @@
+{
+  "id": "stageb_met_41492_yixiang",
+  "artwork_id": "met_41492",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "花叶的俯仰、斜向伸展的线条与空白区域，使你感受到怎样的氛围或意境？请结合至少两处画面细节说明，也可提出不同的合理解读。",
+  "split": "train",
+  "source": {
+    "institution": "met",
+    "object_url": "https://www.metmuseum.org/art/collection/search/41492",
+    "image_url": "https://images.metmuseum.org/CRDImages/as/original/DP-36812-002.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (Met Open Access: object isPublicDomain=true)",
+    "rights_evidence": "https://www.metmuseum.org/art/collection/search/41492"
+  },
+  "catalogue_title": "Hibiscus, Lotus, and Rock"
+}

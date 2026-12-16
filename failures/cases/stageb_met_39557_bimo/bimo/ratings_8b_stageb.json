@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_39557_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答将树木误判为疏朗淡雅、远景树木与近景山石关系颠倒，且未命中下部树丛浓墨点、主峰密集纹线与浅淡岩面、左后远峰浅淡简略等关键事实，并含参考答案不支持的编造具体部位描述。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答未命中事实清单中的具体部位特征，泛泛而谈且存在大量编造的错误笔墨与空间关系分析。"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_138688_bimo",
+  "artwork_id": "cma_138688",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "b2a3dbc5b39b1b336f0deea0b57613b8f7cc226c0f841f50d9d1fc1ac9cbbbe3",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4872,
+  "max_new_tokens": 768,
+  "seconds": 29.4,
+  "peak_mem_gb": 9.54,
+  "answer": "这幅古画中，人物的衣纹线条较为细密且墨色较淡，尤其是衣褶处，显示出细腻的描绘。树干的线条则相对粗重，墨色较深，表现出树干的质感。坡岸的线条同样粗重，但墨色较淡，显示出坡岸的柔和过渡。这些差异主要体现在线条的粗细和墨色的浓淡上，通过这些变化可以区分不同的元素。具体到无法判断的部分，如人物面部表情等细节部分，因画作整体风格和技法限制，难以清晰分辨。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:37:56"
+}

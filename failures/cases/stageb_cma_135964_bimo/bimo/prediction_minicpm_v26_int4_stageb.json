@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_135964_bimo",
+  "artwork_id": "cma_135964",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "cf9fb4515ab2f3b20670f9ecf2ce5323dc611f8745345a82074ee54f9580fc91",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 31.6,
+  "peak_mem_gb": 7.07,
+  "answer": "这幅画展示了山体轮廓与坡面墨痕的显著特点。山体轮廓的墨痕在粗细上变化丰富，有些地方浓墨重彩，有些地方则淡墨轻描，表现出山体的立体感和层次感。坡面的墨痕在浓淡上也有变化，但相对较为均匀，呈现出坡面的平滑感。疏密上，山体轮廓的墨痕较为密集，而坡面的墨痕则较为疏朗，形成对比，增强了画面的层次感。\n\n留白在画面中起到了重要的作用，它不仅在视觉上平衡了画面的构图，还通过留白的处理，使得山体轮廓和坡面墨痕显得更加突出。留白的疏密变化也增强了画面的远近层次感，使得远处的山体轮廓显得更加朦胧，近处的坡面则显得更加清晰。这种处理方式使得画面具有深远的空间感和立体感，体现了中国传统山水画中对自然景观的深刻理解和艺术表现手法。",
+  "error": "",
+  "ts_cst": "2026-11-27 04:50:36"
+}

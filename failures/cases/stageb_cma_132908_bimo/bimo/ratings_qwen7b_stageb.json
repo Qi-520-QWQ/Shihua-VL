@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_132908_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言远峰“线条较为细长”，与参考“断续、概括的笔触，并非整齐匀细的勾描”直接相悖；“近处全浓、远处全淡”的二分亦为参考明确否定的说法（“也不能说近处全浓、远处全淡”，峰脊仍有局部深墨）。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到留白分隔层次，但将近石概括为粗重浓墨、远峰概括为细长淡墨，缺少密疏、断续概括及峰脊局部深墨等事实，并作了参考答案不支持的线条粗细与轻重判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "仅命中了留白分隔空间层次的部分内容，遗漏了线条密集与疏简对比、石脚与峰脊的深墨细节、断续概括的笔触特征以及水面留白等多数必须事实。"
+  }
+}

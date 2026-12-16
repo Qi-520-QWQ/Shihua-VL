@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_135430_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "左幅误判为猫而非虎，且编造龙凤呈祥组合，未命中龙虎配对、阴阳互补及禅宗语境等核心事实。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "将左幅的虎误判为猫，错误推导为‘龙凤呈祥’，严重偏离考据事实并产生幻觉，仅勉强答对右幅为云雾中蜿蜒的龙。"
+  }
+}

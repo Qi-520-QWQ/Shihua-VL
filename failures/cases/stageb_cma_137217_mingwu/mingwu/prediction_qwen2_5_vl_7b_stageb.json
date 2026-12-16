@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137217_mingwu",
+  "artwork_id": "cma_137217",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "dfd7889adca1c5616a191af690ad9af0a70cab0d7a2921b689a1164033bd6c7f",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5100,
+  "max_new_tokens": 768,
+  "seconds": 28.2,
+  "peak_mem_gb": 9.89,
+  "answer": "画中承托主像的动物是大象，位于画面下方。大象通体绘有红色和金色装饰，包括耳饰、项圈和身上的彩带。其形貌为站立姿态，脚踏莲花，象征吉祥与尊贵。\n\n这幅画可能属于佛教图像传统，因为佛教中常以大象作为菩萨或佛像的坐骑，象征智慧、力量和慈悲。画面中的莲花也常见于佛教艺术中，象征着纯洁与神圣。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:36:01"
+}

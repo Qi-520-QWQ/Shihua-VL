@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_163127_mingwu",
+  "artwork_id": "cma_163127",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "f4539f497252886881882448a9795c830ab64d6b1e95e216cc62a78f96c832d0",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 21.6,
+  "peak_mem_gb": 7.21,
+  "answer": "这幅画中的端坐人物头上的装束看起来像是古代中国官员或贵族的帽子。这种帽子通常被称为“冠”或“帽”，在古代中国有着严格的等级制度，不同身份的人佩戴的帽子样式和装饰有所不同。画面中的帽子有明显的冠顶和垂带，这表明它可能属于高级官员或皇室成员的礼服。这种帽子的细节，如冠顶的形状和垂带的长度，可能与特定的历史时期或特定的官职有关。在画面中，这个人物位于中心位置，表明其在场景中的重要性，可能是在进行某种仪式或正式场合。",
+  "error": "",
+  "ts_cst": "2026-11-23 00:36:04"
+}

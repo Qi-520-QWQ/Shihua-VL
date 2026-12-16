@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_136572_yixiang",
+  "artwork_id": "cma_136572",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "2db0a6fc4aaefab99619e82e4550332c00ce0ceda05d29def72ff27c46c877f3",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5076,
+  "max_new_tokens": 768,
+  "seconds": 31.6,
+  "peak_mem_gb": 9.85,
+  "answer": "这幅画中的人物姿态庄重肃穆，中间的佛像居高临下，两侧的菩萨则显得谦逊恭顺。人物的大小关系上，佛像最大，象征其地位崇高；两侧菩萨较小，显示出对佛的尊敬。周围缭绕的云气增添了神秘感和神圣氛围，仿佛将佛像和菩萨笼罩在一片祥瑞之中。这种构图和色彩运用，共同营造出一种庄严、宁静且充满敬畏的宗教氛围。具体来说，画面中的云气不仅为人物提供了背景，还赋予了画面一种超凡脱俗的感觉，仿佛人物置身于一个神圣的空间。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:22:43"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "stageb_met_44632_yixiang",
+  "artwork_id": "met_44632",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "左侧动物的相互遮叠与右侧较独立的站姿，连同周围草木和留空，给你怎样的氛围或意境感受？请结合画面细节说明，允许多种合理解读。",
+  "split": "test",
+  "source": {
+    "institution": "met",
+    "object_url": "https://www.metmuseum.org/art/collection/search/44632",
+    "image_url": "https://images.metmuseum.org/CRDImages/as/original/DP355646.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (Met Open Access: object isPublicDomain=true)",
+    "rights_evidence": "https://www.metmuseum.org/art/collection/search/44632"
+  },
+  "catalogue_title": "One Hundred Horses"
+}

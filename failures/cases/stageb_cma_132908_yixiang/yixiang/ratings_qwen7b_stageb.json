@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_132908_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言“左上角山峰高耸入云”“山脚平缓”“几棵松树随风摇曳”，均为参考未言明的具体位置、形态与树种断言（参考仅言山峦层层上升、树木沿坡脊崖边成簇、峰间及左下留白），属无据的具体归属；“树木密布”亦与成簇分布的表述不符。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到山势起伏、大片留白及宁静空灵，但未说明山峦层层上升、山石笔触繁密多变、树木沿坡脊与崖边成簇及具体留白位置；“树木密布”“左上角山峰高耸入云”“山脚平缓”“几棵松树随风摇曳”等缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答仅笼统讨论意境，未能命中笔触繁密多变、树木沿坡脊崖边成簇分布、峰间及左下具体留白位置等必须事实。"
+  }
+}

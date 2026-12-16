@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_132308_yixiang",
+  "artwork_id": "cma_132308",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "右侧的景物布局带来怎样的氛围或意境？请结合具体景物、墨色或空间关系说明你的理解，也可提出不同的合理解读。",
+  "split": "val",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1954.791",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1954.791/1954.791_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1954.791"
+  },
+  "catalogue_title": "Leisure Enough to Spare"
+}

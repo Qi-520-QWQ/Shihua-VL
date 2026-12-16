@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_39557_mingwu",
+  "artwork_id": "met_39557",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "6f3e12c0373c81fc9e5aeb271ab2403e9baedce56ac58ac62bcced20cf1122bb",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 17.8,
+  "peak_mem_gb": 7.07,
+  "answer": "这幅画中，林木间可辨认的人工构筑物位于画面的中部偏右，靠近瀑布的地方。这是一座依山而建的亭子，具有中国传统建筑的典型特征。亭子的结构包括一个平坦的屋顶和四根支柱，支撑着屋顶。这种建筑形式在中国古代园林中非常常见，通常用于供人休息和观赏风景。亭子的外形简洁，体现了中国传统建筑的典雅和与自然环境的和谐。",
+  "error": "",
+  "ts_cst": "2026-11-23 01:04:18"
+}

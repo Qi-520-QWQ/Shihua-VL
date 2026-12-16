@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36015_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "泛称线条细腻、设色淡雅，但未说明羽片轮廓、鸟身浅白、喙眼深墨及花枝、叶、花瓣、花心的具体特征；还编造背景淡黄色及细节模糊等画面信息。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答流于空泛套话，遗漏了鸟身浅白、喙眼深墨、枝干灰褐、花瓣粉白及花心红点等绝大部分具体部位特征，且编造了参考答案未支持的淡黄色背景。"
+  }
+}

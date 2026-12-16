@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_163132_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答未指出右前方俯身持卷官员同戴长翅帽，未提及与宋代长翅幞头相合及馆方未逐叶定名，反而编造汉代唐代、丝绸制、皇帝或高级官员等无据内容，且未排除冕冠之说。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未命中宋代长翅幞头等核心形制与细节特征，编造了汉唐、系带等无关内容。"
+  }
+}

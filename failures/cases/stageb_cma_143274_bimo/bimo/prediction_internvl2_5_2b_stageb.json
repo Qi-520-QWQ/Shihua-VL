@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_143274_bimo",
+  "artwork_id": "cma_143274",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "9318a7a3432283e388b3f9fb23a79ad614f711681e6d52aa27a3be97f5241c7d",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 13,
+  "max_new_tokens": 768,
+  "seconds": 15.0,
+  "peak_mem_gb": 7.18,
+  "answer": "这幅画作中，人物衣纹和左侧树木的线条、墨色有明显的不同：\n\n1. **人物衣纹**：人物衣纹线条较为纤细且均匀，显示出较为精细的笔触。\n2. **左侧树木**：树木的线条较为粗重且变化明显，表现出较为粗放的绘画风格。\n\n这种差异使得画面中的两者在质感和表现力上有所不同，人物衣纹显得更加细腻，而树木则显得更加随意和自然。",
+  "error": "",
+  "ts_cst": "2026-11-19 08:26:56"
+}

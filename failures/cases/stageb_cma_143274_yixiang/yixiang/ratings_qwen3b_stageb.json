@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_143274_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到人物有距离、周围留白及宁静氛围，但未说明母亲陪伴幼童、侍者在老僧身后，也未将合掌指向老僧；另编造人物姿态与身份细节，并将小和尚说成跪地。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答严重臆造了画面中的人物身份与姿态（如持杖老者、背对老者、跪地小和尚等），遗漏了母子、老僧等核心事实，且未命中绝大部分必须事实。"
+  }
+}

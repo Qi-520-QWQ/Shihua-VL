@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_141186_mingwu",
+  "artwork_id": "cma_141186",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "fe77da61b44375b8501cfbd899d113b56bbc754722e8ccc078616ea08042cb2d",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 6,
+  "max_new_tokens": 768,
+  "seconds": 29.5,
+  "peak_mem_gb": 10.37,
+  "answer": "这幅画中的树木是松树。支持辨认的细节包括：\n\n1. **树干和树枝**：树干粗壮，有明显的纹理，树枝向外延展，呈现出松树特有的扭曲和弯曲形态。\n2. **针叶**：树叶呈针状，密集地分布在树枝上，这是松树的典型特征。\n3. **画面位置**：树木主要分布在画面的中央和右侧，占据了大部分空间，突显了其重要性。\n\n这些特征与传统松树造型图式相联系，松树在中国传统文化中象征着坚韧和长寿，常用于表现自然景观和文人画中的意境。",
+  "error": "",
+  "ts_cst": "2026-11-20 22:16:15"
+}

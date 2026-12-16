@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_135953_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言“大片水面占据了画面的中心位置”与“墨色由浅至深渐变”，均为参考未言明的具体位置与设色断言（参考仅言水面色调浅淡、细节疏少、与两岸密集对照），属无据的具体归属；遗漏轮廓细线随形弯转、深浅相衬、干湿无法判断只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到内部纹理有层次及水面开阔、与岸景形成对比，但未命中轮廓细线随形弯转、深浅相衬等关键事实，并编造了水面居中、墨色渐变及构图平衡等细节，也未说明干湿变化无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "命中部分水面对比与设色淡雅的描述，但遗漏了轮廓线弯转变化、较深勾线与较浅底色相衬，且未指出细部干湿变化无法判断。"
+  }
+}

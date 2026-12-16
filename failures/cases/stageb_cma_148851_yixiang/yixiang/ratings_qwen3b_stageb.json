@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_148851_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：称白花“略显凋零”与参考的盛花与花蕾并见相悖；“散发出浓郁的香气”为画内不可见的臆造感官细节；花色象征为通用解读不另计；遗漏紫色、花蕾、枝叶伸展与晚春/花中之王/接待厅只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提及红、白、粉花色及盛花、绿叶和生机等部分内容，但遗漏紫色、花蕾、枝叶向上伸展与错落穿插，以及牡丹的晚春、花中之王和接待厅祝愿等信息；关于花色象征、凋零、香气及深色背景的描述缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "待评回答仅命中了盛开花朵及部分花色等少数事实，完全遗漏了年代背景、紫色花、花蕾、枝条向上错落伸展，以及馆方关于花中之王、晚春、接待厅和财富繁荣的考据内容。"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149658_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到人物、山石和水流及宁静意境，但未说明两位白衣人物位于左下、体量小于山石、水流曲折而下，也未提及“九条白龙”；手持钓竿、站在岩石上及云雾缭绕等细节缺乏参考答案支持。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答编造了人物手持钓竿等细节，未命中两位人物、左下位置、白衣、体量对比及九条白龙等必须事实。"
+  }
+}

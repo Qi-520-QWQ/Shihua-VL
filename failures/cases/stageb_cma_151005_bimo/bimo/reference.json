@@ -1,0 +1,36 @@
+{
+  "id": "stageb_cma_151005_bimo",
+  "answer": "喜鹊背翼呈较浓的成片墨色，鸟身中部可见浅色斑块。左上及鸟足下伸向右下的柳枝多是细长、略弯曲的线条，叶痕较细瘦，墨色有深浅变化，总体比鸟背轻淡。右侧与下方的大面积少墨空白衬出鸟与枝叶，形成疏朗空间，也可与馆方所说的雨雾视觉效果相联系。图像斑驳，细部的具体运笔方法无法判断。",
+  "required_facts": [
+    "喜鹊背翼可见较浓的成片墨色。",
+    "鸟身中部可见浅色斑块。",
+    "柳枝多呈细长、略弯曲的线条。",
+    "可辨的柳叶笔迹较细瘦。",
+    "柳枝叶的墨色有深浅变化。",
+    "柳枝叶墨色总体较鸟背轻淡。",
+    "画面右侧与下方有大面积少墨空白。",
+    "空白在构图上起到衬托鸟与枝叶的作用。",
+    "馆方描述指出水墨技法表现了雨雾的视觉效果。"
+  ],
+  "forbidden_claims": [
+    "喜鹊全身只用均匀的淡墨细线勾勒，没有浓墨块面。",
+    "鸟身中部没有浅色斑块。",
+    "柳枝都是粗短、笔直的横线。",
+    "柳枝叶整体比喜鹊背翼的墨色更浓重。",
+    "画面右侧与下方被浓墨填满，几乎没有空白。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1982.53",
+      "page": "CMA 馆方页",
+      "quote": "The *Willow and Magpie* is the product of a mindset that combines knowledgeable observation of birds in general and magpies in particular with an image-making process using a sophisticated ink technique to suggest the nature of the bird, the general characteristics of willow, and the visual effect of rain and mist."
+    }
+  ],
+  "accepted_variants": [
+    "鸟背与鸟翼墨色较重而成块，鸟身上有浅色区域。",
+    "柳枝细长微曲，叶痕纤细，墨色浓淡不齐但总体轻于鸟身浓墨处。",
+    "右边和下部留白较多，使鸟与柳枝更突出，画面显得疏朗。",
+    "淡墨与空白带来的朦胧感可令人联想到雨雾。",
+    "受图像斑驳影响，更细的运笔方式无法辨认。"
+  ]
+}

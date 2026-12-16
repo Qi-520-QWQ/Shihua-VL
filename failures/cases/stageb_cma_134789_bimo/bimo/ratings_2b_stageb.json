@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_134789_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未命中细线深色勾勒、红青绿浅赭设色、16名朝拜者及其具体疏密遮叠关系，且断言衣纹浓淡变化丰富、以墨色为主和人物集中画面中央等参考答案不支持的内容；未恰当说明细微笔墨变化无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "待评回答完全属于套话编造，未命中任何必须事实；断言设色以墨色为主、颜色单一，严重违背衣服有红、青绿、浅赭设色的事实，且未指出具体人物组合、人数与遮叠疏密关系。"
+  }
+}

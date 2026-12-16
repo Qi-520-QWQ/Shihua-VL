@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_147906_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答到主干较粗重、细枝较细且墨色有变化，但未说明主干弯折处浓重及浅痕、间隙，也未答花瓣轮廓与内部浅淡；关于花朵颜色、点画及浓淡变化等缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅命中主干粗、细枝细等少量要点，遗漏主干弯折处浓墨与浅色条痕间隙等核心细节，且编造了粉红色彩和错误的难辨认处。"
+  }
+}

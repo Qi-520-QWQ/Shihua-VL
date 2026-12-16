@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_135430_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答未命中任何具体部位事实（如虎额/卷尾深条纹、龙首明亮、波涛弧线、绢色变暗），且将主体说成猫、称主体边缘处处清晰，与参考答案不符，属编造与过度断言。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "误将左幅虎认作猫，内容全为空泛套话且断言主体与背景有明显区分，未结合具体部位说明，未命中任何必须事实。"
+  }
+}

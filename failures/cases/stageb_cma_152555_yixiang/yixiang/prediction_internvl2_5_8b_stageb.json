@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_152555_yixiang",
+  "artwork_id": "cma_152555",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "6bd460a60e23d8495d872337de3127abc8c7263270a687241bdc4ec3a34d0e49",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 9,
+  "max_new_tokens": 768,
+  "seconds": 84.6,
+  "peak_mem_gb": 11.67,
+  "answer": "这幅中国古画通过水面、远山与岸边景物共同营造了一种宁静、悠远的氛围。\n\n1. **水面**：水面平静如镜，没有明显的波纹，给人一种宁静的感觉。这种平静的水面常常象征着内心的平和与宁静。\n\n2. **远山**：远山被淡淡的雾气笼罩，显得朦胧而神秘。这种朦胧感增加了画面的深度，同时也带来了一种遥远和宁静的感觉。\n\n3. **岸边景物**：岸边的树木和岩石错落有致，显得自然和谐。树木的姿态和岩石的分布都显得随意而自然，给人一种悠闲自在的感觉。\n\n综合来看，这幅画通过平静的水面、朦胧的远山和自然和谐的岸边景物，营造了一种宁静、悠远、和谐的意境。这种意境让人感受到一种远离尘嚣、回归自然的宁静与平和。",
+  "error": "",
+  "ts_cst": "2026-11-23 14:38:01"
+}

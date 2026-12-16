@@ -1,0 +1,40 @@
+{
+  "id": "stageb_cma_147906_mingwu",
+  "answer": "画中开花的是梅树，粗干从画面右下方伸入，在中部盘曲上升，带花细枝向上方及两侧展开。辨认依据是虬曲枝干与细枝上的小花，并有馆方明确称所绘为梅的描述印证。它指向传统的“墨梅”题材；左上部的月轮与背景色调表明，本幅具体表现的是夜间的梅花，即月下梅花。",
+  "required_facts": [
+    "画中开花的树木是梅树。",
+    "梅树粗干从画面右下方伸入。",
+    "梅干在画面中部盘曲上升。",
+    "带花细枝向画面上方及两侧展开。",
+    "细枝上可见小花。",
+    "月轮位于画面左上部。",
+    "背景色调与月轮共同提示夜间情境。",
+    "本画对应传统的墨梅题材。"
+  ],
+  "forbidden_claims": [
+    "画中开花的树木是桃树。",
+    "画中开花的树木是樱树。",
+    "梅树粗干从画面左上方伸入。",
+    "月轮位于画面右下方。",
+    "画面表现的是白昼的梅花。",
+    "本画属于传统的墨竹题材。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1974.26",
+      "page": "CMA 馆方页",
+      "quote": "The painting portrays the plum in the nighttime, as indicated by the tint of the background and the presence of the moon."
+    },
+    {
+      "url": "https://clevelandart.org/art/1974.26",
+      "page": "CMA 馆方页",
+      "quote": "Few of Wang's works have survived, but they demonstrate that by his time the ink-plum (*momei*) genre was fully developed."
+    }
+  ],
+  "accepted_variants": [
+    "开花的花木是梅，主干自右下方伸向画面中部。",
+    "曲折的枝干和细枝上的小花是画面辨认依据，馆方的梅花描述可作印证。",
+    "本件属于水墨梅花题材，具体画的是月下梅花。",
+    "左上方的月轮和背景色调显示所绘为夜间的梅花。"
+  ]
+}

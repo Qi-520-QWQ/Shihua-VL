@@ -1,0 +1,40 @@
+{
+  "id": "stageb_cma_149413_bimo",
+  "answer": "从图上看，近处树干、枝条以较清楚的细墨线勾出，枝梢尖细，岸线由曲折、叠列的线条组织，树旁岩石的青绿色较浓。远处山峦主要呈现山形轮廓与较整片的青绿色面，最远一层山峰的色墨更淡，内部笔触不易辨清。近处较密的线条与远处较淡的山形，再配合中间开阔、少笔墨的水面，有助于使树岸显得靠前、山峰显得退远，拉开空间层次。更细的运笔方式和具体皴法无法判断。",
+  "required_facts": [
+    "近处树干、枝条可见较清楚的细墨线。",
+    "近处树木的枝梢呈尖细状。",
+    "近处岸线可见曲折叠列的墨线。",
+    "近树旁岩石的青绿色较浓。",
+    "远处山体可见较整片的青绿色面。",
+    "最远一层山峰的色墨较淡。",
+    "远山内部笔触在图中不易辨清。",
+    "中间开阔水面的笔墨较疏。",
+    "近处线条与远处淡色的对比有助于表现远近层次。",
+    "具体皴法无法从此图确认。"
+  ],
+  "forbidden_claims": [
+    "近处树木和岸线完全没有墨线，仅以无轮廓的色块表现。",
+    "远处山峦没有青绿色，全部用浓黑墨铺满。",
+    "最远一层山峰比近树旁岩石的设色更浓重。",
+    "远山内部笔触清晰繁密，而近树枝条模糊无从辨认。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1978.66",
+      "page": "CMA 馆方页",
+      "quote": "The artist of this blue-green–style landscape, Zhao Mengfu, was a southerner, versed in all fields of literati pursuits, such as calligraphy and connoisseurship."
+    },
+    {
+      "url": "https://clevelandart.org/art/1978.66",
+      "page": "CMA 馆方页",
+      "quote": "This painting combines a distinctively southern flat watery landscape combined with features of the northern landscape tradition, notably the spiky trees, branches, and rough-surfaced rocks."
+    }
+  ],
+  "accepted_variants": [
+    "近树以细墨线表现枝干，枝梢尖细，岸线曲折叠列。",
+    "树旁石块青绿较深，远处山体可见青绿色面，最远的山峰色墨较浅。",
+    "清楚的近景线条、浅淡的远峰与疏朗水面相互对照，形成由近及远的视觉层次。",
+    "远山内部笔触看不清，不能确定具体皴法或更细的行笔方式。"
+  ]
+}

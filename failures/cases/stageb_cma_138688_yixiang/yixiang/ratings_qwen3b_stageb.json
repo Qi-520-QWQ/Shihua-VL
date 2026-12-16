@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_138688_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测将人物具体说成“在交谈、思考、休息”，为参考未言明的具体活动断言；遗漏围案相聚、林间散置、赵孟頫执笔铺纸只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "答出了柔和色调、树林与空地带来的宁静开阔感，但未提及人物围案与散置林间、赵孟頫执笔铺纸；将人物具体说成交谈、思考、休息及推断画家意图，缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答命中了色调柔和、开阔空地及部分意境解读，但遗漏了桌案相聚、林间散置及赵孟頫执笔铺纸等核心事实。"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_137212_mingwu",
+  "artwork_id": "cma_137212",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画中横跨水面的细长构筑物是什么，位于何处？请依据其轮廓、支撑等可见细节，说明它可能属于何种传统形制。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1962.157.9",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1962.157.9/1962.157.9_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1962.157.9"
+  },
+  "catalogue_title": "Landscapes after Various Styles of Old Masters"
+}

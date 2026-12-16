@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_159731_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测确定断言“飞檐翘角的设计”，参考仅言顶部中央高两侧斜落、檐缘外伸，并明言不能确定具体屋顶制式，属无据的具体形制断言；位置与亭状辨认大致相合，遗漏松林位置、别业院落、励杜纳相关事实只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅部分命中位置与亭状形态，但添加了参考答案未支持的飞檐翘角及亭榭判断，且缺失励杜纳相关事实与屋顶制式不确定表述。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "回答仅提及画面中心偏左及可能为亭榭，遗漏了松林位置、别业院落归属、顶部中央高两侧斜落等具体形态细节、无法确定屋顶制式的说明，且完全遗漏了励杜纳人物的相关事实。"
+  }
+}

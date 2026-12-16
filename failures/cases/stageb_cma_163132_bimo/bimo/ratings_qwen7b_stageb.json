@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_163132_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称服饰与背景“使用了稍重的墨色”，与参考“衣面未见明显的大片浓墨铺染、云气墨线偏淡”直接相悖。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到衣纹以细线勾勒并承认细节墨色难以判断，但未说明膝前长弧形褶线、云气由相接圆弧构成且轮廓偏淡和局部模糊；关于背景淡墨渲染及服饰使用稍重墨色的说法无参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "仅命中了人物衣纹用细线勾勒，遗漏了坐像膝前弧形褶线、云气多段相接圆弧等具体形态特征以及未见大片浓墨铺染等要点，论述多为泛泛套话。"
+  }
+}

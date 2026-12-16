@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149391_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言面部线条均匀，与参考“转折、粗细起伏无法判断”直接相悖——断言了参考答案标明无法判断的内容。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提及衣纹曲线及面部转折不明显，但未答出线条整体细、面部浅于衣纹、衣褶回转和五官线较短；并臆称面部线条均匀、衣纹浓淡变化明显，且未说明面部细节难以辨清。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "仅模糊提及衣纹曲线等部分内容，遗漏了面部以金描绘、线条总体皆细、面部比衣纹浅淡等多数核心事实，结尾孤立写‘无法判断’未说明具体所指。"
+  }
+}

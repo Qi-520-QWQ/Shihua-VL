@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_138688_yixiang",
+  "artwork_id": "cma_138688",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "人物的聚散、树林与空地共同营造了怎样的氛围或意境？请结合人物姿态、空间关系或色调提出合理解读，不必认定唯一含义。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1963.102",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1963.102/1963.102_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1963.102"
+  },
+  "catalogue_title": "Zhao Mengfu Writing the Heart (Hridaya) Sutra in Exchange for Tea"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_137121_mingwu",
+  "artwork_id": "cma_137121",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "f96b96fab7977b7fcfa5d6f207413b0bd2481ac9c58e9aff78b99e1610bef650",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 13,
+  "max_new_tokens": 768,
+  "seconds": 13.9,
+  "peak_mem_gb": 7.18,
+  "answer": "画面中部人物前方的长方形陈设带有彩色边饰，可能是“长卷画”或“条幅”，用于装饰长卷画。这种陈设通常用于展示重要文事或仪式，位置位于画幅中央，以突出其重要性。它可能属于供桌或供案，这在传统中国绘画中用于放置祭品或供品。",
+  "error": "",
+  "ts_cst": "2026-11-19 08:24:07"
+}

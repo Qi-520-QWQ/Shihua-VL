@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149956_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "参考答案为无法确认，回答却断言是窗棂并编造明清住宅等细节，未承认不确定。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "参考答案为依据不足无法确认，待评回答未做恰当拒答，而是编造断言该构件为窗棂及明清住宅形制。"
+  }
+}

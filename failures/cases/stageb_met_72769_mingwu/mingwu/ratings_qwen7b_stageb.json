@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_72769_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称装置位于“中央偏左”，与参考“画面中下部”位置不符；“水车”与“灌溉工具”大致相合，但遗漏脚踏式翻车、链板式提水器具、长斜槽右下、多人踩踏、连续板状构件只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅答出'水车'和传统灌溉工具，未命中脚踏式翻车、链板式提水器具、长斜槽右下、多人踩踏、连续板状构件等必须事实；位置答'中央偏左'与参考答案中下部不符，属错误陈述。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答过于笼统，未指出脚踏式翻车（龙骨水车）及链板式提水器具的具体形制，且缺失位置及结构依据等全部必须命中事实。"
+  }
+}

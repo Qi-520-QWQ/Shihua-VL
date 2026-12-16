@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137210_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言近山“设色偏深”、远山“设色偏浅”，与参考“设色整体浅淡，近山以墨线为主”直接相悖，属具体的设色错断；遗漏近山细线短笔、远山疏简、整体浅淡只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "命中近密远疏、近浓远淡及近处突出远处退后的部分事实，但未提及浅淡设色、近山以墨线为主、顶部远山淡青蓝色、山体叠置和浅色水面；“设色偏深/偏浅”不受参考答案支持，且未说明无法确认的具体颜料。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "命中了近密远疏、近浓远淡及其空间层次效果，但遗漏了最上方远山的淡青蓝调、近山以墨线为主、山体前后叠置及山间大片浅色水面等关键事实。"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_160946_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测将题材定为“传统农耕…用于农业劳动”，与参考答案“牧童牧牛、乡村放牧生活题材”直接相悖，且触禁断言“画面表现水牛拉犁耕田的场景”。未区分左右幅位置与动作（抵角相斗/结伴涉水）只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "回答仅笼统说是牛，未明确水牛及弯曲角、厚重体躯等关键辨认细节，也未区分左右幅位置与动作；题材误作农耕拉犁，出现禁止断言。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "仅泛泛答出牛和位于下方，未具体辨认出水牛及其弯角、硕大体躯，未区分左右幅的位置与动态（抵角、涉水），且误将放牧题材归为传统农耕劳作题材。"
+  }
+}

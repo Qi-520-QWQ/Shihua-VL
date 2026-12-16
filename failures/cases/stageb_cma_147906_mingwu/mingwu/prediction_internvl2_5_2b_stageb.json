@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_147906_mingwu",
+  "artwork_id": "cma_147906",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "30282460952a66d3c4ed25357f2a3447f41e298a15887f8cb17a9db8af709e32",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 9,
+  "max_new_tokens": 768,
+  "seconds": 9.7,
+  "peak_mem_gb": 6.33,
+  "answer": "画中开花的树木是梅花。位于画面右下角的位置，依据是树干上稀疏的梅花花瓣。这指向了中国传统花木题材中的“梅兰竹菊”，具体是“梅”。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:52:05"
+}

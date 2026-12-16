@@ -1,0 +1,41 @@
+{
+  "id": "stageb_cma_139746_mingwu",
+  "answer": "这是竹，位于长卷右端的小幅画心中，与石、兰草相配。辨认依据是叶片狭长而尖，并在细枝末端成簇展开。这种竹、石、兰的组合可联系“竹石幽兰”一类文人题材；馆方将竹、兰与士大夫德性相联系，并将竹弯而不折解释为正直、坚忍与忠诚的象征。",
+  "required_facts": [
+    "所问植物是竹。",
+    "竹位于长卷右端的小幅画心中。",
+    "竹叶呈狭长尖叶形。",
+    "竹叶在细枝末端成簇展开。",
+    "画心中竹与石、兰草相配。",
+    "竹、石、兰的组合可联系“竹石幽兰”一类文人题材。",
+    "馆方将竹、兰母题与士大夫德性相联系。",
+    "馆方以竹弯而不折象征正直。",
+    "馆方以竹弯而不折象征坚忍。",
+    "馆方以竹弯而不折象征忠诚。"
+  ],
+  "forbidden_claims": [
+    "枝端成簇的尖长叶植物是兰草，而不是竹。",
+    "竹位于长卷左端的题跋区域。",
+    "所问植物的叶片宽圆，且不成簇分布。",
+    "画中竹、梅、兰、菊俱全，组成完整的四君子图。",
+    "馆方将竹弯而不折解释为富贵荣华的象征。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1963.515",
+      "page": "CMA 馆方页",
+      "quote": "Bamboo and orchids are motifs associated with the virtues of the scholar-official."
+    },
+    {
+      "url": "https://clevelandart.org/art/1963.515",
+      "page": "CMA 馆方页",
+      "quote": "Bamboo that bends but does not break stands for moral integrity, endurance, and loyalty."
+    }
+  ],
+  "accepted_variants": [
+    "所问是竹子，画在手卷右端的小幅画心内。",
+    "竹叶细长而尖，在枝梢聚集成簇。",
+    "竹与石、兰相配，可从关联士大夫德性的文人题材来理解。",
+    "竹弯而不断，寓意操守正直、坚韧与忠诚。"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_41492_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：“斜向长线较为粗壮、墨色较浓”一概而论，与参考答案“有粗有细、墨色有浓有淡”直接相悖（同 150901/152555 先例）；乙自述亦承认该概括错误（“误将斜线概括为粗浓”）。遗漏右上叶片宽灰墨面与深线、下部浓墨点块与浅空隙只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅命中右上细淡线、斜线稀疏及下部粗细不一等少数事实，但将斜线概括为粗壮浓墨、下部仅言浓密，遗漏灰墨面与浓墨点块等必要细节，且含参考答案不支持的绝对化浓淡描述。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "命中右上细淡密、斜线较疏及下部线条粗细不一等部分事实，但将花与叶混为一谈，遗漏了宽灰墨面、浓墨点块、浅空隙等细节，且误将斜线概括为粗浓而非粗细浓淡不一。"
+  }
+}

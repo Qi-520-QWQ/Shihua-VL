@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_130497_yixiang",
+  "artwork_id": "cma_130497",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "4b5a7d99459bc8917e2dd3ea5cf5f1a8cae34bea688901fca857e70b7198b9ff",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4704,
+  "max_new_tokens": 768,
+  "seconds": 27.8,
+  "peak_mem_gb": 9.29,
+  "answer": "这幅画通过鱼的动态姿态和墨色的浓淡变化，营造出一种宁静而悠远的氛围。鱼在水中游动，姿态自然流畅，表现出一种自由自在的感觉。画面左侧的墨色较浓，形成深邃的背景，右侧则较为清淡，给人一种开阔的感觉。这种对比不仅增加了画面的层次感，还传达出一种静谧与和谐的意境。整体上，画面中的鱼与周围的空白相互映衬，形成了一种虚实相生的效果，使得观者仿佛置身于一个宁静的水世界之中。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:10:25"
+}

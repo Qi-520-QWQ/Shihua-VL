@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_40080_mingwu",
+  "artwork_id": "met_40080",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "2236a5eed7122a837476991cfa37d8d3bcb9de3014bbadab2b351ee42c1d74dc",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5096,
+  "max_new_tokens": 768,
+  "seconds": 24.5,
+  "peak_mem_gb": 9.88,
+  "answer": "画中主要的花木是梅花，位于画面的左上角至右下角。梅花的枝干细长，花朵小巧，花瓣呈粉白色，枝干上有许多细小的分叉。这些特征符合梅花的传统题材，通常象征着坚韧不拔的精神和高洁的品质。",
+  "error": "",
+  "ts_cst": "2026-12-01 14:07:20"
+}

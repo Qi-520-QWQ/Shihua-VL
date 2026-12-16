@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_135953_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答出桥梁及廊桥形制，但将位置说成中央偏左，与必须事实中的画面右侧偏下相悖，且未说明立柱、顶盖及近岸水道。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "位置判断错误（答成中央偏左），且漏答了立柱与屋顶等判断依据，仅命中了廊桥形制。"
+  }
+}

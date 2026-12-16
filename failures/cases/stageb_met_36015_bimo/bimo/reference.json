@@ -1,0 +1,37 @@
+{
+  "id": "stageb_met_36015_bimo",
+  "answer": "鹦鹉的翅羽以细淡线条分出羽片轮廓，鸟身以浅白色为主，喙和眼的墨色明显较深。上方与左侧的花枝用较深的灰褐色线条勾画，叶片呈淡灰绿色，花瓣浅白略带粉色，花心可见红色点染。整体描绘精细，鸟羽与花叶的设色都较清淡。",
+  "required_facts": [
+    "翅羽以细淡线条分出羽片轮廓。",
+    "鸟身以浅白色为主。",
+    "鸟喙的墨色较深。",
+    "鸟眼的墨色较深。",
+    "花枝以较深的灰褐色线条勾画。",
+    "叶片呈淡灰绿色。",
+    "花瓣浅白略带粉色。",
+    "花心可见红色点染。",
+    "整体花鸟描绘较为精细。",
+    "鸟羽与花叶的设色较清淡。"
+  ],
+  "forbidden_claims": [
+    "鸟羽没有分羽线条，完全以大片浓墨涂成。",
+    "鸟喙和眼睛的墨色比羽毛轮廓更淡。",
+    "花枝上的叶片通体呈鲜红色。",
+    "花瓣为浓蓝色，花心只有黑色。",
+    "鸟羽与花叶均以浓重艳色厚涂，未见浅淡设色。"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/36015",
+      "page": "Met 馆方页",
+      "quote": "Most of Chen's extant works are landscape paintings in the literati manner, but she also created flower and bird images such as this one, which follows the more meticulous descriptive style practiced by Song and Ming dynasty court artists."
+    }
+  ],
+  "accepted_variants": [
+    "翅羽用纤细而浅淡的线条勾出各羽片的边缘。",
+    "鸟体浅白，喙与眼以较深墨色突出。",
+    "枝条以较深的灰褐色线条表现，叶色淡灰绿。",
+    "花瓣呈淡粉白色，花心点有红色。",
+    "画面以精细勾描配合清淡设色。"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_150730_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：模型称人物“活动在山间小道上”并描绘“山峦叠嶂”，参考只言细小人物在山水中作点景、亭在岩岗高处、屋舍掩映林木，山间小道与叠嶂均无依据；遗漏连续叙事与归家团聚只扣strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答出山水、人物与建筑相融的宁静意境，但未命中亭子位置、屋舍林间、连续叙事及归家团聚等关键事实，并无依据地称人物走在山间小道上、描绘山峦叠嶂。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "回答通篇为套话，完全遗漏了陶渊明归家叙事、手卷自右向左展开、具体景物位置关系及家庭温情等全部核心事实。"
+  }
+}

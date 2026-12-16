@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137211_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称“右上角隐约可见的小船”，与参考“大片水面上有两只小船”相悖（船数一与二、位置右上角均无据），属具体的错断；“枯树象征季节更迭”与参考“枯秋树丛、秋凉意境”方向相合不计；遗漏两松下避风人物只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到枯树、岩石、开阔水面和小船，并解读出宁静寂寥，但未说明山嘴、两只船及松下人物望海等关键细节；“右上角”及生命力、无限可能、探索追求等说法缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "仅命中了水面广阔等个别事实，遗漏了高起山嘴、两只船、山顶松下人物等大部分核心细节及疏密对照，过度引申了象征意义。"
+  }
+}

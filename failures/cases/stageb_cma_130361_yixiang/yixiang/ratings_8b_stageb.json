@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_130361_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "回答提到山峦层叠与横向铺陈，但未明确命中'山峦高低起伏''开阔水面''水面笔墨疏淡'等必须事实，且编造'云雾缭绕'等参考答案不支持细节，故strict_hit=0、partial=1、hallucination=1。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答未命中横向展开、开阔水面及笔墨疏淡与山体相衬等必须事实，且编造了云雾缭绕、树木点缀等未在参考事实中的细节。"
+  }
+}

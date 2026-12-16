@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_163132_yixiang",
+  "artwork_id": "cma_163132",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "086c5d8cf0ef35c7374fa201df7f9030df28405a36e0a30ce0c8c224956d03a7",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4884,
+  "max_new_tokens": 768,
+  "seconds": 67.8,
+  "peak_mem_gb": 9.96,
+  "answer": "上部端坐、侍立的人物与下方人物的组合，可能营造出一种庄重、肃穆的氛围。从画面中可以看出，上方的人物坐在宝座上，周围有侍卫和官员，显示出一种权威和尊贵的感觉。下方的人物则跪在地上，似乎在行礼或汇报，这种姿态传达出一种臣服和尊重的氛围。\n\n空间安排方面，上方的人物占据较高的位置，而下方的人物则处于较低的位置，这种高低对比进一步强化了权力和地位的差异感。上方的人物可能代表统治者或重要人物，而下方的人物可能是臣子或下属，这种排列方式象征着上下级之间的关系和等级制度。\n\n总体来看，这幅画通过人物的姿态、空间安排以及服饰、道具等细节，成功地营造出了一种庄重、肃穆的氛围，并且传达出了一种权力和地位的象征意味。",
+  "error": "",
+  "ts_cst": "2026-12-10 12:07:16"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_149612_yixiang",
+  "artwork_id": "cma_149612",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "画中舒展的花朵与翻卷下垂的叶片营造了怎样的氛围，或引发何种象征联想？请结合形态、色调或留白说明，可提出不同的合理解读。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1979.27.1.6",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1979.27.1.6/1979.27.1.6_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1979.27.1.6"
+  },
+  "catalogue_title": "Paintings after Ancient Masters: Lotus and Rocks"
+}

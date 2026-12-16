@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_145987_yixiang",
+  "artwork_id": "cma_145987",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "154d4933eee3fe884affd1ad6471431e4c7047014bef16111f998095bff3c977",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4968,
+  "max_new_tokens": 768,
+  "seconds": 21.1,
+  "peak_mem_gb": 10.97,
+  "answer": "这幅画描绘了一幅宁静而神秘的山水景象。画中山势险峻，云雾缭绕，给人一种超脱尘世的感觉。山峰高耸入云，仿佛在云端之上，给人一种巍峨壮观的气势。云雾弥漫，仿佛是仙境一般，让人感到神秘莫测。\n\n画中的人物站在桥上，似乎在欣赏眼前的美景。他们的姿态显得从容不迫，给人一种悠闲自在的感觉。他们可能是在享受大自然的宁静，或者是在思考人生的意义。\n\n总的来说，这幅画给人一种宁静、神秘、超脱尘世的意境感受。画中的山势、云雾与人物活动的组合，共同营造出一种独特的美感。",
+  "error": "",
+  "ts_cst": "2026-12-01 21:38:24"
+}

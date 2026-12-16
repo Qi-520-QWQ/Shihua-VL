@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_144920_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称“近景的树石和人物占据了画面的中心位置”，与参考“两名小人物位于画面下部、主树干左侧的石岸上”直接相悖，属具体的位置错断；遗漏松针细短线、树石勾线清楚、遮叠与留白、皴法无法判断只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答出近处较浓、远峰较淡且笔迹较简略，但遗漏松针细短线、树石勾线清楚、遮叠与留白等要点，并将近景和人物称为位于画面中心，与参考答案不符；未说明具体皴法无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "命中近浓远淡、笔触详简对比等部分事实，但遗漏了松针细短线、树石深浅反差、留白、遮叠、人物具体位置以及皴法无法判断等关键事实。"
+  }
+}

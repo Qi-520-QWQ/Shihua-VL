@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_163125_yixiang",
+  "artwork_id": "cma_163125",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "d8e3a77da9efd5550170c7b8e79f130fdece89b94916d8bca0307039bfd2d407",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4884,
+  "max_new_tokens": 768,
+  "seconds": 27.1,
+  "peak_mem_gb": 9.56,
+  "answer": "这幅画中，上方端坐的人物象征着权威与庄重，而下方姿态各异的形象则传达出一种动态与活力。卷曲的轮廓如同云雾缭绕，增添了神秘与超凡脱俗的氛围。这种布局营造了一种天界与人间的过渡空间，既有权威的威严，又有灵动的生命力。整体上，这种构图可能意在表现神灵世界与人间世界的交界处，既有秩序也有变化动。",
+  "error": "",
+  "ts_cst": "2026-12-01 13:51:46"
+}

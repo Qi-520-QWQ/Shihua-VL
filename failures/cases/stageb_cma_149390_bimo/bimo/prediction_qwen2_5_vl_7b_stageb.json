@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149390_bimo",
+  "artwork_id": "cma_149390",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "6afe2a205f3673654d9bfba76a32625039839b6a48fd8f9231f8dfa76fca5944",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4840,
+  "max_new_tokens": 768,
+  "seconds": 24.9,
+  "peak_mem_gb": 9.49,
+  "answer": "人物衣褶与面部的线条在粗细上基本一致，转折处较为流畅自然。墨色上，线条以淡墨描绘，整体色调柔和。画面中的题字与人物之间存在较大的留白，这种留白使得画面更加简洁，突出了人物的形象。这种构图方式使得观者可以更专注于人物本身，而不会被过多的背景元素分散注意力。",
+  "error": "",
+  "ts_cst": "2026-12-01 13:27:05"
+}

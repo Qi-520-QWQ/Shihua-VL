@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_143776_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到山体高耸、云雾及纵深感，但将水面和船只描述为平静，并称船静静漂浮，违背波涛翻滚、船处险境的事实；也未提及高视点、雾遮山形及船岩尺度对照。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答触发了禁止断言，将江面波涛翻卷、行舟遇险误述为水面平静、船只静谧，且遗漏高视点及船山尺度对比等关键事实。"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_136572_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：“左侧人物位于右侧人物后方”为无据且错误的具体位置断言；仅泛称光环、未说明头光与杏仁形身光相套只扣strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "只泛称光环并提到佛教象征，未指出中央佛的头光、杏仁形身光及两侧胁侍圆光，也未说明可能的造像传统；“左侧人物位于右侧人物后方”等位置关系无参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "回答过于泛泛，未指出具体位置（中央阿弥陀佛、左右胁侍）、光背形制特征（圆形头光与杏仁形条纹身光相套）以及相关造像传统（李朝/明初中国佛画）。"
+  }
+}

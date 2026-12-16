@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_151540_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答虽提到宁静氛围和松树，但将左侧人物误读为倾听而非抚琴，侍童位置错为中间，且编造了学术讨论、师徒关系等无支持解读，未命中伯牙子期知音主题及香炉烟气等关键事实。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "完全未能识别抚琴、听琴与伯牙子期知音主题，误判侍童位置并编造了学术讨论、师徒传承等无关内容。"
+  }
+}

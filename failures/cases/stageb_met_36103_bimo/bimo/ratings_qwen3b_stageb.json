@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36103_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未命中山体浅灰墨面、断续轮廓与零散线痕及树叶成簇点状等关键事实，且把山体说成深墨、树木说成浅墨并据此断言远近关系，违背参考答案与禁止断言。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "待评回答将山体与树木的墨色浓淡及笔触特征完全颠倒（误称山体墨深粗犷、树木墨浅近在咫尺），未命中任何事实清单点，且严重脱离画面依据产生幻觉。"
+  }
+}

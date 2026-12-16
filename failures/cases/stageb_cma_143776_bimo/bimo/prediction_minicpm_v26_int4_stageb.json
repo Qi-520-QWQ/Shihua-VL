@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_143776_bimo",
+  "artwork_id": "cma_143776",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "3123e4eb2592bb64d17eff56a7cf268f54ce17bb5d4606f323220abc750bec13",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 23.7,
+  "peak_mem_gb": 7.06,
+  "answer": "这幅中国古画展示了山石、树木与水面在用线和墨色浓淡上的明显差异。山石部分用较重的墨色和较粗的线条勾勒，表现出其坚硬和崎岖的质感。树木部分则用较轻的墨色和较细的线条描绘，表现出其柔软和繁茂的枝叶。水面部分用流动的线条和较淡的墨色表现，表现出水的流动性。具体来说，山石的线条在画面上较为密集和厚重，树木的线条则较为稀疏和轻盈，水面的线条则呈现出波浪起伏的形态，墨色也较为淡雅。这些差异通过不同的用线和墨色浓淡，成功地表现了自然景物的不同质感和形态。",
+  "error": "",
+  "ts_cst": "2026-11-29 08:49:38"
+}

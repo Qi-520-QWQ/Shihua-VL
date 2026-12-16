@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_129859_mingwu",
+  "artwork_id": "cma_129859",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "请辨认画中一处树木掩映的建筑，说明它是什么、位于画面何处，并结合屋顶、檐口等可见细节判断它属于哪类传统建筑形制。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1952.283",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1952.283/1952.283_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1952.283"
+  },
+  "catalogue_title": "The Haven of the Peach-Blossom Spring"
+}

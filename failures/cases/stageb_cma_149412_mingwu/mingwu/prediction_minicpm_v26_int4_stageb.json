@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149412_mingwu",
+  "artwork_id": "cma_149412",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "41269ff8e27a9709ed5ed7f884ecda9f2cbe98d52caf6b160a4cba89e4ea1f7b",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 16.8,
+  "peak_mem_gb": 7.0,
+  "answer": "画面下半部细长叶片成簇的植物是竹子。竹子在画面中分布于左下角和右下角，靠近画面边缘。竹子在中国传统绘画中常被用来象征高洁、坚韧和谦虚的品格。竹子的描绘通常与松树、梅树等一起，代表“岁寒三友”，象征着在严寒的冬季依然保持生机和坚韧的精神。",
+  "error": "",
+  "ts_cst": "2026-11-23 00:29:02"
+}

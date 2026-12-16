@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_39557_mingwu",
+  "artwork_id": "met_39557",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "6f3e12c0373c81fc9e5aeb271ab2403e9baedce56ac58ac62bcced20cf1122bb",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 15.6,
+  "peak_mem_gb": 10.75,
+  "answer": "这幅画中的林木间可辨认的人工构筑物是一座亭子。它位于画面的中上部，靠近山崖的位置。亭子的外形呈方形，有明显的柱子和屋顶，屋顶为歇山顶结构，这种建筑形式常见于中国传统园林中，用于供人休憩和观赏风景。",
+  "error": "",
+  "ts_cst": "2026-11-21 08:48:15"
+}

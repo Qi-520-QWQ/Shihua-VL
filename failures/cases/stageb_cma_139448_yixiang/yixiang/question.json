@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_139448_yixiang",
+  "artwork_id": "cma_139448",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "这段山水营造了怎样的氛围，或使你联想到怎样的生活意趣？请结合至少两处具体画面依据说明理由，允许不同的合理解读。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1963.259",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1963.259/1963.259_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1963.259"
+  },
+  "catalogue_title": "Poetic Feeling in a Thatched Pavilion"
+}

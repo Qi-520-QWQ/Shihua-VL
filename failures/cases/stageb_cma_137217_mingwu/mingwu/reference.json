@@ -1,0 +1,40 @@
+{
+  "id": "stageb_cma_137217_mingwu",
+  "answer": "承托主像的是一头浅色象，位于画面下部、主像的莲座下方，头朝画面左侧。它的长鼻向下垂，末端弯曲，身上覆有红绿相间的装饰织物。结合馆方所述《法华经》中普贤菩萨乘六牙象的记载，这一坐骑可联系到普贤乘象的佛教图像传统，但不宜据此断言画上六根象牙均清晰可数。",
+  "required_facts": [
+    "承托主像的动物是象。",
+    "象位于画面下部。",
+    "象处在主像的莲座下方。",
+    "象头朝向画面左侧。",
+    "象身呈浅色。",
+    "象的长鼻向下垂。",
+    "象鼻末端弯曲。",
+    "象身覆有红绿相间的装饰织物。",
+    "馆方转述的《法华经》记载普贤菩萨乘六牙象。",
+    "这一坐骑可联系到普贤乘象的佛教图像传统。"
+  ],
+  "forbidden_claims": [
+    "承托主像的是狮子而非象。",
+    "象位于画面上部、主像头顶。",
+    "象头朝向画面右侧。",
+    "象鼻向上高举。",
+    "象身完全没有披挂装饰。",
+    "画面中的六根象牙均清晰可见且可逐一数出。",
+    "这一坐骑表现的是文殊菩萨乘象，而非普贤菩萨乘象。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1962.161",
+      "page": "CMA 馆方页",
+      "quote": "In the last chapter of the Lotus Sutra, one of the principal Buddhist texts, the great Bodhisattva Samantabhadra is described advancing to earth, riding on a six-tusked elephant, and proclaiming himself protector of the faithful."
+    }
+  ],
+  "accepted_variants": [
+    "主像下方的坐骑是一头浅色的大象。",
+    "象在画面下半部，处于菩萨的莲座下面。",
+    "象头向左，长鼻下垂而末端卷曲。",
+    "象身披着红色与绿色相间的装饰布。",
+    "它可能指向《法华经》所述普贤菩萨乘六牙象的坐骑形制。",
+    "六牙象的说法有馆方所述经文为据，不等于画中六根象牙都能清楚辨认。"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "stageb_met_40080_yixiang",
+  "artwork_id": "met_40080",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "枝条的走势、花朵的疏密与周围空白营造了怎样的氛围或意境？请结合画面细节说明你的理解，可有不同的合理解读。",
+  "split": "train",
+  "source": {
+    "institution": "met",
+    "object_url": "https://www.metmuseum.org/art/collection/search/40080",
+    "image_url": "https://images.metmuseum.org/CRDImages/as/original/DP258037.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (Met Open Access: object isPublicDomain=true)",
+    "rights_evidence": "https://www.metmuseum.org/art/collection/search/40080"
+  },
+  "catalogue_title": "Fragrant Snow at Broken Bridge"
+}

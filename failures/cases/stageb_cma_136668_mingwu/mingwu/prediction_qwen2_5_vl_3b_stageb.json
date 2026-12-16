@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_136668_mingwu",
+  "artwork_id": "cma_136668",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "3f05b4b8c9981b424989875d30fe1dfdad470e5704c39bdb9713a092265aa8c2",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 3872,
+  "max_new_tokens": 768,
+  "seconds": 15.6,
+  "peak_mem_gb": 9.48,
+  "answer": "可辨认的器物是画面右下角的扇子。扇子位于画面右侧，由一人手持，扇面朝向画面左侧。扇子的形状为圆形，边缘有细密的纹路，扇柄较长且弯曲，整体设计简洁而优雅，符合古代文人雅士常用的扇子形制。扇子通常用于遮阳、扇风，也常作为文人雅士的随身物品，象征着文人的高雅气质和对生活的热爱。",
+  "error": "",
+  "ts_cst": "2026-12-01 22:04:06"
+}

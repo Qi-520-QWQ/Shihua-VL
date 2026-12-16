@@ -1,0 +1,52 @@
+{
+  "id": "stageb_cma_152556_mingwu",
+  "answer": "画中浅色花的植物是梅（白梅），主枝自画面左下斜向右上伸展，开放的花主要分布在画面下半部和右侧。花瓣浅白、圆润，开放的花呈五瓣状，花蕾近球形，枝条曲折而基本不见叶片；这些可见特征与馆方所称的开花梅枝相合。题材上是梅枝配栖鸟的花鸟画；馆方判断这幅小方画原应为册页的一叶，入藏日本后改裱为立轴。",
+  "required_facts": [
+    "开浅色花的植物是梅。",
+    "花瓣呈浅白色。",
+    "开放的花主要分布在画面下半部和右侧。",
+    "主枝自画面左下斜向右上伸展。",
+    "花瓣外形圆润。",
+    "开放的花呈五瓣状。",
+    "花蕾近球形。",
+    "枝条曲折。",
+    "枝上基本不见叶片。",
+    "题材为梅枝配栖鸟的花鸟画。",
+    "画面为小方形。",
+    "馆方判断此画原应为册页的一叶。",
+    "此画入藏日本后改裱为立轴。"
+  ],
+  "forbidden_claims": [
+    "画中开浅色花的植物是樱花，而不是梅。",
+    "开放的花只集中在画面左上角，右侧没有花朵。",
+    "花蕾全部呈细长尖锥状。",
+    "梅枝上长满茂密的阔叶。",
+    "画面同时画有梅、兰、竹、菊四种植物。",
+    "此画从创作起就是立轴，没有册页改裱的经历。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1985.371",
+      "page": "CMA 馆方页",
+      "quote": "A male redstart sits hunched on the branch of a flowering plum tree in early spring."
+    },
+    {
+      "url": "https://clevelandart.org/art/1985.371",
+      "page": "CMA 馆方页",
+      "quote": "The small square painting must have once been part of an album."
+    },
+    {
+      "url": "https://clevelandart.org/art/1985.371",
+      "page": "CMA 馆方页",
+      "quote": "When collected in Japan, it was mounted as a hanging scroll, presumably to fit it in an alcove to be enjoyed during the tea ceremony."
+    }
+  ],
+  "accepted_variants": [
+    "浅色花是白梅，也可表述为开花的梅枝。",
+    "主枝从左下向右上斜伸，花朵多见于画面下半部及右侧。",
+    "花色浅白，开放的花呈圆润的五瓣花形。",
+    "花蕾近圆球形，枝条曲折且几乎无叶。",
+    "题材可称梅禽花鸟，即梅枝与栖鸟相配。",
+    "据馆方判断，这幅小方形画原应属册页，后来在日本改装为挂轴。"
+  ]
+}

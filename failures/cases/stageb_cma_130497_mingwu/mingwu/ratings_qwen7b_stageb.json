@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_130497_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测将题材定为“鱼藻图”，与参考“花鸟画中的鱼石题材”直接相悖，属具体类别错认；位置“中央偏左”亦与参考“中部偏下、两石之间留白处”不符；遗漏鱼头朝右、尾朝左、眼点、尾鳍、手卷形制只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "正确指出物象是鱼，但位置描述不准确，未说明朝向、眼点、尾鳍及横向手卷形制，并将题材说成鱼藻图而非鱼石题材。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "仅正确识别出该物象为鱼，但遗漏了鱼头尾朝向、眼点尾鳍等辨认细节，位置描述不准确，且未答出手卷形制与鱼石题材。"
+  }
+}

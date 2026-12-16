@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_141200_bimo",
+  "artwork_id": "cma_141200",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c010b3159ac3f87cd69d208bf551fee90f8c6ffd8fed295afb7c3e8debb4bd5d",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 17.0,
+  "peak_mem_gb": 7.06,
+  "answer": "这幅画中的人物衣纹和面部轮廓的用笔和墨色特点如下：人物的衣纹用淡墨勾勒，线条流畅，表现出轻盈飘逸的感觉。面部轮廓则用较浓的墨色勾勒，线条较为粗重，表现出人物的严肃和深思。这种对比不仅突出了人物的面部特征，也传达了人物的内心世界。笔迹细腻，显示出画家对人物形象的深刻理解和精湛技艺。",
+  "error": "",
+  "ts_cst": "2026-11-29 08:46:25"
+}

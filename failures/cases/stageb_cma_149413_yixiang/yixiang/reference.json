@@ -1,0 +1,40 @@
+{
+  "id": "stageb_cma_149413_yixiang",
+  "answer": "左侧开阔平缓的水面与右侧近景高树的尖细枝梢形成疏密对照，可带来清静、舒展的感觉。左下水面两艘小舟上各有一位渔人，人物在整个山水空间中所占尺度很小，可为宁静的景色添入日常生活气息。这样的安排可以读作清幽而不荒寂的江村意境，也可以从小人物与开阔景物的对比中体会自然的辽阔。",
+  "required_facts": [
+    "画面左侧水面开阔平缓。",
+    "高树位于画面右侧近景。",
+    "树木枝梢尖细。",
+    "左下水面有两艘小舟。",
+    "两艘小舟上各有一位渔人。",
+    "渔人在整体景物中所占尺度较小。",
+    "水面与树木的疏密对照可带来清静、舒展的感受。",
+    "小舟上的渔人可为景色增添日常生活气息。",
+    "小人物与开阔景物的对比可使人感到自然的辽阔。"
+  ],
+  "forbidden_claims": [
+    "左下水面只有一艘小舟和一位渔人。",
+    "高树集中在左侧近景，右侧没有树木。",
+    "水面布满汹涌巨浪，呈现暴风骤雨的场面。",
+    "渔人占据画面中心，尺度比近景树木更大。",
+    "渔人必定是作者的自画像，画面只能解释为作者退隐的愿望。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1978.66",
+      "page": "CMA 馆方页",
+      "quote": "This painting combines a distinctively southern flat watery landscape combined with features of the northern landscape tradition, notably the spiky trees, branches, and rough-surfaced rocks."
+    },
+    {
+      "url": "https://clevelandart.org/art/1978.66",
+      "page": "CMA 馆方页",
+      "quote": "Various human elements can be found in the painting: two fishermen, an individual with a donkey, and someone in the house."
+    }
+  ],
+  "accepted_variants": [
+    "疏阔的水面与右侧近景树木相映，可使画面显得清幽舒展。",
+    "两位渔人各在一艘小舟上，为宁静的山水添入生活气息。",
+    "人物虽小，却使江村景色不显得全然荒寂。",
+    "微小人物与开阔景物相对，可让人感到自然的辽阔。"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "stageb_met_36095_yixiang",
+  "answer": "前景树木密集而高大，屋舍位于山脚的林边，山路沿坡迂回伸向山间，把林边居所与山地联系起来。这样的林木掩映与路径曲折，可读出幽静的山居气息，也可使人联想到循径探幽、渐入山间的游观意趣。结合馆方所述当时南京画家常以本地景物唤起追忆、怀旧的背景，还可作怀古的联想，但这不是唯一解释，卷中地点也尚未明确认定。",
+  "required_facts": [
+    "前景树木密集而高大。",
+    "屋舍位于山脚的林边。",
+    "山路沿山坡曲折延伸。",
+    "林木与屋舍的关系可解读为幽静的山居氛围。",
+    "蜿蜒山路可引发循径探幽的联想。",
+    "馆方描述称当时南京画家常描绘本地景物。",
+    "馆方将这类描绘与追忆、怀旧联系起来。",
+    "本卷所绘地点尚未明确认定。"
+  ],
+  "forbidden_claims": [
+    "屋舍孤立在无树的平原上，与树林和山坡没有联系。",
+    "山路笔直延伸，没有任何转折。",
+    "树林与建筑构成的是喧闹拥挤的市井街道。",
+    "画中地点已经确证，作者用题识明确标出了地名。",
+    "画面唯一且已获确认的寓意是隐士避世。"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/36095",
+      "page": "Met 馆方页",
+      "quote": "Nanjing painters of Wei's time often depicted local sites, a reflection of the pride they and their patrons felt in the city's millennia of history to conjure reminiscence and nostalgia."
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/36095",
+      "page": "Met 馆方页",
+      "quote": "Sections of this scroll seem to resemble known locations, but as the artist did not identify them with inscriptions, the places have not been definitively identified."
+    }
+  ],
+  "accepted_variants": [
+    "茂密树木映衬林边屋舍，可令人感到清幽、安静。",
+    "道路沿坡曲折伸向山间，可以理解为引导观者循径寻幽的线索。",
+    "结合馆方所述背景，可以产生追忆、怀旧的联想，但不宜视为唯一意旨。",
+    "画卷所绘地点未得确证，不能落实为某处已确认的名胜。"
+  ]
+}

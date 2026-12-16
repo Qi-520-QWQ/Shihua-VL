@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_138688_mingwu",
+  "artwork_id": "cma_138688",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "b2a3dbc5b39b1b336f0deea0b57613b8f7cc226c0f841f50d9d1fc1ac9cbbbe3",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 8.6,
+  "peak_mem_gb": 5.95,
+  "answer": "这幅画描绘了几个古代人物在树下活动的情景。树下人物身前的一件器物看起来像是一个香炉。它位于画面中段靠右的位置，周围有树木和人物活动。这种器物通常与焚香祭拜或静修等情境相关，指向中国传统的器用形制为香炉。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:41:15"
+}

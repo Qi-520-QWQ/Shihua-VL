@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137208_yixiang",
+  "artwork_id": "cma_137208",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "db970ea3b626ef59ee7a2218ed59deb5a7b4ed87be750b1f25ae409d4d00c366",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 21.5,
+  "peak_mem_gb": 7.08,
+  "answer": "这幅中国古画展现了一种宁静、悠远的意境。画面中的景物布局疏密有致，虚实结合，给人一种深远的山林之感。前景的树木和中景的山石、建筑都以淡墨勾勒，显得轻盈而空灵。背景的山峦则以淡墨渲染，虚虚实实，仿佛在远处若隐若现，给人一种宁静悠远的感觉。这种布局和笔墨运用，让人感受到一种远离尘嚣的宁静和对自然的深深敬畏。",
+  "error": "",
+  "ts_cst": "2026-11-27 05:01:51"
+}

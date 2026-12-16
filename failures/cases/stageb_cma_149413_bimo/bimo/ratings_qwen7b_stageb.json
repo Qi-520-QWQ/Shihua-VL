@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149413_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "待评回答称近处墨色较淡、远处墨色较浓且设色深蓝、远山用笔粗犷，与参考答案相反或为编造，且未命中多数必须事实。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答不仅完全未命中具体事实与拒答点，还将墨色浓淡颠倒（称近处墨淡、远山墨浓且为深蓝色），存在严重事实错误与编造。"
+  }
+}

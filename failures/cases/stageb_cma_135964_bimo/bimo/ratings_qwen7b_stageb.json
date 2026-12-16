@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_135964_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到疏密、浓淡变化及留白有助于表现远近，但编造了由山脚到山顶渐细、阴影与阳光、天空及树木间留白等细节，且未说明山峦与近岸间大片留白及其区分前后景的作用，也未承认细小墨痕起收无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答未命中弯转起伏、山水斜向展开、山峦与近岸间留白等核心事实，且未说明细小墨痕起收无法判断，并编造了西画式的阳光光影与虚假留白位置。"
+  }
+}

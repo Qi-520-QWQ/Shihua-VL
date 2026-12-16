@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_150932_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称船在“中下部偏左”，与参考“中下部偏右”不符，属具体位置错述。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答出是船，但位置与参考答案不符，且未指出小帆船、桅杆、帆及弧形篷盖；“中国传统船只的形制”缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "仅笼统答出物象是船，位置判断错误（偏左非偏右），且遗漏了桅杆、帆、弧形篷盖等关键结构细节。"
+  }
+}

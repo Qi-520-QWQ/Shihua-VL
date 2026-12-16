@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137211_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测将物象指认为一艘帆船、位于中央偏右，而参考明言为两艘小舟、位于上方偏右远岸线下海面，数量与位置均与参考矛盾（禁断言明言“水面上只有一艘小船”为误）；且称轮廓“细长”，与参考“舟身轮廓低平”不符；遗漏低平轮廓、远岸线下只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "指出了帆船及桅杆、帆的形制，但未说明是两艘，也将位置误称为中央偏右而非上方偏右、远岸线下；细长轮廓等细节缺乏参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "漏答了小舟数量（两艘）与低平轮廓，且位置未指出在画面上方及远岸线下方，仅命中了桅杆、帆及帆船形制。"
+  }
+}

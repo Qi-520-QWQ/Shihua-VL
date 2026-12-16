@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_148671_yixiang",
+  "artwork_id": "cma_148671",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "7ac028fdac3a49dd91533a3742b4dda60b69c6aad474d6814fc4f505c7d88fd8",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 18.5,
+  "peak_mem_gb": 7.03,
+  "answer": "这幅画中的人物姿态和神情与周围的水势共同营造了一种超凡脱俗、宁静祥和的氛围。人物站立在波涛汹涌的水势中，却显得非常平静和安详，这可能象征着一种超然物外、不为外物所动的境界。人物手中的葫芦和手中的物品可能代表了某种智慧或力量，暗示着人物具有非凡的能力或地位。整体画面给人一种宁静、祥和的感觉，同时也带有一丝神秘和超自然的氛围。",
+  "error": "",
+  "ts_cst": "2026-11-29 09:00:36"
+}

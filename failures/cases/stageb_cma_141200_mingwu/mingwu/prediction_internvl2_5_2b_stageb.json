@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_141200_mingwu",
+  "artwork_id": "cma_141200",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c010b3159ac3f87cd69d208bf551fee90f8c6ffd8fed295afb7c3e8debb4bd5d",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 5,
+  "max_new_tokens": 768,
+  "seconds": 8.8,
+  "peak_mem_gb": 5.55,
+  "answer": "这幅画描绘了一位僧人，其足下的细长物象很可能是足下所踩的鞋子。具体位置在僧人脚下的正中央，形态细节表现为细长且弯曲，与僧人穿着的鞋子相似。这种细长物象可能关联的传统图像或形制，可以追溯到中国画中的传统鞋袜表现，尤其是在文人画或禅宗画中，僧人脚下的鞋子常常被用来象征修行者的清净和超然。这种表现手法不仅增加了画面的文化内涵，还体现了艺术家对细节的关注和对传统图像的再创造。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:45:04"
+}

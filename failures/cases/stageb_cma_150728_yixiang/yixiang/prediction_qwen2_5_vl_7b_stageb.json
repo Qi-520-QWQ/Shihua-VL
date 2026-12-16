@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_150728_yixiang",
+  "artwork_id": "cma_150728",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "86b08e3c013b040b5f97e58805abe63ae3bd84739a7a97ac387ac7ca4d5e2f8a",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4872,
+  "max_new_tokens": 768,
+  "seconds": 38.4,
+  "peak_mem_gb": 9.54,
+  "answer": "这幅画中的竹子姿态挺拔，叶丛自然下生，整体给人一种坚韧不拔的感觉。画面中竹子的走向从左至右延伸，形成一种流动感，象征着生命的延续和生生不息。留白部分则显得宁静而空灵，仿佛在传达一种超然物外的精神境界。\n\n这种画面可能引发以下几种象征联想：\n1. **坚韧与刚毅**：竹子象征着坚韧不拔的精神，常被用来表达面对困难时的顽强意志。\n2. **清高与独立**：竹子素雅高洁，象征着君子品格，独立于世，不随波逐流。\n3. **生命与自然**：竹子作为自然界的代表，象征着生命的活力与自然的和谐。\n4. **静谧与超脱**：画面中的留白部分营造出一种静谧的氛围，可能象征着内心的平和与超脱世俗的束缚。\n\n5. **时间\n\n addCriterion",
+  "error": "",
+  "ts_cst": "2026-12-01 13:35:37"
+}

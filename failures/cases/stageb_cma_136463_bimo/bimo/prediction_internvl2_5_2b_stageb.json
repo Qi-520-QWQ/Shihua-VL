@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_136463_bimo",
+  "artwork_id": "cma_136463",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "b20a10b7822b9fd37efcd55bf125f212d7e90cf73af96a0e42a385902a851432",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 13,
+  "max_new_tokens": 768,
+  "seconds": 15.2,
+  "peak_mem_gb": 7.18,
+  "answer": "画中花叶与地面草线的用笔粗细和墨色浓淡有明显的变化：\n\n1. 花叶：花叶的用笔较为粗重，尤其是在叶片的边缘部分，使用了较重的笔触，表现出叶片的厚实感。\n\n2. 地面草线：草线部分则使用了较为轻盈的笔触，墨色从浓到淡，表现出草叶的轻盈和流动感。\n\n这些特点通过墨色的变化和笔触的粗细得以体现，反映了作者对自然景物的观察和艺术表现力。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:32:57"
+}

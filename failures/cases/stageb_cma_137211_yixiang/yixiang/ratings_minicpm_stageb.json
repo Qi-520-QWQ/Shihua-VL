@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137211_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称右侧枯树“稀疏的枝叶”，与必须事实“密集的枯秋树丛”直接相悖（原图核实：右侧山嘴为浓密深色树丛，非稀疏）；“生命象征”为通用解读不另计；遗漏高起山嘴、水上两只船及山顶松下人物避风望海只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "命中树石与开阔水面形成对比及宁静空旷的意境，但未提及高起山嘴、密集枯秋树丛、两只船和松下人物望海避风；将枯树说成稀疏枝叶及赋予树石生命象征均缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "回答仅泛泛提及水面开阔与近岸树石的对比，遗漏了高起山嘴、水上两只船及山顶松下人物避风望海等具体细节。"
+  }
+}

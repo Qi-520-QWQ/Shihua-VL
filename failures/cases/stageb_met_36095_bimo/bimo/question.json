@@ -1,0 +1,17 @@
+{
+  "id": "stageb_met_36095_bimo",
+  "artwork_id": "met_36095",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "左侧树冠与右侧山坡在笔触疏密、墨色浓淡和轮廓处理上有哪些异同？请依据可见细节作答，难以辨认的部分可答“无法判断”。",
+  "split": "train",
+  "source": {
+    "institution": "met",
+    "object_url": "https://www.metmuseum.org/art/collection/search/36095",
+    "image_url": "https://images.metmuseum.org/CRDImages/as/original/DP204356_CRD.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (Met Open Access: object isPublicDomain=true)",
+    "rights_evidence": "https://www.metmuseum.org/art/collection/search/36095"
+  },
+  "catalogue_title": "Landscape of the four seasons"
+}

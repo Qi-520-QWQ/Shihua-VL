@@ -1,0 +1,28 @@
+{
+  "id": "stageb_cma_152555_mingwu",
+  "answer": "可选择画面左半部、岸边大树附近的一座跨水小桥。它的桥面轮廓平直，横向桥身跨接两岸，未见明显高起的拱形，可按可见形态识作传统的平桥（梁式桥）。图中细节不足以进一步确定桥体材质或桥墩数量。",
+  "required_facts": [
+    "所选构筑物是一座跨水小桥。",
+    "该桥位于画面左半部的岸边大树附近。",
+    "桥面轮廓平直。",
+    "桥身横向跨接两岸。",
+    "按可见形态，该桥可识作梁式平桥。"
+  ],
+  "forbidden_claims": [
+    "所选小桥位于画面最右端的远山山腰。",
+    "所选小桥具有高耸的拱形桥面，是石拱桥。",
+    "桥面上有连续屋顶覆盖，属于廊桥。",
+    "画面足以确认该桥是一座三孔石桥。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1985.370",
+      "page": "CMA 馆方页",
+      "quote": "Although paths and bridges traverse the landscape, only two people are visible in the stillness."
+    }
+  ],
+  "accepted_variants": [
+    "画面左半部岸树附近的小桥，桥面平直，可辨作平桥。",
+    "这座桥以平直的桥身跨水，从轮廓看属于梁式平桥，而非高拱形桥。"
+  ]
+}

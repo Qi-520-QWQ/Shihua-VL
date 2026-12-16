@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_132017_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答仅笼统提到中部偏右建筑与桥梁，未命中亭阁出檐支柱、右侧坡顶房舍、带栏曲折通道及左下跨水小桥等关键事实，且编造歇山顶寺庙宫殿、水车等参考答案不支持的内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅模糊提及中部偏右建筑与跨水桥梁，遗漏了右侧林间坡顶房舍及带栏曲折通道等关键细节，并虚构了水车。"
+  }
+}

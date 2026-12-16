@@ -1,0 +1,38 @@
+{
+  "id": "stageb_met_39545_bimo",
+  "answer": "宋宗室赵苍云此图中的人物衣纹主要以细线勾勒，衣缘局部墨色较深。左侧树干的墨痕较粗重，深浅不匀；远处山形则墨色较淡，边缘较柔和。这些线条与墨色的差异有助于突出人物，并以近树较重、远山较淡的对比形成前后层次。远山的具体皴法无法判断。",
+  "required_facts": [
+    "赵苍云为宋宗室成员。",
+    "人物衣纹主要以细线勾勒。",
+    "人物衣缘局部墨色较深。",
+    "左侧树干的墨痕较衣纹粗重。",
+    "树干墨色深浅不匀。",
+    "远处山形的墨色比近树淡。",
+    "远处山形的边缘较柔和。",
+    "清晰的衣纹线条有助于突出人物。",
+    "近树与远山的浓淡对比有助于形成前后层次。",
+    "远山的具体皴法无法判断。"
+  ],
+  "forbidden_claims": [
+    "人物衣纹完全没有勾线，全部由大片浓墨涂成。",
+    "左侧树干通体以均匀淡墨细线描成，没有深浅变化。",
+    "远山比近树浓黑，轮廓也更锐利。",
+    "馆方已明确认定本卷所有山水均采用没骨法。",
+    "画面主要依靠鲜艳的多色设色区分远近层次。"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/39545",
+      "page": "Met 馆方页",
+      "quote": "Painted by a member of the Song royal family who lived through the Mongol conquest, this handscroll, which revives the monochrome drawing style of the scholar-artist Li Gonglin (ca. 1041–1106), chronicles the legend of two men of the Han dynasty who stumble upon a magical realm of immortals."
+    }
+  ],
+  "accepted_variants": [
+    "赵苍云是宋宗室画家。",
+    "衣褶靠细线勾出，衣缘局部以较深墨色强调。",
+    "树干笔痕比衣纹粗重，墨色有深浅变化。",
+    "远山淡而柔和，与近树较重的墨色形成前后对比。",
+    "人物的清楚线描使其较易从山水背景中辨认。",
+    "无法从此图辨定远山的具体皴法。"
+  ]
+}

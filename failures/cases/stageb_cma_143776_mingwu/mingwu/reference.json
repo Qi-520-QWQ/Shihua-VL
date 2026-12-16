@@ -1,0 +1,31 @@
+{
+  "id": "stageb_cma_143776_mingwu",
+  "answer": "画中的水上交通工具是一艘有桅的船，位于画面下部中央略偏左的峡江波涛中。可辨认出狭长的船体、翘起的船端和竖立的桅杆，这些构件与轮廓指向传统帆船的形制。仅凭画面不能确认更具体的地方船型。",
+  "required_facts": [
+    "画中的水上交通工具是一艘船。",
+    "船位于画面下部中央略偏左的江面。",
+    "船处在翻滚的波涛中。",
+    "船体轮廓狭长。",
+    "船端翘起。",
+    "船上可辨认出竖立的桅杆。",
+    "这些构件与轮廓指向传统帆船形制。"
+  ],
+  "forbidden_claims": [
+    "画中的水上交通工具是没有桅杆的竹筏。",
+    "船位于画面上部右侧的山间。",
+    "船上装有烟囱，是蒸汽轮船。",
+    "这艘船可以确定为福船。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1968.213",
+      "page": "CMA 馆方页",
+      "quote": "The composition from a high vantage point offers a view deep into the Wu Gorge where rolling waves put a ship in peril."
+    }
+  ],
+  "accepted_variants": [
+    "下部居中稍偏左的江涛中画有一艘带桅杆的船。",
+    "细长舟身、上翘的船端与桅杆提示它具有传统帆船的形制。",
+    "可概括为传统有桅帆船，但不能确指为某一种地方船型。"
+  ]
+}

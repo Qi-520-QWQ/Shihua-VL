@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36161_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称花朵在“画面中心偏左”、“右侧留有大量空白”，与参考“花朵在扇面左侧偏下、叶间及叶丛下方留白”不符，属具体位置与留白错述（乙的评语亦承认“臆造了右侧大面积空白”）。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提及绿色叶片、疏密与留白带来的宁静感，但花色、位置及叶片走势等多项关键事实缺失或错误，并无依据地称右侧留有大量空白、花朵位于中心偏左且象征超脱世俗。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "仅命中了绿色叶片、偏左位置等个别事实，遗漏了粉红花色、下垂叶尖、扇面弧形协调、叶丛向右铺展及馆方所述富足好运等大量核心事实，且臆造了右侧大面积空白。"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_136295_yixiang",
+  "artwork_id": "cma_136295",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "b5b621e075a9391e890ff8a0cbb09623025fa45a8381ec5dddba35d02a7816f0",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4896,
+  "max_new_tokens": 768,
+  "seconds": 21.2,
+  "peak_mem_gb": 10.86,
+  "answer": "这幅画通过人物与动物的姿态、彼此间距及周围留白的巧妙安排，营造出一种宁静和谐的氛围。画面中，两位身穿传统服饰的人物分别牵着两匹马，他们的姿态显得从容不迫，仿佛在进行日常的马匹管理活动。马匹的姿态各异，一匹站立，一匹行走，展现出它们各自的特点和活力。\n\n人物与动物之间的距离适中，既不会显得过于拥挤，也不会显得过于疏远，这种平衡使得整个画面看起来非常和谐。人物与动物之间留有适当的空白，增加了画面的层次感和空间感，使观者能够更好地感受到场景的真实性和深度。\n\n整体来看，这幅画通过细腻的笔触和精心的构图，成功地传达了一种宁静、和谐的生活气息。无论是人物的动作还是动物的姿态，都透露出一种平和与自然的感觉，让人感受到一种与世无争的安宁。",
+  "error": "",
+  "ts_cst": "2026-12-02 11:30:49"
+}

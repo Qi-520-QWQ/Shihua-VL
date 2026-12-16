@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_137204_mingwu",
+  "artwork_id": "cma_137204",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "8ccc105471c13cc148b314cd2d864d89648d1464deb77bbe30b4f1837dd064cc",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 8.1,
+  "peak_mem_gb": 5.95,
+  "answer": "这幅画描绘了一座小木屋，位于山间溪流的旁边。屋顶是斜坡设计，开口呈矩形，符合传统江南地区乡村建筑的风格。木屋周围有竹林，与自然环境和谐共存。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:36:27"
+}

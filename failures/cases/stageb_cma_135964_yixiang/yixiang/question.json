@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_135964_yixiang",
+  "artwork_id": "cma_135964",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "山峦、树丛与开阔留白共同形成了怎样的氛围或意境？请结合具体画面细节说明你的解读，也可提出其他合理解释。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1959.46",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1959.46/1959.46_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1959.46"
+  },
+  "catalogue_title": "River and Mountains on a Clear Autumn Day"
+}

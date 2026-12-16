@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_148851_mingwu",
+  "artwork_id": "cma_148851",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画中的主要花卉是什么，分布在画面哪些位置？请依据花瓣、叶片和枝干的细节辨认，并指出其对应的传统花卉题材。",
+  "split": "val",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1976.90",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1976.90/1976.90_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1976.90"
+  },
+  "catalogue_title": "Peonies"
+}

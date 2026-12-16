@@ -1,0 +1,33 @@
+{
+  "id": "stageb_cma_132017_yixiang",
+  "answer": "中央山峰高耸、山体层叠，近景与坡间的林木密集，容易使人感到雄浑、幽深。左侧及山脚较空疏的水面，与山石、林木的深浓墨色相衬，为繁密的山势留出清静、舒缓的空间。因此既可将其读作高山深林的幽远之境，也可体会山水相依的安宁。",
+  "required_facts": [
+    "画面中央的山峰高耸。",
+    "山体在纵向上层层叠置。",
+    "近景林木密集。",
+    "山坡间分布着林木。",
+    "左侧及山脚可见较空疏的水面。",
+    "疏淡水面与山石、林木的深浓墨色形成对照。",
+    "高峰与密林可引出雄浑幽深的感受。",
+    "山林与水面的对照可引出清静安宁的感受。"
+  ],
+  "forbidden_claims": [
+    "主峰低矮平缓，画面没有陡立的山势。",
+    "近景没有树木，林木只集中在远处山顶。",
+    "水面布满翻卷的大浪，画面表现风暴中的动荡。",
+    "水面是全幅最浓黑密实的部分，山石和林木反而以大片空白呈现。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1954.584",
+      "page": "CMA 馆方页",
+      "quote": "Although this painting is undated, the sooty blackness of the ink tones and the easy self-confidence with which they are set down on paper echo recognized late works."
+    }
+  ],
+  "accepted_variants": [
+    "高峰层叠、林木繁密，可使人感到山林雄浑而幽远。",
+    "近景和山坡间的林木加强了幽深的山林氛围。",
+    "水面疏淡，与山石和林木的浓墨形成疏密、浓淡对照。",
+    "水面为繁密山林留出舒缓的空间，整体也可读作清幽安宁。"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_36000_mingwu",
+  "artwork_id": "met_36000",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "6d9c1bc4f2c2d07d7ad481efc60ac4d43b2e426f05996909e9a9c04086d5573e",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 22.4,
+  "peak_mem_gb": 6.99,
+  "answer": "这幅画中的小型建筑位于画面的中间偏下位置，是一座传统的中国建筑。根据屋顶的形状和结构，可以判断这是一座典型的中国古代建筑，可能是亭子或小楼。这种建筑通常用于园林景观中，供人休息或观赏风景。屋顶的翘角和柱架的设计都体现了中国传统建筑的特色。",
+  "error": "",
+  "ts_cst": "2026-12-10 14:49:03"
+}

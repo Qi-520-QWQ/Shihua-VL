@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_152555_yixiang",
+  "artwork_id": "cma_152555",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "6bd460a60e23d8495d872337de3127abc8c7263270a687241bdc4ec3a34d0e49",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4944,
+  "max_new_tokens": 768,
+  "seconds": 29.7,
+  "peak_mem_gb": 9.64,
+  "answer": "这幅画通过水面的平静、远处连绵的山峦以及岸边稀疏的树木共同营造出一种宁静而悠远的意境。水面如镜面般平静无波，映照着天空和远处的山峰，给人一种静谧的感觉。远处的山峦层叠起伏，云雾缭绕，仿佛置身于仙境之中，增添了几分神秘感。岸边的树木虽然光秃秃的，但枝干扭曲，形态各异，显示出自然的野性和生命力。整体画面给人一种远离尘嚣、回归自然的感觉，仿佛在山水之间找到了心灵的归宿。",
+  "error": "",
+  "ts_cst": "2026-12-01 13:44:24"
+}

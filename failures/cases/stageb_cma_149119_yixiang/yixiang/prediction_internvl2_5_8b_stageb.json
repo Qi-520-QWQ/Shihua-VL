@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149119_yixiang",
+  "artwork_id": "cma_149119",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "24fd74ff628c994ca4fdd018ed1a33b471054383226027bb4949c41b080852dd",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 12,
+  "max_new_tokens": 768,
+  "seconds": 40.8,
+  "peak_mem_gb": 13.32,
+  "answer": "这幅中国古画通过人物活动和屋舍布局营造了一种宁静、闲适的氛围。\n\n1. **宁静的氛围**：画面中的人物活动显得平和，没有紧张或急促的动作。屋舍布局整齐，给人一种井然有序的感觉。\n\n2. **闲适的意境**：画中人物似乎在从事日常活动，如交谈、休息等，表现出一种悠闲的生活状态。屋舍的布局和设计也显得舒适，适合居住。\n\n3. **和谐的社区**：画中人物之间似乎有互动，显示出一种社区的和谐氛围。屋舍之间的布局也显示出邻里之间的亲密关系。\n\n这些细节共同营造出一种宁静、闲适、和谐的氛围，反映了古代人们追求的美好生活。",
+  "error": "",
+  "ts_cst": "2026-11-20 22:28:08"
+}

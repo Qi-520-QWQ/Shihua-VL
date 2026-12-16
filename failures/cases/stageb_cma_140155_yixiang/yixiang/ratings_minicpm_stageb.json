@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_140155_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称瀑布位于左侧，与参考“瀑布在右”直接相悖，触禁断言“瀑布位于左侧”。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答虽提到山体、瀑布、林木并做出意境解读，但将山体与瀑布都说成在左侧，与必须事实（瀑布位于右侧）及禁止断言（瀑布位于左侧）冲突，且未命中群峰层叠、下部平缓水面等关键事实。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答虽有探讨氛围与意境，但遗漏了群峰层叠、主体高大、瀑布位于右侧、下部水面平缓以及近景与山坡成簇林木等多项必须事实。"
+  }
+}

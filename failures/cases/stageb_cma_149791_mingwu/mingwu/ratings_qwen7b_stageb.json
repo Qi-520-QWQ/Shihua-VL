@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149791_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称亭在“左下角、山脚附近”，与参考“左缘中部偏下、主山体左侧树丛、紧贴左边界”的位置不符，属具体位置错述。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答出可能是亭榭类，但将位置说成左下角、山脚附近，未指出其位于主山体左侧树丛且紧贴左边界，也遗漏可见轮廓、遮挡及无法确认顶式等事实；“山脚附近”无参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "仅指出了亭榭形制与大致在左侧，遗漏了具体位置细节、倾斜屋顶、竖向框架线条以及林木遮挡导致无法确认具体形制等关键事实。"
+  }
+}

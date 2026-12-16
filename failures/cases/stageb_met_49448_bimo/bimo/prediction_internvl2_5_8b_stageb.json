@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_49448_bimo",
+  "artwork_id": "met_49448",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "278521e3751cfc8405ccf8ab2a562c33a707e38bc33ebe63e8d0ad9aa778347f",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 65.4,
+  "peak_mem_gb": 10.77,
+  "answer": "这幅画中的枝干和花瓣在笔触和墨色浓淡上有明显的差异。\n\n1. **枝干**：\n   - 笔触：枝干的线条较为粗壮，笔触较为有力，显示出较强的力量感。\n   - 墨色：枝干的墨色较浓，显得较为厚重，有明显的层次感。\n\n2. **花瓣**：\n   - 笔触：花瓣的线条较为纤细，笔触轻盈，显得较为柔和。\n   - 墨色：花瓣的墨色较淡，显得较为透明，有轻盈的感觉。\n\n这些差异使得枝干显得有力而稳重，而花瓣则显得轻盈而细腻，整体画面富有层次感和立体感。",
+  "error": "",
+  "ts_cst": "2026-11-24 23:07:15"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_152555_mingwu",
+  "artwork_id": "cma_152555",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "请选择画中一处可辨认的临水构筑物，说明它是什么、在画面何处，并依据其轮廓和结构细节指出它对应哪种传统形制。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1985.370",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1985.370/1985.370_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1985.370"
+  },
+  "catalogue_title": "Water Village"
+}

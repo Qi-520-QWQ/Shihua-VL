@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149791_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答未命中任何具体必须事实（如中部轮廓曲折、右下细线干枝、横向浅色空带、左下留白等），且多处以粗犷、浓重、淡雅、天空水面等参考答案不支持的具体描述构成编造。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答为空泛套话，未能结合具体部位命中任何具体事实，且包含未获参考答案支持的编造描述。"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36453_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称远处山崖“显得较为模糊”，与参考“山形棱角分明”直接矛盾；遗漏细折线分段勾轮廓、留空较多、树干曲折、树石组间空隙、偏干线性笔墨只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答笼统提到远崖线条纤细淡墨与近景浓密，但未命中细折线、棱角分明、留空较多、树干曲折、树石间空隙、偏干用笔等关键事实，且编造了浅墨渲染、重墨描绘等渲染性描述及近景线条粗壮等参考答案不支持的内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "回答仅基于山水画通则泛泛概括了远淡近浓、远疏近密，未能结合左侧树干曲折、右侧松石聚密、远崖细折线棱角及留白等具体部位特征，且未指出细节不足处无法判断。"
+  }
+}

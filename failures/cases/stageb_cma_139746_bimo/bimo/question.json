@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_139746_bimo",
+  "artwork_id": "cma_139746",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "画面右侧绘画部分的线条粗细、墨色浓淡与疏密布局有哪些可见特点？请结合具体部位说明，难以辨别的细节可答“无法判断”。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1963.515",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1963.515/1963.515_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1963.515"
+  },
+  "catalogue_title": "Bamboo, Rocks, and Lonely Orchids"
+}

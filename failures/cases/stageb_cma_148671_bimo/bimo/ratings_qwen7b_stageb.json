@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_148671_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到衣纹浅色、水纹较深，但将衣纹说成细密、水纹说成粗犷，且断言浅黄色与深棕色设色；未命中疏朗长曲线、成组弧线及卷曲浪头等关键特点，也未说明无法判断具体设色。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未结合具体部位作答，且将衣纹疏长与水纹密集的特征完全说反，对墨色与线条的描述存在严重事实编造。"
+  }
+}

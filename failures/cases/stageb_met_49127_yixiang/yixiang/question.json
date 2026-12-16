@@ -1,0 +1,17 @@
+{
+  "id": "stageb_met_49127_yixiang",
+  "artwork_id": "met_49127",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "盘曲的枝干、耸立的岩壁与大面积留白营造出怎样的氛围或意象？请结合至少两处画面细节阐释你的解读，不必认定唯一含义。",
+  "split": "train",
+  "source": {
+    "institution": "met",
+    "object_url": "https://www.metmuseum.org/art/collection/search/49127",
+    "image_url": "https://images.metmuseum.org/CRDImages/as/original/DP-36802-002.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (Met Open Access: object isPublicDomain=true)",
+    "rights_evidence": "https://www.metmuseum.org/art/collection/search/49127"
+  },
+  "catalogue_title": "Dragon Pine on Mount Huang"
+}

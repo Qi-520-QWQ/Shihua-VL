@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_147927_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅称为拐杖，未命中僧杖及行脚僧持钵配置；位置、握持方式和杖头描述均与参考答案不符，并编造其用于皇帝或官员仪仗的说法。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答基本全错，未能识别为僧杖，且触犯禁止断言（称位于画面右侧），并捏造了双手握持、皇帝官员仪仗等错误信息。"
+  }
+}

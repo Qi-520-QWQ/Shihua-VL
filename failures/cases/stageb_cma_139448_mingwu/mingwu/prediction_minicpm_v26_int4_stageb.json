@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_139448_mingwu",
+  "artwork_id": "cma_139448",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "78fc5172fb90fc39f3a59fce6a2bbc59dd9811aa017eec9b63bf8c63bbb0675e",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 14.8,
+  "peak_mem_gb": 6.62,
+  "answer": "在画中，小型建筑的屋顶和围合细节是可辨认的。它位于画面的右侧，靠近前景。屋顶是传统的中国建筑风格，具有弯曲的边缘和翘起的檐角，这是中国古典建筑的典型特征。这种建筑形制通常用于亭子或小屋，设计用于提供遮蔽和休息，同时与周围的自然环境融为一体。",
+  "error": "",
+  "ts_cst": "2026-11-27 05:09:41"
+}

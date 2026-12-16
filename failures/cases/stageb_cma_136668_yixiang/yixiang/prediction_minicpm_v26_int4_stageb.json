@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_136668_yixiang",
+  "artwork_id": "cma_136668",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "3f05b4b8c9981b424989875d30fe1dfdad470e5704c39bdb9713a092265aa8c2",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 18.7,
+  "peak_mem_gb": 6.67,
+  "answer": "这幅中国古画通过人物的姿态、行列关系与周围留白，营造出一种动态与静态结合的氛围。人物的姿态各异，有的站立，有的行走，有的奔跑，表现出一种紧张或急迫的氛围。行列关系上，人物之间有一定的距离，但又紧密相连，暗示着一种共同的目标或命运。周围留白则使得画面显得空旷，突出了人物的动作和表情，同时也给人一种孤独或无助的感觉。这种构图方式可能在表达一种历史事件或传说中的场景，人物的姿态和行列关系传达出一种紧张和急迫的氛围，而留白则增强了画面的戏剧性和感染力。",
+  "error": "",
+  "ts_cst": "2026-11-23 00:50:01"
+}

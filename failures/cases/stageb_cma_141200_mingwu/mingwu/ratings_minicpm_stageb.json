@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_141200_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答将细长物误判为拐杖/手杖，与必须事实（芦苇、位于赤足下方、关联一苇渡江）全不符，并含禁止断言'拐杖'式表述与编造的拐杖象征意义。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "将一茎芦苇严重误判为拐杖或手杖，并编造文人隐士题材，核心事实完全未命中且存在严重幻觉。"
+  }
+}

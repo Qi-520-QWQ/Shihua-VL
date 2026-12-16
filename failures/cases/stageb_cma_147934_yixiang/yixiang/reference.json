@@ -1,0 +1,52 @@
+{
+  "id": "stageb_cma_147934_yixiang",
+  "answer": "上部“南无阿弥陀佛”以十列书法反复出现，每列从莲花中生出，可让人联想到持续持诵的节律。阿弥陀佛居中，两位菩萨分立两侧，三尊同处一道光圈之内，形成集中而均衡的构图。这种安排可营造宁静、庄严的礼拜氛围，也可理解为祈愿往生净土的意境，并非唯一解读。",
+  "required_facts": [
+    "上部文字是“南无阿弥陀佛”佛号。",
+    "佛号共重复书写十次。",
+    "每列佛号书法从一朵莲花中生出。",
+    "阿弥陀佛居中站立。",
+    "两位菩萨分立于阿弥陀佛两侧。",
+    "三尊同被一道光圈围合。",
+    "反复排列的佛号可令人联想到持续持诵的节律。",
+    "围合与均衡的构图可营造宁静庄严的礼拜氛围。",
+    "画面可被理解为祈愿往生净土的意境。"
+  ],
+  "forbidden_claims": [
+    "上方文字是世俗山水诗，而不是佛号。",
+    "“南无阿弥陀佛”只重复了三次。",
+    "每列佛号从云朵中生出，而不是莲花。",
+    "三尊各自被彼此分离的独立光圈包围。",
+    "阿弥陀佛站在最右端，两位菩萨都站在左侧。",
+    "画面唯一的含义是三人参加世俗宴饮欢庆。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1974.35",
+      "page": "CMA 馆方页",
+      "quote": "The supreme deities that rule over the Western Paradise—Amitābha (阿彌陀 in Chinese), Avalokiteśvara (Guanyin 觀音), and Mahāsthāmaprāpta (Dashizhi 大勢至)—are here enclosed within a circle of light."
+    },
+    {
+      "url": "https://clevelandart.org/art/1974.35",
+      "page": "CMA 馆方页",
+      "quote": "To secure entry into that paradise for Buddhist followers of the Pure Land sect, one must recite the phrase *namo amituofo* (南無阿彌陀佛, Homage to the Buddha Amitābha)."
+    },
+    {
+      "url": "https://clevelandart.org/art/1974.35",
+      "page": "CMA 馆方页",
+      "quote": "Here the phrase is repeated 10 times in calligraphy above the figures, reinforcing the need for continual recitation."
+    },
+    {
+      "url": "https://clevelandart.org/art/1974.35",
+      "page": "CMA 馆方页",
+      "quote": "Each line of calligraphy, which invokes the Buddha's name, emerges from a lotus blossom."
+    }
+  ],
+  "accepted_variants": [
+    "十遍佛号整齐并列，使画面具有反复念佛般的节奏感。",
+    "每列佛号自莲花中生出。",
+    "主尊居中，二菩萨分侍左右，三尊共处一圈光中。",
+    "围合的光圈与均衡的站位可形成宁静肃穆的礼拜感。",
+    "可理解为虔诚持诵、祈愿往生净土的意境，但解释并非唯一。"
+  ]
+}

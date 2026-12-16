@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_163132_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未指出中央端坐者或右前方官员，也未说明右翅尤长细直及其与宋代长翅幞头形制相合；将左上角士兵的帽子断定为幞头及其用途、材质均无参考依据，且未说明馆方未逐叶定名或排除冕冠之说。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "待评回答将位置错误指认为画面左上角的士兵，漏掉了中央端坐者及右前方持卷官员等所有核心事实，且编造了无关内容。"
+  }
+}

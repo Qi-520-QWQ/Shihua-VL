@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_144829_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答出琴及大致树旁位置，但误称在画面右下方，且未说明横置细长形态、坐姿和山水间抚琴活动；“右下方”与参考答案位置不符。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "认出是琴，但误将下部偏左答为右下方，且遗漏了细长外形、横向放置、人物坐姿、山水抚琴活动及馆方说明等多数必须事实。"
+  }
+}

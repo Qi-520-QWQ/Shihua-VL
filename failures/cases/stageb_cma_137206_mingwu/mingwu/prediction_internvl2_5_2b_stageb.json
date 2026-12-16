@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_137206_mingwu",
+  "artwork_id": "cma_137206",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "0f481997a4e71a8f32082a24401a221cd80db967f145982fa4ea0c45a75a90de",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 10.3,
+  "peak_mem_gb": 5.95,
+  "answer": "这幅画描绘了山间的一处人类居住地。在树木附近，可以看到一座**石桥**，位于画面下部左侧，紧邻树木。这座石桥可能用于行人穿越溪流，体现了古代桥梁建筑的特点，常见于中国乡村或山区。\n\n在石桥旁边，有一座**小屋**，位于画面下部中央偏左的位置。小屋的屋顶和墙壁结构简单，可能是用于避雨或居住的传统农舍，常见于乡村地区。\n\n这两处人工构筑物共同构成了一个典型的乡村生活场景，反映了古代人们依山傍水、与自然和谐共生的生活方式。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:37:01"
+}

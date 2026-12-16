@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_140155_yixiang",
+  "artwork_id": "cma_140155",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "6579d679fee8982eaa3ccd81c6b01a90287b1120eda111b040454d76e73a0651",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 43.9,
+  "peak_mem_gb": 10.75,
+  "answer": "这幅中国古画通过山体、水流与林木的安排，营造出一种宁静、悠远且神秘的氛围。\n\n1. **山体的安排**：画面中的山体起伏连绵，层次分明，给人一种稳重和永恒的感觉。山体上植被稀疏，岩石裸露，显得苍劲有力，仿佛在诉说着岁月的沧桑。\n\n2. **水流的安排**：画面中有一条瀑布从山间飞流直下，水流清澈，仿佛在山间穿行，增添了画面的动感和生机。瀑布的飞溅与山体的静谧形成对比，使画面更具动态美。\n\n3. **林木的安排**：山间点缀着一些树木，虽然不多，但每一棵都显得生机勃勃。树木的枝叶在风中摇曳，仿佛在诉说着自然的韵律。\n\n综合来看，这幅画通过山体的稳重、水流的灵动和林木的生机，营造出一种宁静而悠远的意境，仿佛置身于一个远离尘嚣的世外桃源。这种氛围让人感受到自然的伟大与和谐，同时也引发人们对自然与生命的思考。",
+  "error": "",
+  "ts_cst": "2026-11-21 23:38:02"
+}

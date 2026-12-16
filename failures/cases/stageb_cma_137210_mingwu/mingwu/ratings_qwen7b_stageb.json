@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137210_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "指出是船且位于画面右上方，但未说明桅杆旁的帆形线条，并无依据地具体断定为“蚱蜢舟”且补充其用途。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅答出物象为船及位于右上角，遗漏底部与上部桅帆的特征描述，臆造了蚱蜢舟/独木舟等无依据内容且回答中断。"
+  }
+}

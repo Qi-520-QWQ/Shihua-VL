@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_754013_bimo",
+  "artwork_id": "met_754013",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "1a33785520ce20c912000ccfed0a8fff80ace79e2645a9791f58aad25b6973ed",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 20.8,
+  "peak_mem_gb": 6.93,
+  "answer": "这幅画展示了中国古画中常见的写意风格，通过线条和色彩的运用传达出花叶的形态和质感。花瓣边缘的线条柔和，带有轻盈的笔触，显示出花瓣的轻盈和柔美。叶脉的线条则较为清晰，勾勒出叶片的结构，但并不显得僵硬，而是与叶片的自然形态相协调。花叶内部的颜色过渡自然，从深色的叶脉到浅色的花瓣，再到花心的淡粉色，呈现出一种渐变的效果。这种用笔和敷色的特点体现了画家对自然的细腻观察和对传统技法的熟练掌握。",
+  "error": "",
+  "ts_cst": "2026-11-29 09:41:23"
+}

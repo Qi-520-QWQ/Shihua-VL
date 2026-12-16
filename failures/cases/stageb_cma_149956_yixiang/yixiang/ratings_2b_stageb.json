@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149956_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言人物从事“打猎、捕鱼”并“坐在树下或屋檐下”，与参考相矛盾（人物在田间和屋前活动、部分呈俯身劳作姿态），属无据的具体活动与姿态断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到屋前人物、劳作及宁静乡村氛围，但遗漏田间活动、俯身姿态、屋舍与树木相接及《豳风·七月》的说明；“打猎、捕鱼”“坐在树下或屋檐下”等具体情节无参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "待评回答仅命中了屋前活动及乡村生活氛围等部分事实，完全遗漏了《豳风·七月》篇名背景及反映全年劳作等核心事实。"
+  }
+}

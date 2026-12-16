@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_140155_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "只泛泛提到浓淡与空间层次，未命中指定部位的线条和墨色事实；擅自断言远处树木稀疏、远山朦胧等参考答案不支持的细节。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答未结合画面具体部位（中部大岩壁、左下树丛、上部峰间等）进行考据，全部为泛泛而谈的套话，未命中任何关键事实，且编造了参考答案中不存在的远景树木细节。"
+  }
+}

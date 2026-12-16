@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_147008_mingwu",
+  "artwork_id": "cma_147008",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "7bf3a55210403d8ed412764dafe397b7d11ec18528bb99fd0e4718feac3208cf",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 13,
+  "max_new_tokens": 768,
+  "seconds": 14.0,
+  "peak_mem_gb": 7.17,
+  "answer": "画中主要人物穿着长袍，位于画面下方偏右。衣饰细节包括宽大的袍子，衣摆自然垂下，衣袖宽大，袖口宽大。这些细节指向传统中国画中的士人形象，通常穿着长袍，表现出一种闲适、高洁的气质。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:51:25"
+}

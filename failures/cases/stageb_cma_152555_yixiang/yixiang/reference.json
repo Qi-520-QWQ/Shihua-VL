@@ -1,0 +1,40 @@
+{
+  "id": "stageb_cma_152555_yixiang",
+  "answer": "水面、远山与岸边景物可共同读出清寂、疏淡而克制的水乡意境。舒展的水面与低洼的岸地相接，远处一连串圆润的山峦让空间显得平缓悠远。村边岸旁停泊的渔船又留下日常生活的痕迹，使人可以体会到宁静中的生活气息，而不必只将它理解为荒凉。",
+  "required_facts": [
+    "整体意境可解读为清寂而克制。",
+    "画中水面舒展。",
+    "画中岸地低洼。",
+    "背景有一连串圆润的山峦。",
+    "渔船位于村落附近的岸边。"
+  ],
+  "forbidden_claims": [
+    "水面巨浪翻腾，整幅画表现激烈动荡的景象。",
+    "远山位于前景，全部是尖峭险峻的山峰。",
+    "渔船正在远离村落的水面中央疾驶。",
+    "岸边挤满人群，画面表现喧闹繁忙的集市。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1985.370",
+      "page": "CMA 馆方页",
+      "quote": "In the autumn of 1570, Wen Boren painted this seemingly unemotional scene of low-lying marshlands with a chain of rounded mountains in the background."
+    },
+    {
+      "url": "https://clevelandart.org/art/1985.370",
+      "page": "CMA 馆方页",
+      "quote": "A fishing boat is nestled on the shore near the village."
+    },
+    {
+      "url": "https://clevelandart.org/art/1985.370",
+      "page": "CMA 馆方页",
+      "quote": "Although paths and bridges traverse the landscape, only two people are visible in the stillness."
+    }
+  ],
+  "accepted_variants": [
+    "画面可理解为静谧、疏淡的水乡景象。",
+    "舒展的水域让人感到空间开阔。",
+    "远处圆润的连山带出平缓悠远的感受。",
+    "村旁岸边的渔船使宁静的景色仍带有日常生活气息。"
+  ]
+}

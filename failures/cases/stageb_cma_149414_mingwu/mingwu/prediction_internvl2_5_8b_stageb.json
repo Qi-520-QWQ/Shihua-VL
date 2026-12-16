@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149414_mingwu",
+  "artwork_id": "cma_149414",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "cd14ac000bbf115a6b50354dda37c7e5d090f8162cea51f14cad1e8664354e21",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 8,
+  "n_tiles": 9,
+  "max_new_tokens": 768,
+  "seconds": 18.6,
+  "peak_mem_gb": 11.68,
+  "answer": "这幅画中的建筑位于画面右侧，是一个亭子。亭子通常位于园林中，供人休憩。其屋顶为歇山顶，支撑结构为木柱，周围有栏杆围合。这种建筑形制常见于中国古代园林，体现了造园传统中对自然环境的融合和人文景观的营造。",
+  "error": "",
+  "ts_cst": "2026-11-26 06:32:36"
+}

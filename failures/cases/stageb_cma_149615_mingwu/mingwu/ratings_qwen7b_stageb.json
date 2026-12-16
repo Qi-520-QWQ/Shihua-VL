@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149615_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称花头“主要分布在左上角”，与参考“中上部、湖石上方，并向左侧展开”位置不符；菊花辨认正确，“高洁长寿”为通用文化联想不计；遗漏花瓣叶形细节、湖石搭配与菊石图题材只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "仅识别出菊花，但遗漏花头中上部及左下小花、花瓣叶形细节与湖石搭配；'左上角'位置偏差且编造象征高洁长寿等画外含义。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "成功指认出菊花及大致方位，但遗漏了叶形特征、下方湖石物象以及‘菊石图’传统题材判定，缺失较多必须事实。"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_149658_bimo",
+  "artwork_id": "cma_149658",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "山石与水流区域的线条、墨色浓淡和疏密处理有何差异，这些差异怎样影响空间层次？请依据可见痕迹作答，看不清的细节可回答“无法判断”。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1979.50",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1979.50/1979.50_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1979.50"
+  },
+  "catalogue_title": "Nine Dragon Pool"
+}

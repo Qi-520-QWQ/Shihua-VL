@@ -1,0 +1,37 @@
+{
+  "id": "stageb_cma_136463_bimo",
+  "answer": "右侧菊花段是单色水墨，但原图较小，花瓣逐笔的粗细和细微浓淡无法判断。左侧白菜段施以淡色，叶片可见较宽的深色笔迹，也有较浅的部分。白菜段两侧的地面草线以细线为主，墨色有深浅差别，与叶片的宽笔形成对照。",
+  "required_facts": [
+    "菊花段为单色水墨。",
+    "白菜段施以淡色。",
+    "白菜叶片中可见较宽的笔迹。",
+    "白菜叶片有深浅差别。",
+    "白菜段两侧的地面草线以细线为主。",
+    "地面草线有深浅差别。",
+    "原图无法辨清菊花花瓣的细部用笔。"
+  ],
+  "forbidden_claims": [
+    "菊花段以鲜艳重彩绘成。",
+    "白菜段只有纯墨，没有施用淡色。",
+    "地面草线比白菜叶片中的宽笔更粗。",
+    "叶片和地面草线的墨色都完全均一，没有深浅变化。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1960.40",
+      "page": "CMA 馆方页",
+      "quote": "The first depicts chrysanthemums, slender bamboo stalks, and a rock in monochrome ink."
+    },
+    {
+      "url": "https://clevelandart.org/art/1960.40",
+      "page": "CMA 馆方页",
+      "quote": "Tao applied light colors for the second painting that depicts cabbage."
+    }
+  ],
+  "accepted_variants": [
+    "菊花部分用单色水墨表现，白菜部分施淡色。",
+    "白菜叶片中有较宽的深色笔迹，也能见到较浅的部分。",
+    "地面草线比叶片中的宽笔纤细，线条有深有浅。",
+    "缩小的全卷图不足以判断菊花花瓣逐笔的粗细与细微墨色层次。"
+  ]
+}

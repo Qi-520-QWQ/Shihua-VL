@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_139448_mingwu",
+  "artwork_id": "cma_139448",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "78fc5172fb90fc39f3a59fce6a2bbc59dd9811aa017eec9b63bf8c63bbb0675e",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 13,
+  "max_new_tokens": 768,
+  "seconds": 21.1,
+  "peak_mem_gb": 13.96,
+  "answer": "这幅画中的小型建筑位于画面的右侧，可以看到其屋顶为典型的歇山顶，屋檐翘起，有明显的飞檐。这种屋顶形式常见于中国传统建筑中，通常用于庙宇、园林中的亭台等。建筑周围有树木环绕，显得幽静雅致。",
+  "error": "",
+  "ts_cst": "2026-11-21 23:28:49"
+}

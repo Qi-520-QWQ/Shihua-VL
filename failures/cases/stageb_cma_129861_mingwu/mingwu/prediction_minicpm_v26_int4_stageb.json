@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_129861_mingwu",
+  "artwork_id": "cma_129861",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "be93bbdd71e6c8cb964866147dcb0babb513206ee93f523916b2b18a2da6fd79",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 20.4,
+  "peak_mem_gb": 7.07,
+  "answer": "画中人物手边的细长物件看起来像是一把剑或类似的武器。它位于画面的右下角，人物手持着它，表明它可能是人物身份或地位的象征，或者可能是旅行中用来保护自己的工具。在古代中国绘画中，剑常常象征着武艺、荣誉或地位，尤其是在文人画中，剑也可能代表一种隐士或侠客的气质。",
+  "error": "",
+  "ts_cst": "2026-11-27 04:42:57"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_152555_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答未指出跨水小桥及其平桥形制，反而把树木称为临水构筑物并称其符合传统形制，属于无依据断言。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答将临水构筑物错误识别为一组树木，完全未命中跨水小桥及其形制等任何必须事实。"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_150901_mingwu",
+  "artwork_id": "cma_150901",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "5d594cdd068f5944605bed41ca97d5771cfc5f6d411909e3d07ba8a7d9c7fe8c",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 19.0,
+  "peak_mem_gb": 7.08,
+  "answer": "这幅画中的左幅人物身侧向下延伸的长形物件是一根拐杖。拐杖在传统中国画中常被用来表示人物的年龄、智慧或旅行。它可能与文人画有关，文人画通常描绘的是文人雅士，他们经常携带拐杖，象征着他们的智慧和生活哲学。这根拐杖的形制细节，如其弯曲的顶端和手柄，表明它可能是一种传统的中国拐杖，可能用于行走辅助或作为装饰品。",
+  "error": "",
+  "ts_cst": "2026-11-29 09:13:27"
+}

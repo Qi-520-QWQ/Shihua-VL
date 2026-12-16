@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_138688_mingwu",
+  "artwork_id": "cma_138688",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "b2a3dbc5b39b1b336f0deea0b57613b8f7cc226c0f841f50d9d1fc1ac9cbbbe3",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 15.7,
+  "peak_mem_gb": 7.08,
+  "answer": "树下人物身前的器物看起来像是一个古代的茶具，可能是茶壶或茶碗。根据画面中的情境，人物们似乎在进行一种社交活动，可能是在品茶或进行茶道仪式。这种器物在中国传统文化中常用于茶道，象征着宁静和雅致的生活方式。",
+  "error": "",
+  "ts_cst": "2026-11-27 05:08:43"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149658_yixiang",
+  "artwork_id": "cma_149658",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "0d107b0ec103fb1b8667df7e4c581938cdc5e5d392215b25f80f11d29812a331",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 26.8,
+  "peak_mem_gb": 6.99,
+  "answer": "这幅中国古画描绘了两个人物坐在山石上，周围环绕着山石和水流。画面中的山石形态各异，水流从高处流下，给人一种宁静而悠远的感觉。人物与自然环境的和谐共处，传达出一种超然物外、与世无争的意境。\n\n具体画面细节方面，人物的服饰和姿态显得非常自然，仿佛他们与周围的山水融为一体。山石的描绘细腻，层次分明，水流的线条流畅，给人一种动态的美感。这些细节共同营造出一种宁静、悠远的氛围，仿佛观者可以感受到画中人物的内心平静和对自然的敬畏。\n\n不同的合理解读可能包括：人物可能在思考人生哲理，享受大自然的宁静；也可能在等待某个重要的时刻，与自然共度时光。总之，这幅画通过细腻的笔触和和谐的构图，成功地传达出一种宁静、悠远的意境。",
+  "error": "",
+  "ts_cst": "2026-11-29 09:08:24"
+}

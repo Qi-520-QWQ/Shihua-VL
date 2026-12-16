@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149617_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称人物“坐在柳树下”，与参考“左下持杖人物处在树旁空地”（持杖立于空地）不符，属无据的具体姿态断言；其余柳枝遮屋、宁静幽远与参考相合；遗漏右下一人物、人物体量对比、陶渊明幽居只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "回答只笼统提到柳枝遮屋和人物在柳树下，未命中持杖者在左下、右下一人物靠近树干、人物明显小于柳树、陶渊明暗指等关键事实，且称人物坐于树下与参考答案不符，属编造性描述。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "仅命中了枝叶遮掩屋舍及清幽静谧的意境，遗漏了画面中左右具体人物的位置细节、体量对比，以及馆方关于陶渊明与五柳先生的考据要点。"
+  }
+}

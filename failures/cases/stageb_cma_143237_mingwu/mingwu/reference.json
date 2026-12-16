@@ -1,0 +1,51 @@
+{
+  "id": "stageb_cma_143237_mingwu",
+  "answer": "主要花卉是芍药（草芍药）：左上部为浅粉花，其右下是白花；右侧中部为粉白花，其左下是灰紫花；下部近中央偏左另有一朵淡红花。层叠繁密的花瓣、狭长而有分裂的绿叶，以及纤细弯曲的花茎，共同提供辨认依据。画面未画根部和地面，带花叶的枝段独立展开，形制上可判断为传统的折枝花卉。题款中的“没骨”是在描述北宋佚名画家的旧画，不能直接当作本幅的自述。",
+  "required_facts": [
+    "画中主要花卉是草芍药。",
+    "左上部有浅粉色芍药。",
+    "白色芍药位于左上浅粉花的右下方。",
+    "右侧中部有粉白色芍药。",
+    "灰紫色芍药位于右侧粉白花的左下方。",
+    "下部近中央偏左有淡红色芍药。",
+    "花瓣呈多层叠聚状。",
+    "绿叶较狭长。",
+    "叶形可见分裂。",
+    "花茎纤细。",
+    "花茎呈弯曲走势。",
+    "画面未画根部。",
+    "画面未画地面。",
+    "本幅可判断为折枝花卉形制。",
+    "题款中的没骨描述指向一幅北宋佚名旧画。"
+  ],
+  "forbidden_claims": [
+    "画中主要花卉是木本牡丹而非芍药。",
+    "画中主要花卉是菊花。",
+    "画面只有三朵花。",
+    "白色花位于画面右下角。",
+    "淡红花位于画面最上方。",
+    "花枝插在花瓶中，属于瓶花形制。",
+    "画中芍药连根长在土地上，属于整株庭园花卉。",
+    "本幅就是题款所述的北宋佚名没骨旧画。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1967.192",
+      "page": "CMA 馆方页",
+      "quote": "The herbaceous peonies here appear somewhat withered and pale, with faint reddish veins running through its broken branches, perhaps a coded message."
+    },
+    {
+      "url": "https://clevelandart.org/art/1967.192",
+      "page": "CMA 馆方页",
+      "quote": "An old painting by an anonymous painter of the Northern Song Dynasty has five varieties of flowers painted in the boneless manner."
+    }
+  ],
+  "accepted_variants": [
+    "主要花卉为草本芍药。",
+    "左侧上部有浅粉与白色芍药，白花较低且偏右。",
+    "右侧中部粉白花的左下旁是一朵灰紫花。",
+    "下部近中央偏左有淡粉红色芍药。",
+    "以不画根土的带花叶枝段构成画面，属于折枝花卉。",
+    "题款所说的没骨画法是在述北宋佚名旧画，并非本幅自述。"
+  ]
+}

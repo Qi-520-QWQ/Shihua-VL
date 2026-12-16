@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_134789_mingwu",
+  "artwork_id": "cma_134789",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画面中体量较大的端坐人物身下，承托其身体的物件是什么？请指出它的位置和可辨细节，并说明其可能指向的座具形制或图像传统。",
+  "split": "test",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1957.358",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1957.358/1957.358_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1957.358"
+  },
+  "catalogue_title": "Barbarian Royalty Worshiping the Buddha"
+}

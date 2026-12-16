@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_49127_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：模型称观者可“俯瞰大地”并感受画家“对自然景观的敬畏和赞美之情”，参考只言留白增强空阔静寂、题诗暗指坚忍与生存，俯瞰与画家心境均为编造；遗漏仿弘仁、花鸟题材口径与题诗只扣strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到松干盘曲、岩壁耸立、留白及坚韧意象，但未说明仿弘仁作品、花鸟题材口径、留白增强空阔与静寂，也未提及题诗；“俯瞰大地”及对画家敬畏赞美之情缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答了枝干盘曲、岩壁耸立及生命顽强不屈的意象，但遗漏了仿弘仁作品、花鸟题材归属、题诗暗指生存主题及松石对照等考据事实。"
+  }
+}

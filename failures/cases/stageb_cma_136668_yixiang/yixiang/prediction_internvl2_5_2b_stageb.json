@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_136668_yixiang",
+  "artwork_id": "cma_136668",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "3f05b4b8c9981b424989875d30fe1dfdad470e5704c39bdb9713a092265aa8c2",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 13,
+  "max_new_tokens": 768,
+  "seconds": 17.7,
+  "peak_mem_gb": 7.17,
+  "answer": "这幅画描绘了一群武士在战斗，姿态各异，动作生动，背景和周围留白较大，可能营造出一种紧张的氛围，突出战斗的激烈。留白部分可能象征着战场上的不确定性和未来变数，给人一种动态的感觉。\n\n**解读一：战斗的紧张感**\n留白较多，人物动作紧凑，战斗场面激烈，可能表达战争的残酷和紧张。\n\n**解读二：动态与平衡**\n留白适中，人物动作和姿态形成一种动态平衡，可能表达战斗中的平衡与冲突。\n\n**解读三：空灵与自由**\n留白较大，人物动作自由，可能表达战斗中的无拘无束和自由意志。\n\n**不确定性说明：**\n留白和人物姿态的结合，可能还表达了战斗中的哲学思考，如生与死、强与弱等。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:05:34"
+}

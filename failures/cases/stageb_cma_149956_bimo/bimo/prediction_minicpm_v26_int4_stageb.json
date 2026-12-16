@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149956_bimo",
+  "artwork_id": "cma_149956",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c2c403e8ef4c9065a181caaba33458e255470431053767d892bad4af88123150",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 15.7,
+  "peak_mem_gb": 6.66,
+  "answer": "画中人物、树木与坡地在用线、墨色浓淡及设色上有明显差异。人物和树木的线条较为细腻，墨色浓淡适中，设色较为淡雅，体现了古代中国画的写意风格。坡地的线条较为粗犷，墨色较浓，设色较为厚重，可能意在表现山水的苍劲和厚重感。这些差异通过细腻与粗犷、浓淡与厚重的对比，增强了画面的层次感和立体感。",
+  "error": "",
+  "ts_cst": "2026-11-23 00:34:13"
+}

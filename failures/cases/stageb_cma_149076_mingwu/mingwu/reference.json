@@ -1,0 +1,54 @@
+{
+  "id": "stageb_cma_149076_mingwu",
+  "answer": "有角的动物是两头体躯粗壮、牛角弯曲的水牛。左侧中下部的一头在池水中洗浴，右下岸边的一头俯首饮水。馆方所述给牛饮水的童子可能是牧童，其活动位置对应右下岸边的饮牛处，但所给原图中人物不易辨认，不宜补定具体手势。牛与照料者的组合指向农家儿童照看耕牛、池畔牧牛饮水的生活题材，也可据馆方说明读作禅宗开悟过程的隐喻，而非唯一确定的解释。",
+  "required_facts": [
+    "画中有角的动物是水牛。",
+    "画中共有两头水牛。",
+    "水牛的角呈弯曲状。",
+    "一头水牛位于画面左侧中下部的池水中。",
+    "池中的水牛在洗浴。",
+    "另一头水牛位于画面右下方岸边。",
+    "岸边的水牛俯首饮水。",
+    "馆方描述童子给水牛饮水。",
+    "给牛饮水的童子可能是牧童。",
+    "童子的饮牛活动对应右下岸边的饮牛处。",
+    "所给原图中人物不易辨认。",
+    "这一组合指向农家牧牛的生活题材。",
+    "单幅牧牛图可被读作禅宗开悟过程的隐喻。"
+  ],
+  "forbidden_claims": [
+    "画中有角的动物是鹿。",
+    "画面中有三头水牛。",
+    "左侧中下部的水牛在岸上饮水。",
+    "右下方的水牛在池中洗浴。",
+    "相伴人物是持弓射猎水牛的猎人。",
+    "画面清楚表现牧童扶犁耕田的动作。",
+    "这一组合只能确定地解释为禅宗开悟，与农家牧牛生活无关。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1977.200",
+      "page": "CMA 馆方页",
+      "quote": "In southern China, farmers use water buffalos to help plow their fields, which children often tend."
+    },
+    {
+      "url": "https://clevelandart.org/art/1977.200",
+      "page": "CMA 馆方页",
+      "quote": "Here, a buffalo is watered by a boy, another takes a bath in the pond."
+    },
+    {
+      "url": "https://clevelandart.org/art/1977.200",
+      "page": "CMA 馆方页",
+      "quote": "A single image may be read as a metaphorical representation of the Chan process of attaining enlightenment, the difficulty of which was likened to that of finding a strayed buffalo."
+    }
+  ],
+  "accepted_variants": [
+    "有角者为两头水牛，躯体宽厚，角弯曲。",
+    "左侧偏下的水牛泡在池水里洗浴。",
+    "右下方的水牛在池岸低头喝水。",
+    "据馆方描述，给牛饮水的孩子可理解为看管水牛的牧童。",
+    "童子的活动与右下岸边的饮牛场景相联系，但人物细节在原图中难以辨清。",
+    "这一组合表现农家儿童照料耕牛、在池畔饮牛的生活场景。",
+    "牧牛题材也可能被解读为禅宗修行开悟的比喻。"
+  ]
+}

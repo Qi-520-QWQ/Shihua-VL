@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_136668_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到人物排列疏密有变化，但未说明轮廓线主要较细、墨色整体偏淡及局部线迹较深，且编造衣褶细节清晰、墨色变化丰富等画面判断；未恰当承认衣褶细部无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未指出衣褶细部无法判断，反而编造细致入微及明暗立体感，且遗漏了墨色整体偏淡、横向排开等多数关键事实。"
+  }
+}

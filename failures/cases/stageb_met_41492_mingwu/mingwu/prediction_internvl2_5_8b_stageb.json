@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_41492_mingwu",
+  "artwork_id": "met_41492",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "01a25587fc833762f0b9f29c6b15a1cc0c3f344f29dda984bb17d9b6c4419b04",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 53.3,
+  "peak_mem_gb": 10.77,
+  "answer": "这幅画的画面右下方有一个轮廓曲折的块状物象，看起来像是一块石头。它与周围的花叶位置关系是：石头位于花叶的下方，并且与花叶之间有明显的空间分隔。\n\n依据可辨形态，这块石头可能关联的传统或形制是“假山”。假山是中国传统园林中常见的一种景观元素，通常用来模拟自然山石，增加园林的层次感和自然美感。在这幅画中，石头与花叶的组合可能意在表现一种自然和谐的景象，常见于文人画或山水画中。",
+  "error": "",
+  "ts_cst": "2026-11-24 22:59:56"
+}

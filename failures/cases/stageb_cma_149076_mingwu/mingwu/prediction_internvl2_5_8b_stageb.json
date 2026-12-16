@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149076_mingwu",
+  "artwork_id": "cma_149076",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "d65598b62d960078291f6ee2bc1d07cd3857d8bd7848c64a5b77b6cd6e88d6bd",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 43.0,
+  "peak_mem_gb": 10.77,
+  "answer": "这幅画中的动物是牛，画中没有人物。牛位于画面的右侧，靠近水边。牛的外形和姿态表明它可能是在饮水或休息。\n\n由于画中没有人物，因此无法确定任何人物角色。\n\n这一组合指向了传统的农耕生活场景，牛是农业生产中的重要动物，通常与耕作和劳作相关。牛在田间劳作或休息的场景在中国传统绘画中常见，象征着勤劳和丰收。",
+  "error": "",
+  "ts_cst": "2026-11-22 16:10:51"
+}

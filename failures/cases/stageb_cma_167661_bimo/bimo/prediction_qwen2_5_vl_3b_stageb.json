@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_167661_bimo",
+  "artwork_id": "cma_167661",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "a36ba73ef0deeda4eb49ac25484e5e8f7b07a2ec535f4a7f924599b6f9d0ab81",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4864,
+  "max_new_tokens": 768,
+  "seconds": 68.5,
+  "peak_mem_gb": 9.93,
+  "answer": "人物衣纹与周围云气的线条、色彩处理在三幅画中都有所不同。首先，左侧画中的佛像穿着红色长袍，衣纹较为宽大，颜色鲜艳，与周围的云气形成鲜明对比。右侧画中的佛像则穿着绿色长袍，衣纹较窄，颜色较淡，与云气的色调相协调。\n\n其次，在云气的线条处理上，左侧画中的云气线条较为粗犷，显得更加有力和动感。右侧画中的云气线条则较为细腻，给人一种柔和的感觉。\n\n最后，在色彩处理上，左侧画中的佛像和侍者服饰的颜色更为丰富，尤其是红色和绿色的使用，使得整个画面显得更加生动。右侧画中的佛像和侍者服饰颜色相对单一，主要以绿色为主，整体感觉较为沉稳。\n\n这些差异可能是由于画家的个人风格、时代背景或宗教信仰的影响所致。",
+  "error": "",
+  "ts_cst": "2026-12-10 12:08:55"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_150728_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答只泛泛提到墨色浓淡和疏密，未命中竹节短横痕、叶丛同向倾动、上部左侧/中段偏左密叶、主干空隙、书法用笔及起收笔无法判断等关键事实，还编造了茎干上中密下部疏的布局。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅泛泛提及叶深及墨色浓淡，遗漏了竹节短横痕、叶片尖长斜势与倾向、特定部位疏密空隙等多数关键事实，未指出起收笔无法确认，并臆测了茎干疏密分布。"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_152556_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到栖枝、白花与留白带来的宁静感，但遗漏蜷身、单鸟、枝条左下向右上的方向、花朵疏密及早春信息，并编造花蕾、对称构图、题字印章等细节。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "待评回答仅命中了禽鸟栖在枝上、梅花为白色、留有空白等部分事实，遗漏了蜷身、左下向右上斜伸、疏密相间分布、早春时节等关键事实，且编造了“禽鸟羽毛色彩丰富”、“花枝从左右两侧延伸形成对称布局”等与事实不符的幻觉内容。"
+  }
+}

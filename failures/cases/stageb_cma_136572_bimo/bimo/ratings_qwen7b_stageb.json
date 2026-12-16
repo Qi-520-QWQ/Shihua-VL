@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_136572_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言衣纹“部分区域有金色点缀”，为参考色谱（红色、深色、浅黄褐、红褐、黄褐、灰青）之外的具体设色断言，属无据的具体归属；遗漏衣袍深色搭配、浅黄褐纹样、云气层叠回卷与灰青色、细微笔墨无法判断只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅笼统提到衣纹流畅及云气棕黄暖色，未命中衣袍红色与深色、浅黄褐细线和纹样、云气层叠回卷及灰青色，也未承认细微笔墨无法判断；“金色点缀”等说法无参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "仅命中衣纹线条流畅、红色及部分云气色彩，遗漏了深色搭配、浅黄褐色纹样、灰青色云气以及对细微笔墨提按墨色'无法判断'的说明。"
+  }
+}

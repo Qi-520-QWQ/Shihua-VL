@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_143462_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答仅泛泛提及水墨与疏密留白，未命中花瓣浅细线、花蕊成束且末端墨重、叶脉细线、叶面墨染更深、左疏右密等关键事实，且编造叶片线条粗犷、花瓣花蕊线条密集等参考答案不支持的内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答多为空泛套话，未能命中具体用线、墨色及左右构图事实，且错误地将叶片线条断言为粗犷。"
+  }
+}

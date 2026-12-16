@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_40081_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：目检原图：亭内有两人（白衣主人物＋其左后方蓝灰衣随从），预测断言“人物独自站在亭子中”与画面不符，属对画面内容的具体错误断言；“树木环绕亭子”与参考“亭左大树与亭后枝叶构成围合”方向大体一致；“等待期盼”为 hedged（似乎）yixiang 解读，不另计；遗漏右侧水中鹅、王羲之观鹅获灵感、馆方梦幻古意与非写实空间、宋室倾覆关联只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答未提及人物侧身面向右侧水中的鹅、王羲之观鹅获灵感、馆方梦幻古意与非写实空间及宋室倾覆关联等关键事实，且包含树木环绕亭子、人物等待期盼等参考答案不支持的编造内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "回答仅泛泛推测氛围，完全遗漏了王羲之观鹅典故、亭左/后具体植被方位以及馆方关于梦幻古意和宋亡断裂感等核心考据事实。"
+  }
+}

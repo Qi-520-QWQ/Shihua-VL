@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_754013_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "识别为荷花并提到层叠花瓣和宽大叶片，但位置、红粉色与叶脉细节、游鱼及莲鱼谐音寓意均未命中；“三朵盛开、两朵含苞”及高洁等象征说法无参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅命中了荷花、花瓣层叠和叶片宽大，遗漏了具体位置、游鱼及馆方关于年年有余的谐音寓意，且虚构了荷花数量及清雅高洁等象征意义。"
+  }
+}

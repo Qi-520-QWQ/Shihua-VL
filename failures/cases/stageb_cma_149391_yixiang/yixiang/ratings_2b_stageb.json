@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149391_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "命中人物坐姿、留白及宁静沉思氛围，但未提及人物位于画幅下部、宽袍铺展、上方题字和金色细绘圆形光环；擅自断言僧人、盘腿、低头及宗教修行等未获支持的信息。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅命中了单人、坐姿及留白氛围，遗漏了画幅下部、宽袍铺展、上方题字及金色圆形光环等核心细节，且妄加推测为现当代艺术。"
+  }
+}

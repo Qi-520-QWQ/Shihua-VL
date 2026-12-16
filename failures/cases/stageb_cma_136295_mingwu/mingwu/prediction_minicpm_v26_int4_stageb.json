@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_136295_mingwu",
+  "artwork_id": "cma_136295",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "b5b621e075a9391e890ff8a0cbb09623025fa45a8381ec5dddba35d02a7816f0",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 18.7,
+  "peak_mem_gb": 7.05,
+  "answer": "画中人物握持的细长物件是马勒，这是一种用于控制和引导马匹的工具。它通常由皮革或金属制成，连接在马的头部，通过缰绳与骑手或牵马者相连。画面中，马勒通过缰绳连接到马的头部，表明了驭马的传统方式。这种器具在古代中国绘画中常见，反映了当时对马匹驯养和骑乘的重视。",
+  "error": "",
+  "ts_cst": "2026-11-27 04:51:23"
+}

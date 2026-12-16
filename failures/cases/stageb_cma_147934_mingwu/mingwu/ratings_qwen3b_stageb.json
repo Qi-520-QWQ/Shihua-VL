@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_147934_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称莲台“由许多小莲花组成”，与参考“粉红色花瓣状承托物是莲花座”直接相悖（花瓣状莲台非由小莲花组成），属具体的形制错断；“象征纯洁神圣”按口径不计；遗漏三尊立像足下、三尊身份只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 2,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "答出了莲花座及其与佛教造像传统的关系，但未说明位于三尊立像足下，也未指出三尊身份；“由许多小莲花组成”及象征纯洁和神圣均无参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "命中了莲花座和佛教造像传统，但未指出其具体位于三尊立像足下，且完全遗漏了画中三尊为阿弥陀佛、观音和大势至这一关键事实。"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_147927_bimo",
+  "artwork_id": "cma_147927",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "ef992c1f4b2085ac50aa1e10074b742051f5f9d96db3cdda4ad2c1f5de6422b8",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 18.0,
+  "peak_mem_gb": 7.08,
+  "answer": "人物面部、手部与衣袍的用线和墨色处理有明显的不同。面部和手部的线条较为细腻，墨色较深，表现出一种柔和的质感。而衣袍的线条则较为粗犷，墨色较淡，呈现出一种厚重的质感。这种处理手法使得人物的面部和手部显得更加突出和细腻，而衣袍则显得更加沉稳和厚重。这种对比手法在传统中国画中常用于突出人物的神韵和气质。",
+  "error": "",
+  "ts_cst": "2026-11-29 08:57:26"
+}

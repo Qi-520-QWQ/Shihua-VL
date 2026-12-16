@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_132015_bimo",
+  "artwork_id": "cma_132015",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "7d780e3978b43dfd39a88713092e6734b5b4b9025a3d76d56974cb0e8f093b09",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 9,
+  "max_new_tokens": 768,
+  "seconds": 43.9,
+  "peak_mem_gb": 11.67,
+  "answer": "这幅画中的树枝、山石与人物衣纹在用线和墨色浓淡上有明显不同：\n\n1. **树枝**：\n   - 线条：树枝的线条较为纤细，线条流畅，有明显的转折和起伏。\n   - 墨色：墨色较淡，线条较为轻盈，表现出树枝的纤细和柔韧性。\n\n2. **山石**：\n   - 线条：山石的线条较为粗重，线条较为刚硬，有明显的顿挫感。\n   - 墨色：墨色较浓，线条较为厚重，表现出山石的坚硬和稳重。\n\n3. **人物衣纹**：\n   - 线条：人物衣纹的线条较为细腻，线条流畅，有明显的起伏和转折。\n   - 墨色：墨色较淡，线条较为轻盈，表现出衣物的柔软和飘逸。\n\n通过这些细节可以看出，树枝、山石与人物衣纹在用线和墨色浓淡上的处理方式各有不同，体现了画家的用线技巧和对不同物体的表现手法。",
+  "error": "",
+  "ts_cst": "2026-11-21 09:24:10"
+}

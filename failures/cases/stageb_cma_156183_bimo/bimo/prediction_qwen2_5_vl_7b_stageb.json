@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_156183_bimo",
+  "artwork_id": "cma_156183",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "ca98d98d3581b1574472b513d3a3653ae3d1e985602d8afa95efb31f3cda6d25",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4968,
+  "max_new_tokens": 768,
+  "seconds": 25.0,
+  "peak_mem_gb": 9.68,
+  "answer": "山体轮廓清晰，线条简洁有力。坡面笔触细腻，层次分明，由浅至深渐变。墨色从上到下逐渐加深，表现出山体的立体感。\n\n左侧山体较为密集，右侧山体相对稀疏，这种安排使得画面在视觉上产生深度感，仿佛山体向远处延伸。这种疏密对比不仅丰富了画面的空间层次，也还增强了了画面的透视效果。",
+  "error": "",
+  "ts_cst": "2026-11-30 22:42:47"
+}

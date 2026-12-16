@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_150901_bimo",
+  "artwork_id": "cma_150901",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "5d594cdd068f5944605bed41ca97d5771cfc5f6d411909e3d07ba8a7d9c7fe8c",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 16.0,
+  "peak_mem_gb": 7.08,
+  "answer": "人物的衣纹线条流畅，带有柔和的曲线，显示出一种轻盈感。墨色从浅到深，表现出光影的变化，增加了立体感。树石的线条较为粗犷，墨色浓淡不一，表现出自然的质感。这些线条与墨色与周围的空白形成对比，使得人物和景物更加突出，层次分明。",
+  "error": "",
+  "ts_cst": "2026-11-29 09:13:43"
+}

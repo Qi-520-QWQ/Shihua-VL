@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_138688_yixiang",
+  "artwork_id": "cma_138688",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "b2a3dbc5b39b1b336f0deea0b57613b8f7cc226c0f841f50d9d1fc1ac9cbbbe3",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4872,
+  "max_new_tokens": 768,
+  "seconds": 28.7,
+  "peak_mem_gb": 9.54,
+  "answer": "这幅画通过人物的聚散、树林与空地的布局，营造出一种宁静和谐的氛围。画面中的人物姿态各异，有的交谈，有的休息，显示出一种日常生活的场景。树木茂密，枝叶繁盛，给人一种自然的庇护感。而空地则显得开阔，使得整个画面既有层次感又不失开阔视野。整体色调柔和，以淡雅为主，进一步增强了了画面的宁静与和谐之感。这种布局和色调共同营造出一种悠闲自在的生活气息，仿佛让人置身于一个远离尘嚣的世界。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:38:24"
+}

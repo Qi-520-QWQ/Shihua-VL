@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149606_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "泛称线条和墨色有层次，提到树枝间留白，但未命中细长曲折勾线、浓墨点、石面短线及两岸水面留白等关键事实；关于远处山峰、岩石间缝隙等描述缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "回答过于笼统套话，仅勉强命中了枝间留白与上方空白，遗漏了绝大部分笔墨特征（如浓墨点、短线、水面留白分景等），且虚构了‘远处的山峰’。"
+  }
+}

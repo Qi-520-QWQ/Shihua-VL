@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137206_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到山崖与大片留白带来的空间感，但把人物说成一人在崖上、一人在山下，且未说明人物聚在右侧崖顶及其相对山体细小；“象征人生起伏与挑战”等解读缺乏参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未命中人物聚在右侧崖顶及尺度对比等核心事实，且编造了‘一个在山崖上、另一个在山下’等不符合参考答案的人物细节。"
+  }
+}

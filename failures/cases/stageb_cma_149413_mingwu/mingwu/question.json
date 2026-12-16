@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_149413_mingwu",
+  "artwork_id": "cma_149413",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画中承载人物的细长物体是什么，分别位于何处，其外形与人物动作可联系到哪类传统水上活动或器物形制？",
+  "split": "val",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1978.66",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1978.66/1978.66_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1978.66"
+  },
+  "catalogue_title": "River Village:  Fisherman's Joy"
+}

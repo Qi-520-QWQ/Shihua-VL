@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_138688_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言“人物分散在空地上”，与参考相矛盾（部分人物聚集在桌案附近、另有人物散置林间，并非分散在空地上），属对人物布局的具体错误断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到柔和色调及宁静氛围，但未命中围案人物、林间散置、赵孟頫执笔铺纸等关键事实，并将人物说成分散在空地上且有活动，缺乏参考支持。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "命中了色调柔和与宁静清雅的意境解读，但遗漏了桌案人物聚集、林间散置以及赵孟頫持笔铺纸等核心事实细节。"
+  }
+}

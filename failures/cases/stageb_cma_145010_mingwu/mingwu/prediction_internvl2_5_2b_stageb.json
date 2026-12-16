@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_145010_mingwu",
+  "artwork_id": "cma_145010",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "21897a7d2eb8450a07cee831d113cf4112324f9e30c65b4513ceeeaea3f3efd7",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 11,
+  "max_new_tokens": 768,
+  "seconds": 11.2,
+  "peak_mem_gb": 6.73,
+  "answer": "画中人物所披的衣物是长袍，位于画面中部偏左。衣褶从肩部向下渐细，符合传统中国画衣褶表现方式，指向古代服饰，可能是古代官员或士人的装束。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:07:07"
+}

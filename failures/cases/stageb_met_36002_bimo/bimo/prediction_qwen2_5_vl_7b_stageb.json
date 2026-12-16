@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_36002_bimo",
+  "artwork_id": "met_36002",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "22296652d7c2e66c40b3bdd7a9dfce445f011562fb1f58b9ddba060e363c9d30",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4896,
+  "max_new_tokens": 768,
+  "seconds": 18.8,
+  "peak_mem_gb": 9.57,
+  "answer": "近处的树木用笔细腻，墨色较淡，轮廓清晰。远处的山体用笔粗犷，墨色较浓，轮廓模糊。",
+  "error": "",
+  "ts_cst": "2026-11-30 22:45:18"
+}

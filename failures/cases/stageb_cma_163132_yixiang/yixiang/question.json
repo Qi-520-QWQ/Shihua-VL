@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_163132_yixiang",
+  "artwork_id": "cma_163132",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "上部端坐、侍立的人物与下方人物的组合，可能营造怎样的氛围或象征意味？请结合姿态、空间安排等画面依据作答，允许多种合理解读。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/2004.1.33",
+    "image_url": "https://openaccess-cdn.clevelandart.org/2004.1.33/2004.1.33_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/2004.1.33"
+  },
+  "catalogue_title": "Album of Daoist and Buddhist Themes: Kings of Hells: Leaf 33"
+}

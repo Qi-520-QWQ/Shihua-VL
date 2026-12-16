@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_167661_mingwu",
+  "artwork_id": "cma_167661",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "a36ba73ef0deeda4eb49ac25484e5e8f7b07a2ec535f4a7f924599b6f9d0ab81",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4864,
+  "max_new_tokens": 768,
+  "seconds": 27.7,
+  "peak_mem_gb": 9.53,
+  "answer": "左侧画幅中主像下方的动物是大象，位于主像的右下方，呈跪坐姿态，面向主像。右侧画幅中主像下方的动物也是大象，位于主像的左下方，同样呈跪坐姿态，面向主像。\n\n这些大象可能象征着佛教中的吉祥与智慧，常见于佛像周围，传达出对佛祖的尊敬与祈愿。这种图像传统在中国佛教艺术中非常常见，尤其是在唐宋时期，象作为吉祥物的形象被广泛使用。",
+  "error": "",
+  "ts_cst": "2026-12-01 13:53:59"
+}

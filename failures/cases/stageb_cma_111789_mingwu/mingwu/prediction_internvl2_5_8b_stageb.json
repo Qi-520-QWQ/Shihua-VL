@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_111789_mingwu",
+  "artwork_id": "cma_111789",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "8ebb38be742960c46abf3a3d30d85aeeda9038b6c3ad7a540170c553613c835f",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 10,
+  "max_new_tokens": 768,
+  "seconds": 75.6,
+  "peak_mem_gb": 12.2,
+  "answer": "这幅画中的长杆支撑的器物位于人马队伍的上方，外形特征是一个圆形的伞盖。这种伞盖通常被称为“华盖”，是一种古代的仪仗用具，用于遮阳或象征地位。华盖常用于皇家或高官的出行，象征着尊贵和权威。\n\n具体位置：华盖位于画面右侧，由一根长杆支撑，位于人马队伍的上方。\n\n关联的出行传统或仪仗形制：华盖通常与古代的皇家或高官的出行有关，用于显示身份和地位。这种形制在古代中国常用于仪仗队中，以彰显尊贵和权威。",
+  "error": "",
+  "ts_cst": "2026-11-20 20:03:59"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_144829_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言“溪瀑从山顶倾泻而下”“水流湍急”“形成一道道瀑布”，与参考“溪瀑沿岩隙向下延伸”（单股溪瀑、未言山顶与湍急）相悖或无据，属具体的画面错断；“人物位于画面下方且在欣赏景观”亦无参考依据；遗漏山石占主体、题诗内容只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "命中山石与人物尺度悬殊、整体宁静深远等部分意境，但未说明山石占据主体、溪瀑沿岩隙下落及题诗内容，并无依据地断言溪瀑湍急、人物位于画面下方且在欣赏景观。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "命中了山石巨大与人物微小的尺度反差，但完全遗漏了题诗内容（飞瀑涤尘、琴应松风）以及山石占据画面主体等关键事实。"
+  }
+}

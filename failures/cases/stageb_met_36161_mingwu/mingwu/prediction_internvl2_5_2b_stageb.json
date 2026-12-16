@@ -1,0 +1,19 @@
+{
+  "id": "stageb_met_36161_mingwu",
+  "artwork_id": "met_36161",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "3fa8aeb4bb0b4d0715f54e0274077aab65de523c528a8c8d9cdd8c15f75f5ffe",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 9,
+  "max_new_tokens": 768,
+  "seconds": 9.2,
+  "peak_mem_gb": 6.34,
+  "answer": "画中最显眼的花卉是牡丹。花瓣浓密，花蕊明显，位于画面左侧中部。牡丹在中国传统文化中象征富贵和繁荣，常作为高雅、尊贵的象征，出现在多种题材的绘画和文学中。",
+  "error": "",
+  "ts_cst": "2026-11-19 10:35:00"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_141200_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言人物“低头沉思”，参考未记人物姿态，属无据的具体姿态断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答只泛泛谈姿态、留白与孤立，未命中赤足、细芦平衡、题诗风浪、馆方万物皆幻等核心事实，且编造'低头沉思'等画面细节，属幻觉。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "回答通篇为泛化赏析，未命中达摩、赤足、立于细芦、大片留白、馆方禅意解读及题诗风浪等核心事实。"
+  }
+}

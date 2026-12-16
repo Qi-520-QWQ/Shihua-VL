@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_36161_bimo",
+  "artwork_id": "met_36161",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "3fa8aeb4bb0b4d0715f54e0274077aab65de523c528a8c8d9cdd8c15f75f5ffe",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 9,
+  "max_new_tokens": 768,
+  "seconds": 93.5,
+  "peak_mem_gb": 11.68,
+  "answer": "这幅中国古画展示了花瓣与叶片在笔触、色彩浓淡和边缘处理上的明显差异。\n\n1. **笔触**：\n   - **花瓣**：花瓣的笔触较为细腻，线条柔和，呈现出轻盈的质感。\n   - **叶片**：叶片的笔触较为粗犷，线条较为硬朗，表现出叶脉的清晰结构。\n\n2. **色彩浓淡**：\n   - **花瓣**：花瓣的颜色较为浓重，尤其是靠近花心的部分，色彩较深，边缘逐渐变淡。\n   - **叶片**：叶片的颜色较为清淡，整体色调较为均匀，没有明显的色彩渐变。\n\n3. **边缘处理**：\n   - **花瓣**：花瓣的边缘处理较为柔和，呈现出自然的过渡，没有明显的硬边。\n   - **叶片**：叶片的边缘处理较为清晰，有明显的轮廓线，边缘较为分明。\n\n这些差异使得花瓣显得柔美，叶片显得坚韧，整体画面富有层次感。",
+  "error": "",
+  "ts_cst": "2026-11-24 22:53:53"
+}

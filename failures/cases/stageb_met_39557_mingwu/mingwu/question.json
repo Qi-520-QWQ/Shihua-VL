@@ -1,0 +1,17 @@
+{
+  "id": "stageb_met_39557_mingwu",
+  "artwork_id": "met_39557",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画中林木间可辨认的人工构筑物是什么？请指出其位置，并结合可见的外形与结构，说明它体现了何种传统建筑形制。",
+  "split": "val",
+  "source": {
+    "institution": "met",
+    "object_url": "https://www.metmuseum.org/art/collection/search/39557",
+    "image_url": "https://images.metmuseum.org/CRDImages/as/original/DP-36007-002.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (Met Open Access: object isPublicDomain=true)",
+    "rights_evidence": "https://www.metmuseum.org/art/collection/search/39557"
+  },
+  "catalogue_title": "Wooded Mountains at Dusk"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_145010_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测将人物位置断言为“中央偏左”，与参考“中部偏下”相矛盾（同 2B 线 145987_mingwu 位置误判先例）；“可能指向汉服或袈裟”为 hedged 表述且袈裟方向正确，不计；遗漏肩侧裹合、翻折搭叠、衣摆右展、释迦出山、单人立像、不能确认制式只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅提到长袍、衣缘、衣褶和袈裟可能，遗漏位置、肩侧向胸前披裹、翻折搭叠、衣摆右展、释迦出山、单人立像及不能确认制式等关键事实，且将位置误作中央偏左、泛称汉服，属编造/偏离。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "仅命中了长袍、衣褶下垂及可能指向袈裟等部分事实，遗漏了画面位置偏下、肩胸翻折搭叠、衣摆右展、馆方释迦出山说明及无法确认具体制式等大量核心事实。"
+  }
+}

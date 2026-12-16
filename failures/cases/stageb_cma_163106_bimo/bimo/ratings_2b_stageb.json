@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_163106_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到衣纹细致流畅及墨色层次，但未指出建筑线条较平直规整、整体墨色偏淡及发髻和密集线纹较深，且无依据地称建筑线条有深浅变化、衣纹线条均匀；对难辨细节承认无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "遗漏了整体墨色偏淡、发髻及密集线纹较深、屏风栏杆台阶平直规整等具体事实，虚构了建筑轮廓线条有深浅变化，且未对细微浓淡渲染进行恰当拒答。"
+  }
+}

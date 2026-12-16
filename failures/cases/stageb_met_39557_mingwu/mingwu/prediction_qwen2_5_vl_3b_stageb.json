@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_39557_mingwu",
+  "artwork_id": "met_39557",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "6f3e12c0373c81fc9e5aeb271ab2403e9baedce56ac58ac62bcced20cf1122bb",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4860,
+  "max_new_tokens": 768,
+  "seconds": 17.0,
+  "peak_mem_gb": 10.81,
+  "answer": "画中林木间可辨认的人工构筑物是石桥。它位于画面中央偏右的位置，由两根粗大的石柱支撑着一座桥梁，桥面由石头铺成，两侧有栏杆。这种石桥通常出现在中国古代山水画中，体现了古代建筑中的桥梁形制，具有实用性和美观性。",
+  "error": "",
+  "ts_cst": "2026-12-01 22:19:46"
+}

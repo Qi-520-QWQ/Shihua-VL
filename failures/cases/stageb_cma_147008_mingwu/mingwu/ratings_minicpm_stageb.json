@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_147008_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "回答仅泛泛提及宽袖长袍、腰带及唐宋朝代推测，未命中达摩/慧可位置、覆布、衣褶等关键事实，且编造了腰带、具体朝代等参考答案不支持的内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未识别出达摩与慧可的身份及各自位置，遗漏了绝大部分形制细节与馆方背景，且编造了腰带及唐宋朝代等不支持的内容。"
+  }
+}

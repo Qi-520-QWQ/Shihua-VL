@@ -1,0 +1,41 @@
+{
+  "id": "stageb_cma_132015_mingwu",
+  "answer": "画中人物所持可辨为一根细长的行杖（手杖），但仅凭画面不能确认其材质。它位于画面中下部的人物身前，杖身近直，由左下向右上斜伸，人物将它斜持在手。结合馆方所述林逋在月光下行走、观看梅树的情境，这一姿态可理解为诗人隐士携杖漫步、赏梅的图式。",
+  "required_facts": [
+    "所持物从画面形态上可辨为行杖。",
+    "行杖位于画面中下部人物身前。",
+    "杖身细长。",
+    "杖身近直。",
+    "人物将行杖由左下向右上斜持。",
+    "仅凭画面不能确认行杖的材质。",
+    "馆方描述林逋在月光下行走。",
+    "馆方描述林逋观看梅树。",
+    "持杖姿态可理解为诗人隐士携杖赏梅的图式。"
+  ],
+  "forbidden_claims": [
+    "所持物是笛子，人物正在吹奏。",
+    "所持物是宝剑，人物正在挥剑。",
+    "所持物是钓竿，人物正在垂钓。",
+    "细长物件位于画面左上方的题字旁。",
+    "人物将行杖竖直高举于头顶。",
+    "仅凭画面可以确定行杖为竹制。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1954.582",
+      "page": "CMA 馆方页",
+      "quote": "This hanging scroll depicts the poet walking in the moonlight and looking at the plum tree, a scene described in his most well-known poem on plum blossoms."
+    },
+    {
+      "url": "https://clevelandart.org/art/1954.582",
+      "page": "CMA 馆方页",
+      "quote": "Lin Bu withdrew from prestigious government service and lived as a hermit by the West Lake in Hangzhou."
+    }
+  ],
+  "accepted_variants": [
+    "所持物可辨作长杖或手杖。",
+    "细长而较直的杖斜置于人物身前，从左下伸向右上。",
+    "结合林逋月下观梅的情境，可联系到隐士携杖漫步游赏的形象。",
+    "画面不足以确定这根杖的具体材质。"
+  ]
+}

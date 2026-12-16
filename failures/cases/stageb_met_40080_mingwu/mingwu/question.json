@@ -1,0 +1,17 @@
+{
+  "id": "stageb_met_40080_mingwu",
+  "artwork_id": "met_40080",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画中主要的花木是什么，位于画面的哪些部位？请结合花朵与枝干的可见细节，说明其指向哪类传统花木题材。",
+  "split": "train",
+  "source": {
+    "institution": "met",
+    "object_url": "https://www.metmuseum.org/art/collection/search/40080",
+    "image_url": "https://images.metmuseum.org/CRDImages/as/original/DP258037.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (Met Open Access: object isPublicDomain=true)",
+    "rights_evidence": "https://www.metmuseum.org/art/collection/search/40080"
+  },
+  "catalogue_title": "Fragrant Snow at Broken Bridge"
+}

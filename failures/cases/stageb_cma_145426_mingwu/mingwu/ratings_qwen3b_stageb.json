@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_145426_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "只提到正脊，未命中屋舍位置、瓦顶与木柱等必要事实，并无依据地断言正脊形制及其用途。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未命中参考答案与事实清单中的任何关键细节，且臆造了正脊及宫殿庙宇建筑形制的相关内容。"
+  }
+}

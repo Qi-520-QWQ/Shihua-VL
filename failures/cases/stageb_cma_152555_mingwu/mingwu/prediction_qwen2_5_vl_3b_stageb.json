@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_152555_mingwu",
+  "artwork_id": "cma_152555",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "6bd460a60e23d8495d872337de3127abc8c7263270a687241bdc4ec3a34d0e49",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4944,
+  "max_new_tokens": 768,
+  "seconds": 31.5,
+  "peak_mem_gb": 10.05,
+  "answer": "画中左侧有一处可辨认的临水构筑物，它是一条小桥。根据其轮廓和结构细节，可以判断它对应的是“虹桥”或“拱桥”的传统形制。虹桥通常由两根或多根柱子支撑，中间有桥梁连接两岸，具有独特的美感和功能性。",
+  "error": "",
+  "ts_cst": "2026-12-10 11:43:44"
+}

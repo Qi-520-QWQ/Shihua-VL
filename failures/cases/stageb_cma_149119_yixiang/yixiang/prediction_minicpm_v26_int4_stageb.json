@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149119_yixiang",
+  "artwork_id": "cma_149119",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "24fd74ff628c994ca4fdd018ed1a33b471054383226027bb4949c41b080852dd",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 18.4,
+  "peak_mem_gb": 6.86,
+  "answer": "这幅中国古画通过人物活动与屋舍布局共同营造出一种宁静和谐的氛围。画中人物从事着各种日常活动，如读书、交谈、劳作等，显示出一种悠闲自得的生活状态。屋舍布局错落有致，既有独立的建筑，也有相连的庭院，体现了中国古代建筑的雅致与和谐。画中树木、花草等自然元素的点缀，进一步增强了宁静的氛围。整体来看，这幅画可能意在表现一种理想化的田园生活，强调人与自然的和谐共处。",
+  "error": "",
+  "ts_cst": "2026-11-23 00:28:45"
+}

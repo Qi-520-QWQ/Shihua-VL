@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36015_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "回答泛泛提到鸟羽线条淡雅、花枝深墨和粉绿设色，但未命中翅羽细淡分羽片、鸟身浅白、喙眼墨深、花枝灰褐、叶淡灰绿、花瓣浅白带粉、花心红点等具体事实，且臆测鸟羽淡粉色与花枝墨色浓重不准确，含编造描述。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "回答多为泛泛套话，遗漏了鸟喙与眼墨色较深、花心红点、翅羽勾勒羽片轮廓等具体事实，且误将淡粉色归为鸟羽设色。"
+  }
+}

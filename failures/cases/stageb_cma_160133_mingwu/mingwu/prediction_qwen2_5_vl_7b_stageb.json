@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_160133_mingwu",
+  "artwork_id": "cma_160133",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "f35be587e4496ee42f0ed766c725ee6d33844e4b5fa61018160f2bc44abfad3d",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4992,
+  "max_new_tokens": 768,
+  "seconds": 22.5,
+  "peak_mem_gb": 9.72,
+  "answer": "画面中轮廓曲折、带有孔洞的物象是石头，位于画面中央偏下下方的位置。根据其外形特征，这种石头可以联想到中国传统园林中的假山石，通常用于营造自然景观，增加画面的层次感和观赏性。",
+  "error": "",
+  "ts_cst": "2026-12-01 13:44:46"
+}

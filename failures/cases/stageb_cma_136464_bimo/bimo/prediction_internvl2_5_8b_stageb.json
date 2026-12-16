@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_136464_bimo",
+  "artwork_id": "cma_136464",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c380bdfc1357acca5083ec93984433fe066ef6f9e93af2b7f8732798d2a22974",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 13,
+  "max_new_tokens": 768,
+  "seconds": 43.7,
+  "peak_mem_gb": 13.97,
+  "answer": "这幅画中的动物身体与树干、枝叶在描绘上有以下差异：\n\n1. **线条**：\n   - 动物的身体线条较为柔和、流畅，尤其是猪的线条，显得圆润自然。\n   - 树干和枝叶的线条则较为刚硬，有明显的转折和起伏，表现出树干的粗壮和枝干的延展。\n\n2. **墨色层次**：\n   - 动物的身体用墨色较为均匀，没有明显的层次变化，显得较为单一。\n   - 树干和枝叶的墨色层次丰富，有深浅变化，表现出树皮的质感和叶子的层次感。\n\n3. **疏密安排**：\n   - 动物的身体描绘较为集中，线条和墨色较为密集，显得紧凑。\n   - 树干和枝叶的描绘较为分散，线条和墨色较为稀疏，显得自然。\n\n这些差异使得动物与自然环境在画面中形成对比，增强了画面的生动感和层次感。",
+  "error": "",
+  "ts_cst": "2026-11-21 14:12:25"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149119_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答未命中蚕织劳作、敞开屋顶并置等核心事实，且编造了读书写字、仆役、池塘走廊等画面细节，属于幻觉。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答完全脱离蚕织劳作和敞开式屋顶布局等核心事实，编造了文人雅士、仆役、走廊小院等虚构细节。"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36161_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "仅提到绿色叶片、留白及宁静氛围，未命中花朵位置与粉红色、叶丛方向和下垂叶尖、弧形呼应及馆方寓意；还无依据地称花朵红色、花叶分布均匀且有黄色花蕊。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅命中了叶片绿色、花朵饱满等极少数事实，遗漏了扇面构图、位置朝向、叶片下垂及馆方寓意等绝大多数关键细节，且臆造了黄色花蕊等未支持内容。"
+  }
+}

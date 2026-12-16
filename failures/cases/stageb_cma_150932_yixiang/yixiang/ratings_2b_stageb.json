@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_150932_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言“细小的船只和树木点缀其间”，参考的画面内容只有上部群峰、浅淡区域与中下部一叶小舟，并无树木，属无据的具体内容断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到空阔区域、细小船只与山体的尺度对比及宁静空灵意境，但未明确指出上部山峰墨色较重、部分山体下部隐入浅淡处及小舟位于中部偏下；另称树木点缀画面，属于参考答案不支持的细节。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答泛泛空洞，未结合画面具体细节指出上部山峰墨色重、下部隐入浅淡以及小舟在中下部等关键事实，仅命中物象尺度的对比关系。"
+  }
+}

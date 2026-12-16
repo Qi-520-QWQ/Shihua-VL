@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_152556_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "仅命中禽鸟头部深色、腹部橙色及色彩对比等部分事实；将枝干说成线条柔和、花瓣与枝干均淡雅，并称禽鸟背部为黑色羽毛，缺乏参考支持且与枝干硬朗等事实不符，未说明细密羽纹、尾羽线纹及翼部浅白斑。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "大量缺失枝干与花瓣的具体用线、墨色和设色事实，错误断言枝干线条柔和墨色淡雅，仅模糊提及禽鸟头部与腹部色彩。"
+  }
+}

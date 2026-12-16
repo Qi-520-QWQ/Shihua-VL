@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_143462_bimo",
+  "artwork_id": "cma_143462",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "花瓣、花蕊和叶片的用线与墨色有何差异，疏密安排和留白又如何组织画面？请依据可见细节说明，不能辨明的笔墨或设色可答“无法判断”。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1967.36",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1967.36/1967.36_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1967.36"
+  },
+  "catalogue_title": "Ink Flowers"
+}

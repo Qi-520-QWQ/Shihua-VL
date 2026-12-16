@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_150932_mingwu",
+  "artwork_id": "cma_150932",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "df41bf7efa96cfd244ced06c5f75cc1e5efae86e19747c3cff106635835a50e6",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 10,
+  "max_new_tokens": 768,
+  "seconds": 10.4,
+  "peak_mem_gb": 6.53,
+  "answer": "画中横向细长、带有竖向构件的物象是舟。它位于画面的中部偏下位置，靠近前景。这种形制和构图是典型的文人画风格，可能对应于折扇形制。",
+  "error": "",
+  "ts_cst": "2026-11-19 10:21:13"
+}

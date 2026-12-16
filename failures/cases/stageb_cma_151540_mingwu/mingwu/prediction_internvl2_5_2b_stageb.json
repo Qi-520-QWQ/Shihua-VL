@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_151540_mingwu",
+  "artwork_id": "cma_151540",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "70dc9620f21acdc6397e657910bc82dc66bbf7f3af03645e1b7ddb9be4f4ba3f",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 10,
+  "max_new_tokens": 768,
+  "seconds": 10.3,
+  "peak_mem_gb": 6.53,
+  "answer": "画中与坐者手部动作相关的长条形器物是“拍子”，位于画面左侧的中轴线上。根据人物姿态，坐着的人似乎在打拍子，可能指向传统音乐活动。",
+  "error": "",
+  "ts_cst": "2026-11-19 10:22:30"
+}

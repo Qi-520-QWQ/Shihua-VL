@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_135964_bimo",
+  "artwork_id": "cma_135964",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "cf9fb4515ab2f3b20670f9ecf2ce5323dc611f8745345a82074ee54f9580fc91",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4940,
+  "max_new_tokens": 768,
+  "seconds": 22.2,
+  "peak_mem_gb": 10.92,
+  "answer": "1. 山体轮廓与坡面墨痕在粗细、浓淡和疏密上的可见特点：\n   - 粗细：山体轮廓较为清晰，线条较为粗犷。\n   - 浓淡：坡面墨痕较深，表现出山体的立体感和质感。\n   - 疏密：山体轮廓和坡面墨痕分布较为均匀，没有明显的疏密变化。\n\n2. 留白如何参与远近层次的组织：\n   - 留白在画面中起到了重要的作用，通过留白可以区分远近层次。远处的山峰和树木被留白所遮挡，使得它们显得模糊而深远，而近处的山体和树木则清晰可见，形成了明显的空间感和透视效果。\n\n3. 分辨不清的细节：\n   - 无法判断。由于画面中的细节较为复杂，且部分区域被留白遮挡，因此有些细节可能难以辨认清楚。",
+  "error": "",
+  "ts_cst": "2026-12-02 11:29:25"
+}

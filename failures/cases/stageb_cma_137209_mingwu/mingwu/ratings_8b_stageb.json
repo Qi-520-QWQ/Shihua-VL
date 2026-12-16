@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137209_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测将小竹关联为“竹林”母题，与参考“墨竹”表现形制及“枯木竹石”母题不符，属具体母题误判；遗漏枯木下端、石块上方及枝叶具体形态只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "识别为竹且大致指出画面右下，但未说明枯木下端、石块上方及枝叶具体形态，也未联系墨竹或枯木竹石；“竹林”母题与参考答案不符，且品格寓意无依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "命中了植物是竹及大致位于右下方，但遗漏了枯木、石块等参照物，且错误关联为“竹林”母题而非“墨竹”或“枯木竹石”母题。"
+  }
+}

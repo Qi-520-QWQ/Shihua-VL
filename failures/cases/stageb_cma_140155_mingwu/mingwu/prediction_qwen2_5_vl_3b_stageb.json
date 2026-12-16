@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_140155_mingwu",
+  "artwork_id": "cma_140155",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "6579d679fee8982eaa3ccd81c6b01a90287b1120eda111b040454d76e73a0651",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4872,
+  "max_new_tokens": 768,
+  "seconds": 13.1,
+  "peak_mem_gb": 10.82,
+  "answer": "画中林木掩映处的人工构筑物是桥梁，具体位于山间小溪之上。从其可见的轮廓与结构细节来看，它可能对应古代的石桥或木桥形制。",
+  "error": "",
+  "ts_cst": "2026-12-02 11:48:35"
+}

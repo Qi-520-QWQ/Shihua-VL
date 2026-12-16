@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149956_bimo",
+  "artwork_id": "cma_149956",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c2c403e8ef4c9065a181caaba33458e255470431053767d892bad4af88123150",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 3796,
+  "max_new_tokens": 768,
+  "seconds": 19.9,
+  "peak_mem_gb": 9.39,
+  "answer": "画中人物、树木与坡地在用线、墨色浓淡及设色上有以下可见差异：\n\n1. **人物**：\n   - 左侧的人物线条较为粗细不均，有些地方显得较淡，而右侧的人物线条则更为细腻，颜色也更丰富。\n   - 右侧的几个人物穿着色彩鲜艳的衣服，尤其是中间的男子，他的衣服颜色较为明亮，与背景形成对比。\n\n2. **树木**：\n   - 左侧的树木线条较为简洁，颜色较淡，给人一种疏朗的感觉。\n   - 右侧的树木线条较为细致，颜色较深，显得更加茂密和立体。\n\n3. **坡地**：\n   - 左侧的坡地线条较为平缓，颜色较淡，给人一种平坦的感觉。\n   - 右侧的坡地线条较为陡峭，颜色较深，显得更加崎岖和立体。\n\n这些差异使得画面中的各个部分在视觉上形成了鲜明的对比和层次感。",
+  "error": "",
+  "ts_cst": "2026-12-01 21:45:29"
+}

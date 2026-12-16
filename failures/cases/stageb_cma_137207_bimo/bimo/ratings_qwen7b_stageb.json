@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137207_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答仅泛泛提到用笔墨色并正确提及左侧留白开阔，但把下方物象误作小树，未命中枝梢横斜细线、针叶深墨成簇、主干淡灰断续及浓黑短笔、山石折转边线与宽重墨迹、基部尖状浓墨等关键事实，且关于右侧山石虚实对比属无据编造。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "待评回答将下方山石严重误判并编造为小树，且对枝叶和主干的墨色用笔描述完全背离事实，仅命中了左侧留白使画面开阔疏朗的部分。"
+  }
+}

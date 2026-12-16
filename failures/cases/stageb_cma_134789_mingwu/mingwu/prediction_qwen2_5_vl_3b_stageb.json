@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_134789_mingwu",
+  "artwork_id": "cma_134789",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "a3b96b7b59baa9f6ccc76ed13dba432b14d49f0cf20f7cc53b95cdb020459d5d",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5088,
+  "max_new_tokens": 768,
+  "seconds": 20.1,
+  "peak_mem_gb": 11.15,
+  "answer": "画面中，端坐人物身下的物件是宝座。宝座位于画面中央偏右的位置，呈方形，由四根柱子支撑。宝座上坐着一个身穿红色长袍的人物，周围环绕着众多侍从和神灵。宝座的设计简洁而庄重，体现了古代皇权的象征。\n\n根据宝座的形状和设计，可以推测它可能指向一种传统的皇家或神祇的座位形象。在中国古代艺术中，宝座常被用来象征权力和地位，尤其是在宗教和神话故事中。这种座位通常由四根柱子支撑，象征着稳定和权威。因此，画面中的宝座很可能代表了某种神圣或尊贵的身份，与画面中的人物身份相呼应。",
+  "error": "",
+  "ts_cst": "2026-12-01 21:30:34"
+}

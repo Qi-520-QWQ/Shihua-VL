@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_138688_mingwu",
+  "artwork_id": "cma_138688",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "b2a3dbc5b39b1b336f0deea0b57613b8f7cc226c0f841f50d9d1fc1ac9cbbbe3",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4872,
+  "max_new_tokens": 768,
+  "seconds": 21.4,
+  "peak_mem_gb": 9.54,
+  "answer": "树下中的人物身前有一张小桌，桌上放着一个红色的盘子。根据其外形和使用情境，可以推测这是是一张传统的茶几或供桌，用于放置供品或进行宗教仪式。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:37:26"
+}

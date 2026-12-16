@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_160138_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到中段偏左的构筑物，但未说明其与右下方茅舍不同，并擅自推断为乡村住宅或农舍及其建筑风格，且未承认用途和形制无法确认。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅指出了大致位置和数量，未说明与右下茅舍的区别，且未按要求承认形制与用途无法确认，反而臆测其为居住用乡村住宅或农舍。"
+  }
+}

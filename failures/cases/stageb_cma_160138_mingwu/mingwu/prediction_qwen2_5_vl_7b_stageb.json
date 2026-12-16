@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_160138_mingwu",
+  "artwork_id": "cma_160138",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c2a35771a63f1f876667e7230acf08c79bda662f7052d9465815eb2c0780e154",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4968,
+  "max_new_tokens": 768,
+  "seconds": 24.9,
+  "peak_mem_gb": 9.68,
+  "answer": "画面中段偏左、山坡间的一组人工构筑物是几座小屋。具体位置在画面中央偏左处，沿着山脊线分布。根据可见结构细节判断，这些小屋可能属于传统的中国建筑风格，具有典型的屋顶形式和墙壁结构。这种建筑形式常见于古代中国的乡村住宅，通常用于居住或作为小型农舍使用。",
+  "error": "",
+  "ts_cst": "2026-12-01 13:46:36"
+}

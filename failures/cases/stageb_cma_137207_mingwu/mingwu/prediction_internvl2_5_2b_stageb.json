@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_137207_mingwu",
+  "artwork_id": "cma_137207",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "14c998afd3aae42f054d390c599c1c31d6d15beef11035cdf1473ad84bd0299f",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 8.5,
+  "peak_mem_gb": 5.95,
+  "answer": "画中枝条横展、主干曲折的植物是松树。画面中的松树枝条横展，主干曲折，具有典型的“岁寒三友”特征，常见于文人画题材。松树常象征坚韧不拔、高洁孤傲的精神状态，指向传统文人画中的山水画题材。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:06:26"
+}

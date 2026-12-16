@@ -1,0 +1,33 @@
+{
+  "id": "stageb_met_36103_yixiang",
+  "answer": "层叠高起的群峰与山间细小、散落的屋舍形成对照，可读出山深人静、村居隐于山林的氛围。近景树木成丛，而山间及屋舍前方保留较大疏空，疏密相间使空间显得开阔、幽远。既可将它理解为安宁的山居，也可体会清寂、淡淡惆怅的意味，但不宜把一种联想视为唯一意旨。",
+  "required_facts": [
+    "画面中的群峰层叠高起。",
+    "屋舍相对群峰显得细小。",
+    "屋舍散布于山间。",
+    "近景树木成丛。",
+    "山间可见疏空区域。",
+    "屋舍前方可见疏空区域。",
+    "树木与疏空的对照可带来开阔幽远的感受。",
+    "画面可被解读为安宁的山居。",
+    "画面也可被解读为清寂而略带惆怅。"
+  ],
+  "forbidden_claims": [
+    "画面地势平坦，没有层叠的高峰。",
+    "屋舍密集连片，呈现喧闹拥挤的城市景象。",
+    "山石和树木填满画面，没有疏空区域。",
+    "这幅画唯一表现悲痛，安宁的山居解读必然错误。"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/36103",
+      "page": "Met 馆方页",
+      "quote": "In the eleventh century, an artist named Song Di painted a set of melancholy landscapes evoking the river watersheds of the Xiao and Xiang region in current-day Hunan Province, southwest China."
+    }
+  ],
+  "accepted_variants": [
+    "群峰与小屋的尺度对比，使人联想到幽静、远离喧嚣的山居。",
+    "树丛与较大面积的疏空相间，营造出疏朗、悠远的空间感。",
+    "情绪既可偏向宁静安适，也可偏向清寂惆怅，不必限定为一种读法。"
+  ]
+}

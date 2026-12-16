@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_139746_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到线条及疏密有变化，但未命中干笔飞白、竹兰疾笔、竹叶与枝叶线的粗细对比、具体墨色浓淡和枝条留白等事实；将粗线说成竹干、浓墨说成岩石阴影及淡墨说成亮面均无参考依据，也未说明单片叶子的细节无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答多为泛泛套话且细节与参考事实相反（如称细线表现竹叶），未命中干笔飞白、疾笔、粗细与浓淡的具体分布，亦未指出无法判断之处，并编造了岩石明暗等幻觉。"
+  }
+}

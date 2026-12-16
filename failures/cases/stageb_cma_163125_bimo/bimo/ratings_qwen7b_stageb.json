@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_163125_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到墨色整体偏淡及细微浓淡难辨，但断言衣褶线条粗细变化明显、主要衣褶线较粗且墨色均匀，缺少衣褶长弧与折角、卷曲线回旋及模糊处线宽变化无法判断等要点。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "待评回答错误地断言粗细变化明显、主要线条较粗且墨色无明显浓淡变化，且遗漏了衣褶的局部折角和卷曲线的回旋形态，但命中了整体墨色偏淡及承认细微浓淡难以分辨。"
+  }
+}

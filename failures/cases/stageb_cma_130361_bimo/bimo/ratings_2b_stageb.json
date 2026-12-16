@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_130361_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "命中了近处墨色较浓、轮廓较清楚、远处较淡较模糊及空间层次等要点，但无依据地断言近处线条粗重、笔触有力且细节丰富，远处笔触细腻；也未说明缩图不足以判断具体运笔方式和皴法。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答指出了近浓远淡、轮廓虚实及空间层次，但未说明缩图无法判断具体运笔方式与皴法，且臆造了远处笔触细腻等细节。"
+  }
+}

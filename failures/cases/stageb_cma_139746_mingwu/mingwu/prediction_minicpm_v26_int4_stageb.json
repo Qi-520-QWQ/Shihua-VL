@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_139746_mingwu",
+  "artwork_id": "cma_139746",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "541d6e203ca5758eb549a8cb921e57320743a8b034910b9130e0498334f42c3e",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 21.5,
+  "peak_mem_gb": 6.49,
+  "answer": "绘画部分中，枝端成簇生长、叶形尖长的植物是竹子。竹子在画面中的位置位于右下角，靠近画面边缘。竹子的辨认依据包括其典型的节段状茎干和尖长的叶子。竹子在中国传统文化中象征着坚韧和高洁，常被用来表达对品格的赞美。在画面中，竹子与岩石的组合可能指向了“竹石图”这一传统题材，这种题材在中国绘画中常见，旨在表现自然的宁静与和谐。",
+  "error": "",
+  "ts_cst": "2026-11-29 08:40:03"
+}

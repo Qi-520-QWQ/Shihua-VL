@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137203_bimo",
+  "artwork_id": "cma_137203",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c6bdbedd45b156cb04ee21e93a9e28007405bd7e90e1956655994cc1740fedd1",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 42.2,
+  "peak_mem_gb": 10.76,
+  "answer": "这幅中国古画展示了近处树石与远处山峰在笔线、墨色和设色上的差异，这些差异有助于组织空间层次。\n\n1. **笔线**：\n   - 近处树石：笔线较为粗重，线条较为密集，表现出树木的质感和立体感。\n   - 远处山峰：笔线较为纤细，线条较为稀疏，表现出远山的朦胧感。\n\n2. **墨色**：\n   - 近处树石：墨色较浓，层次分明，表现出树木的厚重感和细节。\n   - 远处山峰：墨色较淡，层次模糊，表现出远山的虚幻感。\n\n3. **设色**：\n   - 近处树石：设色较为丰富，色彩较为饱满，表现出树木的生机。\n   - 远处山峰：设色较为简单，色彩较为单一，表现出远山的静谧感。\n\n这些差异通过近重远轻、近浓远淡的处理方式，有效地组织了画面的空间层次，使观者能够感受到空间的深度和远近关系。",
+  "error": "",
+  "ts_cst": "2026-11-21 14:18:35"
+}

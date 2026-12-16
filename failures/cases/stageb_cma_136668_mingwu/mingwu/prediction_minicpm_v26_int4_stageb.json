@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_136668_mingwu",
+  "artwork_id": "cma_136668",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "3f05b4b8c9981b424989875d30fe1dfdad470e5704c39bdb9713a092265aa8c2",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 13.4,
+  "peak_mem_gb": 6.67,
+  "answer": "画面中可辨认的器物是一把长矛。它位于画面的中间部分，由一个持矛的人物手持。长矛是一种传统的武器，通常用于古代战争和狩猎。它的长杆和尖头设计表明它可能用于刺击敌人或猎物。这种武器的描绘反映了中国古代军事和狩猎文化，可能指向了特定的历史时期或军事传统。",
+  "error": "",
+  "ts_cst": "2026-11-23 00:49:26"
+}

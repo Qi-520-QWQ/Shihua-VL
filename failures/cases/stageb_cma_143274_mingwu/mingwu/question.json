@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_143274_mingwu",
+  "artwork_id": "cma_143274",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画中人物身旁竖起的细长器物是什么？请指出其具体位置与顶端、杆身的可见细节，并说明它可能对应何种传统形制。",
+  "split": "test",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1967.211",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1967.211/1967.211_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1967.211"
+  },
+  "catalogue_title": "The Second Coming of the Fifth Patriarch"
+}

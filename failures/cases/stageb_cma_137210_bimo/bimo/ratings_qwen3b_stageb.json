@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137210_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "命中近密远疏、近浓远淡及其形成空间感等事实，但编造近山鲜艳绿色和蓝色、远山淡绿色等设色细节，且未提山体叠置与大片浅色水面。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答出了近密远疏、近浓远淡对空间层次的作用，但遗漏了前后叠置、浅色水面等事实，且捏造近山颜色鲜艳（绿、蓝色），存在明显设色幻觉。"
+  }
+}

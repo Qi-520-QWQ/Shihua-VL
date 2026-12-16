@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_147927_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称人物“站立于画面中央”，与参考“人物独自站在画幅下部”直接相悖，属具体的位置错断；“孤独独立、面对挑战”为宽泛象征联想不计；遗漏赞文内容、达摩的身份只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到了站立、空阔背景及宁静肃穆的氛围，但将人物说成位于画面中央，且未交代持钵执杖的左右手和慈笑；“孤独”及面对挑战、超脱等解读缺乏依据，未体现慈笑带来的温厚亲近感。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "命中了站立姿态、空阔背景及肃穆氛围，但遗漏了画幅下部、左手持钵、右手执杖、面带平和慈笑等画面关键细节。"
+  }
+}

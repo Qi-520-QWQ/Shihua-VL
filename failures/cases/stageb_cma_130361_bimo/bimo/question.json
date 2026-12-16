@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_130361_bimo",
+  "artwork_id": "cma_130361",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "画中近处与远处的山石、林木，在笔触、墨色和轮廓上有哪些可见差异，如何影响空间层次？若图像细节不足，可答“无法判断”并说明原因。",
+  "split": "test",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1953.126",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1953.126/1953.126_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1953.126"
+  },
+  "catalogue_title": "Streams and Mountains without End"
+}

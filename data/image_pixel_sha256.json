@@ -1,0 +1,605 @@
+{
+ "_comment": "Decoded-pixel SHA256 for the 120 locked Stage B images. Definition: sha256 of '<width>x<height> RGB\\n' followed by row-major RGB bytes (Pillow convert('RGB')). Used as a second acceptance channel when a museum re-encodes the JPEG container without changing pixels; file SHA256 (image.derived_sha256 in dataset_v0.jsonl) remains the primary check.",
+ "images": {
+  "cma_111789": {
+   "pixel_sha256": "28f56cf8a8f123d6526b10d5459287f0ab71b48fedc6e13c5089ca2a086a95e8",
+   "width": 3400,
+   "height": 3224
+  },
+  "cma_113945": {
+   "pixel_sha256": "6cabb6cf194f115cf20be90a679a71ea174bb81dd67579d5d566ea41c1f5b7f6",
+   "width": 3400,
+   "height": 605
+  },
+  "cma_129859": {
+   "pixel_sha256": "618cd7f0edd25ac503d622c026e4586ded2574e6e3738ea205d77af3b3d675dc",
+   "width": 3233,
+   "height": 3400
+  },
+  "cma_129861": {
+   "pixel_sha256": "d991c5b5556afd0c742621af70ce954cf3d5adfab864e014236a90df348d1a15",
+   "width": 3400,
+   "height": 2824
+  },
+  "cma_130361": {
+   "pixel_sha256": "23de1c2aff1aa9e1cfa8ee6768b2419c6b98a6fcf5ac99687e13fe9dae184b7c",
+   "width": 3400,
+   "height": 525
+  },
+  "cma_130496": {
+   "pixel_sha256": "fe7737af0ccf39043f2cb1fd6dea563261003e40d4670b6358f4656ca4c09bb5",
+   "width": 2078,
+   "height": 3400
+  },
+  "cma_130497": {
+   "pixel_sha256": "9cf88fb1f18b34ac9bef4537b615f7ee93ab3b00f00063e21394826c989abf8d",
+   "width": 3400,
+   "height": 447
+  },
+  "cma_132015": {
+   "pixel_sha256": "95c857630b48601d007b037924e801eda170b9c8bed9db89a32717249c0eb3b1",
+   "width": 1605,
+   "height": 3400
+  },
+  "cma_132017": {
+   "pixel_sha256": "2519250da29791c1f198ab1d8f304d72e7375a466678e3c512879f1d1d9b2495",
+   "width": 916,
+   "height": 3400
+  },
+  "cma_132308": {
+   "pixel_sha256": "48b0d74e807db4a508f4724c15b9c66fc6b00b376a5f8293924d33e60e2c1b8a",
+   "width": 3400,
+   "height": 110
+  },
+  "cma_132908": {
+   "pixel_sha256": "445dcd03af4bd9d2c05342af36bd931413a60014d546a3e61aab74909df2aa8a",
+   "width": 1468,
+   "height": 3400
+  },
+  "cma_134789": {
+   "pixel_sha256": "b68af3918a3e550fc622348d2728fc5e54e0041fed063bc21c4393085b62cc85",
+   "width": 3400,
+   "height": 384
+  },
+  "cma_135430": {
+   "pixel_sha256": "6bd73a4dc93bb91b2a85e2cd6ab4e81219010f80db13d2fda6ef7f48826a23ee",
+   "width": 2305,
+   "height": 3400
+  },
+  "cma_135595": {
+   "pixel_sha256": "e328e021425c3a6400ff1ecb3c631b2504fb193ddcbf7395eef4012b5b802d1e",
+   "width": 3400,
+   "height": 136
+  },
+  "cma_135953": {
+   "pixel_sha256": "c2aee689cc4b24afb44936944ae9b6562b4a3bdd4b3e3398bdd00c5b6f5e7fee",
+   "width": 3400,
+   "height": 826
+  },
+  "cma_135964": {
+   "pixel_sha256": "ceefe8728f4da3cd1596b8aa0e9230d2f5180e44f2db4a72218764171e5f3fd9",
+   "width": 3400,
+   "height": 473
+  },
+  "cma_136295": {
+   "pixel_sha256": "33f3c1739fb30b1fbf71fbe5513525270a6c3848a89a5901ec55894d07aa0342",
+   "width": 3400,
+   "height": 417
+  },
+  "cma_136463": {
+   "pixel_sha256": "3688705095a10f02272366d5d6b92a5685fad20d0f42ffc31bf846980e152979",
+   "width": 3400,
+   "height": 191
+  },
+  "cma_136464": {
+   "pixel_sha256": "5e09016e5ad49cac410e74c435455223a6bc52aecdf1a28ebf053757d294e7ec",
+   "width": 3400,
+   "height": 2823
+  },
+  "cma_136572": {
+   "pixel_sha256": "c327f38f68a90421b70085c0b02e5cc1fd022e19ad671ea37ccd1675f4a6167b",
+   "width": 1939,
+   "height": 3400
+  },
+  "cma_136668": {
+   "pixel_sha256": "aff45db6fca20672fb956505ce4026330770e438e49bda1dc19e12607aab4df8",
+   "width": 3400,
+   "height": 231
+  },
+  "cma_136759": {
+   "pixel_sha256": "add9ea9abcced3df3c6a1d1cb27073cef2749b719e75cdda6c3eddad52de5421",
+   "width": 3400,
+   "height": 2836
+  },
+  "cma_137121": {
+   "pixel_sha256": "9938fb52fe8dc95ee9b83570b2ffa77ed8f5eff58e533969fd6f5ba1eb9d706f",
+   "width": 1167,
+   "height": 3400
+  },
+  "cma_137125": {
+   "pixel_sha256": "9f316aaea2dd86533489c411dbb4c5acfcbc3c1b00c55b5fac9d27b9f41b4927",
+   "width": 1321,
+   "height": 3400
+  },
+  "cma_137203": {
+   "pixel_sha256": "e091af3493cb0ff561b027e34705db82516fb4077ba56bddb83909258150f76c",
+   "width": 3400,
+   "height": 2249
+  },
+  "cma_137204": {
+   "pixel_sha256": "45c145c3971df6db3f77f2cfc0ad8086f4bb785bbeda2f3b9473a4197512d17c",
+   "width": 3400,
+   "height": 2235
+  },
+  "cma_137205": {
+   "pixel_sha256": "886ef801268e1ebc05d1a2aa45b683b02afdab4b7c64a84454b4a04c472332b8",
+   "width": 3400,
+   "height": 2261
+  },
+  "cma_137206": {
+   "pixel_sha256": "41e5e5f1379613f16478a03c8a2c291017887e88afe978af2d6e7f4805acc03f",
+   "width": 3400,
+   "height": 2247
+  },
+  "cma_137207": {
+   "pixel_sha256": "dfcab8a0a141a242b4fc4f6ef9a0e0fe695aafdfdec1380e047e8a8f28a7e47d",
+   "width": 3400,
+   "height": 2235
+  },
+  "cma_137208": {
+   "pixel_sha256": "3454770cd53de3d914c39ffa1933dfd91167ef8d90a83f287966101abb4d76e1",
+   "width": 3400,
+   "height": 2248
+  },
+  "cma_137209": {
+   "pixel_sha256": "86b18a0a9271a4c2f829a8a2302dc541c358dbe58a1049f0b880e5c5e20919d9",
+   "width": 3400,
+   "height": 2241
+  },
+  "cma_137210": {
+   "pixel_sha256": "404d63673e28fb58d4b10648dc640eaecf9174717e56733ea3cc2405be00c13a",
+   "width": 3400,
+   "height": 2265
+  },
+  "cma_137211": {
+   "pixel_sha256": "600c7c55d8983eac296dd684e053797b905a08497bcd269a9f844100ee0b9ddf",
+   "width": 3400,
+   "height": 2255
+  },
+  "cma_137212": {
+   "pixel_sha256": "6e72eb8a31602990993633a7db5a4e44fa9a0ca959dc72d5faa0131e3dc0c1df",
+   "width": 3400,
+   "height": 2218
+  },
+  "cma_137217": {
+   "pixel_sha256": "91cdcf0854c8aeaf7a32405591689c7a1a2f3966e15f890f135ddc4780e98cde",
+   "width": 1662,
+   "height": 3400
+  },
+  "cma_138688": {
+   "pixel_sha256": "f1bbc8723cee855d242084a920243585649f4c2411f103020146f2c1c7d2e36d",
+   "width": 3400,
+   "height": 563
+  },
+  "cma_139448": {
+   "pixel_sha256": "9d3c9d2de3561d3a7a6f8a28b8ba3cfc6e9b80b94efd46069910738b5cb85b90",
+   "width": 3400,
+   "height": 213
+  },
+  "cma_139746": {
+   "pixel_sha256": "fc53f0964f1a5d035d607067ff5dfb6bcbb0a7c805242b26cf9b9227372f2c24",
+   "width": 3400,
+   "height": 226
+  },
+  "cma_139831": {
+   "pixel_sha256": "3d819a599e51b2f11378ceab4e11f53f37661830b8c58f1ccde9d216f75c23c6",
+   "width": 3400,
+   "height": 2802
+  },
+  "cma_140155": {
+   "pixel_sha256": "d6da1ed461e5c7d23f36657b261ad19604038df9480685c9fc420e84fc6c4d82",
+   "width": 2387,
+   "height": 3400
+  },
+  "cma_141186": {
+   "pixel_sha256": "8da6158d76df58036dbdecf9a51c272194a5fb179df3fdf61155978967e77a20",
+   "width": 3400,
+   "height": 709
+  },
+  "cma_141200": {
+   "pixel_sha256": "800bd82a45316d983baeb757c98e407b0c78096a0d1752e14906a360b16db3e8",
+   "width": 833,
+   "height": 3400
+  },
+  "cma_142641": {
+   "pixel_sha256": "164f6676a10acd1a4d723c99b62059c1680570f8dfe9803e37ea9d7c349d2df9",
+   "width": 1568,
+   "height": 3400
+  },
+  "cma_143237": {
+   "pixel_sha256": "e440dfe57ce7054a822880e63fc9b354e4075cdbbc8fb59f7659502fcf226108",
+   "width": 2088,
+   "height": 3400
+  },
+  "cma_143274": {
+   "pixel_sha256": "aaba9ef02ea6b1f3878b6c435960823097575a205b4da9e2c08af614c6bdc831",
+   "width": 3400,
+   "height": 2883
+  },
+  "cma_143462": {
+   "pixel_sha256": "96655ef41ee6dbcffc943d7c9904211f9b6aa372597cec309ed4bb512f66b858",
+   "width": 2048,
+   "height": 707
+  },
+  "cma_143776": {
+   "pixel_sha256": "918dce5a22c3d82c7f858a1a38663db7478a2c31e25072b0ebe38e90f9a05465",
+   "width": 1283,
+   "height": 3400
+  },
+  "cma_144829": {
+   "pixel_sha256": "b9757bd70c5c20b3ca0d54cb784c114bbc17d4f8ad8598199b52322a96d559e8",
+   "width": 1493,
+   "height": 3400
+  },
+  "cma_144920": {
+   "pixel_sha256": "93f66993ded9aebe9f33d6563643a1fdfebe5ed108d34e17f21cbefbdabd45b1",
+   "width": 1476,
+   "height": 3400
+  },
+  "cma_145010": {
+   "pixel_sha256": "e410eedd3261cfc9a42a8cf701ea15639148a67ec69e691343f2c9309a04cb09",
+   "width": 1518,
+   "height": 3400
+  },
+  "cma_145426": {
+   "pixel_sha256": "f9c6dad23f75e2eda97ee3240ea3186e92cf22344ea57a8a744e280e7db4a75f",
+   "width": 2086,
+   "height": 3400
+  },
+  "cma_145907": {
+   "pixel_sha256": "ab7c411f0f2485580b70a8faac8ed6a4ab0e3a38e0492cc39124af857b948cb1",
+   "width": 1313,
+   "height": 3400
+  },
+  "cma_145987": {
+   "pixel_sha256": "f0f7b70be0ef62485d57277fe0b4fb400bc52081b9863728ec803ced9b5e652d",
+   "width": 2015,
+   "height": 3400
+  },
+  "cma_146713": {
+   "pixel_sha256": "d70467f470beea9b3243352656d10dcd564916c59fcb78677285107393df7216",
+   "width": 1370,
+   "height": 3400
+  },
+  "cma_147008": {
+   "pixel_sha256": "4069cd857e06197210c04b1befb0068b0b7e43287e2fce4fd609e3ae80020674",
+   "width": 1073,
+   "height": 3400
+  },
+  "cma_147906": {
+   "pixel_sha256": "7fec21ff362af33ff488c57cb340a4daae316fe61341edff4bdb54a537c0d925",
+   "width": 1978,
+   "height": 3400
+  },
+  "cma_147927": {
+   "pixel_sha256": "7c4d52907e150011de09a242a6c1d6d75e45cf20ef4d5f73f94b4774928e69d3",
+   "width": 1450,
+   "height": 3400
+  },
+  "cma_147930": {
+   "pixel_sha256": "dec8894618b757abdf108d08f6b3a38ba0bd7821c9c8ebd8bae589a0f409f95d",
+   "width": 2681,
+   "height": 3400
+  },
+  "cma_147934": {
+   "pixel_sha256": "3a5f471d42c219eeb7d867a7438f089e0c452c58a58b10e6e3f69ab5a4e6d570",
+   "width": 1952,
+   "height": 3400
+  },
+  "cma_148395": {
+   "pixel_sha256": "fa9f882925569a2b8a28cbf2af6675edaf9cc4b27ca1dd59e9697c7b73533dac",
+   "width": 3400,
+   "height": 329
+  },
+  "cma_148671": {
+   "pixel_sha256": "12d88ed80da9f1c66c609e32b9929c33599018cf0475cf8b89e204f1468e4133",
+   "width": 1459,
+   "height": 3400
+  },
+  "cma_148851": {
+   "pixel_sha256": "0ee3070c5c658a82202c6dcfe3b69cb150fccac9a16d67866aea5a4c8ce0882c",
+   "width": 2082,
+   "height": 3400
+  },
+  "cma_148852": {
+   "pixel_sha256": "a01693cca16d868edb7fbf716bcd9766f47959d93191aa724c890ab7fde570ff",
+   "width": 1350,
+   "height": 3400
+  },
+  "cma_149076": {
+   "pixel_sha256": "7be5ee7fdc5d5ca2abd773d83ad032ea524357c4bcf50be78b6ec46e6062bdfd",
+   "width": 3400,
+   "height": 1950
+  },
+  "cma_149119": {
+   "pixel_sha256": "12f2afd63b7fed151db74e5e47a28333857ee979521e6b3bbaafb74dbae3d4d5",
+   "width": 3400,
+   "height": 299
+  },
+  "cma_149125": {
+   "pixel_sha256": "cc1f6efb59ee7497e63cb8014d0be847a80fb15f39896658ee7d26c35f434487",
+   "width": 1935,
+   "height": 3400
+  },
+  "cma_149390": {
+   "pixel_sha256": "0f335ef49b4b6900617f5582c557f5d5311da19009f0e0fef1be83b11b2a7028",
+   "width": 1390,
+   "height": 3400
+  },
+  "cma_149391": {
+   "pixel_sha256": "6b32f9ea4de662c80edf9552522bb338cdb08bdfe0e47ae8921a0a1406df540b",
+   "width": 1126,
+   "height": 3400
+  },
+  "cma_149412": {
+   "pixel_sha256": "086e6ea5edb09248ed9c034bd182b4c0387f3a83e432c8aa61651f044e9ca329",
+   "width": 2072,
+   "height": 3400
+  },
+  "cma_149413": {
+   "pixel_sha256": "25c3982eacfdddca1fc14494c579e4ff938e71129c8dcb67c86f1cd8b749aed9",
+   "width": 3400,
+   "height": 3258
+  },
+  "cma_149414": {
+   "pixel_sha256": "9f34d99831c62bf8ece85d1974fda7532a1dd0042fa1eed61cdbf4fd1d29f93a",
+   "width": 3400,
+   "height": 80
+  },
+  "cma_149606": {
+   "pixel_sha256": "0ec120668e315bfba6d78795f99aeb374edee530857627a7a125a101c88cdb03",
+   "width": 3038,
+   "height": 3400
+  },
+  "cma_149612": {
+   "pixel_sha256": "99ef2be0c4cdd47413ccfbeb4ea75e52203e385eb83d038d5db06b80f3f3bfe6",
+   "width": 2992,
+   "height": 3400
+  },
+  "cma_149615": {
+   "pixel_sha256": "43f5c2875bbc1da6c20701cc4dee78382053c9d039bcd05928a045fabe1357a0",
+   "width": 2981,
+   "height": 3400
+  },
+  "cma_149617": {
+   "pixel_sha256": "fdad721103bbda290b386c9c1aa3fb75704e163d095df08dfc8cb1485472eda6",
+   "width": 3388,
+   "height": 3400
+  },
+  "cma_149658": {
+   "pixel_sha256": "97e7b84fcdc7d9dbf618e71ae0524deb4c2fd783d4a1171c2d3a4e366c5e570c",
+   "width": 1642,
+   "height": 3400
+  },
+  "cma_149682": {
+   "pixel_sha256": "a7156b87bde2a867166bddb58a134c3128e8779393a6a4a615066ded33d5f7b0",
+   "width": 1404,
+   "height": 3400
+  },
+  "cma_149791": {
+   "pixel_sha256": "93466efa9f3ab185ae2661f4d8cb1eaff2ec75a2e0d3ac80e910730a40903252",
+   "width": 1163,
+   "height": 3400
+  },
+  "cma_149956": {
+   "pixel_sha256": "db0f71420e21dcb67033bdba752f82f8133e3c740a377c54bce0504eb3ee5ce2",
+   "width": 2048,
+   "height": 363
+  },
+  "cma_150728": {
+   "pixel_sha256": "bf18da6c812e55d23a2859f788cfd68ad4345754453f618c7eea66d646bcbbeb",
+   "width": 1265,
+   "height": 3400
+  },
+  "cma_150730": {
+   "pixel_sha256": "c974efbc4504cf20d208153f89f4205b6ad6f2f24f25a467ca6a391e458e9022",
+   "width": 3400,
+   "height": 911
+  },
+  "cma_150901": {
+   "pixel_sha256": "64ec6727e751f11c2793ee73bcb2e48df58694595818332b72c1e382a347de6f",
+   "width": 2506,
+   "height": 3400
+  },
+  "cma_150932": {
+   "pixel_sha256": "2520daf3294ed6c51858f2367c7e2a5071231762480d084dc36b0f91ceccc0d0",
+   "width": 3179,
+   "height": 3400
+  },
+  "cma_151005": {
+   "pixel_sha256": "530e5a6763e714fa18f722a5819b7f5ce1e469a2dbdaf493b197bd54e37a1166",
+   "width": 1734,
+   "height": 3400
+  },
+  "cma_151540": {
+   "pixel_sha256": "f8c17090f245eab91fe0bf6848dd865c2f5f13bfce27e951cde487b2b64edeaf",
+   "width": 3400,
+   "height": 3267
+  },
+  "cma_152555": {
+   "pixel_sha256": "8fbba668f69dd8a34eb53e89a946a4cff93aaf7ed9b6379c5a56c4bccbd7668f",
+   "width": 3400,
+   "height": 410
+  },
+  "cma_152556": {
+   "pixel_sha256": "8bb90dccae2d4d9f74ee326983f4d67be10e416f212495175cdf174309f5cb09",
+   "width": 3400,
+   "height": 3352
+  },
+  "cma_156183": {
+   "pixel_sha256": "d6776327d2ab7dcb0822f886f9f6f7ecf0a3e54e69374d29f12caaf373942610",
+   "width": 1477,
+   "height": 3400
+  },
+  "cma_159731": {
+   "pixel_sha256": "a7f02906fc229bc99b4cfe9c09dbaafec91efe97638f5056bcd73a518d04031f",
+   "width": 3400,
+   "height": 223
+  },
+  "cma_160133": {
+   "pixel_sha256": "80831a242e8dce844e9406a687780a822642be41f805033d27512f4a91c5048d",
+   "width": 1860,
+   "height": 3400
+  },
+  "cma_160138": {
+   "pixel_sha256": "a9d7afabc91878e3554657c6c2f4a659e98d8beb471febce0bfc1e7aa2da6f52",
+   "width": 1992,
+   "height": 3400
+  },
+  "cma_160946": {
+   "pixel_sha256": "547a22c1b2ca4594d162184cd3bb8e2f7e7c49d6d17e087014a2e40dc888fb23",
+   "width": 3400,
+   "height": 2687
+  },
+  "cma_163106": {
+   "pixel_sha256": "32506f3414769b097a89026fab0ea591a03bf2b28f045d2aaa55f52bac660191",
+   "width": 3400,
+   "height": 3203
+  },
+  "cma_163125": {
+   "pixel_sha256": "4257aa1f3630850d20de501c735251949dda4fa1a6574f66b045b96cf34b29bd",
+   "width": 3400,
+   "height": 3041
+  },
+  "cma_163127": {
+   "pixel_sha256": "1d40ac91d1845b06bef0485d3129bb6f05814a157af61788f9b407fb015d8d5a",
+   "width": 3400,
+   "height": 3041
+  },
+  "cma_163132": {
+   "pixel_sha256": "d09cf3ae60f63b4fd945ece9d6bb98a0c34bd0ffeb54332f160ec7f37549b33c",
+   "width": 3400,
+   "height": 3041
+  },
+  "cma_167661": {
+   "pixel_sha256": "dae160602b4094581da59471cbaddd1f440aa8fd7c51578894f1369724c6a2b3",
+   "width": 3400,
+   "height": 2867
+  },
+  "cma_173756": {
+   "pixel_sha256": "8277f51d6dcf6f99e60631c7f716c20931723b04c4e4ea493be7501a23f560ff",
+   "width": 2015,
+   "height": 3400
+  },
+  "met_35984": {
+   "pixel_sha256": "52a4709997a3104359bb256f35f183ca4b7d85c936a71a57266b1fb2bcea582f",
+   "width": 3580,
+   "height": 1723
+  },
+  "met_35994": {
+   "pixel_sha256": "8fd93b2896d2908434a8786518f67c5d36b61e6ed1f1e31bd4e4bfee18970c15",
+   "width": 3826,
+   "height": 1782
+  },
+  "met_36000": {
+   "pixel_sha256": "82c77fe3d9a7292ef9530f2517b34e026ea4f2f43276fe12fa482223d2b39312",
+   "width": 3858,
+   "height": 1796
+  },
+  "met_36002": {
+   "pixel_sha256": "3177efa644f1f2d5f3fce7e817fcf5272445ab3f1100671384e8b0a360a9a3b1",
+   "width": 3724,
+   "height": 1777
+  },
+  "met_36015": {
+   "pixel_sha256": "4f0597acfc7345004211f0a0118b8379ed9a93f865ce833349135f3575a70e74",
+   "width": 2309,
+   "height": 4000
+  },
+  "met_36047": {
+   "pixel_sha256": "26fb1a9a2a45c2e98b60f482dd5f6ec64a9f1a82a5a5944ec691d578daf80202",
+   "width": 3067,
+   "height": 2703
+  },
+  "met_36095": {
+   "pixel_sha256": "3c825074b76e2ddbcf048d5bed81443c006d1fb3e362ed12dcdd7b98c845d3bf",
+   "width": 2000,
+   "height": 884
+  },
+  "met_36103": {
+   "pixel_sha256": "f30575e485acd746287dd3493977134f4aac757438974150cbe92f0228044cc7",
+   "width": 3141,
+   "height": 3275
+  },
+  "met_36149": {
+   "pixel_sha256": "58627ce1fd5895451f5aebf4877b7eb11d9aabeca7a58a85fd26f72cc9e78325",
+   "width": 1730,
+   "height": 4000
+  },
+  "met_36161": {
+   "pixel_sha256": "ad5dabe6390cd0cc6322af6d268689908fb756eff8ca5b8f7a75768519f61b50",
+   "width": 2000,
+   "height": 1011
+  },
+  "met_36453": {
+   "pixel_sha256": "a9eb5e99a956ce2883460d18908f5a74e4dac53894f72e9a0069d6b46b5db175",
+   "width": 1563,
+   "height": 3775
+  },
+  "met_39545": {
+   "pixel_sha256": "d6173690c8e7324588c4d4aa16022b9e967ee44924d28e73a8427a743f135861",
+   "width": 3040,
+   "height": 1447
+  },
+  "met_39557": {
+   "pixel_sha256": "142fa83cdc03fbb642582a9c9a1db686623a8bd4bf62cb7e9e5c7046f7cd499c",
+   "width": 2448,
+   "height": 4000
+  },
+  "met_40080": {
+   "pixel_sha256": "0d5bff6034c0a68faab471a6335e8698b366e339db5e3764812f5002079eb345",
+   "width": 2061,
+   "height": 3876
+  },
+  "met_40081": {
+   "pixel_sha256": "da36ad31a08284e7e9bbbcf4956d6ec5f123fd95385cf8eebeeb06a83e4aaab1",
+   "width": 1500,
+   "height": 2000
+  },
+  "met_41492": {
+   "pixel_sha256": "3e3c0bc0ff5820c3d2ec17cce47523c831eee7221e7325dc5543cefe162e0fba",
+   "width": 2442,
+   "height": 4000
+  },
+  "met_44632": {
+   "pixel_sha256": "acdf4d97c794624bfb0223e925e6698c69043e49e6778cd63b4ffcd7942a031d",
+   "width": 3919,
+   "height": 2940
+  },
+  "met_49127": {
+   "pixel_sha256": "a01fab02a69fe6f13263ce3c495168a25d8ecf496f4151ede1f24f2144cafe31",
+   "width": 1941,
+   "height": 4000
+  },
+  "met_49448": {
+   "pixel_sha256": "911d859dfd29c69d2cfb1c4683d91d93a7eceb2353cf732cfa7e7bcb65dbad83",
+   "width": 2000,
+   "height": 1208
+  },
+  "met_72769": {
+   "pixel_sha256": "1196c978b85b986c5946607eb6700d363371f15aaafd4b92890443fd6237a8db",
+   "width": 4000,
+   "height": 3307
+  },
+  "met_754013": {
+   "pixel_sha256": "d3069d48ed4fe9f195061a483cf91589527d7100a549a3a960548941c4e0793e",
+   "width": 2515,
+   "height": 4000
+  },
+  "met_853797": {
+   "pixel_sha256": "cdcd3a14371abe579d768d272a95e0c331e0899658e217aeb3a5e0d91c11f856",
+   "width": 3536,
+   "height": 3000
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_144920_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答未命中任何必须事实，且编造了左侧圆润短发文士、右侧方正长发官员武将等参考答案不支持的内容，并给出与事实不符的头饰描述。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "待评回答完全编造了人物头部形貌（称左侧头发短、右侧头发长戴宽檐帽）与身份推断（官员、武将等），未命中任何必须事实，且存在严重幻觉。"
+  }
+}

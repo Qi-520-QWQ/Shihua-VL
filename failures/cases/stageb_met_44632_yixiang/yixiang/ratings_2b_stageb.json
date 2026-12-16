@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_44632_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言左侧马“身体部分被右侧的马遮挡”，与参考相矛盾（左侧马匹相互遮叠，右侧马较独立站立，遮叠在左侧马群内部）；且“对称构图”与左侧群聚、右侧独立的布局不符。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到左侧遮叠、低头及右侧独立站立，并描述草木与留空的宁静感，但遗漏白描稿、非设色成品及左侧马低头贴近草丛等必要事实；“左侧的马低头吃草”“草木描绘细致、生机勃勃”及对称构图等细节缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "命中了马匹姿态、遮叠、独立站立以及草木留空等视觉与意境描述，但完全遗漏了该画作系白描稿且非设色成品的核心考据事实。"
+  }
+}

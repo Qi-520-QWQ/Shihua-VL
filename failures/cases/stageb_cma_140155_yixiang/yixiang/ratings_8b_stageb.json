@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_140155_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到山体、水流和林木带来的动静对照及宁静意境，但未命中右侧瀑布、下部平缓水面及坡上和近景成簇林木等关键细节，并编造植被稀疏、岩石裸露、树木摇曳等画面事实。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅笼统提及山体层次与瀑布下垂，遗漏了右侧位置、下部平缓水面、近景成簇林木等关键事实，且加入了树木在风中摇曳等未支持的臆想描写。"
+  }
+}

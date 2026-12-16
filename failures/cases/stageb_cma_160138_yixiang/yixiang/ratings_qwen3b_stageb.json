@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_160138_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：模型称山峰间“云雾缭绕”、山间有“几处小亭子”及“丰富的色彩”，参考只言层叠群山、山脚荫树间一处山居与侍者开芦门迎客，云雾、数处小亭与丰富色彩均无依据。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到层叠山势与细小屋舍，并描述宁静深远，但未提及树荫山居、拄杖学者及侍者开芦门迎客；关于云雾、小亭子和灌木丛的细节无参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答仅泛泛提及群山层叠和微小屋舍，完全遗漏了拄杖学者、侍者开芦门迎客等关键人物情节及相应意境解读。"
+  }
+}

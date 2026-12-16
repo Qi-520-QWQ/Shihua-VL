@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149791_mingwu",
+  "artwork_id": "cma_149791",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "87418623b7c532b2f9099336fb772565f78b9dd493448409824d9d2b71b39f20",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4880,
+  "max_new_tokens": 768,
+  "seconds": 34.6,
+  "peak_mem_gb": 9.96,
+  "answer": "画中林木间露出的小型构筑物是古代的亭子。它位于画面的左下角，由两根粗大的圆柱支撑着一个方形的屋顶。这种结构通常用于供人休息或观赏风景的地方，常见于园林或山野之中。根据其形状和位置，可以推测它可能是一个小型的观景亭或休息亭。",
+  "error": "",
+  "ts_cst": "2026-12-10 11:21:58"
+}

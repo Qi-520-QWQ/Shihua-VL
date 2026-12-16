@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_49127_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：模型称松树“苍劲挺拔”“枝叶繁茂”，与参考“枝干盘曲扭折、松叶细长如针、枝端成簇、可读作蟠龙松式”相悖；位置只说左侧，未准确到中部偏左峭壁顶端及崖侧，遗漏黄山奇松与仿弘仁只扣strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答出松树及其靠近峭壁、枝干弯曲，但位置未准确到中部偏左，遗漏黄山奇松、针叶簇生和蟠龙松式造型，并加入参考答案不支持的“苍劲挺拔”“枝叶繁茂”等描述。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "识别出松树、悬崖位置及盘曲特征，但遗漏了黄山、蟠龙松式造型、仿弘仁及归入花鸟题材等核心事实。"
+  }
+}

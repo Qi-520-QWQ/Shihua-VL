@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_163127_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：称周围人物“有的跪拜”与栏杆“雕刻图案和装饰元素”，参考仅言人物分布两侧及较低处、栏杆划出平台边界，均无此细节；遗漏袍服牙笏、仁慈形象与身份未明只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 2,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "命中高处端坐、肃穆秩序及权威意味，但遗漏袍服、牙笏、两侧与较低处人物、仁慈形象和身份未明；跪拜、栏杆雕刻等细节无参考支持。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "命中了高台位置与秩序庄严的氛围解读，但遗漏了袍服、牙笏、馆方描述仁慈及身份不明确等关键事实。"
+  }
+}

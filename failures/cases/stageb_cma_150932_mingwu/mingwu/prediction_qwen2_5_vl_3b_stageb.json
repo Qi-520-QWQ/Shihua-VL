@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_150932_mingwu",
+  "artwork_id": "cma_150932",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "df41bf7efa96cfd244ced06c5f75cc1e5efae86e19747c3cff106635835a50e6",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4896,
+  "max_new_tokens": 768,
+  "seconds": 22.6,
+  "peak_mem_gb": 9.98,
+  "answer": "画中横向细长、带有竖向构件的物象是船，位于画面右下角。根据其形状和结构，可以判断它对应传统的帆船形制。",
+  "error": "",
+  "ts_cst": "2026-12-10 11:34:26"
+}

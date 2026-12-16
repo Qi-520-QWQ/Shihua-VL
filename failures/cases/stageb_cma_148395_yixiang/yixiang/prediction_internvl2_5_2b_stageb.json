@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_148395_yixiang",
+  "artwork_id": "cma_148395",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "00548a55b544c216fd8ea8c55c88d8eb50872783bacd0a6c814c879a33195ee2",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 11,
+  "max_new_tokens": 768,
+  "seconds": 13.0,
+  "peak_mem_gb": 6.72,
+  "answer": "这幅画通过人物的姿态和相互间距营造出一种宁静而庄重的氛围。人物们姿态各异，有的坐着，有的站着，有的弯腰，这些姿态传达出一种日常生活的平静与和谐。人物之间的距离均匀，没有明显的互动，这增强了画面的静谧感。留白部分则使画面显得更加广阔，仿佛在暗示一种无限的空间感。整体上，这些元素共同营造出一种宁静、庄重且富有生活气息的氛围。",
+  "error": "",
+  "ts_cst": "2026-11-19 10:10:51"
+}

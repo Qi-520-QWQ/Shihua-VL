@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_132015_mingwu",
+  "artwork_id": "cma_132015",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "7d780e3978b43dfd39a88713092e6734b5b4b9025a3d76d56974cb0e8f093b09",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4992,
+  "max_new_tokens": 768,
+  "seconds": 15.5,
+  "peak_mem_gb": 11.0,
+  "answer": "画中人物所持的细长物件是一根拐杖。它位于画面的右下角，呈垂直状，杖头稍粗，中部略细，末端尖锐。人物手持拐杖的姿态表明他可能是一位需要借助拐杖行走的人，如老人或有行动不便者。这种图式常见于古代文人画中，象征着坚韧不拔的精神和对生活的积极态度。",
+  "error": "",
+  "ts_cst": "2026-12-02 11:24:09"
+}

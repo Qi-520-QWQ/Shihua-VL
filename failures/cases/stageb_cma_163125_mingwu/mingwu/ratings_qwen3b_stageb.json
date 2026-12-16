@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_163125_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：模型称冠为官员或文人“正式场合佩戴”并“象征地位和权力”，参考只谨慎判断可能对应冕冠一类、不能确定旒数等级，场合与象征断言超出依据；且遗漏上部偏左位置、板状顶部、冠体与侧旁细线。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "指出冠及其可能为冕，但未交代画面位置、板状顶部与冠体及侧旁细线，还将其说成官员或文人正式场合佩戴并赋予象征意义，均超出参考答案支持范围。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答仅提及物件为冠/冕，遗漏了画面上部偏左的具体位置以及矩形板状轮廓、冠体、下垂细线等全部结构特征描述。"
+  }
+}

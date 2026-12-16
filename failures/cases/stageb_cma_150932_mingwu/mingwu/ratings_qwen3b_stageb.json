@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_150932_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：模型称小帆船“位于画面右下角”，与参考“中下部偏右的水面上”位置不符，属错指具体位置；且未提及桅杆、帆与弧形篷盖等结构细节。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答出是船及帆船形制，但位置只说右下角，未说明中下部偏右，也未提及桅杆、帆和弧形篷盖；“传统的帆船形制”超出可辨结构所支持的具体判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答识别出是帆船且位置大体接近，但遗漏了竖立桅杆、帆及弧形篷盖等必须的结构细节。"
+  }
+}

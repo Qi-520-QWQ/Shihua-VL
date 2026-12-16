@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149682_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 2.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 2,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "答出两只松鼠分别在树上和地面觅食、枝叶疏密及大片留白带来的宁静感，但未明确说枝上松鼠啃栗、地面松鼠趋近落栗，也未提枝叶局部成簇；将栗子说成松果属于不受参考答案支持的细节。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 2,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "回答把握了松鼠一树一地、枝叶疏密及大片空白的意境，但将栗子误作松果，且未点明地面松鼠趋近落栗的细节。"
+  }
+}

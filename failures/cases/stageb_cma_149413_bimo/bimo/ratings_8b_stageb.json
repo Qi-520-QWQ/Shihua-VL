@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149413_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅笼统提及远近墨色浓淡，未命中近树枝梢尖细、岸线曲折叠列、树旁岩石青绿较浓、远山青绿色面、最远山峰色墨较淡等关键事实，且编造了近处线条粗壮、岸线细淡、树木设色丰富等参考答案不支持或相反的内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答通篇为套话，未命中青绿设色、尖细枝梢、曲折叠列墨线等具体事实，且将细墨线误写为粗壮，未对无法辨识的笔触和皴法作恰当保留。"
+  }
+}

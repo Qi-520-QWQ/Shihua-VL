@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_146713_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称枝叶线条“更为粗重”，与参考“竹叶笔痕细长尖锐、斜向交错”直接相悖，属具体的笔触错断（同 7B r2 137212_bimo“笔触较为粗犷”判例）；遗漏衣纹细线转折、头光内外浓淡、岩石斑驳墨块只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "仅提到衣纹较淡及枝叶、岩石较深，遗漏细线转折、枝叶形态与方向、头光竹影及岩石斑驳等事实，并无依据地称枝叶和岩石线条均较粗重。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答过于笼统，仅泛泛提及衣纹淡、枝叶岩石粗重较深，缺失了竹叶细长交错、头光内外浓淡对比及岩石斑驳墨块等绝大部分具体事实。"
+  }
+}

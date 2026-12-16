@@ -1,0 +1,34 @@
+{
+  "id": "stageb_met_39545_mingwu",
+  "answer": "赵苍云（宋宗室赵氏）所绘画面中，所问器物位于右侧人物的背后，是一件篓筐状的背负容器。它呈纵长筒状，表面有密集竖向条线，依外形与肩背携带方式，可判断为背篓一类。现有摘录未说明其具体用途，不能确定它是采药专用的药篓。",
+  "required_facts": [
+    "赵苍云属于宋宗室赵氏。",
+    "器物位于画面右侧人物的背后。",
+    "器物外形呈纵长筒状。",
+    "器物表面有密集的竖向条线。",
+    "器物以肩背负载的方式携带。",
+    "依据外形与携带方式，器物可判断为背篓类容器。",
+    "现有摘录未确认器物为采药专用。"
+  ],
+  "forbidden_claims": [
+    "该器物是供吹奏的笙。",
+    "密集竖线是古琴的琴弦。",
+    "器物位于左侧人物的胸前。",
+    "器物放在地面上，并未由人物携带。",
+    "馆方摘录明确将该器物称为采药竹篓。",
+    "器物中装的东西可以确认为药草。"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/39545",
+      "page": "Met 馆方页",
+      "quote": "Painted by a member of the Song royal family who lived through the Mongol conquest, this handscroll, which revives the monochrome drawing style of the scholar-artist Li Gonglin (ca. 1041–1106), chronicles the legend of two men of the Han dynasty who stumble upon a magical realm of immortals."
+    }
+  ],
+  "accepted_variants": [
+    "右侧人物背后负着一件细长的篓筐状容器。",
+    "从筒状外形、密集竖纹和背负方式看，它似属背篓形制。",
+    "可以判断为背篓一类，但不能确认是专用药篓。",
+    "赵苍云是宋朝赵氏宗室成员。"
+  ]
+}

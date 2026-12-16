@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_144829_bimo",
+  "artwork_id": "cma_144829",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "40e4d75564830950239ad7f3e71e29f792da79099182ac672f092071dccea2f9",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4876,
+  "max_new_tokens": 768,
+  "seconds": 31.6,
+  "peak_mem_gb": 9.55,
+  "answer": "这幅画中，山石的笔触细腻，多以淡墨描绘，表现出山石的质感和层次感。树木则使用浓墨勾勒树干，树叶部分则用淡墨渲染，形成深浅对比。这种浓淡的变化使得画面具有立体感。\n\n为了表现远近层次，画家利用了透视法，近处的山石和树木用浓墨重彩描绘，而远处的山石则用淡墨轻描，使得画面呈现出深度感。此外，山石的大小和树木的数量也随着距离的变化而变化减少，这也是表现远近层次的一种方法。整体来看，画面通过这些手法成功地表现了远近层次。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:50:52"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_146713_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "命中衣纹较细、衣面浅淡及岩石墨色较浓等部分事实，但未说明衣纹随褶皱转折、枝叶斜向交错及头光内外竹影浓淡差异，并无依据地称枝叶线条粗重、粗壮。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "仅命中了衣纹线条细、墨色淡等少数事实，遗漏了竹叶尖长交错、头光竹影浓淡对比及岩石斑驳墨块等核心特征，且错误地将枝叶和岩石用线描述为粗壮粗重。"
+  }
+}

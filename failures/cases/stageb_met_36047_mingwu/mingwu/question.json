@@ -1,0 +1,17 @@
+{
+  "id": "stageb_met_36047_mingwu",
+  "artwork_id": "met_36047",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画中主要的植物是什么，分布在画面的哪些位置？请结合枝干与叶片的细节，说明它与哪类传统绘画题材有关。",
+  "split": "val",
+  "source": {
+    "institution": "met",
+    "object_url": "https://www.metmuseum.org/art/collection/search/36047",
+    "image_url": "https://images.metmuseum.org/CRDImages/as/original/DP161848_CRD.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (Met Open Access: object isPublicDomain=true)",
+    "rights_evidence": "https://www.metmuseum.org/art/collection/search/36047"
+  },
+  "catalogue_title": "Miniature landscapes"
+}

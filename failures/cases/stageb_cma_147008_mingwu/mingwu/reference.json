@@ -1,0 +1,47 @@
+{
+  "id": "stageb_cma_147008_mingwu",
+  "answer": "画面下部偏右、崖前的坐者是达摩，身披宽大的袍衣；头部外缘似有连到肩背的覆布，膝前可见层叠铺展的衣褶。慧可位于画面左下方、达摩身后，也着袍服。结合馆方称达摩为中国禅宗传说中的创始者，这类袍式披衣可能指向佛教禅僧的衣着传统，但不宜进一步断定某一具体僧衣制式。",
+  "required_facts": [
+    "达摩位于画面下部偏右。",
+    "达摩坐在崖前。",
+    "达摩身披宽大的袍衣。",
+    "达摩头部外缘似有连到肩背的覆布。",
+    "达摩膝前可见层叠铺展的衣褶。",
+    "慧可位于画面左下方。",
+    "慧可在达摩身后。",
+    "慧可也穿着袍服。",
+    "馆方称达摩为中国禅宗传说中的创始者。",
+    "这些袍式披衣可能指向佛教禅僧的衣着传统。"
+  ],
+  "forbidden_claims": [
+    "达摩位于画面左上方并呈站姿。",
+    "慧可位于达摩前方、画面右侧。",
+    "达摩身后的人物是无名侍童，而不是慧可。",
+    "达摩头戴高冠，身着窄袖官服。",
+    "达摩的衣服上有清晰的方格田相纹，可据此确定袈裟的具体制式。",
+    "这些衣饰唯一指向道教道士传统。",
+    "馆方已将达摩作为中国禅宗创始者的身份确认为历史事实。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1972.41",
+      "page": "CMA 馆方页",
+      "quote": "Bodhidharma is the legendary founder of Chan (Zen) Buddhism in China."
+    },
+    {
+      "url": "https://clevelandart.org/art/1972.41",
+      "page": "CMA 馆方页",
+      "quote": "Here he is seen meditating in front of a cliff, atop Mount Song."
+    },
+    {
+      "url": "https://clevelandart.org/art/1972.41",
+      "page": "CMA 馆方页",
+      "quote": "Behind him is his disciple Huike, the first recipient of his teaching."
+    }
+  ],
+  "accepted_variants": [
+    "下部偏右的达摩坐于崖前，披着宽松袍服，头肩周围似由布料连续包覆，衣褶在膝前重叠展开。",
+    "左下方的人物是慧可，处于达摩后方，也穿袍衣。",
+    "馆方将达摩称作中国禅宗的传说创始人；画中的披衣可联系到禅僧服饰传统，但不能辨定具体僧衣制式。"
+  ]
+}

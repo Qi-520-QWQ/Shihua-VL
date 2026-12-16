@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_156183_yixiang",
+  "artwork_id": "cma_156183",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "ca98d98d3581b1574472b513d3a3653ae3d1e985602d8afa95efb31f3cda6d25",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 11,
+  "max_new_tokens": 768,
+  "seconds": 15.1,
+  "peak_mem_gb": 6.72,
+  "answer": "这幅画给人一种宁静、悠远的感觉，山势峻峭，林木疏朗，画面中留有大量空白，营造出深远的空间感。\n\n**画面依据：**\n1. **山势**：画面中的山势高耸，线条简洁，显示出一种雄伟壮丽的气势，符合传统山水画中对山势的描绘。\n2. **林木分布**：树木疏朗，分布自然，没有过于密集或稀疏的地方，给人一种和谐的感觉。\n\n**不确定性：**\n1. 这种宁静的意境可能因观者的感受而异，有些人可能会感受到一种孤独或沉思的氛围。\n2. 画面中的空白区域可能用于更多景物，使得画面更加丰富，但这也取决于观者对空白区域的感知。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:11:03"
+}

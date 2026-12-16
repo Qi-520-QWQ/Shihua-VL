@@ -1,0 +1,17 @@
+{
+  "id": "stageb_met_49448_yixiang",
+  "artwork_id": "met_49448",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "花枝的伸展、花朵的疏密及周围留白营造了怎样的氛围或意境？请结合画面细节说明，可以提出不同的合理解读。",
+  "split": "train",
+  "source": {
+    "institution": "met",
+    "object_url": "https://www.metmuseum.org/art/collection/search/49448",
+    "image_url": "https://images.metmuseum.org/CRDImages/as/original/DT8379.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (Met Open Access: object isPublicDomain=true)",
+    "rights_evidence": "https://www.metmuseum.org/art/collection/search/49448"
+  },
+  "catalogue_title": "Apricot"
+}

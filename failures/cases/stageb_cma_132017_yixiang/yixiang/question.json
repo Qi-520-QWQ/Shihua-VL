@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_132017_yixiang",
+  "artwork_id": "cma_132017",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "山峰、林木与水面的相互关系带给你怎样的氛围或意境感受？请结合至少两处画面细节作答，可提出多种合理解读。",
+  "split": "val",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1954.584",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1954.584/1954.584_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1954.584"
+  },
+  "catalogue_title": "Pine Wind from Myriad Villages"
+}

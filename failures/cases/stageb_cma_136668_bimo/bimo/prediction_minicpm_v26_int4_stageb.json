@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_136668_bimo",
+  "artwork_id": "cma_136668",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "3f05b4b8c9981b424989875d30fe1dfdad470e5704c39bdb9713a092265aa8c2",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 15.7,
+  "peak_mem_gb": 6.67,
+  "answer": "这幅画展示了人物轮廓和衣褶的用线、墨色浓淡以及人物间的疏密安排。人物轮廓用细线勾勒，墨色浓淡变化，表现出立体感和动态感。人物间的疏密安排有节奏感，营造出一种流动感和空间感。人物的姿态各异，有的向前行进，有的后退，表现出一种动态的场景。这些特点共同营造出一种生动活泼的氛围，体现了画家对人物动态和空间布局的深刻理解。",
+  "error": "",
+  "ts_cst": "2026-11-23 00:49:42"
+}

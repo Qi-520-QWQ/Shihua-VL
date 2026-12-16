@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149414_bimo",
+  "artwork_id": "cma_149414",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "cd14ac000bbf115a6b50354dda37c7e5d090f8162cea51f14cad1e8664354e21",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 12.7,
+  "peak_mem_gb": 6.38,
+  "answer": "画中的树石线条流畅，墨色浓淡变化丰富，表现出不同质感和深度。色彩运用上，主要以淡雅的色调为主，营造出宁静的氛围。景物层次通过前景、中景和远景的分层处理，以及树木、建筑和人物的错落布局得以组织。树石的线条和墨色浓淡的变化，以及色彩的运用，共同营造出深远的空间感和层次感。",
+  "error": "",
+  "ts_cst": "2026-11-23 00:30:12"
+}

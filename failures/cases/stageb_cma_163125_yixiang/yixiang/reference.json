@@ -1,0 +1,45 @@
+{
+  "id": "stageb_cma_163125_yixiang",
+  "answer": "上方端坐的人物与周围侍立者构成稳定、有秩序的格局，可令人联想到庄严的官署式审判。下方形象姿态各异，与上方的静态形成对照；结合馆方所述前景鬼卒行刑，可读出审判与惩罚相联的紧张氛围。其间似云气的卷曲轮廓既隔开又连缀人物群组，可使空间显得层次分明，也可理解为幽冥气氛的表现，但不必认定为唯一寓意。",
+  "required_facts": [
+    "上方的主要人物端坐。",
+    "端坐人物周围有侍立者。",
+    "下方形象的姿态各异。",
+    "馆方将题材中的死后审判描述为中国式官僚程序。",
+    "馆方说明前景鬼卒施行惩罚。",
+    "上下人物的姿态对照可营造庄严而紧张的审判氛围。",
+    "人物群组之间的卷曲轮廓似云气。",
+    "卷曲轮廓可使人物群组形成分层的空间感。",
+    "这种布局可被理解为幽冥空间的表现。"
+  ],
+  "forbidden_claims": [
+    "上方主要人物站立舞动，并未端坐。",
+    "下方形象全都以相同姿势静坐。",
+    "画面表现的是轻松欢庆的宴饮场面。",
+    "人物之间的卷曲轮廓明确描画的是现实河流水道。",
+    "卷曲轮廓只能解释为亡魂转生的固定象征。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/2004.1.27",
+      "page": "CMA 馆方页",
+      "quote": "The theme transforms the Indian Buddhist view of judgment after death into a typical Chinese bureaucratic process."
+    },
+    {
+      "url": "https://clevelandart.org/art/2004.1.27",
+      "page": "CMA 馆方页",
+      "quote": "Each king is assisted by scribes and officials who report on the good and bad deeds upon which a verdict is given."
+    },
+    {
+      "url": "https://clevelandart.org/art/2004.1.27",
+      "page": "CMA 馆方页",
+      "quote": "In the foreground, demons conduct punishments."
+    }
+  ],
+  "accepted_variants": [
+    "上方端坐与周围侍立的布局，可读出庄严、有等级秩序的审判意味。",
+    "下方各异的姿态与上方静坐相对照，可营造惩罚场景的紧张感。",
+    "云气般的卷曲轮廓使各组人物若隔若连，带来分层的空间感。",
+    "结合死后审判的题材，可将这一布局理解为幽冥空间的表现，而不将其视为唯一寓意。"
+  ]
+}

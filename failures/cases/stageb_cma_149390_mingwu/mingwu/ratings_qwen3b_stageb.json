@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149390_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：模型称光环“位于画面中央”，与参考“头部后方、上方题字之下”直接相悖；又称光环“象征神圣性、纯洁性和超凡脱俗”，参考只支持可能关联观音菩萨造像传统，象征断言无依据。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "识别为光环并指出环绕头部，但未说明其位于头后、题字下方，也未提及馆方所述白衣观音及与观音造像传统的关联；关于象征纯洁性和超凡脱俗的说法不受参考答案支持。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "识别出光环及佛教造像关联，但遗漏了位于上方题字之下、馆方说明为白衣观音及具体关联观音菩萨造像传统等事实。"
+  }
+}

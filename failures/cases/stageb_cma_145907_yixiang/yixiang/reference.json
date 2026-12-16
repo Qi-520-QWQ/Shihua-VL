@@ -1,0 +1,64 @@
+{
+  "id": "stageb_cma_145907_yixiang",
+  "answer": "上部萱花与飞动的蝶、蛾分布疏朗，周围留白开阔；下部山石、竹丛与草叶密集交叠，形成下密上疏的布局，可感到清幽而有生机。淡墨的中华鹡鸰尾羽与竹叶、花瓣和花叶呼应，上方蝶蛾也有类似的形态联系，使空中的轻盈动势与地面景物的安定相连，呈现静中有动的意趣。还可作亲情的解读：馆方将萱草视为母爱的象征，蝶在萱花上方流连可寓意儿子对母亲的爱、眷恋与思念，中华鹡鸰也可寄寓兄弟之爱，因而画面又可带来温柔牵挂、寻求慰藉的感受。",
+  "required_facts": [
+    "画面上部留白较多。",
+    "画面下部的山石、竹丛与草叶较密集。",
+    "蝶与蛾位于画面上方。",
+    "画中小鸟是中华鹡鸰。",
+    "中华鹡鸰以淡墨绘就。",
+    "中华鹡鸰的尾羽与竹叶、花瓣及花叶形成形态呼应。",
+    "上方蝶蛾也与竹叶、花瓣及花叶形成形态呼应。",
+    "疏密与动静的对照可营造清幽而有生机的感受。",
+    "馆方将萱草解释为母爱的象征。",
+    "蝶在萱花上方流连可寓意儿子对母亲的爱、眷恋与思念。",
+    "中华鹡鸰可寄寓兄弟之爱。"
+  ],
+  "forbidden_claims": [
+    "画面上密下疏，下部只有大片留白。",
+    "空中飞动的是两只禽鸟，画中没有蝶或蛾。",
+    "画中的小鸟是燕子，不是中华鹡鸰。",
+    "中华鹡鸰的尾羽与竹叶、花叶毫无形态呼应。",
+    "馆方将萱草解释为父爱的象征。",
+    "蝶在萱花上方流连必定表现画家悼念亡母。",
+    "中华鹡鸰只能且必然象征兄弟之爱。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1971.132",
+      "page": "CMA 馆方页",
+      "quote": "The bird is represented in pale ink, probably sketched in before the darker ink was used to finish the rock."
+    },
+    {
+      "url": "https://clevelandart.org/art/1971.132",
+      "page": "CMA 馆方页",
+      "quote": "Like the butterfly and moth above, his tail feathers echo the bamboo as well as the leaves and petals of the flowers."
+    },
+    {
+      "url": "https://clevelandart.org/art/1971.132",
+      "page": "CMA 馆方页",
+      "quote": "The bird is the Chinese wagtail (*motacilla chinensis*)."
+    },
+    {
+      "url": "https://clevelandart.org/art/1971.132",
+      "page": "CMA 馆方页",
+      "quote": "The lily is in fact the real subject of this painting: it is the common symbol for motherly love."
+    },
+    {
+      "url": "https://clevelandart.org/art/1971.132",
+      "page": "CMA 馆方页",
+      "quote": "Hence, the lingering of the butterfly over a lily can signify a son's love, devotion, and yearning for his mother—the refuge from worldly woes."
+    },
+    {
+      "url": "https://clevelandart.org/art/1971.132",
+      "page": "CMA 馆方页",
+      "quote": "The Chinese wagtail can connote brotherly love."
+    }
+  ],
+  "accepted_variants": [
+    "下方竹石花草聚拢，上方花蝶疏朗，空白衬托飞动，画面显得宁静而灵动。",
+    "蝶蛾与竹叶、花叶形态互应，淡墨中华鹡鸰的尾羽也加入这种呼应，使上下动静相连。",
+    "按馆方的象征解释，萱草代表母爱，蝶的流连可读作儿子对母亲的依恋与思念。",
+    "中华鹡鸰可寓兄弟情，与蝶恋萱花的母子亲情读法共同带出温柔眷恋的意味。"
+  ]
+}

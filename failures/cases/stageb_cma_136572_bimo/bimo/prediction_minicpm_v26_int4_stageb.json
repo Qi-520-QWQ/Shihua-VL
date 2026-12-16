@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_136572_bimo",
+  "artwork_id": "cma_136572",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "2db0a6fc4aaefab99619e82e4550332c00ce0ceda05d29def72ff27c46c877f3",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 23.8,
+  "peak_mem_gb": 7.04,
+  "answer": "人物的衣纹线条流畅，勾勒出衣物的褶皱和层次感，显示出画家对布料质感的把握。衣纹的线条有时细有时粗，表现出不同的质感和动态。设色上，人物的服饰主要以红色和绿色为主，红色的衣物在中央人物身上显得尤为突出，绿色的服饰则在两侧人物身上更为明显。云气部分的用线较为松散，设色上以棕色和灰色为主，营造出烟雾缭绕的效果。整体来看，衣纹和云气的用线和设色都体现了传统中国画的写意风格，注重意境的营造而非细节的刻画。",
+  "error": "",
+  "ts_cst": "2026-11-27 04:55:02"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_148851_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言“设色均匀，没有明显的色块”，与参考相矛盾（中部偏右红花、下部偏右紫花设色较浓，瓣间深浅变化可辨层叠），属对已载事实的确定性否定。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提及花瓣细线、红白设色、枝叶疏密和细节无法判断，但遗漏年代、淡粉紫色、紫花位置、叶缘叶脉线及花朵具体疏密组织，并无依据地称设色均匀且没有明显色块。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "未命中年代、具体位置的花色分布（如中部偏右红花、下部偏右紫花）、主干灰褐色、上疏中下密等多数关键事实，回答泛泛空洞，仅命中浅色细线、粉白红色彩等部分零散内容。"
+  }
+}

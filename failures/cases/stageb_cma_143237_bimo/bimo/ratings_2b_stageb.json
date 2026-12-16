@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_143237_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言叶片色彩“从深绿色到浅绿色，再到深灰色”，参考叶色为浅黄绿到深绿，无深灰色，属无据的具体颜色断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到花色渐变、叶脉可见及用笔柔和等部分特点，但遗漏花朵的具体位置与颜色、叶缘卷曲及无法判断墨色和落笔先后；将花瓣描述为灰色渐变、叶片含深灰色且断言墨色表现，均缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "回答多为泛泛套话，仅笼统提及绿色的深浅变化与粉、白、灰等色，遗漏了花朵的具体方位分布、叠瓣细线、叶缘卷曲等关键细节，且未对深色是否为纯墨及落笔先后等无法判断之处做出针对性说明。"
+  }
+}

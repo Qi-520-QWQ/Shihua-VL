@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137206_mingwu",
+  "artwork_id": "cma_137206",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "0f481997a4e71a8f32082a24401a221cd80db967f145982fa4ea0c45a75a90de",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5104,
+  "max_new_tokens": 768,
+  "seconds": 13.7,
+  "peak_mem_gb": 11.18,
+  "answer": "画面下部树木附近的人工构筑物分别是房屋和桥梁。根据可见细节，这些构筑物可能是古代的住宅和桥梁，反映了中国古代建筑的传统形式和功能。",
+  "error": "",
+  "ts_cst": "2026-12-02 11:37:22"
+}

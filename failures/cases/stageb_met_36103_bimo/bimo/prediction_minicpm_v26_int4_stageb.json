@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_36103_bimo",
+  "artwork_id": "met_36103",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "f53eeadcb7f4378ef76cb0fcb6ce4a39d95733baeb6f4f5a9d30b609d198f020",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 22.3,
+  "peak_mem_gb": 7.21,
+  "answer": "这幅画展示了中国山水画中典型的笔触和墨色运用，以营造空间层次感。山体的笔触较为粗犷，墨色较浓，表现出山体的厚重和距离感。树木的笔触相对细腻，墨色较淡，显示出树木的轻盈和近景感。这些差异通过墨色的浓淡和笔触的粗细来表现，浓墨重笔用于表现远景的山体，而淡墨轻笔用于描绘近景的树木。这种技法使得观者能够感受到空间的深度和层次，远近分明，增强了画面的立体感和视觉冲击力。",
+  "error": "",
+  "ts_cst": "2026-11-23 00:37:34"
+}

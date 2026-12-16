@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137212_mingwu",
+  "artwork_id": "cma_137212",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "d58f8da733af611f414c30ee6c6e89d6493704372539f6b90c64962bea21cbb4",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4928,
+  "max_new_tokens": 768,
+  "seconds": 15.0,
+  "peak_mem_gb": 10.91,
+  "answer": "画中横跨水面的细长构筑物是一条桥梁，位于画面中央偏右的位置。从其轮廓来看，它似乎是一个传统的石桥或木桥，因为它的形状和结构与古代桥梁相似。支撑这座桥梁的可能是坚固的石柱或木桩，这些支撑物在画面中隐约可见。这种桥梁通常用于连接两岸，方便行人和车辆通行。",
+  "error": "",
+  "ts_cst": "2026-12-02 11:42:47"
+}

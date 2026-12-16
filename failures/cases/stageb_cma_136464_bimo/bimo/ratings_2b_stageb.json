@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_136464_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：“水牛线条粗糙、墨色较浅”与参考答案“轮廓圆缓连贯、墨色成片”相悖，“树干线条更细腻”亦与曲折起伏不符，属具体事实误断。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅笼统提及牛身与树干、枝叶的疏密和墨色差异，未命中多数具体事实；“水牛线条粗糙”“树干线条更细腻”等说法无参考支持，且未说明旋毛、叶丛留空及八哥细节。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "回答泛泛且多处不准确，遗漏了牛犊、八哥、臀部旋毛、树干节瘤及叶丛短笔簇聚等全部核心细节事实。"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137217_mingwu",
+  "artwork_id": "cma_137217",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "dfd7889adca1c5616a191af690ad9af0a70cab0d7a2921b689a1164033bd6c7f",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 9,
+  "max_new_tokens": 768,
+  "seconds": 22.0,
+  "peak_mem_gb": 11.68,
+  "answer": "这幅画中的主像承托动物是一只狮子。狮子位于画面的下方，位于主像的脚下。它身上装饰有华丽的鞍具和装饰物，显示出一种庄严和神圣的氛围。\n\n狮子在许多宗教图像中象征着力量和威严，尤其是在佛教和印度教中，狮子常被视为佛陀或神灵的坐骑。这种形象可能指向佛教中的狮子坐骑，象征着佛陀的威严和智慧。",
+  "error": "",
+  "ts_cst": "2026-11-21 23:24:24"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149076_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言“人物和牛都静止无动作”，与参考“低头临水、池中洗浴、牧童饮水”等动作事实直接相悖。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到了左侧树木与开阔水面、右下方的牛及宁静氛围，但未命中牛的具体姿态、池中洗浴、牧童给牛饮水及禅宗隐喻；“远处的树木”“人物和牛都静止”及“孤独、忧郁”等描述缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "仅指出了水面开阔及树木偏左等部分环境特征，遗漏了左右两头水牛的具体姿态细节、馆方说明及禅宗求悟隐喻等大部分必须事实。"
+  }
+}

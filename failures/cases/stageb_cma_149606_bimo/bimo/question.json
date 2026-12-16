@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_149606_bimo",
+  "artwork_id": "cma_149606",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "树干与岩石在用线、墨色层次上有何可见特点，景物间的留白如何组织空间？请据画面作答，无法辨别的笔墨或设色特征可答“无法判断”。",
+  "split": "test",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1979.27.1.10",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1979.27.1.10/1979.27.1.10_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1979.27.1.10"
+  },
+  "catalogue_title": "Paintings after Ancient Masters: Landscape in the Style of Ni Zan"
+}

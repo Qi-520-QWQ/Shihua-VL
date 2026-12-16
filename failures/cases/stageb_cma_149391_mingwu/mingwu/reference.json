@@ -1,0 +1,38 @@
+{
+  "id": "stageb_cma_149391_mingwu",
+  "answer": "人物头部外侧的独立圆形轮廓是头光（光轮），馆方称这一头光以金色细绘。它位于画幅中下部、上方题款之下，环绕白衣观音的头部。结合白衣观音的题材及圆轮环头的可见形态，它可能关联佛教菩萨造像中的头光传统。",
+  "required_facts": [
+    "人物头部外侧的独立圆形轮廓是头光。",
+    "头光位于画幅中下部。",
+    "头光位于上方题款之下。",
+    "头光环绕白衣观音的头部。",
+    "馆方称头光以金色细绘。",
+    "这一头光可能关联佛教菩萨造像中的头光传统。"
+  ],
+  "forbidden_claims": [
+    "人物头外的圆轮是帽檐或头冠。",
+    "这一轮廓是包围全身的椭圆形背光。",
+    "头光位于画幅顶部的题款旁。",
+    "头光以黑墨绘成，未施金色。",
+    "这一圆轮是白衣衣袍的褶线。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1978.47.2",
+      "page": "CMA 馆方页",
+      "quote": "The bodhisattva's face and halo were delicately painted in gold."
+    },
+    {
+      "url": "https://clevelandart.org/art/1978.47.2",
+      "page": "CMA 馆方页",
+      "quote": "This drawing is a later copy with the same image of the White-Robed Guanyin, but in reverse."
+    }
+  ],
+  "accepted_variants": [
+    "人物头外的圆形轮廓可称为头光或光轮。",
+    "头光处于整幅画的中下方。",
+    "圆轮在题款下方，围绕白衣观音的头部。",
+    "馆方说明头光以金色精细绘制。",
+    "结合白衣观音形象，这一圆形头光可能联系佛教菩萨造像传统。"
+  ]
+}

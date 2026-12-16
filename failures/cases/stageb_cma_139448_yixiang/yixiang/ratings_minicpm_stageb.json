@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_139448_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "回答提到宁静、自然及隐逸意趣，但未命中茅亭、亭边人物点景、沿岸林木和疏空地带等关键依据，并编造竹林、山石及建筑位置与象征含义。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅命中了宁静隐逸等氛围层面的解读，未指出茅亭、点景人物及沿水岸林木等具体画面依据，且编造了竹林山石及其象征意义。"
+  }
+}

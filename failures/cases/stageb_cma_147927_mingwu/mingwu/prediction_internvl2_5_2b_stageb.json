@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_147927_mingwu",
+  "artwork_id": "cma_147927",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "ef992c1f4b2085ac50aa1e10074b742051f5f9d96db3cdda4ad2c1f5de6422b8",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 11,
+  "max_new_tokens": 768,
+  "seconds": 12.4,
+  "peak_mem_gb": 6.73,
+  "answer": "这幅画中，人物手持的长杆状物件是位于画面中上部偏左的位置。其端部为流线型设计，杆身细长均匀，人物用右手握持，呈现自然下垂的姿态。从这些细节来看，它指向了中国传统中观的笔杆形制，常见于文房四宝之一的毛笔。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:52:46"
+}

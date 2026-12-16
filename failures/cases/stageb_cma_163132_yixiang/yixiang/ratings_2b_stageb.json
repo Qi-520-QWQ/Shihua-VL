@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_163132_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提及上部端坐者及侍从和权威意味，但漏掉高背座椅、右侧俯身者、下方跪地者及十王惩罚亡者的背景，并编造下方骑马、站立人物及历史神话等内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答编造了下部人物骑马奔腾、神话冒险等画面内容，遗漏了跪地人物、右侧俯身者及馆方十王惩罚亡者等关键事实。"
+  }
+}

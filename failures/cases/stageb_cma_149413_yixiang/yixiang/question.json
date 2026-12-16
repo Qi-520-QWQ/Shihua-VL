@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_149413_yixiang",
+  "artwork_id": "cma_149413",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "画中水面、树木与人物的安排带来怎样的氛围或意境？请结合具体画面细节作答，可有不同的合理解读。",
+  "split": "val",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1978.66",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1978.66/1978.66_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1978.66"
+  },
+  "catalogue_title": "River Village:  Fisherman's Joy"
+}

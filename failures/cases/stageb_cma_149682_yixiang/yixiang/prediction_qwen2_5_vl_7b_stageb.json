@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149682_yixiang",
+  "artwork_id": "cma_149682",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "3e532d266a6247c86de751032b4087b47529f3033873ea67e3d897cc37ca3544",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4840,
+  "max_new_tokens": 768,
+  "seconds": 27.5,
+  "peak_mem_gb": 9.49,
+  "answer": "这幅画给人一种宁静而自然的氛围。小松鼠在树枝间跳跃，姿态轻盈，仿佛在享受大自然的美好。枝叶稀疏，与大片空白相映成趣，营造出一种空旷而自由的感觉。这种构图不仅突出了松鼠的灵动，也还传递出一种超脱尘世的意境。松鼠的动态与静止的枝叶形成对比，使得画面更加生动有趣。同时，大片空白象征着广阔的空间，给人一种无限延伸的感觉。",
+  "error": "",
+  "ts_cst": "2026-12-01 13:32:42"
+}

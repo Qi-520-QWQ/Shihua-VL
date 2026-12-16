@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36095_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测以“画中的人物活动”为前提推断文人聚会，参考的画面内容只有树林、屋舍与蜿蜒山路，未载人物，属无据的具体内容断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提及树林、蜿蜒山路及幽静隐居意境，但未命中树木高大密集、屋舍位于山脚林边、南京画家追忆怀旧背景和地点未确证等事实；另编造人物活动、文人聚会或学术交流，并将隐士生活作过度推断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "待评回答提到了宁静/幽静的山居氛围及山路的探索寻幽感，但完全遗漏了馆方关于南京画家、追忆怀旧的背景说明以及地点未获确证等核心事实。"
+  }
+}

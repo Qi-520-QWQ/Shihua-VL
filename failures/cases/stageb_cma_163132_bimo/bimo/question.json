@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_163132_bimo",
+  "artwork_id": "cma_163132",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "人物衣纹与云气轮廓的线条、墨色处理有何特点？请结合可见细节说明，难以辨明之处可答“无法判断”。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/2004.1.33",
+    "image_url": "https://openaccess-cdn.clevelandart.org/2004.1.33/2004.1.33_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/2004.1.33"
+  },
+  "catalogue_title": "Album of Daoist and Buddhist Themes: Kings of Hells: Leaf 33"
+}

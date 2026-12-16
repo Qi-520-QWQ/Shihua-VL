@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149612_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测以“假山”指认传统形制，与参考“湖石置景、案头供石”的关联不符，属题干核心指认错误。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "识别为岩石且提到园林造景，但未说明湖石直立、中央偏左及石脚邻接水纹，也未联系案头供石；“假山”属于参考答案不支持的具体造景断言。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "指出了为岩石/假山并联系到传统园林造景，但遗漏了直立形态、下端邻接水纹、中部偏左的具体方位以及案头供石形制等必须事实。"
+  }
+}

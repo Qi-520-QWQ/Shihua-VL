@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149125_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称“墨色均匀”，与参考“渐变晕染、背深腹浅”的浓淡变化直接相悖。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅提及鱼身有淡墨渲染及鳞纹质感，未说明背深腹浅、弧形鳞纹、鳍尾线纹和下部枝状物象；“墨色均匀”与参考答案的渐变晕染不符，且回答未完成。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "回答未完成即截断，几乎完全遗漏了关于主体渐变、鳞鳍线纹细节以及下部细枝状物象的全部必须事实。"
+  }
+}

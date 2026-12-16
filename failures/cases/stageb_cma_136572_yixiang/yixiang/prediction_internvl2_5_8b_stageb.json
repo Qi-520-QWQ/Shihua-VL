@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_136572_yixiang",
+  "artwork_id": "cma_136572",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "2db0a6fc4aaefab99619e82e4550332c00ce0ceda05d29def72ff27c46c877f3",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 9,
+  "max_new_tokens": 768,
+  "seconds": 35.9,
+  "peak_mem_gb": 11.66,
+  "answer": "这幅画通过人物的姿态、大小关系和云气的运用，营造出一种庄严、神圣的氛围。\n\n1. **人物姿态**：中央人物端坐，双手合十，表情安详，显示出一种宁静和威严。两侧人物站立，姿态恭敬，似乎在向中央人物致敬。这种姿态表现出对中央人物的尊敬和崇拜。\n\n2. **大小关系**：中央人物明显比两侧人物大，突显了其重要性和地位。这种大小对比强化了中央人物的神圣和权威。\n\n3. **云气运用**：背景中的云气环绕着中央人物，形成一种神圣光环的效果。云气不仅增加了画面的层次感，还象征着超凡脱俗和神秘感。\n\n综合来看，这幅画通过这些元素营造出一种庄严、神圣的氛围，可能意在表现某种宗教或精神上的崇高境界。",
+  "error": "",
+  "ts_cst": "2026-11-21 14:14:55"
+}

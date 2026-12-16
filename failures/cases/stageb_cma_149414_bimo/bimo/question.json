@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_149414_bimo",
+  "artwork_id": "cma_149414",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "画中树石的线条、墨色浓淡与色彩运用有哪些可见特点，它们如何组织景物层次？细节不足时可回答“无法判断”。",
+  "split": "test",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1978.67",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_web.jpg",
+    "accessed_at": "2026-11-16",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1978.67"
+  },
+  "catalogue_title": "Garden for Solitary Enjoyment"
+}

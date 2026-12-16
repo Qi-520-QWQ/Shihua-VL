@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149414_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答了宁静悠远氛围且提及横向展开，但未命中左端敞亭篱笆畦地、中段密树小径、右端小筑水岸、人物散置、司马光退居、合理解读不作唯一等必须事实，并编造远山、前景远景疏密对比、色调柔和等参考答案不支持的内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅笼统提及横向展开和宁静氛围，遗漏左中右具体景物布局、司马光独乐园背景等绝大部分必须事实，并臆造了远山山脉等未提及内容。"
+  }
+}

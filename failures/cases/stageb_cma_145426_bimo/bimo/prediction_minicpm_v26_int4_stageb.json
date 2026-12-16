@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_145426_bimo",
+  "artwork_id": "cma_145426",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "e248f6756ffbc9f98e2194372606832fd4603317f8db1f95df4888803af76477",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 18.7,
+  "peak_mem_gb": 7.07,
+  "answer": "树木、山石与水面的线条和墨色差异显著。树木和山石的线条较为粗犷，墨色浓重，表现出它们的质感和体积感。水面的线条则较为细腻，墨色较淡，表现出水的流动性。斜向的明暗带增强了空间层次感，使得画面具有深度和立体感。这些明暗带从上至下逐渐变淡，营造出一种从近到远的视觉效果，使得画面中的景物看起来更加真实和有层次。",
+  "error": "",
+  "ts_cst": "2026-11-23 00:53:36"
+}

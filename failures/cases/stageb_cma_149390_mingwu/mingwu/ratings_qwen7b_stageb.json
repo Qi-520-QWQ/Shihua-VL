@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149390_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称头光在“头顶上方”且“半透明状”，与参考“头部后方”的位置及无半透明的描述不符，属具体位置与形态错述。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答出光环及其与佛教造像的关联，但误称其位于人物头顶上方，且未说明在头后、题字之下及馆方所述白衣观音；“半透明状”和象征神圣地位也无参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "命中了光环及佛教菩萨造像关联，但遗漏了头部后方、上方题字之下以及馆方说明为白衣观音等事实。"
+  }
+}

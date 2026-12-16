@@ -1,0 +1,33 @@
+{
+  "id": "stageb_cma_148395_bimo",
+  "answer": "人物轮廓及衣袍以流畅白描为主，并辅以设色。图上头部发髻显得较深，衣袍相对浅淡。人物沿横卷成组分布，中段相邻人物较集中，组间留有空处，呈现疏密相间的布局。当前图过小，袖口、裙摆处线条的细微变化及局部墨色层次无法判断。",
+  "required_facts": [
+    "人物以流畅白描绘制。",
+    "白描辅以色彩。",
+    "现图中发髻比衣袍显得深。",
+    "人物沿横卷成组分布。",
+    "中段相邻人物较集中。",
+    "人物组间留有空处。",
+    "现图无法判断衣纹线条的细微变化。",
+    "现图无法判断局部墨色层次。"
+  ],
+  "forbidden_claims": [
+    "人物完全没有设色，只使用纯墨线。",
+    "衣袍比头部发髻明显更黑、更重。",
+    "人物密挤成一团，组间没有空隙。",
+    "当前图能清楚辨认袖口、裙摆每条线的起笔、收笔和粗细变化。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1976.1",
+      "page": "CMA 馆方页",
+      "quote": "*In the Palace* depicts 13 ladies of the imperial household, three servants, and six children in fluent *baimiao* (plain drawing) brushwork, accentuated by color."
+    }
+  ],
+  "accepted_variants": [
+    "人物轮廓与衣纹主要以流畅的白描线条表现，另辅以设色。",
+    "头部发髻色调较深，衣袍显得较浅淡。",
+    "人物横向分组展开，中段局部较密，组间较疏。",
+    "受当前图尺寸限制，袖口、裙摆的细微运笔和局部墨色层次无法判断。"
+  ]
+}

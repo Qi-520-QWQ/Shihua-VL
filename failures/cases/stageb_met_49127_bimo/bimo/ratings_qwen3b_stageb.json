@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_49127_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：模型称岩壁线条“较为平直”、枝干“分布较为密集”，与参考“岩壁轮廓线有转折、纵向细线，干身纹理、针叶及岩缘线点较密、大片岩面与上方空处较疏”相悖；遗漏仿弘仁、松石单景、松针细线聚簇与皴法无法判断只扣strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅笼统提及枝干墨色较深、岩壁较浅及疏密对比，遗漏具体部位、线条特征和不确定项；将岩壁线条说成平直、枝干分布密集等缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "回答极为泛化空洞，遗漏绝大部分必须事实（如仿弘仁、松石题材、具体部位走向及转折线条等），且未按题目要求对无法判断的运笔与皴法作出说明。"
+  }
+}

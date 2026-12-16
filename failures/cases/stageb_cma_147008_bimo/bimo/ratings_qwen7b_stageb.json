@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_147008_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅提到人物在下方及画面有疏密差异；衣纹细密、岩石和枝干的具体线条墨色，以及上密下疏的布局均无参考依据，且与参考答案所述疏密关系不符。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "遗漏了绝大部分必须事实（如慧可位置、书法性笔法、枝干分叉与粗细深浅等），且将画面疏密关系颠倒误判为‘上密下疏’。"
+  }
+}

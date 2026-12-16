@@ -1,0 +1,47 @@
+{
+  "id": "stageb_met_754013_mingwu",
+  "answer": "这种植物是红莲（荷花），其中较大的一朵盛开在画面中下部偏右，中上部偏左也可见一朵红莲。其粉红至红色的花瓣层叠，伴有阔大、叶脉清楚的荷叶。莲花与下部水中的小鱼相配，可联系到花鸟画中的莲花游鱼题材。馆方说明，这一组合借“蓮”与“年”、“魚”与“餘”的谐音，寄寓“年年有餘”的新年吉意。",
+  "required_facts": [
+    "所指植物是红莲（荷花）。",
+    "较大的盛开红莲位于画面中下部偏右。",
+    "画面中上部偏左也可见红莲花朵。",
+    "花瓣呈粉红至红色。",
+    "花瓣层叠。",
+    "荷叶阔大。",
+    "荷叶的叶脉清楚可见。",
+    "画面下部水中可见小鱼。",
+    "莲花与游鱼的组合可联系到花鸟画中的莲鱼题材。",
+    "馆方说明“蓮”与“年”谐音。",
+    "馆方说明“魚”与“餘”谐音。",
+    "馆方将莲鱼组合的寓意解释为“年年有餘”。",
+    "馆方指出此画含有新年吉语。"
+  ],
+  "forbidden_claims": [
+    "花瓣层叠的植物是牡丹。",
+    "较大的盛开红莲位于画面右上角。",
+    "该植物的叶片呈细长针状，没有阔大荷叶。",
+    "花瓣全为白色，不见红色。",
+    "画面下部没有游鱼。",
+    "馆方将莲鱼组合的寓意解释为“多子多福”。"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/754013",
+      "page": "Met 馆方页",
+      "quote": "More than just a decorative work, this painting carries an auspicious new year's message: in Chinese, 'lotus' (lian 蓮) sounds like 'year' (nian 年), while 'fish' (yu 魚) sounds like 'abundance' (yu 餘)."
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/754013",
+      "page": "Met 馆方页",
+      "quote": "Taken together, the meaning is 'abundance through the years' (niannian youyu 年年有餘)."
+    }
+  ],
+  "accepted_variants": [
+    "这是荷花，图中画的是红莲。",
+    "中下部偏右有较大的开放莲花，中上部偏左也有莲花。",
+    "可凭层叠的红粉色花瓣及阔大、叶脉明显的荷叶辨认。",
+    "可称为莲花与游鱼相配的花鸟题材。",
+    "莲鱼组合以“蓮”/“年”、“魚”/“餘”的谐音寓意“年年有餘”。",
+    "馆方将此画解释为带有新年祝福意味的吉祥图像。"
+  ]
+}

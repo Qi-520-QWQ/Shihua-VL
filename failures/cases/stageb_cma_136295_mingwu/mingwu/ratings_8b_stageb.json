@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_136295_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 2,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "正确指出是缰绳并提及其连接马头，但未准确说明位于画面右半部、由右前方红衣马夫握持且绳身呈弧线；关于连接马嚼子及骑手控制方向速度的说法不受参考答案支持。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答出是缰绳且与马头相连，但遗漏了画面右半部、红衣马夫和下垂呈弧线等具体位置事实，且臆测了参考答案明确指出无法判定的马嚼子与骑手控制细节。"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_136759_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "命中衣纹较细、衣纹较浅及树石墨色较深等部分特点，但未提枝条细线、浅色花点和石块轮廓及墨色变化；另编造蓝色服饰、色彩鲜艳及树石无明显设色等内容，且未说明石面皴法无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "命中衣纹细淡、树石粗深及服饰有红绿等部分事实，但未结合右侧树干、上部花木、左下角石块等具体部位，遗漏皴法无法判断的说明，且虚构了服饰有蓝色。"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "stageb_met_36453_yixiang",
+  "answer": "棱角分明、层层叠起的山石与虬曲松树沿曲溪疏散布列，可以读出山谷清幽而略带峭拔的氛围。中部及山石间的大片留白使景物断续出现，可令人联想到谷中的云雾，带来空阔、朦胧的感觉。题诗写云雾常遮挡视线，又表达了对门前松石宁静的欣悦，因此此景也可理解为安闲自得的山林意境，不必只读作荒凉孤寂。",
+  "required_facts": [
+    "画中山石层层叠置。",
+    "山石形态棱角分明。",
+    "松树枝干虬曲。",
+    "山石与松树沿蜿蜒溪流疏散布列。",
+    "山石之间有大片留白。",
+    "题诗写谷中云雾常遮挡视线。",
+    "题诗表达了对门前松石宁静的欣悦。"
+  ],
+  "forbidden_claims": [
+    "山石全部圆润平滑，没有棱角。",
+    "山石之间没有留白，画面处处被密集实景填满。",
+    "松树和山石整齐地沿笔直溪流排列。",
+    "题诗认为门前的松石令人不安。",
+    "画中留白只能表达荒凉绝望。"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/36453",
+      "page": "Met 馆方页",
+      "quote": "The painting shows him working in the dry, linear style typical of a number of late Ming painters, with angular rock formations and craggy pines loosely organized along a serpentine stream."
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/36453",
+      "page": "Met 馆方页",
+      "quote": "In the valley clouds and mist often obscure one's view, / I am pleased that the pines and rocks in front of my door are peaceful."
+    }
+  ],
+  "accepted_variants": [
+    "角折的山石与盘曲松树沿弯曲溪流错落分布。",
+    "山石间的空白可使人联想到谷中云雾，形成疏朗朦胧的感觉。",
+    "层叠山石的峭拔与大片空白的空阔相映，可读出清幽的意境。",
+    "题诗对松石宁静的喜爱，可支持安闲自得而非只有荒凉的解读。"
+  ]
+}

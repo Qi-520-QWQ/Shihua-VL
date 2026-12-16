@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36149_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：模型称画面“没有明确的人物形象或其他具体的象征性元素”，与参考“画幅下部树丛旁隐约可见的屋舍”直接相悖；“云雾缭绕”“岁月变迁”“敬畏之情”亦无参考依据；遗漏湿润渲染与米芾传承只扣strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到层叠山势、幽远氛围及隐逸联想，但遗漏湿润渲染、下部树丛旁屋舍和米芾相关依据；“云雾缭绕”“岁月变迁”“敬畏”等缺乏参考答案支持，且无端称画面没有具体象征性元素。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答仅泛泛描述了山势层叠与隐逸氛围，遗漏了画幅下部的隐约屋舍细节，以及关联米芾笔墨传承和鹤林寺考据的关键事实。"
+  }
+}

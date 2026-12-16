@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_143462_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称花瓣和叶片“分布较为均匀”，与参考“右侧花叶较集中，左侧长叶向外疏展”直接相悖，属具体的分布错断；“整体显得较为稀疏”亦与右侧集中相悖；遗漏两株花木、三花组合、百合与牡丹只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提及花瓣、叶片淡墨勾勒、花蕊线条较密及留白，但未说明水墨、花瓣脉络、花蕊末端墨色、叶缘叶脉与叶面晕染等细节；并无依据地称花瓣和叶片分布均匀、整体稀疏，未交代左右疏密关系。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "仅泛泛提及淡墨勾勒、花蕊密集与画面留白，遗漏了花脉与叶脉细线、叶面晕染较深以及右密左疏的具体疏密布局和留白位置。"
+  }
+}

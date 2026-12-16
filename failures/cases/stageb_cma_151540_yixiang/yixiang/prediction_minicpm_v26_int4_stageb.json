@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_151540_yixiang",
+  "artwork_id": "cma_151540",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "70dc9620f21acdc6397e657910bc82dc66bbf7f3af03645e1b7ddb9be4f4ba3f",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 29.9,
+  "peak_mem_gb": 7.14,
+  "answer": "这幅中国古画描绘了三个古代人物，他们似乎处于一个宁静的自然环境中。画面左侧的人物坐在桌子旁，似乎在进行某种活动，可能是写字或绘画。中间的人物站立，似乎在与坐着的人物交流或等待。右侧的人物站在地上，双手合十，可能在等待或表达敬意。\n\n从人物的姿态和相互位置来看，这种氛围显得宁静而庄重。人物的姿态显示出一种悠闲和沉思的状态，周围的景物如松树和竹子，进一步增强了这种宁静的氛围。松树和竹子在中国文化中常常象征长寿和坚韧，这可能暗示了画面中人物的品格或生活态度。\n\n结合画面细节，可以解读为一种文人雅士的聚会或交流场景，体现了中国古代文人追求宁静、自然和精神修养的生活方式。这种场景可能反映了他们对自然的热爱和对精神生活的重视。\n\n总之，这幅画通过人物的姿态、相互位置和周围的景物，营造出一种宁静、庄重和文人雅士的生活氛围。",
+  "error": "",
+  "ts_cst": "2026-11-29 09:17:46"
+}

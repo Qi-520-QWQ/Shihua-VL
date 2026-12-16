@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_130497_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到鱼与空白映衬及浓淡对照，但未说明鱼横向游动、鱼石间大片留白和水域边界不明，也遗漏自传及遗民寓意；“左侧墨浓、右侧清淡”及鱼在水中自由自在等具体描述无依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未命中横向游动、墨石、鱼石留白、水域无边界及遗民/自传隐喻等关键事实，且编造了左右浓淡对比及与画面不符的宁静自由氛围。"
+  }
+}

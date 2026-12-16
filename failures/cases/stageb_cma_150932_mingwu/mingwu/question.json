@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_150932_mingwu",
+  "artwork_id": "cma_150932",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画中横向细长、带有竖向构件的物象是什么，位于画面何处？请依据可辨认的结构细节，判断它对应何种传统形制。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1982.34",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1982.34/1982.34_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1982.34"
+  },
+  "catalogue_title": "Landscape Ink-Play"
+}

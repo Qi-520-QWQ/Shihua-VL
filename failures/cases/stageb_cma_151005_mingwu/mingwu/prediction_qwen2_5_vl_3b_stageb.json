@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_151005_mingwu",
+  "artwork_id": "cma_151005",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "a0e91787dce1c79bd8c552432d5668e234a650eaad085e3426fd44c58039a754",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5000,
+  "max_new_tokens": 768,
+  "seconds": 40.4,
+  "peak_mem_gb": 10.14,
+  "answer": "画中带长尾、身上有浅色斑块的物象是一只鸟。它位于画面中央偏右的位置，通过其独特的羽毛颜色和形状可以辨认出来。这只鸟与周围的枝叶组合指向了“花鸟”这一传统绘画题材。\n\n**结论：**\n画中的物象是一只带有长尾和浅色斑块的鸟，位于画面中央偏右的位置，属于“花鸟”传统绘画题材。",
+  "error": "",
+  "ts_cst": "2026-12-10 11:37:56"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149125_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到大鱼弯曲、留白及游动动势，但未说明小鱼主要在大鲤下方，也遗漏鲤跃龙门与引导子鱼拜天等馆方解读；将小鱼说成散布在大鱼周围，并提出权力与服从等无依据象征，构成不支持的推断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅命中了弯曲姿态、增加动态感及留白等表象特征，完全遗漏了小鱼位于下方、鲤跃龙门（科举及第）、引子拜天与亲子相随等馆方核心解读，且自行编造了权力服从、个体集体等考据不支持的过度解读。"
+  }
+}

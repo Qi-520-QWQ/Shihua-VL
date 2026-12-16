@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149612_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：模型将花瓣具体说成白色和粉色、荷叶说成黑色，参考只言花瓣色调浅淡、荷叶深色，黑白断言超出依据；“生命静谧与自然和谐”的象征亦无参考支持，且遗漏右下方叶片与孔洞状浅斑。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 2,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到花朵舒展、叶片翻卷下垂、花叶色调对比及留白，但将花瓣具体说成白色和粉色、荷叶说成黑色，并赋予“生命静谧与自然和谐”的象征，均缺乏参考依据；未明确指出右下方叶片和孔洞状浅斑。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "命中了舒展花朵、翻卷下垂叶片、深浅对比及留白等部分事实，但遗漏了叶片上的孔洞状浅斑以及盛衰并置的象征联想。"
+  }
+}

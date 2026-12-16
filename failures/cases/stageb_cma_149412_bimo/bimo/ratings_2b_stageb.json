@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149412_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未命中枝梢细淡、竹叶尖细短笔且较浓连贯、块状物象不规则浅墨块面及局部深笔、断续露底干涩等关键事实，并无依据地称枝干和叶片墨色浓重、线条密集；也未说明实际干湿程度无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答通篇为笼统套话，未能命中枝梢细淡、竹叶尖细浓墨、块面浅墨深痕及断续干涩等核心考据事实，且将枝干叶片一概称作墨色浓重，存在失实。"
+  }
+}

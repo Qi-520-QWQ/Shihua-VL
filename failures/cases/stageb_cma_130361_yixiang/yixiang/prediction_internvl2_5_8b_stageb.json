@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_130361_yixiang",
+  "artwork_id": "cma_130361",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "b14e1b2ecb8210a3c870d6c65c6bba4ffaec7d6d077898078d07b574a6e0fcc1",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 34.5,
+  "peak_mem_gb": 10.77,
+  "answer": "这幅画中的山峦、水岸与横向铺陈给人一种宁静、悠远的感觉。画面中，山峦层叠，云雾缭绕，营造出一种深远的空间感。水岸蜿蜒，树木点缀其间，增添了自然的生机。\n\n1. **山峦与云雾**：山峦的层叠和云雾的环绕，给人一种神秘和宁静的感觉，仿佛置身于仙境之中。\n\n2. **水岸与树木**：水岸的蜿蜒和树木的点缀，使画面显得生动而富有生命力，仿佛在诉说着自然的和谐与宁静。\n\n整体来看，这幅画通过细腻的笔触和巧妙的构图，传达出一种悠远、宁静的意境，让人感受到自然的美好与和谐。",
+  "error": "",
+  "ts_cst": "2026-11-20 22:05:27"
+}

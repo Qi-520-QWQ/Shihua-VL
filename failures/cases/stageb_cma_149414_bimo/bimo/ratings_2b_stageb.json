@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149414_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未提及树干、石岸较深线迹及暗灰绿树丛、浅黄褐地面和遮挡关系，反而编造线条柔和流畅、墨色变化丰富且层次分明等无法据现图确认的细节。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答充斥泛化套话，未命中具体的色彩与线条事实，并在细节不足的情况下臆造墨色浓淡丰富及线条运笔流畅。"
+  }
+}

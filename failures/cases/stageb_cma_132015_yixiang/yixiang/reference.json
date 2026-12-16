@@ -1,0 +1,38 @@
+{
+  "id": "stageb_cma_132015_yixiang",
+  "answer": "诗人位于画面中下部，面向梅树，周围及前景的山石围衬着他，可让人感到独处的清寂。梅枝从右侧斜伸入画，与上部大片留白形成疏密对照；结合馆方所述的月下观梅场景，留白也可使人联想到淡远的月色与静谧的夜境。人物与梅树相对，可引发隐居者与自然为伴的联想，这种独处既可读为孤清，也可读为悠然自足，并不必然意味着悲伤。",
+  "required_facts": [
+    "人物位于画面中下部。",
+    "人物面向梅树。",
+    "梅枝从画面右侧斜伸入画。",
+    "山石围衬着人物。",
+    "画面上部有大片留白。",
+    "馆方描述此画为月下观梅的场景。",
+    "树石与留白的疏密对照可引发清寂空阔的感受。",
+    "人物与梅树相对可引发与自然为伴的隐逸联想。"
+  ],
+  "forbidden_claims": [
+    "画中有多个人物围坐交谈，呈现热闹聚会的气氛。",
+    "主要梅枝从画面左侧向右侧伸入。",
+    "树石填满整个背景，画面没有大片留白。",
+    "画面上方绘有一轮轮廓清晰的满月。",
+    "人物与树石、留白的关系只能象征林逋仕途失意后的绝望。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1954.582",
+      "page": "CMA 馆方页",
+      "quote": "This hanging scroll depicts the poet walking in the moonlight and looking at the plum tree, a scene described in his most well-known poem on plum blossoms."
+    },
+    {
+      "url": "https://clevelandart.org/art/1954.582",
+      "page": "CMA 馆方页",
+      "quote": "Lin Bu withdrew from prestigious government service and lived as a hermit by the West Lake in Hangzhou."
+    }
+  ],
+  "accepted_variants": [
+    "中下部的人物与梅树静静相对，周围山石使独处的情境更为突出。",
+    "右侧伸来的梅枝与大片空白相对照，使空间显得疏朗清幽；留白也可被联想为淡远的月色。",
+    "人物独处观梅，既可让人感到孤清，也可理解为亲近自然、悠然自足的隐逸情趣。"
+  ]
+}

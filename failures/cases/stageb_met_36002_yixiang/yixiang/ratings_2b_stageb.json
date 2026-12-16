@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36002_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测将“水面的倒影”作为画面细节，参考的水面为开阔水面、渔舟系泊，未载倒影，属无据的具体内容断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到开阔水面、远山、岸树及宁静悠远的氛围，但未提系泊渔舟或隐逸联想，并无依据地补充了水面倒影、远山朦胧及船只带来生机等细节。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "命中了开阔水面、远山、岸树及宁静氛围，但遗漏了渔舟系泊细节、馆方对渔舟解脱尘世烦恼的解释以及隐逸联想。"
+  }
+}

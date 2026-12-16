@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_139746_bimo",
+  "artwork_id": "cma_139746",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "541d6e203ca5758eb549a8cb921e57320743a8b034910b9130e0498334f42c3e",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 3872,
+  "max_new_tokens": 768,
+  "seconds": 23.7,
+  "peak_mem_gb": 8.19,
+  "answer": "画面右侧的绘画部分主要描绘了竹子和岩石。竹子的线条较为细长，墨色均匀，表现出竹叶的轻盈质感。岩石的线条则相对粗重，墨色较深，表现出厚重感。整体布局上，竹子分布较为密集，岩石则位于画面的中心偏左位置，形成一种自然和谐的构图。由于画面右侧的细节较多，具体到每一根竹叶或岩石的细微变化难以一一辨认，因此无法判断某些难以辨别的细节。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:40:31"
+}

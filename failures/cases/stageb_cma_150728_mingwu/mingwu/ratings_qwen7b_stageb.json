@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_150728_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "正确指出竹子及其形态，但位置说成画面下半部分，未命中主干中右、枝叶伸向左侧，也未说明风竹及书法运笔；关于象征品质的说法不受参考答案支持。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅识别出竹子，位置回答错误，遗漏了墨竹/风竹题材、受风偏向及书法运笔等关键事实，并添加了未经支持的四君子象征内容。"
+  }
+}

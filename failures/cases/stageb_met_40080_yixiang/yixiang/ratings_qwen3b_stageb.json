@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_40080_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到枝条弯曲、花朵稀疏、空白带来的宁静感及坚韧寓意，但未说明主枝从上部向下延伸、细枝向两侧伸展、花朵疏密相间且局部成簇、右侧大片留白及花枝质感对照；将花朵说成分布均匀，且未具体对应馆方所述逆境中的纯洁与坚忍。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "未命中主枝从上部曲折向下、细枝向两侧伸展、局部成簇、右侧大片空白及馆方说明等核心事实，且错误地将疏密相间的花朵描述为‘分布均匀’。"
+  }
+}

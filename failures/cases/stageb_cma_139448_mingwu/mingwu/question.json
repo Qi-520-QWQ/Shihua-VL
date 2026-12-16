@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_139448_mingwu",
+  "artwork_id": "cma_139448",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画中的小型建筑有哪些可辨认的屋顶或围合细节？请指出它是什么、位于画面何处，并据可见特征判断它对应的传统建筑形制。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1963.259",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1963.259/1963.259_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1963.259"
+  },
+  "catalogue_title": "Poetic Feeling in a Thatched Pavilion"
+}

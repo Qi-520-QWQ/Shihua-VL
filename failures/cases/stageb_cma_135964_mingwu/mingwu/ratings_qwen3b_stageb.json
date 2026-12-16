@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_135964_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测将极小物象断定为茅草屋并补充斜坡顶与传统茅草屋特征，与参考“疑为茅屋、屋顶形制与是否为建筑均无法确认、馆方未提及”直接相悖，未承认不确定性。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "指出了右下树丛间的斜顶物象并猜为茅草屋，但将其断定为建筑并补充传统茅草屋特征，未承认形制及是否为建筑无法确认。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "仅命中了位置与疑为茅屋的部分推断，但未指出尺度极小、形制与建筑属性均无法确认以及馆方未提及等核心事实，未能恰当承认不确定性。"
+  }
+}

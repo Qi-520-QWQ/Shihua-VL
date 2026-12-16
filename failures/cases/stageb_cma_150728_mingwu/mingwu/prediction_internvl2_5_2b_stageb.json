@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_150728_mingwu",
+  "artwork_id": "cma_150728",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "86b08e3c013b040b5f97e58805abe63ae3bd84739a7a97ac387ac7ca4d5e2f8a",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 11,
+  "max_new_tokens": 768,
+  "seconds": 11.8,
+  "peak_mem_gb": 6.72,
+  "answer": "画中植物是竹子。主要位于画面中央偏上的位置。竹子的茎干有节，叶片细长成簇，这些形态细节与文人画和竹叶图卷的传统题材相符，表现了竹子的清雅和高风亮节，常用于表现画家对自然和生活的热爱及隐逸情怀。",
+  "error": "",
+  "ts_cst": "2026-11-19 10:19:05"
+}

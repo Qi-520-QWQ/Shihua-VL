@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_159731_yixiang",
+  "artwork_id": "cma_159731",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "层叠山峦、林木与其间的人居迹象共同营造了怎样的氛围或意境？请结合至少两处画面细节说明你的理解，可提出不同的合理解读。",
+  "split": "val",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1997.106",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1997.106/1997.106_web.jpg",
+    "accessed_at": "2026-11-16",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1997.106"
+  },
+  "catalogue_title": "Hall of Lofty Pines"
+}

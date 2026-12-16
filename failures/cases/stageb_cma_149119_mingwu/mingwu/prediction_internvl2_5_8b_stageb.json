@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149119_mingwu",
+  "artwork_id": "cma_149119",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "24fd74ff628c994ca4fdd018ed1a33b471054383226027bb4949c41b080852dd",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 12,
+  "max_new_tokens": 768,
+  "seconds": 44.3,
+  "peak_mem_gb": 13.35,
+  "answer": "这幅中国古画展示了屋舍的屋顶和支撑构件。从图中可以看到，屋舍的屋顶有明显的翘角，并且使用了斗拱作为支撑构件。\n\n1. **翘角**：屋檐的角部向上翘起，这是典型的中国古代建筑风格，常见于宫殿、庙宇等重要建筑。翘角不仅美观，还具有排水和防风的功能。\n\n2. **斗拱**：位于屋檐下方，支撑着屋檐的重量。斗拱是中国传统建筑中特有的木构件，由多个木块和木条组成，通过榫卯结构连接，具有承重和装饰的双重功能。斗拱的使用通常出现在重要建筑中，如宫殿、庙宇等。\n\n这些特征表明，这幅画中的建筑可能对应于中国古代的传统建筑做法，如宫殿、庙宇等重要建筑。",
+  "error": "",
+  "ts_cst": "2026-11-20 22:26:09"
+}

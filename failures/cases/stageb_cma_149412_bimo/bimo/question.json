@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_149412_bimo",
+  "artwork_id": "cma_149412",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "画中枝干、叶片与下部块状物象的线条、墨色有何异同？请结合可见笔迹比较用笔及浓淡、干湿特点，辨不清之处可答“无法判断”。",
+  "split": "test",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1978.65",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1978.65/1978.65_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1978.65"
+  },
+  "catalogue_title": "Bamboo, Rock, and Tall Tree"
+}

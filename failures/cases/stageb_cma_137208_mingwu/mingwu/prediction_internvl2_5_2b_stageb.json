@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_137208_mingwu",
+  "artwork_id": "cma_137208",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "db970ea3b626ef59ee7a2218ed59deb5a7b4ed87be750b1f25ae409d4d00c366",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 8.0,
+  "peak_mem_gb": 5.95,
+  "answer": "画中可辨认的小型建筑是亭子，位于画面的右下方。其屋顶为典型的歇山顶式样，四角上翘，并覆盖着灰色瓦片。亭子的支撑结构为木制，开口为拱形，这是中国传统建筑中常见的形制。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:37:33"
+}

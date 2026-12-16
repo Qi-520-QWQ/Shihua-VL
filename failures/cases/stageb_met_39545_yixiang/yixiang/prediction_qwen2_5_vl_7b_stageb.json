@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_39545_yixiang",
+  "artwork_id": "met_39545",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "266dcbc561d4e1da23c0365e3fb5a28883aa9b4d73068b00af07cb33ec9b453d",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4896,
+  "max_new_tokens": 768,
+  "seconds": 26.6,
+  "peak_mem_gb": 9.57,
+  "answer": "这幅画中的人物动作与周围山林共同营造出一种宁静、悠远的意境。首先，画面左侧的树木高耸入云，枝叶繁茂，象征着自然的生机与活力。其次，画面中央的两位人物手持农具，似乎在田间劳作，传达出一种平和的生活状态。此外，画面右侧的文字记载了刘晨阮肇的故事，增添了画面的文化内涵和历史气息。整体来看，这些元素共同营造出一种远离尘嚣、回归自然的氛围。",
+  "error": "",
+  "ts_cst": "2026-11-30 22:49:52"
+}

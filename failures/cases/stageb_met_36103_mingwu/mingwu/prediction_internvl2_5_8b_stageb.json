@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_36103_mingwu",
+  "artwork_id": "met_36103",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "f53eeadcb7f4378ef76cb0fcb6ce4a39d95733baeb6f4f5a9d30b609d198f020",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 10,
+  "max_new_tokens": 768,
+  "seconds": 18.4,
+  "peak_mem_gb": 12.19,
+  "answer": "这幅画中的近景树旁由竖杆和交叉斜线组成的物象可能是篱笆或栅栏。它位于画面的中下部，靠近树木和房屋之间。这种结构细节指向中国传统建筑中的围墙或院落围栏，常见于古代乡村或园林中，用于划分空间和保护隐私。",
+  "error": "",
+  "ts_cst": "2026-11-20 23:07:48"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_135430_mingwu",
+  "artwork_id": "cma_135430",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "7750516dc6297d37b4efc8ee5a15d37b9634f602b151b26dfd508624c21f3b7e",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 10.3,
+  "peak_mem_gb": 5.95,
+  "answer": "这两幅画中的主要形象分别是虎和龙的形象。虎位于左侧画作中，而龙位于右侧画作中。虎的特征包括其凶猛的姿态和咆哮的表情，而龙则被描绘为威严和祥瑞的象征。龙通常与祥瑞和权力联系在一起，而虎则象征着力量和威慑。这种组合可以联系到传统的“虎龙图”，这种组合在东亚文化中很常见，象征着权力和保护。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:04:02"
+}

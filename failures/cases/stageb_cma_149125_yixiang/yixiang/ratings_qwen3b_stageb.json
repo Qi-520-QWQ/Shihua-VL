@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149125_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到主体弯曲、周围小鱼和大片留白及宁静感，但未说明小鱼主要在大鲤下方，也遗漏留白水域感、游动或跃动及馆方两种解读；还编造植物、捕食避险等画面或解释细节。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "遗漏了“鲤跃龙门/科举登第”及“引子拜天/亲子相随”等核心考据解读，且臆造了画面中存在“植物”。"
+  }
+}

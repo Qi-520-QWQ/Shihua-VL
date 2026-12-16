@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_130496_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "只笼统提到枝叶有疏密变化，未命中细长枝条、收尖叶形、上部浓墨、叶簇交叠及右下块状物中部浅淡、局部深墨斑和不规则线痕等要点；并错误称块状物墨色单一、疏松随意，且未说明其皴擦方法无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答通篇为空泛套话，未命中具体事实，错误断言块状物墨色单一无浓淡变化，且未指出块状物具体皴擦方法无法辨清。"
+  }
+}

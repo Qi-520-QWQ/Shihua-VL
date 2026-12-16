@@ -1,0 +1,17 @@
+{
+  "id": "stageb_met_36103_bimo",
+  "artwork_id": "met_36103",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "山体与树木在笔触、墨色浓淡上有哪些可见差异，这些差异如何影响空间层次？请举出画面依据，辨认不清之处可答“无法判断”。",
+  "split": "test",
+  "source": {
+    "institution": "met",
+    "object_url": "https://www.metmuseum.org/art/collection/search/36103",
+    "image_url": "https://images.metmuseum.org/CRDImages/as/original/DP161037_crd.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (Met Open Access: object isPublicDomain=true)",
+    "rights_evidence": "https://www.metmuseum.org/art/collection/search/36103"
+  },
+  "catalogue_title": "Eight Songs of the Xiao and Xiang Rivers"
+}

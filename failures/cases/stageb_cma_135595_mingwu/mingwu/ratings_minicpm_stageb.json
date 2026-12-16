@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_135595_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅提到人物穿长袍、袖宽，未命中单节中部、两人服饰及楚巫形象关联；所述乐器、琵琶和汉唐特征均无参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "识别错误，将画面人物及持杆细节编造成手持琵琶的音乐家，位置、器物与服饰传统均严重偏离参考答案。"
+  }
+}

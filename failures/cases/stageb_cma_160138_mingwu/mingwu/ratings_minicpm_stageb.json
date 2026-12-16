@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_160138_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答提到中段偏左山坡间有构筑物，但误加桥梁、园林村落等编造细节，未说明与右下方茅舍不同，也未承认用途形制无法确认，反而断言为园林建筑，故未命中全部事实且有幻觉。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅命中构筑物位于中段偏左山坡间，未说明用途形制无法确认，且编造了桥梁、屋顶翘角等未支持的细节。"
+  }
+}

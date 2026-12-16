@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_156183_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答出坡脚林间有小型构筑物，但未说明其位于画面中下部偏左、前景树石后方，也未提及屋顶和细直支撑；“小庙”“方形”均无参考依据，且未谨慎辨认为单层开敞式小亭。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅提及可能是亭台并位于坡脚，遗漏画面具体方位（中下部偏左、树石后）与外形细节（屋顶、细直支撑、单层开敞），并臆测为小庙或方形形制。"
+  }
+}

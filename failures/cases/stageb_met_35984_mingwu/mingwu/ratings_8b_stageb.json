@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_35984_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答将建筑判为寺庙或道观并断言重檐歇山顶，含禁止断言且几乎未命中茅屋、松树、两人交谈等必须事实。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答不仅未能辨认出茅屋和楼上交谈的两人，还将建筑误判为重檐歇山顶的寺庙道观，触犯了禁止断言。"
+  }
+}

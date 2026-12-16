@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_41492_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称斜向长线“较粗、较浓”，与参考“斜向长线有粗有细、墨色有浓有淡”直接相悖。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答到右上线条较淡、花叶较密及斜线分布较疏，但将斜线说成较粗、较浓，与参考答案不符，且回答在“下”处截断，未涉及下部块面。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答未完成且被截断，完全遗漏下部块面的全部特征，对斜向长线和花叶的浓淡粗细变化描述也不完整。"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_148395_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅提到线条流畅及构图疏密，未说明白描辅以设色、发髻比衣袍深、横卷分组及组间留空，也未承认细微衣纹和局部墨色层次无法判断；另编造人物姿态、衣纹细节及脸部眼睛等墨色重点。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未命中白描设色、发髻深于衣袍等核心事实，未能对袖口裙摆细微变化及墨色层次承认无法判断，反而臆造了弹琴、脸部眼睛用深色等细节。"
+  }
+}

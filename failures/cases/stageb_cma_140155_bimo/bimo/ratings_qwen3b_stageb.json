@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_140155_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "只笼统提到山石、树木的深浅对比，未命中规定的具体纹理、枝叶笔迹、底部石缘及峰间空隙；并编造山石顶部和边缘最深、树木线条均匀且整体偏淡等细节。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未结合具体部位分析，通篇泛泛而谈，且编造了树木墨色均匀偏淡、山石顶部最深等与事实相反的描述，未命中考据事实。"
+  }
+}

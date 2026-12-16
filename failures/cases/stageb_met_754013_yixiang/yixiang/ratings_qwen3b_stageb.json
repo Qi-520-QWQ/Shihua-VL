@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_754013_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提及花朵开合、空白带来的宁静感，但未说明指定位置的花叶细节及莲鱼谐音的新年祝愿；还编造了凋谢荷花、莲蓬等画面内容，并将开合解读为生命循环。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未命中画面具体位置细节（如中下部偏右、上方及留白方位）及馆方谐音寓意事实，且虚构了‘一朵已经凋谢’‘莲蓬’等参考答案不支持的画面细节。"
+  }
+}

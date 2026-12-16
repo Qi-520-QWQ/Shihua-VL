@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_40081_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅提及山石蓝色设色及大致前后层次，遗漏多项线条、墨色、设色和馆方风格信息；“背景的绿色植物”、立体感及写实空间感缺乏参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅勉强提及山石蓝色设色，遗漏了绝大部分线条、墨色及馆方考据事实，未声明无法判断的信息，且编造了背景绿色植物。"
+  }
+}

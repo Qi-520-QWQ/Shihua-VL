@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_163127_mingwu",
+  "artwork_id": "cma_163127",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "端坐人物头上的装束是什么，具有哪些可辨认的形制细节？请指出其在画面中的位置，并说明这些细节可能关联哪种服饰或礼仪传统。",
+  "split": "test",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/2004.1.29",
+    "image_url": "https://openaccess-cdn.clevelandart.org/2004.1.29/2004.1.29_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/2004.1.29"
+  },
+  "catalogue_title": "Album of Daoist and Buddhist Themes: Kings of Hells: Leaf 29"
+}

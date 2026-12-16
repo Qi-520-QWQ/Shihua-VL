@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_113945_mingwu",
+  "artwork_id": "cma_113945",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画面水域中的细小深色物象是什么，位于何处？请依据可见轮廓或结构，说明它指向何种传统形制。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1933.220",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1933.220"
+  },
+  "catalogue_title": "Cloudy Mountains"
+}

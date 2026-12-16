@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_132308_mingwu",
+  "artwork_id": "cma_132308",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "观察全幅外形及图像与文字的衔接，可辨认出哪些形制或装裱细节？请说明它们是什么、位于何处，并据此判断其所体现的传统书画形式。",
+  "split": "val",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1954.791",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1954.791/1954.791_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1954.791"
+  },
+  "catalogue_title": "Leisure Enough to Spare"
+}

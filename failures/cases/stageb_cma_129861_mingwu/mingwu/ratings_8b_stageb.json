@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_129861_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测确定断言手杖“象征身份地位、官员携杖以示身份”，为参考答案未言明的具体社会含义断言，且参考已限定“不足以确认特定典故”；遗漏水边曲折小径、杖引向飞雁的视觉作用只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "识别为手杖并指出位于画面右下部，但遗漏水边曲折小径、引向飞雁的视觉作用；关于象征身份、官员携杖及作为行走支撑的说法无参考依据，属于编造。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "正确指认了手杖、右下角位置及步行用杖特征，但遗漏了水边曲折小径的环境描写以及引导观者视线望向飞雁的视觉功能。"
+  }
+}

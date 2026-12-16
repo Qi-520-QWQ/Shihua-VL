@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_136572_bimo",
+  "artwork_id": "cma_136572",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "人物衣纹与下方云气在用线和设色上有哪些可见特点？请结合具体部位说明，难以辨明的笔墨细节可答“无法判断”。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1961.135",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1961.135/1961.135_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1961.135"
+  },
+  "catalogue_title": "Amitābha Triad"
+}

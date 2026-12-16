@@ -1,0 +1,44 @@
+{
+  "id": "stageb_met_44632_mingwu",
+  "answer": "画面下半部可辨出三匹马：左下两匹前后交叠，低首近草，其中较靠前的一匹以臀部朝向观者；右下的一匹侧身朝右站立。它们体躯饱满，可见鬃毛、长尾与蹄足，未见马鞍、辔具等骑乘用具。这样的形象可联系传统的骏马、群马题材；本件为《百骏图》的白描稿，并非设色成品。",
+  "required_facts": [
+    "画面下半部可辨出三匹马。",
+    "左下两匹马前后交叠。",
+    "左下两匹马低首近草。",
+    "左下靠前的一匹马以臀部朝向观者。",
+    "右下的一匹马侧身朝右站立。",
+    "所见马匹体躯饱满。",
+    "画中马匹的鬃毛可辨。",
+    "画中马匹的长尾可辨。",
+    "画中马匹的蹄足可辨。",
+    "所示马匹未见马鞍。",
+    "所示马匹未见辔具。",
+    "这组马的形象可联系传统骏马或群马题材。",
+    "本件是《百骏图》的白描稿。",
+    "本件不是设色成品。"
+  ],
+  "forbidden_claims": [
+    "画面下半部只有两匹马。",
+    "左下画的是两头牛。",
+    "三匹马的位置是左侧一匹、右侧两匹。",
+    "右侧的马侧身朝左站立。",
+    "左下两匹马都昂首奔跑。",
+    "三匹马均配有鞍辔并有人骑乘。",
+    "没有鞍辔便可确定这些马都是野马。",
+    "本件是《百骏图》的设色成品。"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/44632",
+      "page": "Met 馆方页",
+      "quote": "This monumental scroll, a unique example of a Castiglione preparatory drawing, is the model for one of Castiglione's most famous paintings, the One Hundred Horses scroll preserved in the National Palace Museum, Taipei."
+    }
+  ],
+  "accepted_variants": [
+    "下部左侧两马俯首近草，右侧一马向右侧立。",
+    "左侧靠前的一匹马呈背臀朝向观者的姿态。",
+    "马匹形体丰实，鬃毛、垂尾及蹄足可辨。",
+    "所见马匹不见鞍辔，其形象可联系传统群马或骏马题材。",
+    "此为《百骏图》的白描准备稿，不是设色完成卷。"
+  ]
+}

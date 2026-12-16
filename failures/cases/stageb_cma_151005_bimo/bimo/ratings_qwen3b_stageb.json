@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_151005_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：模型称空白“并没有直接参与构图”，与参考“右侧与下方大面积少墨空白衬出鸟与枝叶”直接相悖；“背景墨色渐变”亦无依据。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到鸟墨色较浓、枝叶较淡及空白的衬托作用，但未说明鸟身浅色斑块、枝叶具体线形和叶痕，也未指出右侧留白及雨雾效果；称空白没有直接参与构图，与参考答案相悖，并无依据地描述背景墨色渐变。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "仅命中了浓淡对比及下方空白衬托等部分要点，遗漏了鸟背翼与身中斑块、柳枝具体形态、右侧空白、雨雾意象及无法判断细节等多个事实。"
+  }
+}

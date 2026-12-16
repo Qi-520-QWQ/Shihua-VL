@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_148852_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未指出膝前及袍角的弯曲折转衣纹、浅褐与深暗衣色对照，也漏掉横竖直线、方折转角和暗红设色；擅称墨色浓淡有致、背景以深褐色为主及线条粗细变化明显，且未承认细部墨色浓淡与笔触干湿无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答未结合罗汉膝前袍角、屏框和座台等具体部位作答，完全遗漏了浅褐与深暗色块、横竖直线、暗红设色等核心事实，且对本该说明无法判断的细部墨色浓淡强行编造套话描述。"
+  }
+}

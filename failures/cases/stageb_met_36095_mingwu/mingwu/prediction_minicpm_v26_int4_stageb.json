@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_36095_mingwu",
+  "artwork_id": "met_36095",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "0e11c992f7cef8be79cf849f50d59893d65ac89d0868d65021124d2ec8541022",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 16.9,
+  "peak_mem_gb": 6.96,
+  "answer": "这幅画中的建筑似乎是一座传统的中国亭子，通常用于园林或自然景观中，供人休息或欣赏风景。它位于画面的右下角，靠近前景，被树丛部分遮挡。屋顶的曲线和简单的结构表明它可能是一种凉亭或观景亭，这是中国园林中常见的建筑形式。屋顶的形状和可见的开间表明它可能属于一种小型、开放的亭子，而不是封闭的住宅建筑。",
+  "error": "",
+  "ts_cst": "2026-12-10 14:54:29"
+}

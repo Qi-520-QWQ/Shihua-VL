@@ -1,0 +1,32 @@
+{
+  "id": "stageb_cma_137211_mingwu",
+  "answer": "水面上以细线勾出的微小物象是两艘小舟，位于画面上方偏右、远岸线下的海面。舟身轮廓低平，上方可见竖杆与帆面状轮廓，可理解为桅杆和帆，因而似属传统帆舟形制。仅凭这些简笔，不能确定更具体的船型。",
+  "required_facts": [
+    "海面上的微小物象是两艘小舟。",
+    "两舟位于画面上方偏右。",
+    "两舟位于远岸线下方。",
+    "舟身轮廓低平。",
+    "舟身上方可见竖杆。",
+    "舟身上方可见帆面状轮廓。",
+    "这些轮廓似表现传统帆舟形制。"
+  ],
+  "forbidden_claims": [
+    "水面上只有一艘小船。",
+    "水面上的细线物象是楼阁而非船只。",
+    "两艘小船位于画面左下角。",
+    "两船是无桅无帆的竹筏。",
+    "船上画有烟囱，因此是蒸汽船。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1962.157.8",
+      "page": "CMA 馆方页",
+      "quote": "Instead of looking down on the \"Sea of Clouds,\" though, as one who scales Huangshan's peak would, this gentleman is looking out at two boats on an actual sea."
+    }
+  ],
+  "accepted_variants": [
+    "画面右上部、远岸前的海面上画着两只小船。",
+    "低平船身上有帆桅状构件，似为传统小帆船。",
+    "这些小舟可理解为传统帆舟的简略形象，具体船型不能确认。"
+  ]
+}

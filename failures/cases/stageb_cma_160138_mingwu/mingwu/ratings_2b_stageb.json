@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_160138_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "指出了中段偏左山坡间有构筑物，但将其断定为寺庙并编造山门、殿宇、围墙及防御功能，且未承认用途与形制无法确认。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答不仅未能指出该建筑用途与形制无法确认，反而臆断其为具有防御功能的佛教寺庙建筑群，存在严重幻觉。"
+  }
+}

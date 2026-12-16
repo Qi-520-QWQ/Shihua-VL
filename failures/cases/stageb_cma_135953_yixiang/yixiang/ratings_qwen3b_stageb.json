@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_135953_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 2,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到了高耸山石、开阔水面和岸边小屋，并说明了宁静意境；但遗漏馆方迎春节庆背景，且加入小船、屋顶有人活动等参考答案不支持的画面细节。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未提及馆方所述的迎春节庆活动这一必须事实，且编造了屋顶有人活动、水面有小船等参考材料未支持的细节。"
+  }
+}

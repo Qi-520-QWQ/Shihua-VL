@@ -1,0 +1,10 @@
+{
+  "rated_questions": 360,
+  "both_raters": 360,
+  "agree_strict_hit": "359/360",
+  "agree_hallucination": "213/360",
+  "ok": 14,
+  "failed": 0,
+  "est_cost_usd": 0.0,
+  "ts_cst": "2026-11-19 13:02:46"
+}

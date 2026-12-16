@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_132015_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到树石、留白及隐士与自然相伴的联想，但未命中人物位置、面向梅树、梅枝从右侧伸入、月下观梅等关键事实；服饰、手持拐杖及树石线条等细节缺乏参考依据，属于编造。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "遗漏了人物位置、面向梅树、梅枝从右侧斜伸、画面上部留白及月下观梅等关键事实，且编造了手持拐杖等未支持的细节。"
+  }
+}

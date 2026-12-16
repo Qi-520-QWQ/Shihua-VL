@@ -1,0 +1,38 @@
+{
+  "id": "stageb_cma_130497_yixiang",
+  "answer": "画中小鱼呈横向游动的姿态，部分石块墨色浓重，而鱼石之间留有大片空白，水域的边界也未被明确交代。这样的疏密与浓淡对照，让鱼仿佛悬游于无定的空间，可读出空阔、清寂乃至孤独无依的意境。馆方提出此卷可能具有自传意味，鱼可能喻指王朝覆亡后失去人生角色、生活于虚空的遗民，但这只是可能的解读。",
+  "required_facts": [
+    "画中鱼呈横向游动的姿态。",
+    "部分石块墨色浓重。",
+    "鱼石之间留有大片空白。",
+    "画面未明确交代水域边界。",
+    "物象的疏密与留白可营造空阔、清寂或孤独无依的感受。",
+    "此卷可能具有自传意味。",
+    "鱼可能喻指王朝覆亡后的遗民。",
+    "在这一可能的寓意中，遗民失去了原有生活角色。",
+    "在这一可能的寓意中，遗民生活于虚空。"
+  ],
+  "forbidden_claims": [
+    "鱼群密密麻麻地填满了石间空隙，画面几乎没有留白。",
+    "画面以清楚的池岸和连续水波限定了鱼的活动空间。",
+    "画中鱼的体量明显大于周围石块。",
+    "馆方已经确认此卷是自传画，鱼必定象征遗民。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1953.247",
+      "page": "CMA 馆方页",
+      "quote": "Fish in his paintings are often looking upward toward heaven, swimming in a pond of undefined space."
+    },
+    {
+      "url": "https://clevelandart.org/art/1953.247",
+      "page": "CMA 馆方页",
+      "quote": "This scroll may have some autobiographical meaning, representing fish as leftover subjects (*yimin*) who lived in a void, having lost their roles in life after the fall of the dynasty."
+    }
+  ],
+  "accepted_variants": [
+    "细小的鱼形、局部浓墨的石块与大片留白形成对照，可使画面显得空寂、疏离。",
+    "鱼仿佛游在没有明确边界的水域中，周围空白可令人联想到孤独、无所依凭的处境。",
+    "此卷或有自传寓意，鱼或可理解为王朝覆亡后失去生活角色、处于虚空中的遗民，但不能视为定论。"
+  ]
+}

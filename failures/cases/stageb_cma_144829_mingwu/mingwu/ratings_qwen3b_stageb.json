@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_144829_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "将器物误认成水车并编造其位置、灌溉用途和驱动方式，未命中琴及抚琴活动等关键事实。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "将古琴误判为水车，器物位置、形制和对应活动均完全错误，存在严重事实编造。"
+  }
+}

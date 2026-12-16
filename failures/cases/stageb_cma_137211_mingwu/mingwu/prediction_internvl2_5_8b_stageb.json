@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137211_mingwu",
+  "artwork_id": "cma_137211",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "ff2c91c970df03fc212c193b68b8239d46b757bd1af866fcd320277b9651c4df",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 36.9,
+  "peak_mem_gb": 10.75,
+  "answer": "这幅中国古画描绘了一片宁静的江景。水面上以细线勾出的微小物象位于画面的中央偏右位置。根据其轮廓与构件，这个物象指向一种传统形制——帆船。\n\n### 结论\n水面上以细线勾出的微小物象是帆船，位于画面中央偏右位置。\n\n### 画面依据\n1. **轮廓**：物象的轮廓细长，线条流畅，符合帆船的特征。\n2. **构件**：物象上有明显的桅杆和帆，这是帆船的典型构件。\n3. **位置**：物象位于水面的中央偏右，与江景相得益彰，增加了画面的生动感。\n\n### 不确定性说明\n虽然根据轮廓和构件可以判断这是帆船，但由于画作风格简约，细节较少，因此存在一定的解释空间。不过，结合传统绘画的常见元素，可以较为确定地判断这是帆船。",
+  "error": "",
+  "ts_cst": "2026-11-21 23:20:50"
+}

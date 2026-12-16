@@ -1,0 +1,17 @@
+{
+  "id": "stageb_met_36000_mingwu",
+  "artwork_id": "met_36000",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "请辨认画面中的一处小型建筑，说明它是什么、位于何处，并依据屋顶与柱架等可见细节判断其可能属于哪种传统建筑形制。",
+  "split": "train",
+  "source": {
+    "institution": "met",
+    "object_url": "https://www.metmuseum.org/art/collection/search/36000",
+    "image_url": "https://images.metmuseum.org/CRDImages/as/original/DP153851.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (Met Open Access: object isPublicDomain=true)",
+    "rights_evidence": "https://www.metmuseum.org/art/collection/search/36000"
+  },
+  "catalogue_title": "River landscape"
+}

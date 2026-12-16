@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_163106_mingwu",
+  "artwork_id": "cma_163106",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "f762bf14cc84682ed9121ef33fb791a2e7faa7732e82d59bc0bb88dd44641c16",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 10,
+  "max_new_tokens": 768,
+  "seconds": 81.5,
+  "peak_mem_gb": 12.19,
+  "answer": "这幅画作中，画面下方两侧人物手中的长柄器物是长矛。\n\n1. **位置**：\n   - 左侧人物：位于画面下方左侧，手持长矛。\n   - 右侧人物：位于画面下方右侧，手持长矛。\n\n2. **细节**：\n   - 长矛的矛头呈尖状，矛杆较长，符合古代长矛的特征。\n   - 人物头部形状和服饰风格，显示出古代中国文化传统。\n\n3. **形制与文化传统**：\n   - 长矛是中国古代常见的兵器，常用于军队和狩猎。\n   - 这种长矛形制在中国历史上广泛使用，尤其在战乱时期，是重要的武器之一。\n\n综上所述，画面下方两侧人物手中的长柄器物是长矛，其形制和人物服饰都反映了中国古代的文化传统。",
+  "error": "",
+  "ts_cst": "2026-11-23 23:58:44"
+}

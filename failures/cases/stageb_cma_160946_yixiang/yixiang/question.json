@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_160946_yixiang",
+  "artwork_id": "cma_160946",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "树木的伸展、大片疏空与动物的不同姿态，使你感受到怎样的氛围或意境？请结合至少两处画面依据说明，可提出不同的合理解读。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1999.216",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1999.216/1999.216_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1999.216"
+  },
+  "catalogue_title": "Herdboys and Buffalo in Landscapes"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "stageb_cma_141186_mingwu",
+  "answer": "画中所绘是一株虬曲、缠藤的老松。左部至中部可见粗壮而盘曲的树干及缠绕的藤蔓，中部和右半部枝梢可见成簇的细长针叶，其中针叶是辨认松树的重要细节。这些盘曲干枝与须状针叶可联系到以龙形喻松的传统老松造型图式；馆方所引题诗“龙须如戟林”也支持这种联想。",
+  "required_facts": [
+    "画中所绘为老松。",
+    "粗壮、盘曲的树干可见于画面左部至中部。",
+    "画面左部至中部的树干有藤蔓缠绕。",
+    "画面中部和右半部枝梢可见成簇的细长针叶。",
+    "盘曲干枝与须状针叶可作以龙形喻松的老松造型解读。",
+    "馆方所引题诗有“龙须如戟林”的比喻。"
+  ],
+  "forbidden_claims": [
+    "画中所绘为柳树。",
+    "枝端长着宽大的掌状叶片，而非针叶。",
+    "粗壮的主干只位于画面最右端。",
+    "松干笔直上升，没有盘曲。",
+    "老松上没有藤蔓缠绕。",
+    "题诗中的“龙须”证明画面另有一条真实的龙。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1964.43",
+      "page": "CMA 馆方页",
+      "quote": "Here the natural appearance of a gnarled and vine-entangled pine has been transformed into a rhythmic abstraction of brushstrokes and ink tonalities, with unifying opposites—opening and closing, rising and falling—that provide the design across the horizontal scroll."
+    },
+    {
+      "url": "https://clevelandart.org/art/1964.43",
+      "page": "CMA 馆方页",
+      "quote": "The artist's inscription reads: \"The force of change beyond restraint; / The dragon's whiskers are likened to a forest of spears.\""
+    }
+  ],
+  "accepted_variants": [
+    "所绘是虬曲并缠有藤蔓的古松。",
+    "左部至中部的老干盘屈，藤蔓绕附其上。",
+    "中部和右半部的枝端可见束状松针。",
+    "可将盘曲的干枝和须状针叶理解为龙形喻松的造型，题诗的“龙须”比喻与之呼应。"
+  ]
+}

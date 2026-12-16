@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_156183_mingwu",
+  "artwork_id": "cma_156183",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "ca98d98d3581b1574472b513d3a3653ae3d1e985602d8afa95efb31f3cda6d25",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4968,
+  "max_new_tokens": 768,
+  "seconds": 16.7,
+  "peak_mem_gb": 10.97,
+  "answer": "在画面中，坡脚林间有一处小型构筑物，它是一座小亭子。根据可见的外形细节，这座小亭子可能对应传统的建筑形制——歇山顶或悬山顶。这种屋顶形式常见于中国古代园林中的凉亭，具有简洁而优雅的特点。",
+  "error": "",
+  "ts_cst": "2026-12-01 22:13:20"
+}

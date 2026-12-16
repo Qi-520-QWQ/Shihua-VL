@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_149391_mingwu",
+  "artwork_id": "cma_149391",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画中人物头部外侧的独立轮廓表现了什么形制？请指出这一细节在整幅画中的位置，并说明它可能关联的造像传统。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1978.47.2",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1978.47.2/1978.47.2_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1978.47.2"
+  },
+  "catalogue_title": "White-Robed Guanyin"
+}

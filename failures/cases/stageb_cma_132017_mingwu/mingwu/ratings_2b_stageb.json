@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_132017_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "只笼统提到中部偏右房屋和桥梁，漏掉亭阁出檐及支柱、坡顶房舍、带栏曲折通道和左下跨水小桥等细节；将桥说成拱桥且称其横跨画面下部，属无依据断言。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "遗漏了亭阁及带栏曲折窄通道等关键构筑物，且缺乏构件细节，还将左下水边小桥臆测为横跨下部两岸的拱桥。"
+  }
+}

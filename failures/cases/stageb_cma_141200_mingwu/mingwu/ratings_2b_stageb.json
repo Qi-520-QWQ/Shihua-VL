@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_141200_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未命中芦苇、位置形态及一苇渡江关联等关键事实，反称为鞋子并编造鞋袜象征含义；也未恰当表达不确定性。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答错误地将细长物象判定为鞋子，完全未命中芦苇、赤足及达摩“一苇渡江”等核心事实，且存在严重的事实编造。"
+  }
+}

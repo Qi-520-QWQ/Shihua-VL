@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_140155_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言构筑物“位于山间小溪之上”并猜测“石桥或木桥形制”，前者为参考未言明的具体位置归属，后者与参考“具体用材和更细的桥梁形制单凭此图无法确认”直接相悖；遗漏左侧中部山腰林木间、横向窄长轮廓、栏杆状横线与短竖线只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅答出桥状构筑物，未说明其位于画幅左侧中部的山腰林木间，也未描述横向窄长轮廓、横线和短竖线；断言位于小溪之上并猜测石桥或木桥形制，均无参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "虽然正确指出是桥梁，但遗漏了画面左侧中部的位置信息、横向窄长的轮廓特征以及横线与短竖线构成的栏杆细节，且未指出具体形制用材无法仅凭画面确定的局限性。"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149612_bimo",
+  "artwork_id": "cma_149612",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "12e3230b7c500da04633c7177477be6d16bdd39971fd7fc4c746944700bd2d4d",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 24.6,
+  "peak_mem_gb": 7.13,
+  "answer": "这幅画通过线条的粗细、墨色的浓淡与设色的搭配，成功地表现了不同物象的质感。画中的岩石部分使用了较重的墨色和较粗的线条，表现出其坚硬和粗糙的质感。而莲花和荷叶则通过较淡的墨色和较细的线条来表现，显得轻盈和柔美。这种对比不仅增强了画面的层次感，也使得不同物象的质感得到了有效的表现。例如，岩石的厚重感通过浓墨重彩的线条表现出来，而莲花和荷叶的轻盈感则通过淡墨细线来体现。这种技法在中国传统绘画中被称为“以墨分五彩”，通过墨色的浓淡变化来表现物体的质感和形态。",
+  "error": "",
+  "ts_cst": "2026-11-29 09:07:02"
+}

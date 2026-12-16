@@ -1,0 +1,45 @@
+{
+  "id": "stageb_met_39557_yixiang",
+  "answer": "层叠的山峦与密集的林木把山谷衬得幽深，可令人感到山境的沉静与险峻。谷地和山体间穿插的淡色空隙像雾气般隔开浓密景物，可读作暮色中的朦胧，也让画面留出疏朗、喘息的空间。结合馆方所述天然石桥下坐憩的行脚者，这种山境还可引出跋涉后休憩、向内自省的联想，并不只有一种固定解读。",
+  "required_facts": [
+    "画中山峦层叠。",
+    "画中林木密集。",
+    "谷地和山体间可见淡色空隙。",
+    "层叠山林可营造幽深沉静的氛围。",
+    "淡色空隙可产生雾气般的朦胧感。",
+    "馆方描述画中的行脚者坐在天然石桥下。",
+    "画境可引出跋涉后休憩的联想。",
+    "画境可引出向内自省的联想。"
+  ],
+  "forbidden_claims": [
+    "画面是一片平坦旷野，没有层叠的山峦。",
+    "山林与谷地全部以同样浓重的墨色填满，没有淡色空隙。",
+    "馆方明确认定谷地的淡色空隙都是积雪。",
+    "馆方所述行脚者正在天然石桥顶上疾行。",
+    "这片山境唯一表达绝望，不能作休憩或内省的理解。"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/39557",
+      "page": "Met 馆方页",
+      "quote": "In Wooded Mountains at Dusk the artist depicts himself as a wandering pilgrim seated beneath a natural rock bridge: I want to go farther, / But my legs are bruised and scratched."
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/39557",
+      "page": "Met 馆方页",
+      "quote": "Having ascended the heights to the brink of the abyss, / I hold fast and ponder the need to sincerely face criticism."
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/39557",
+      "page": "Met 馆方页",
+      "quote": "All this suffices to nourish my eyes, / And rest my feet."
+    }
+  ],
+  "accepted_variants": [
+    "层层群峰与稠密林木使山谷显得深邃、清幽。",
+    "谷间浅淡的空隙似雾气，使浓密山林之间透出朦胧与疏朗。",
+    "浓淡交错的山境可让人感到暮色中的静谧。",
+    "桥下坐憩的行脚者可使人联想到行旅中的歇息。",
+    "这片山境也可理解为自我省察、向内思索的空间。"
+  ]
+}

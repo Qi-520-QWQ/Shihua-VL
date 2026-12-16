@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_135964_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言本画留白“通常用于表现远处的山体和天空”，而参考明言画心山峦与近岸间的大片留白可读作水面或空间间隔、配合斜向构图分开前后，该断言与参考不符；遗漏轮廓弯转起伏、斜向展开、细小墨痕起收无法判断只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "命中轮廓粗细、墨色浓淡和坡面疏密变化及留白组织层次，但未说明轮廓弯转起伏、斜向展开及留白区分前后岸坡与山体；称留白通常表现远山和天空、画面细节较多，均无参考依据，且未明确细小墨痕起收无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "命中了轮廓线粗细与坡面疏密变化，但遗漏了弯转起伏、斜向展开、山峦与近岸间留白作水面/空间间隔等具体事实，且未明确指出细小墨痕起收无法判断。"
+  }
+}

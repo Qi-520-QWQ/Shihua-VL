@@ -1,0 +1,19 @@
+{
+  "id": "stageb_met_36095_mingwu",
+  "artwork_id": "met_36095",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "0e11c992f7cef8be79cf849f50d59893d65ac89d0868d65021124d2ec8541022",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 11,
+  "max_new_tokens": 768,
+  "seconds": 10.8,
+  "peak_mem_gb": 6.72,
+  "answer": "画面中树丛掩映的建筑是一个茅草屋，位于画面的右下角。其屋顶为茅草覆盖，开间较小，属于传统江南水乡的典型建筑形制。",
+  "error": "",
+  "ts_cst": "2026-11-19 10:33:32"
+}

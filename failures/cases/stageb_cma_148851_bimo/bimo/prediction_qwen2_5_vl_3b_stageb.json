@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_148851_bimo",
+  "artwork_id": "cma_148851",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "61ee3eee60b0bf654a16ed922fff765484c8e64c9646c6a71840b11b9747f70e",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4860,
+  "max_new_tokens": 768,
+  "seconds": 24.2,
+  "peak_mem_gb": 10.81,
+  "answer": "这幅画中，花瓣与枝叶的用线细腻流畅，设色鲜艳。花瓣的线条柔和，颜色层次分明，显示出画家对色彩的精准把握。枝叶的线条则较为粗犷，但同样富有表现力。\n\n花朵的疏密分布通过不同的位置来实现。画面左侧和右侧的花朵相对密集，而中间部分的花朵则相对稀疏。这种疏密对比使得画面更加生动有趣，同时也突出了中心位置的花朵。\n\n具体来说，画面左上角的几朵白色花朵显得格外醒目，它们的花瓣层层叠叠，颜色淡雅，给人一种清新脱俗的感觉。而右下角的红色花朵则显得热烈奔放，其鲜艳的颜色与周围的白色花朵形成鲜明对比，吸引观众的目光。\n\n总的来说，这幅画在花瓣与枝叶的用线、设色以及花朵的疏密分布方面都展现出了高超的艺术技巧，成功地营造出了一种和谐而生动的画面效果。",
+  "error": "",
+  "ts_cst": "2026-12-01 22:11:28"
+}

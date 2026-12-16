@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_144829_mingwu",
+  "artwork_id": "cma_144829",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "40e4d75564830950239ad7f3e71e29f792da79099182ac672f092071dccea2f9",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 11,
+  "max_new_tokens": 768,
+  "seconds": 12.0,
+  "peak_mem_gb": 6.72,
+  "answer": "画面下部树旁的人物身前的器物似乎是一个小型的方桌，上面可能放置着茶壶或茶杯。人物姿态优雅，似乎正在进行品茶活动。这种场景常见于古代文人雅士的茶道文化中，体现了宁静与雅致的氛围。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:48:13"
+}

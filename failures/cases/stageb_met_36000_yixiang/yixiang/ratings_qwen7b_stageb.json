@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36000_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言“水面如镜，倒映着周围的景色”，与参考“水面有大片少着墨的区域”不符，属无据的具体画面细节（乙的评语亦承认“幻撰了水面如镜倒映景色”）。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到树丛、远山及宁静悠远的感受，但未命中水面大片少着墨、树丛旁临水小阁和远山墨色较淡等关键事实；倒映、云雾缭绕及小屋与自然和谐共存均无参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "待评回答提到了树木成丛、小屋及宁静悠远的意境，但未提及水面大片留白/少着墨、远山墨色较淡形成远近层次等关键画面事实，且幻撰了水面如镜倒映景色、云雾缭绕等细节。"
+  }
+}

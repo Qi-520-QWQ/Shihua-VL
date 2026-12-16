@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_145907_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称岩石周围有“几只鸟”，而参考明言仅一只鹡鸰立于石顶，数量与参考不符；并断言画中“可能指向假山造景传统”，而参考明言无法确认太湖石、馆方未说明园林叠山造景形制，该推断无依据；遗漏深色斑驳、石顶鹡鸰、太湖石无法确认只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答出物象为石及其凹凸形态，但位置不够准确，遗漏深色斑驳、石顶鹡鸰和太湖石无法确认，并无依据断言画中采用假山造景传统。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "识别出岩石及其凹凸形态，但遗漏了鹡鸰立于石顶的细节，且未能审慎指出太湖石及园林叠山形制无法凭图和馆方描述确认。"
+  }
+}

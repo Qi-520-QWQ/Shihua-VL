@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_145010_mingwu",
+  "artwork_id": "cma_145010",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "21897a7d2eb8450a07cee831d113cf4112324f9e30c65b4513ceeeaea3f3efd7",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 15.2,
+  "peak_mem_gb": 7.06,
+  "answer": "画中人物所披的衣物是古代中国僧侣的袈裟。袈裟位于画面的中央，人物背对观众，面向左侧，袈裟披在肩上，下垂至地面。衣缘、衣褶清晰可见，显示出传统服饰的特征。这种服饰通常用于表现佛教僧侣的形象，象征着他们的出家身份和修行生活。",
+  "error": "",
+  "ts_cst": "2026-11-23 00:52:24"
+}

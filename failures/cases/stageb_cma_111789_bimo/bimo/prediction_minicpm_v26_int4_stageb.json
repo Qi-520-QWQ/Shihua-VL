@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_111789_bimo",
+  "artwork_id": "cma_111789",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "8ebb38be742960c46abf3a3d30d85aeeda9038b6c3ad7a540170c553613c835f",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 21.5,
+  "peak_mem_gb": 7.09,
+  "answer": "这幅画中，人物、马匹与周围地形在用线、墨色和设色上有明显的差异。人物和马匹的描绘采用了细致的线条勾勒，线条流畅且富有动感，表现出人物的动态和马匹的活力。设色方面，人物和马匹的服饰和毛色使用了较为鲜艳的颜色，与背景的淡雅形成对比，突出了主体。地形部分则采用了较为淡雅的墨色，表现出山水的朦胧感，与人物和马匹的鲜明形成对比，增强了画面的层次感和空间感。整体来看，这种用线、墨色和设色的处理手法，使得画面具有强烈的视觉冲击力和艺术感染力。",
+  "error": "",
+  "ts_cst": "2026-11-23 00:13:44"
+}

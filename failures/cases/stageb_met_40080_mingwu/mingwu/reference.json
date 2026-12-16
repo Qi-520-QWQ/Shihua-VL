@@ -1,0 +1,43 @@
+{
+  "id": "stageb_met_40080_mingwu",
+  "answer": "画中主要花木是梅，主枝由画面上方伸入，在中部偏左曲折下垂，细枝向左右及下部延展。梅花点缀于上部两侧和中下部的细枝上，花朵细小、花瓣细柔，与粗糙的墨色枝干形成对照。这是以开花梅枝为主体的传统墨梅题材。",
+  "required_facts": [
+    "画中主要花木是梅。",
+    "主枝由画面上方沿中部偏左曲折下垂。",
+    "细枝向画面左右及下部延伸。",
+    "画面上部两侧的细枝上可见梅花。",
+    "画面中下部的细枝上可见梅花。",
+    "梅花花朵细小。",
+    "梅花花瓣细柔。",
+    "枝干呈现粗糙质感。",
+    "枝干以墨色描绘。",
+    "画面属于传统的墨梅题材。"
+  ],
+  "forbidden_claims": [
+    "画中主要花木是桃花。",
+    "画中主要花木是樱花。",
+    "花枝全部局限在画面右下角。",
+    "画面中下部没有梅花。",
+    "主枝笔直横生，没有曲折下垂。",
+    "枝干表面光滑，没有粗糙质感。"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/40080",
+      "page": "Met 馆方页",
+      "quote": "The flowering plum (Prunus mume, or Japanese apricot) became an object of intense enthusiasm during the Southern Song dynasty and has remained one of China's favorite motifs."
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/40080",
+      "page": "Met 馆方页",
+      "quote": "In this painting, Wang Main brought into balance the expressive and representational elements of his subject, for in depicting silken blossoms and rough branches, he employed both the delicately descriptive techniques of his academic predecessors and the bold calligraphic brushwork of his literati contemporaries."
+    }
+  ],
+  "accepted_variants": [
+    "画中主要描绘开花的梅枝。",
+    "粗梅枝从上方曲折垂伸至中下部，细枝向两侧展开。",
+    "梅花散布在上部左右及中下部的细枝上。",
+    "小巧细柔的梅花与粗糙的墨色枝干相映衬。",
+    "题材可称为墨梅图。"
+  ]
+}

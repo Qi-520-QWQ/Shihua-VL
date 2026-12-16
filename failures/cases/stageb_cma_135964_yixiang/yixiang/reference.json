@@ -1,0 +1,31 @@
+{
+  "id": "stageb_cma_135964_yixiang",
+  "answer": "画心中的山峦层叠起伏，树丛成簇分布，整体山水以斜向布局展开，与大片留白形成疏密对照。留白可读作开阔的水面或远景，使山林之间显得舒展而有距离，因而可感到清静、疏朗且深远的意境。也可把这种抽象布局理解为从容的空间秩序感，而不必只将它读成孤寂或哀伤。",
+  "required_facts": [
+    "画心中的山峦层叠起伏。",
+    "画心中的树木成簇分布。",
+    "整体山水构图斜向展开。",
+    "画心中有大面积留白。",
+    "山林笔墨与开阔留白形成疏密对照。",
+    "留白可被理解为开阔的水面或远景。",
+    "这种疏密对照可被解读为清静、疏朗的意境。"
+  ],
+  "forbidden_claims": [
+    "画心被山石和树木填满，没有开阔留白。",
+    "山峦与树丛完全水平并列，整体构图没有斜向关系。",
+    "留白处画有翻涌巨浪和密集行船，表现喧闹繁忙的江景。",
+    "大片留白唯一且确定地象征死亡与绝望。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1959.46",
+      "page": "CMA 馆方页",
+      "quote": "Here, Dong places an abstract landscape composition diagonally across the picture plane, configured to recall earlier masters and simultaneously express his own personal style."
+    }
+  ],
+  "accepted_variants": [
+    "密实的山林与宽阔空白相映，使画面显得安静而开阔。",
+    "留白可视作舒展的水域或远景，营造疏朗、深远的空间感。",
+    "斜向的抽象构图也可被读成从容而有秩序的空间安排。"
+  ]
+}

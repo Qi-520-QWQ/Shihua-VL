@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149658_mingwu",
+  "artwork_id": "cma_149658",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "0d107b0ec103fb1b8667df7e4c581938cdc5e5d392215b25f80f11d29812a331",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4896,
+  "max_new_tokens": 768,
+  "seconds": 20.4,
+  "peak_mem_gb": 9.57,
+  "answer": "画中小人物身旁的细长物件是钓鱼竿。它位于画面左下角，人物右手握着，细长且弯曲，符合传统钓鱼竿的形制。",
+  "error": "",
+  "ts_cst": "2026-12-01 13:30:35"
+}

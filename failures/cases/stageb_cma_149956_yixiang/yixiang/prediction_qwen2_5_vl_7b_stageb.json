@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149956_yixiang",
+  "artwork_id": "cma_149956",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c2c403e8ef4c9065a181caaba33458e255470431053767d892bad4af88123150",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 3796,
+  "max_new_tokens": 768,
+  "seconds": 23.2,
+  "peak_mem_gb": 8.1,
+  "answer": "这幅画通过人物活动、屋舍与树木的组合，营造出一种宁静和谐的生活氛围。画面左侧的屋舍和人物活动显示出日常生活的场景，给人一种温馨的感觉。中间部分的人物在田间劳作，表现了农耕生活的辛勤劳作，传达出一种朴实无华的生活状态。右侧的树木和人物活动则展现了自然环境中的悠闲时光，如垂钓和休息，体现了人与自然的和谐共处。整体画面通过人物的动作和环境的描绘，传达出一种静谧、安详的生活意境。",
+  "error": "",
+  "ts_cst": "2026-11-30 22:15:14"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_160138_mingwu",
+  "artwork_id": "cma_160138",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c2a35771a63f1f876667e7230acf08c79bda662f7052d9465815eb2c0780e154",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 18.4,
+  "peak_mem_gb": 7.01,
+  "answer": "这幅中国古画中段偏左的山坡间有一组人工构筑物，具体位置在画面的中下部，靠近山脚处。这些构筑物包括房屋和桥梁，显示出古代中国山水画中常见的园林或村落景象。根据可见的结构细节，这些构筑物可能是古代中国典型的园林建筑，具有典型的中国古代建筑风格，如屋顶的翘角和墙体的布局。这些结构体现了中国古代建筑与自然环境和谐共处的理念，反映了当时人们在自然景观中进行居住和活动的生活方式。",
+  "error": "",
+  "ts_cst": "2026-11-29 09:20:17"
+}

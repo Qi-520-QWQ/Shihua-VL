@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_136464_mingwu",
+  "artwork_id": "cma_136464",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c380bdfc1357acca5083ec93984433fe066ef6f9e93af2b7f8732798d2a22974",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 13,
+  "max_new_tokens": 768,
+  "seconds": 14.9,
+  "peak_mem_gb": 7.17,
+  "answer": "画面中有一头水牛和一头小牛。水牛位于左下方，正低头吃草，体型较大，代表农村的常见景象。小牛位于右下方，靠近大树，体型较小，可能代表牧童在放牧。\n\n这些动物指向了传统的农村生活场景，水牛和小牛常见于农业社会，象征着牧业和农村生活。牧童和大树则可能描绘了乡村的宁静生活，体现了人与自然的和谐。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:33:25"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149119_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答未命中任何必须事实，反而编造了人物线条流畅细腻、墨色层次分明、设色自然等参考答案不支持的内容，且未承认衣褶笔触与服饰设色无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答充斥着套话与虚构的细节描写（如编造人物面部手部、衣纹光影及质感），未命中必须事实，且未能对衣褶细部及服饰设色做出恰当的存疑/拒答。"
+  }
+}

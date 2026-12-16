@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_163125_mingwu",
+  "artwork_id": "cma_163125",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画中坐在高背座具上的人物，头上所戴的物件是什么？请指出它的位置，并依据可辨的轮廓与结构，判断它可能对应哪类传统冠服形制。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/2004.1.27",
+    "image_url": "https://openaccess-cdn.clevelandart.org/2004.1.27/2004.1.27_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/2004.1.27"
+  },
+  "catalogue_title": "Album of Daoist and Buddhist Themes: Kings of Hells: Leaf 27"
+}

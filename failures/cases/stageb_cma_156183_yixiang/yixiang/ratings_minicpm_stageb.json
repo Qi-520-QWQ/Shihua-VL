@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_156183_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到宁静悠远及留白带来的空灵感，但未命中层叠山势、柔和圆润笔触、沿坡成簇林木和南方夏季气息；“林木分布稀疏”与参考依据不符，且将其解释为特定哲学意境缺乏支持。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "回答仅泛泛提及山势、留白和悠远意境，未命中层叠向上、左侧留白、南方夏山等必须事实，且将丰茂成簇的林木误判为分布稀疏。"
+  }
+}

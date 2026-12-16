@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_40081_mingwu",
+  "artwork_id": "met_40081",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "8ddc64bb31c5b2810facf8b95b74368abca02a54368d24dbb6dc71728aa4b4c4",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4920,
+  "max_new_tokens": 768,
+  "seconds": 22.4,
+  "peak_mem_gb": 9.61,
+  "answer": "画中人物所处的建筑是亭子，位于画面中央偏左的位置。根据屋顶的斜坡、檐角的翘起以及栏杆的设计，可以判断这是一种典型的中国传统建筑形制——歇山顶式亭子。这种建筑形式常见于园林、庭院或水边，具有优雅的曲线和精美的装饰。",
+  "error": "",
+  "ts_cst": "2026-11-30 22:51:58"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149615_bimo",
+  "artwork_id": "cma_149615",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "af8347a747749344958d04debb48146159a0c6851ab946eb140f10862c193b08",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5016,
+  "max_new_tokens": 768,
+  "seconds": 22.6,
+  "peak_mem_gb": 11.04,
+  "answer": "花瓣、叶片与下方大块物象在用线、墨色或设色上的差异如下：\n\n1. **花瓣**：\n   - 左侧的花瓣线条较为细腻，颜色较淡。\n   - 右侧的花瓣线条较为粗犷，颜色较深。\n\n2. **叶片**：\n   - 左侧的叶片线条较为柔和，颜色较浅。\n   - 右侧的叶片线条较为刚劲，颜色较深。\n\n3. **下方大块物象**：\n   - 左侧的大块物象线条较为柔和，颜色较淡。\n   - 右侧的大块物象线条较为刚劲，颜色较深。\n\n4. **右侧留白**：\n   - 右侧留白参与了构图，通过留白的空间使画面更加平衡和谐。",
+  "error": "",
+  "ts_cst": "2026-12-01 21:43:11"
+}

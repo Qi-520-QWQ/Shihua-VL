@@ -1,0 +1,17 @@
+{
+  "id": "stageb_met_36015_yixiang",
+  "artwork_id": "met_36015",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "鸟的姿态、相连物件与周围留白共同营造了怎样的氛围或意境？请用画面细节支持一种或多种合理解读，不必归结为唯一寓意。",
+  "split": "train",
+  "source": {
+    "institution": "met",
+    "object_url": "https://www.metmuseum.org/art/collection/search/36015",
+    "image_url": "https://images.metmuseum.org/CRDImages/as/original/DP-33899-002.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (Met Open Access: object isPublicDomain=true)",
+    "rights_evidence": "https://www.metmuseum.org/art/collection/search/36015"
+  },
+  "catalogue_title": "Cockatoo"
+}

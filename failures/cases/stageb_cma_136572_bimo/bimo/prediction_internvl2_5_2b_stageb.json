@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_136572_bimo",
+  "artwork_id": "cma_136572",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "2db0a6fc4aaefab99619e82e4550332c00ce0ceda05d29def72ff27c46c877f3",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 9,
+  "max_new_tokens": 768,
+  "seconds": 14.9,
+  "peak_mem_gb": 6.33,
+  "answer": "这幅画作中，人物衣纹和下方云气有以下特点：\n\n1. **衣纹**：\n   - **线条**：衣纹线条流畅且细腻，表现出衣服的柔软和层次感。衣纹的线条有明显的起伏，显示出衣服的褶皱和流动感。\n   - **设色**：衣纹的设色柔和，与背景的色调和谐统一，色彩过渡自然，显示出衣服的质感和光泽。\n\n2. **下方云气**：\n   - **用线**：云气线条细腻，呈现出柔和的流动感，与衣纹线条相呼应，增强了画面的整体感。\n   - **设色**：云气色彩柔和，与背景的色调一致，呈现出一种梦幻般的效果，与人物衣纹的冷色调形成对比。\n\n这些特点使得人物和云气在画面中显得生动且富有层次感。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:34:29"
+}

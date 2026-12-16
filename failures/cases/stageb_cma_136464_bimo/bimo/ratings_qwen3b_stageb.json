@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_136464_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅笼统提及树干纹理和叶片疏密，未命中牛身圆缓连贯、墨色成片柔和、臀部旋毛及树干节瘤等关键细节；还断言牛身线条密集、树叶相对稀疏且颜色较浅，与参考答案不符或无依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答未命中任何必须事实，且多处描述与考据事实完全相反（如将牛身说成线条密集、树叶说成稀疏，并编造了棕色与肌肉毛发等）。"
+  }
+}

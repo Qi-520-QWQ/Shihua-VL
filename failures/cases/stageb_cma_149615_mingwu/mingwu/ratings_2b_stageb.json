@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149615_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测将题材指为文人画“高节远致”主题，与参考相矛盾（菊花与湖石相配归入传统菊石图题材），属对题材名称的具体错误断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "正确指出菊花及其位于中上部、细长层叠花瓣，但漏掉左侧分布、左下小花、叶形叶缘和湖石，并将题材解释为“高节远致”而非菊石题材，且加入参考答案不支持的风格寓意。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "正确指认了菊花、中上部位置及花瓣细节，但遗漏了左下较小花朵、叶形特征以及明确的“湖石”与“菊石图”题材名称。"
+  }
+}

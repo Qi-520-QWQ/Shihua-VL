@@ -1,0 +1,33 @@
+{
+  "id": "stageb_cma_151540_mingwu",
+  "answer": "这件长条形器物是古琴（七弦琴），位于画面左侧松下，横放在左侧坐者身前的桌案上。琴体扁长，坐者的手伸向琴面，呈抚弦弹奏之态。结合右侧人物相对静坐的姿态，画面表现的是传统的抚琴与听琴活动。",
+  "required_facts": [
+    "长条形器物是古琴（七弦琴）。",
+    "古琴位于画面左侧松下、左侧坐者身前的桌案上。",
+    "琴体呈扁长形。",
+    "古琴横置于案面。",
+    "左侧坐者的手伸向琴面。",
+    "右侧坐者与抚琴者相对静坐。",
+    "画面表现抚琴与听琴的活动。"
+  ],
+  "forbidden_claims": [
+    "长条形器物是古筝而非古琴。",
+    "长条形器物是供阅读的书卷。",
+    "古琴放在右侧坐者的膝上。",
+    "这张古琴由右侧侍童持在手中。",
+    "左侧坐者正在持笔书写。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1983.85",
+      "page": "CMA 馆方页",
+      "quote": "*Listening to the Qin* recalls the story of Bo Ya, a musician who loved to play the *qin* (a seven-stringed zither) for Zhong Ziqi, who was a discerning listener."
+    }
+  ],
+  "accepted_variants": [
+    "这件器物是七弦琴，即古琴。",
+    "琴横陈于画面左侧松树下、弹琴者面前的案上。",
+    "琴身修长而扁平，左侧人物手向琴面，作抚琴之态。",
+    "两位坐者一人弹琴、一人听琴，呈现抚琴听琴的场景。"
+  ]
+}

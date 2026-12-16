@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_49127_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：“位于画面中央偏上”与参考答案“中部偏左的峭壁顶端及崖侧”在横纵两轴均相悖，原图目检证实松树在中部偏左崖顶、枝叶垂向中下部；“坚韧长寿”象征为通用语，不计。遗漏黄山奇松、蟠龙松式、仿弘仁及花鸟题材归入只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答对松树、枝干盘曲、叶成簇，但位置说成中央偏上（应为中部偏左崖顶及崖侧），未提黄山奇松、蟠龙松式、仿弘仁及花鸟题材归入，且臆造象征坚韧长寿等参考答案不支持的内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "识别出松树及其枝干盘曲、细叶成簇如针的特征，但遗漏了黄山、峭壁顶端崖侧、蟠龙松造型、仿弘仁及花鸟题材等关键事实。"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_132908_mingwu",
+  "artwork_id": "cma_132908",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "91f75e9ea84d4c52a3fca1b386cc226b34496f7b1fad3b54d1aac8fe395423df",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4968,
+  "max_new_tokens": 768,
+  "seconds": 22.3,
+  "peak_mem_gb": 9.68,
+  "answer": "画面山间可辨认出的一个人工构筑物是位于左上角的亭子。它位于山巅，周围有树木环绕，结构简单，由几根柱子支撑，顶部覆盖着物，可能是传统的四面敞开的亭子。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:12:09"
+}

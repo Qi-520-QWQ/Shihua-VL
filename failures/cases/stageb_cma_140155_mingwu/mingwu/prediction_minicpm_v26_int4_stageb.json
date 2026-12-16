@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_140155_mingwu",
+  "artwork_id": "cma_140155",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "6579d679fee8982eaa3ccd81c6b01a90287b1120eda111b040454d76e73a0651",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 17.2,
+  "peak_mem_gb": 7.0,
+  "answer": "这幅画中林木掩映处的人工构筑物位于画面的中下部，靠近前景的位置。根据其轮廓与结构细节，这个构筑物可能是一座古代的亭台楼阁，或者是某种园林建筑。这类建筑通常位于山水画中，作为点缀，与自然景观相融合，体现中国古代园林建筑的美学理念。亭台楼阁的轮廓显示出其具有典型的中国古代建筑风格，可能是一座供人休憩或观景的建筑。",
+  "error": "",
+  "ts_cst": "2026-11-29 08:44:58"
+}

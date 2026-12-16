@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137205_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测将长廊误指为“亭台楼阁”并称园林建筑、供人休憩观景，与参考答案“有顶列柱长廊、可能为曲廊或廊桥式”直接不符；“屋顶曲线优美”亦与“屋顶沿狭长廊道连续展开”不合；遗漏折转、柱间开敞、廊段相接与跨水无法确认的限定。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅提到屋顶曲线与成排支柱，未指出位置、折转、柱间开敞及廊段连接，也未判断曲廊或廊桥形制；将其称为亭台楼阁并断言园林用途缺乏依据，且未说明是否跨水的不确定性。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "回答泛泛空谈为亭台楼阁，未指出建筑的具体位置、转折连接特征及曲廊/廊桥等具体形制，几乎未命中任何必须事实。"
+  }
+}

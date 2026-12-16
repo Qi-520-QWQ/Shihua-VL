@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_143274_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答将器物说成拐杖，称杆身弯曲、顶端圆形、从地面延伸至树梢，与参考答案的细直深色杆身、顶端结节加粗及侍者手持等事实不符，且编造了禅宗拐杖的定名。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答不仅未能命中核心事实，还将细直杆身描述为弯曲状、顶端描述为圆形，并断言其为禅宗拐杖，存在严重事实错误与幻觉。"
+  }
+}

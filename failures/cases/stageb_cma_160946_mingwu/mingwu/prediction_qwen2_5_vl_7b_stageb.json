@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_160946_mingwu",
+  "artwork_id": "cma_160946",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "1eeaad9a654c06bd8e28f57a38f927c27ffe1cd9bf107d005e08a4c9d28cdf64",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4960,
+  "max_new_tokens": 768,
+  "seconds": 22.3,
+  "peak_mem_gb": 9.67,
+  "answer": "两幅画中成组出现的动物是水牛，分别位于画面下方。它们的角形明显，体态圆润，动作悠闲，似乎在吃草。这些水牛指向了与农业生产和田园生活的传统题材相关联的主题。",
+  "error": "",
+  "ts_cst": "2026-12-01 13:47:54"
+}

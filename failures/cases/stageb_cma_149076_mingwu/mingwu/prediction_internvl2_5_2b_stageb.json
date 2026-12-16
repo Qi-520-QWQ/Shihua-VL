@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_149076_mingwu",
+  "artwork_id": "cma_149076",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "d65598b62d960078291f6ee2bc1d07cd3857d8bd7848c64a5b77b6cd6e88d6bd",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 8.7,
+  "peak_mem_gb": 5.95,
+  "answer": "在这幅画中，有角的动物是水牛，相伴的人物似乎是一位牧童，正在牵着牛。这一组合指向了古代中国乡村生活场景，描绘了牧童与水牛的日常互动。水牛作为农耕的重要工具，而牧童则是乡村中的守护者或劳作者。这种题材反映了人与自然和谐共处的传统生活场景。",
+  "error": "",
+  "ts_cst": "2026-11-19 10:12:41"
+}

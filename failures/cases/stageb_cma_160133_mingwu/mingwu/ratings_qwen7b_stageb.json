@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_160133_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测以“假山石”指认传统形制，与参考“可联系湖石式的形制”不符，属题干核心指认错误（与 149612_mingwu 同口径）。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "识别为石头并提到曲折、多孔及园林石形制，但位置未准确命中，且关于假山石用途和营造层次的说法无参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "仅笼统答为石头与传统假山石，未命中“湖石”及“湖石式形制”，方位遗漏“偏右”且未提及“竹丛前方”。"
+  }
+}

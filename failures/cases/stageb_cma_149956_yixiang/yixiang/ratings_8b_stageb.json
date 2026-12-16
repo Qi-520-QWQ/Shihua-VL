@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149956_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答未命中田间劳作、俯身姿态、屋舍树木与活动相接及《豳风·七月》篇名等关键事实，还编造了散步、钓鱼等画面依据不支持的活动。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答严重编造画面内容，将农事劳作臆想为散步、钓鱼等悠闲活动，完全未提及劳作图景与《豳风·七月》等核心考据事实。"
+  }
+}

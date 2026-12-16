@@ -1,0 +1,57 @@
+{
+  "id": "stageb_cma_143462_mingwu",
+  "answer": "画面右半部花枝上的花卉可能是百合，其花瓣向外反卷、花蕊细长并外伸，可作为辨认依据。枝叶以细线勾勒轮廓和叶脉，辅以轻淡墨色晕染塑形。这样的表现呼应院体传统的工细设色花卉，但本卷只用水墨，呈白描墨花风格。",
+  "required_facts": [
+    "所问花卉可能是百合。",
+    "所问花卉位于画面右半部。",
+    "所问花卉的花瓣向外反卷。",
+    "所问花卉的花蕊细长。",
+    "所问花卉的花蕊向外伸出。",
+    "枝叶轮廓以细线勾勒。",
+    "叶脉以细线描绘。",
+    "轻淡墨色晕染用于塑形。",
+    "花卉的表现方式呼应院体传统的工细设色花卉。",
+    "此卷只用水墨。",
+    "此卷呈白描墨花风格。"
+  ],
+  "forbidden_claims": [
+    "所问的反卷花瓣、长蕊花卉是牡丹。",
+    "所问花卉位于画面左半部。",
+    "所问花卉的花瓣平直伸展，没有向外反卷。",
+    "所问花卉的花蕊短小，完全藏在花冠内。",
+    "枝叶不使用轮廓线，也不描绘叶脉。",
+    "此卷以鲜艳重彩表现花卉枝叶。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1967.36",
+      "page": "CMA 馆方页",
+      "quote": "The combination of lily, narcissus, and peony is unusual as the three belong to no known seasonal or symbolic system popular in the fourteenth century."
+    },
+    {
+      "url": "https://clevelandart.org/art/1967.36",
+      "page": "CMA 馆方页",
+      "quote": "Fine lines define the contours of each plant, as well as the veins within each petal and leaf."
+    },
+    {
+      "url": "https://clevelandart.org/art/1967.36",
+      "page": "CMA 馆方页",
+      "quote": "Careful ink washes give subtle modeling to the forms."
+    },
+    {
+      "url": "https://clevelandart.org/art/1967.36",
+      "page": "CMA 馆方页",
+      "quote": "Zhao Zhong's flowers, each paired with a poem, echo the fine-style colored flowers of the academic tradition, but instead he used only ink."
+    },
+    {
+      "url": "https://clevelandart.org/art/1967.36",
+      "page": "CMA 馆方页",
+      "quote": "This handscroll is a very rare example of ink flowers in the linear *baimiao* style of the fourteenth century."
+    }
+  ],
+  "accepted_variants": [
+    "右侧花枝可能画的是百合，反卷的花瓣和细长外露的花蕊是辨认线索。",
+    "枝叶用纤细线条描绘外形与叶脉，再以淡墨晕染表现形体。",
+    "其画法近于传统院体的工细设色花卉，不过以纯水墨呈现，属于白描墨花一路。"
+  ]
+}

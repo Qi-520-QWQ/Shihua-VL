@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_129861_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言拐杖“供行走不便者使用”并赋予“身份象征”，为参考未言明的具体功能与象征归属；位置“靠近人物腰部”亦未命中右下前景、水边曲折小径；遗漏步行携用与引导视线至飞雁只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答出是杖且大致位于画面右侧，但未说明右下前景、水边曲折小径、步行携用及引导视线至飞雁；将其说成供行走不便者使用并赋予身份象征，均无参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答正确指出了物件是杖/拐杖及步行携用的行旅功能，但遗漏了右下前景与水边小径的具体位置描述，且未提及馆方指出的视觉引导远山飞雁作用。"
+  }
+}

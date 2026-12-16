@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_135430_bimo",
+  "artwork_id": "cma_135430",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "7750516dc6297d37b4efc8ee5a15d37b9634f602b151b26dfd508624c21f3b7e",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 38.2,
+  "peak_mem_gb": 10.77,
+  "answer": "这两幅画在主体与背景的处理上，展现了传统中国画的典型特点：\n\n1. **用线**：\n   - 主体：线条细腻流畅，描绘了猫和龙的细节，线条较为清晰。\n   - 背景：线条较为模糊，以淡墨勾勒，形成朦胧的效果。\n\n2. **墨色浓淡**：\n   - 主体：墨色较浓，突出了猫和龙的形象，细节部分如毛发和鳞片用较深的墨色表现。\n   - 背景：墨色较淡，整体色调柔和，营造出深远的空间感。\n\n3. **边缘虚实**：\n   - 主体：边缘较为清晰，主体形象突出，与背景有明显的区分。\n   - 背景：边缘模糊，与主体形成对比，增强了画面的层次感。\n\n这些特点共同营造了画面的空间感和层次感，体现了中国画注重意境和氛围的表现手法。",
+  "error": "",
+  "ts_cst": "2026-11-21 08:03:58"
+}

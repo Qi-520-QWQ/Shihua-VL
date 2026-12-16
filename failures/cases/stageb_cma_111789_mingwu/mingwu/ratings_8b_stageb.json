@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_111789_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "识别为伞盖并提到长杆及在人马队伍上方，但未给出准确位置和伞面颜色、宽展及顶部隆起特征，也遗漏契丹、女真骑猎关联及仪仗等级不确定性；擅自称其为皇家或高官仪仗并宣称象征身份地位，属于参考答案不支持的断言。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅答出长杆伞盖及右侧大体位置，遗漏红褐色、横向宽展等外形特征与契丹女真骑猎背景，且臆断为皇家高官仪仗，未指出无法确定具体等级。"
+  }
+}

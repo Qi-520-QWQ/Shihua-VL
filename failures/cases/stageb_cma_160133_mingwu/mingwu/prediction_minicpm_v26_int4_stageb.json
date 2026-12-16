@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_160133_mingwu",
+  "artwork_id": "cma_160133",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "f35be587e4496ee42f0ed766c725ee6d33844e4b5fa61018160f2bc44abfad3d",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 15.0,
+  "peak_mem_gb": 7.03,
+  "answer": "画面中轮廓曲折、带有孔洞的物象是位于画面右下方的岩石。根据其外形，这种岩石在中国传统绘画中常被用来表现自然景观中的石头，象征着坚韧和自然的美。这种形制在中国画中常见，尤其是在山水画和花鸟画中，用来增加画面的层次感和自然气息。",
+  "error": "",
+  "ts_cst": "2026-11-29 09:18:55"
+}

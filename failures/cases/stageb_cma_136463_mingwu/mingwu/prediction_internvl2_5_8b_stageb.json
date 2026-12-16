@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_136463_mingwu",
+  "artwork_id": "cma_136463",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "b20a10b7822b9fd37efcd55bf125f212d7e90cf73af96a0e42a385902a851432",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 13,
+  "max_new_tokens": 768,
+  "seconds": 22.8,
+  "peak_mem_gb": 13.97,
+  "answer": "这幅画中叶片宽大、聚拢成簇的植物是菊花。它位于画面的右侧，靠近中部位置。辨认依据是叶片的形状和生长姿态，这些叶片宽大、呈椭圆形，并且聚拢成簇，这是菊花的典型特征。菊花在中国传统文化中常与重阳节联系在一起，象征着高洁和长寿。",
+  "error": "",
+  "ts_cst": "2026-11-21 14:09:31"
+}

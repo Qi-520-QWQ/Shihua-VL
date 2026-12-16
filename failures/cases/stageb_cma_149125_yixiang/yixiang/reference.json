@@ -1,0 +1,50 @@
+{
+  "id": "stageb_cma_149125_yixiang",
+  "answer": "大鲤身躯弯曲，较小的鱼主要散布在它的下方，上部及鱼身周围的大片留白可让人联想到开阔、幽静的水域，而弯身的主体又增添了游动或跃动的活力。据馆方的一种解读，这一姿态可联系“鲤跃龙门”，从而联想到士子科举登第的吉祥愿望。依馆方的另一种解读，大鲤也可能并非跃起，而是在引导子鱼拜天；大小鱼的呼应可引出亲子相随、共同敬天的联想。",
+  "required_facts": [
+    "主体大鲤的身体呈弯曲姿态。",
+    "较小的鱼主要散布在大鲤下方。",
+    "画面上部及大鲤周围有大片留白。",
+    "大片留白可营造开阔幽静的水域感。",
+    "大鲤的弯曲姿态可强化游动或跃动的动势感。",
+    "馆方提出此鲤可与“鲤跃龙门”相联系。",
+    "“鲤跃龙门”的联想可寓意士子科举登第。",
+    "馆方另一种解读认为此鲤并非跃起。",
+    "馆方另一种解读认为此鲤在引导子鱼拜天。",
+    "大小鱼的呼应可引出亲子相随的联想。"
+  ],
+  "forbidden_claims": [
+    "主体鱼身笔直，没有弯曲。",
+    "小鱼全部集中在大鲤上方。",
+    "主体周围没有其他鱼。",
+    "画面没有大片留白。",
+    "画面中已经出现了鲤鱼化成的龙。",
+    "“鲤跃龙门”是本画唯一确定的寓意。",
+    "馆方已确认大鲤正在引子拜天，并排除了跃起的解读。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1977.55",
+      "page": "CMA 馆方页",
+      "quote": "The carp is an auspicious and popular subject in Chinese painting."
+    },
+    {
+      "url": "https://clevelandart.org/art/1977.55",
+      "page": "CMA 馆方页",
+      "quote": "Here, the leaping carp can be associated with 'a carp jumping the dragon gate,' which according to mythology transforms into a dragon, emblematic of a scholar's success in passing the civil service examinations."
+    },
+    {
+      "url": "https://clevelandart.org/art/1977.55",
+      "page": "CMA 馆方页",
+      "quote": "Another reading suggests that this carp is not leaping but guiding his offspring in worshipping heaven."
+    }
+  ],
+  "accepted_variants": [
+    "主体曲身成弧，显得富有运动感。",
+    "较小的鱼散布于大鲤下方，与主体形成呼应。",
+    "大片空白让水域显得空阔宁静，与大鱼的动势形成静中有动的感觉。",
+    "可将大鲤联想为“鲤跃龙门”，寄寓士子科举及第的吉祥愿望。",
+    "另一种可能的理解是大鲤并未跃起，而是带领子鱼拜天。",
+    "结合大小鱼的呼应，也可读出亲子相随、共同敬天的意味。"
+  ]
+}

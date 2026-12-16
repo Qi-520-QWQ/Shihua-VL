@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_148852_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅笼统提到光环，未命中坐罗汉头光、画心中部偏右、细线近圆形、罗汉佛弟子身份及佛教罗汉图像传统等关键事实，并臆测为佛陀或菩萨，含参考答案不支持的编造。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅答出圆形轮廓为光环，遗漏了画心中部偏右、脑后细线勾勒、罗汉是佛弟子等关键事实，且错误地将人物推测为佛陀或菩萨而偏离了罗汉图像传统。"
+  }
+}

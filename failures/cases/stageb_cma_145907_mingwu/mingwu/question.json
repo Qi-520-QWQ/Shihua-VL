@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_145907_mingwu",
+  "artwork_id": "cma_145907",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画面中轮廓凹凸、体量较大的物象是什么？请指出它的位置和形态细节，并说明这些特征可能指向何种赏玩传统或造景形制。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1971.132",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1971.132/1971.132_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1971.132"
+  },
+  "catalogue_title": "Lily and Butterflies"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_130497_mingwu",
+  "artwork_id": "cma_130497",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "4b5a7d99459bc8917e2dd3ea5cf5f1a8cae34bea688901fca857e70b7198b9ff",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 20.3,
+  "peak_mem_gb": 7.05,
+  "answer": "这幅画中以少量线条描出的较小横向物象是一条鱼。它位于画作的右侧，靠近画面的边缘。这条鱼的辨认细节包括其流线型的身体和尾巴，以及在水中游动的姿态。这种描绘方式与传统的中国水墨画风格相符，通常以简洁的线条和墨色来表现自然界的元素，如鱼、鸟、山水等。这种艺术形式强调意境和精神内涵，而非细致的写实描绘。",
+  "error": "",
+  "ts_cst": "2026-11-27 04:44:05"
+}

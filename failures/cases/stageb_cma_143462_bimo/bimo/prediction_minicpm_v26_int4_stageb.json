@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_143462_bimo",
+  "artwork_id": "cma_143462",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "3b1538f8a47a3b671396df97843d942a104f5737d72df1f4544bced4718b7126",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 22.7,
+  "peak_mem_gb": 7.0,
+  "answer": "这幅画展示了中国传统的水墨花鸟画技法。花瓣、花蕊和叶片的用线与墨色有明显的差异。花瓣和花蕊的线条较为细腻，墨色由淡到浓，表现出花瓣的层次感和立体感。叶片的线条则较为粗犷，墨色由浓到淡，表现出叶片的质感和层次。疏密安排上，花瓣和花蕊的线条较为密集，而叶片的线条较为疏朗，形成了画面的对比。留白方面，画家巧妙地利用了留白，使得画面显得更加空灵和富有诗意。整体来看，画家通过细腻的用线和墨色的变化，以及疏密有致的安排，成功地表现了花鸟的自然美。",
+  "error": "",
+  "ts_cst": "2026-11-29 08:48:33"
+}

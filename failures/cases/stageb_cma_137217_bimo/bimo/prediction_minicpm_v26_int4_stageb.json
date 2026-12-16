@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137217_bimo",
+  "artwork_id": "cma_137217",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "dfd7889adca1c5616a191af690ad9af0a70cab0d7a2921b689a1164033bd6c7f",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 25.9,
+  "peak_mem_gb": 7.05,
+  "answer": "人物衣纹与下部动物轮廓的线条、色彩浓淡特点：人物衣纹线条流畅，色彩浓淡变化明显，尤其是红色和绿色的使用，使得人物显得立体感强。下部动物轮廓线条较为粗犷，色彩较为淡雅，与人物形成对比，突出人物的主体地位。\n\n画面安排主次与层次：人物位于画面中央，是主要的视觉焦点，周围环绕着莲花和云朵，这些元素不仅丰富了画面的层次感，还起到了衬托人物的作用。动物位于人物下方，作为支撑物，进一步强调了人物的尊贵地位。整体布局上，人物居中，动物和莲花围绕，层次分明，主次分明。",
+  "error": "",
+  "ts_cst": "2026-11-27 05:08:08"
+}

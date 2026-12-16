@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_163125_mingwu",
+  "artwork_id": "cma_163125",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "d8e3a77da9efd5550170c7b8e79f130fdece89b94916d8bca0307039bfd2d407",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 10,
+  "max_new_tokens": 768,
+  "seconds": 31.4,
+  "peak_mem_gb": 12.2,
+  "answer": "这幅画中，坐在高背座具上的人物头上所戴的物件是冠。它位于人物的头顶，呈圆形，有明显的轮廓和结构。根据其形状和结构，可能对应于古代中国的“冕”，通常用于帝王或高阶官员。",
+  "error": "",
+  "ts_cst": "2026-11-24 00:03:30"
+}

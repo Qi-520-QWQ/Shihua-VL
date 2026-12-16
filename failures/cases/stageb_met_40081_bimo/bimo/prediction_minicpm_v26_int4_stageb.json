@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_40081_bimo",
+  "artwork_id": "met_40081",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "8ddc64bb31c5b2810facf8b95b74368abca02a54368d24dbb6dc71728aa4b4c4",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 19.1,
+  "peak_mem_gb": 7.22,
+  "answer": "这幅中国古画展示了人物、建筑与前景山石的线条、墨色和设色的和谐统一。人物和建筑的线条较为清晰，勾勒出轮廓，墨色深浅适中，表现出立体感和层次感。前景的山石通过蓝色设色，与背景的绿色植物形成对比，增强了画面的层次感和空间感。人物和建筑置于画面中央，山石在前景，形成了由近及远的视觉层次，使画面具有深度和空间感。",
+  "error": "",
+  "ts_cst": "2026-11-23 01:05:39"
+}

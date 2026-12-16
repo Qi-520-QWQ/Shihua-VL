@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149791_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言“树木的墨色较为淡雅”，与参考相矛盾（山腰及下部成片林木墨色较重，与浅色岩面形成对照），属方向性错误的具体事实断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅笼统提及线条、浓淡和留白有助于空间层次，未命中多项具体部位与特征；并无依据地称山石墨色较浓、树木墨色淡雅及山石线条粗重。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "待评回答完全是泛泛的套话，未结合具体部位，没有命中事实清单中的具体特征（如曲折轮廓、短线、凹折深墨、横向浅色空带、左下留白、馆方观点等），甚至与树木墨色较重等参考事实相反。"
+  }
+}

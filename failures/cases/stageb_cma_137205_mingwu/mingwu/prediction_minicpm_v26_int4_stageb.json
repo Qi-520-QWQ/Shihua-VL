@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137205_mingwu",
+  "artwork_id": "cma_137205",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "cb469b28c2f23237477131b9c064c23de3f09ed4cc2db2cbc46b6072bffe17a9",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 16.7,
+  "peak_mem_gb": 7.02,
+  "answer": "这幅画中的建筑形制看起来像是中国古代的亭台楼阁，可能是园林中的建筑。根据屋顶的曲线和支撑柱的排列方式，这种建筑形制在中国传统建筑中常见，尤其是在园林设计中，用于供人休憩和观赏风景。建筑的屋顶曲线优美，支撑柱成排立柱，这种设计在古代中国园林建筑中较为典型，体现了中国古代建筑的美学和功能相结合的特点。",
+  "error": "",
+  "ts_cst": "2026-11-23 00:22:02"
+}

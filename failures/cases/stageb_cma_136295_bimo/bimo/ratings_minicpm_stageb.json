@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_136295_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未交代三匹马各自的躯干颜色、细深勾线及鬃尾深浅对照，且编造肌肉线条、力量感和装饰部分等参考答案不支持的特点。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答泛泛而谈，遗漏了颈背腹缘及腿部勾线、三匹马具体设色差异（灰白/浅黄褐/深褐）、马尾等绝大多数必须事实，且编造了装饰部分与内部淡雅墨色，亦未对细节不清处作合理拒答。"
+  }
+}

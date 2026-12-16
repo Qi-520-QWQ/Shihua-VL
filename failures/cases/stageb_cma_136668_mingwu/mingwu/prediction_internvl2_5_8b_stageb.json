@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_136668_mingwu",
+  "artwork_id": "cma_136668",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "3f05b4b8c9981b424989875d30fe1dfdad470e5704c39bdb9713a092265aa8c2",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 13,
+  "max_new_tokens": 768,
+  "seconds": 25.0,
+  "peak_mem_gb": 13.97,
+  "answer": "这幅画中的可辨认器物是位于画面右侧的一位人物所持的圆形物件。它看起来像是一个茶杯，位于人物的手中。结合外形细节，这个茶杯可能指向中国古代的茶文化，具体来说，它可能是一种传统的茶具，如唐代的“越窑”茶杯。这种茶杯通常用于品茶，反映了古代文人雅士的生活情趣。",
+  "error": "",
+  "ts_cst": "2026-11-21 08:34:09"
+}

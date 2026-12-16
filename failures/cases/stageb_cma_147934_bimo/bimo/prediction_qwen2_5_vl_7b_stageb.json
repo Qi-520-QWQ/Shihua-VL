@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_147934_bimo",
+  "artwork_id": "cma_147934",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "e357cfba3c36867b3f375807bb4ed31f3ad82862fcb86cddf7dde4784bbec1f1",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5076,
+  "max_new_tokens": 768,
+  "seconds": 31.0,
+  "peak_mem_gb": 9.85,
+  "answer": "这幅画中的人物轮廓与衣纹的线条简洁流畅，主要以黑色勾勒，线条细密且均匀。衣纹的线条则更为细腻，呈现出一种轻柔飘逸的效果，与人物的动态相呼应。这些线条与设色形成了鲜明的对比，使得人物形象更加突出。例如，佛像的红色衣袍与黑色线条形成强烈的视觉冲击，而两侧菩萨的服饰则通过不同颜色的设色来表现其复杂的设计，与线条相得益彰。\n\n具体到无法判断的部分，如一些细小的笔墨细节，可能因为距离或角度原因难以清晰辨认。",
+  "error": "",
+  "ts_cst": "2026-12-01 08:00:58"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36149_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到山体浓淡变化和层次，但误称山体粗犷、边缘清晰且树丛边缘模糊、墨色柔和浅淡，未命中树丛浓重聚集点块及近坡重于远山等关键事实；对树叶细节的不确定说明不够准确。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答事实完全颠倒（将山体描述为粗犷笔触且边缘清晰，树丛描述为笔触细腻、墨色柔和模糊），严重背离参考答案，且未命中绝大多数关键事实。"
+  }
+}

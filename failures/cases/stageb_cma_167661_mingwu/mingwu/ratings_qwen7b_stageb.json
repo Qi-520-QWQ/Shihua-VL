@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_167661_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "右幅动物误答为大象，且两侧位置、姿态及象征含义均属参考答案未支持的信息；未命中狮、鬃毛足爪及菩萨坐骑配对。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅答对左侧动物为象，错误地将右侧动物也认作大象（应为狮），且未指出文殊、普贤坐骑传统及具体身体特征。"
+  }
+}

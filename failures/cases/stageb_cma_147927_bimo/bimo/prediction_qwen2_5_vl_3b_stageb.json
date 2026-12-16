@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_147927_bimo",
+  "artwork_id": "cma_147927",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "ef992c1f4b2085ac50aa1e10074b742051f5f9d96db3cdda4ad2c1f5de6422b8",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4968,
+  "max_new_tokens": 768,
+  "seconds": 24.6,
+  "peak_mem_gb": 10.97,
+  "answer": "人物面部、手部与衣袍的用线和墨色处理有以下异同：\n\n1. **面部**：\n   - 面部线条较为细腻，尤其是眼睛、鼻子和嘴巴的轮廓清晰。\n   - 用线流畅，表现出面部的立体感和光影效果。\n\n2. **手部**：\n   - 手部线条较为粗犷，尤其是手指的关节和手掌的纹理。\n   - 用线有力，表现出手部的质感和力度。\n\n3. **衣袍**：\n   - 衣袍线条较为柔和，尤其是袖子和衣领的边缘。\n   - 用线细腻，表现出衣袍的质地和褶皱。\n\n4. **整体**：\n   - 面部、手部和衣袍的用线和墨色处理各有特点，面部和手部的线条更为精细，衣袍的线条则更为柔和。\n\n总结：人物面部、手部与衣袍的用线和墨色处理在细腻度、粗犷度和整体效果上有所不同。面部和手部的线条更为细腻，表现出面部的立体感和手部的质感；衣袍的线条较为柔和，表现出衣袍的质地和褶皱。",
+  "error": "",
+  "ts_cst": "2026-12-02 12:00:27"
+}

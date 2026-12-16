@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_147934_yixiang",
+  "artwork_id": "cma_147934",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "e357cfba3c36867b3f375807bb4ed31f3ad82862fcb86cddf7dde4784bbec1f1",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5076,
+  "max_new_tokens": 768,
+  "seconds": 27.9,
+  "peak_mem_gb": 11.13,
+  "answer": "上部成列的文字、环绕人物的弧线与三人的站位营造了一种庄严、神圣的氛围。文字排列整齐，给人一种秩序感和权威感，而环绕人物的弧线则象征着佛教中的“法轮”，即佛法的运行轨迹，进一步强化了这种神圣的氛围。三人的站位，中间的人物居中，两侧的人物稍微偏侧，这种安排可能意在突出中间人物的地位和重要性，同时也体现了佛教中尊卑有序的原则。\n\n画面依据：\n1. 上部的文字排列整齐，形成一种秩序感。\n2. 环绕人物的弧线象征“法轮”，强调了神圣的氛围。\n3. 中间人物居中，两侧人物稍微偏侧，突出了中间人物的地位。\n\n解读：\n这些元素共同营造出一种庄严、神圣的氛围，符合佛教艺术中对神佛形象的描绘方式。具体含义可能因个人信仰和理解的不同而有所差异，但总体上，这些元素共同传达了一种超越世俗、追求精神净化的主题。",
+  "error": "",
+  "ts_cst": "2026-12-10 10:44:02"
+}

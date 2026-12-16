@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36002_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答对近树轮廓较清楚、远山较模糊，但将墨色浓淡说反，且称远山用笔粗重、层次感较强等缺乏依据；未提及树枝叶片线条和远山山脊勾线。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答不仅遗漏了多数必须事实，还严重颠倒了墨色浓淡（触发了‘远处山体墨色比近树更浓’的禁止断言）。"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137207_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "只笼统提到枝叶、主干与留白差异，未命中多项具体笔墨和构图事实；称主干墨色较浓、山石用较淡墨色，且补充松树高大苍劲、远景朦胧等无依据判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "未能命中枝梢、针叶、主干断续淡灰线及山石折转墨痕等核心细节，且编造了主干墨色较浓、下方有小树及远景朦胧感等错误描述。"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_132908_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到左下角有房屋，但未命中屋顶斜线、檐下短竖线及双坡顶判断；山腰建筑群、悬崖建筑及其用途和细节均无参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅模糊提及左下角有房屋，遗漏了左上山头亭屋及斜线起坡、短竖线檐下、双坡顶等核心轮廓细节与形制判断，且编造了画面中部及右下角的构筑物。"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "stageb_cma_134789_mingwu",
+  "answer": "承托这位大型端坐人物的是莲花座，位于礼佛人物画段的左部、佛像身体正下方。座体横向展开，座缘可辨层叠的花瓣状轮廓。馆方称其为“莲花宝座”，结合这些瓣状细节，可理解为佛教图像中以莲花承托佛的莲座形式。",
+  "required_facts": [
+    "承托大型端坐人物的是莲花座。",
+    "莲座位于礼佛人物画段的左部。",
+    "莲座位于佛像身体正下方。",
+    "莲座的座体横向展开。",
+    "莲座座缘可辨层叠的花瓣状轮廓。",
+    "这一座式可理解为佛教图像中的莲座形式。"
+  ],
+  "forbidden_claims": [
+    "端坐人物身下是一张带高靠背和扶手的普通木椅。",
+    "端坐人物直接坐在裸露岩石上，没有莲座。",
+    "莲座位于礼佛人物画段的最右端。",
+    "莲座承托的是戴双雉羽冠的朝拜首领，而不是佛。",
+    "座缘只有方格纹，没有花瓣状轮廓。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1957.358",
+      "page": "CMA 馆方页",
+      "quote": "He extends an incense burner toward the Buddha, who is seated on his lotus throne and flanked by two haloed disciples and two Heavenly Kings."
+    }
+  ],
+  "accepted_variants": [
+    "人物所坐的是莲座，也可称莲花宝座。",
+    "座具在礼佛人物画段靠左的佛像身下。",
+    "座体向两侧展开，边缘呈层层瓣状轮廓。",
+    "可从佛教图像中以莲花承托佛的形式来理解此座。"
+  ]
+}

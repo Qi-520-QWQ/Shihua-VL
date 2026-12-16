@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137209_mingwu",
+  "artwork_id": "cma_137209",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "703cb9ebc89af9c3e5b9d2ee3cb1fa0ade464993feda9201b012c6cac35ae270",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5104,
+  "max_new_tokens": 768,
+  "seconds": 23.2,
+  "peak_mem_gb": 9.89,
+  "answer": "画中细长叶片交错成簇的植物是松树，位于画面右上角。根据其枝叶形态，这种松树的画法源自中国传统山水画中的“松石图”，通常以水墨渲染，强调自然的质感和意境。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:30:32"
+}

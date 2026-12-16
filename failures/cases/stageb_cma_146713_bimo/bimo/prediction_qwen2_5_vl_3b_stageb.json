@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_146713_bimo",
+  "artwork_id": "cma_146713",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "cc220691df3a1b70462ef9bca180e394aec4853d78db3f38826bb30154253da7",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4928,
+  "max_new_tokens": 768,
+  "seconds": 17.4,
+  "peak_mem_gb": 10.91,
+  "answer": "人物衣纹、周围枝叶与岩石的用线和墨色有明显的差异。人物衣纹的线条较为流畅，颜色较淡，而周围枝叶和岩石的线条则更为粗重，颜色较深。这种对比使得人物形象更加突出，背景也显得更加丰富。\n\n画面依据：\n1. 人物衣纹的线条较为流畅，颜色较淡。\n2. 周围枝叶的线条较为粗重，颜色较深。\n3. 岩石的线条较为粗重，颜色较深。\n\n不确定性说明：\n无法判断具体使用的工具和材料，以及具体的绘画技法。",
+  "error": "",
+  "ts_cst": "2026-12-02 11:57:31"
+}

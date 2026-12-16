@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_36000_mingwu",
+  "artwork_id": "met_36000",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "6d9c1bc4f2c2d07d7ad481efc60ac4d43b2e426f05996909e9a9c04086d5573e",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4992,
+  "max_new_tokens": 768,
+  "seconds": 34.8,
+  "peak_mem_gb": 10.13,
+  "answer": "画面中有一处小型建筑，位于右侧。该建筑的屋顶为尖顶，由两根粗壮的木柱支撑，柱子上部有明显的弯曲。根据这些特征，可以判断这是一处典型的中国传统建筑，可能是古代的亭子或小屋。这种建筑通常用于供人休息或观赏风景，常见于园林或山林之中。",
+  "error": "",
+  "ts_cst": "2026-12-10 12:21:22"
+}

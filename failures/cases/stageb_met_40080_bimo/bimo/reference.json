@@ -1,0 +1,35 @@
+{
+  "id": "stageb_met_40080_bimo",
+  "answer": "画面上部中央向中段偏左延伸的粗干，笔迹宽厚、墨色较深，其间可见不规则的浅色间隙，显出粗糙质感。上部两侧及中下部向右伸出的细枝以较细的线条为主，墨色总体比粗干轻淡。上部右侧及下部枝间的梅花，花瓣浅淡、轮廓细巧，与粗干的厚重墨迹形成对照。整体兼有馆方所述的精细描绘与豪放书法性笔意，但花心的具体点画和用笔干湿细节在此图中无法判断。",
+  "required_facts": [
+    "上部中央向中段偏左延伸的粗干笔迹宽厚。",
+    "粗干墨色较深。",
+    "粗干墨迹间可见不规则的浅色间隙。",
+    "上部两侧及中下部向右伸出的细枝线条较细。",
+    "细枝墨色总体比粗干轻淡。",
+    "上部右侧及下部枝间梅花的花瓣浅淡。",
+    "梅花轮廓描绘细巧。",
+    "馆方说明此幅运用了精细描绘的技法。",
+    "馆方说明此幅运用了豪放的书法性笔意。"
+  ],
+  "forbidden_claims": [
+    "上部中央的粗干以均匀细线表现，墨色比细枝更淡。",
+    "中下部向右伸出的细枝全部画成宽大的浓墨块。",
+    "梅花花瓣全部填成浓黑色，墨色比粗干更重。",
+    "粗干墨色完全均匀，墨迹间没有浅色间隙。",
+    "此幅只有粗放的书法性用笔，没有精细描绘。"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/40080",
+      "page": "Met 馆方页",
+      "quote": "In this painting, Wang Main brought into balance the expressive and representational elements of his subject, for in depicting silken blossoms and rough branches, he employed both the delicately descriptive techniques of his academic predecessors and the bold calligraphic brushwork of his literati contemporaries."
+    }
+  ],
+  "accepted_variants": [
+    "粗干用笔较宽，墨色深重而有浅淡间隙。",
+    "细枝主要以纤细墨线表现，整体较粗干轻淡。",
+    "梅花花瓣浅淡，轮廓刻画比粗干细致。",
+    "此画结合了精细刻画与豪放的书法性用笔。"
+  ]
+}

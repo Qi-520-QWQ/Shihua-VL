@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137121_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：将案桌断言为供桌及供奉祭祀用途，参考明言为讲授场合所用的长案、馆方未命名此陈设，祭祀用途无据；遗漏案衣与案上三器只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "只提到长方形陈设及可能是案桌，遗漏位置、案衣和案上器物等细节，并无依据地推测为供桌及祭祀用途，也未说明罗汉床与具体工艺无法确认。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "仅指出位于中部人物前方及案桌属性，严重遗漏案面低长、蓝底彩边案衣细节、案上所置三件器物及工艺无法确认等核心事实。"
+  }
+}

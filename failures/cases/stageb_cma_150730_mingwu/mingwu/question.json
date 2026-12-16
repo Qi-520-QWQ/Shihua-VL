@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_150730_mingwu",
+  "artwork_id": "cma_150730",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画面中带屋顶与栏杆的构筑物是什么，位于何处？请依据可见细节，说明它对应何种传统建筑形制。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1982.152",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1982.152/1982.152_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1982.152"
+  },
+  "catalogue_title": "Tao Yuanming's Return Home"
+}

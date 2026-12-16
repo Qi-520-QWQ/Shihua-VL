@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149682_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答只笼统提到身体细腻、尾部粗犷浓重、树干厚重、叶片淡雅，未命中细碎短笔、躯干深浅过渡、尾部外缘淡且轮廓虚、单根尾毛无法判断、树干宽湿笔与深墨条痕、叶面块面及叶脉深细线等关键事实，且尾部墨色浓重与参考答案外缘淡相悖，属编造性描述。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅泛化命中身体有层次和尾巴蓬松等极少事实，遗漏叶脉、树干深浅相间等细节，误称尾部墨色浓重且未指出尾毛细节无法判断。"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_137205_mingwu",
+  "artwork_id": "cma_137205",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画面中带顶盖和成排立柱的长条状建筑是什么？请指出其位置，并依据屋顶、支撑及连接方式，说明它可能对应哪种传统建筑形制。",
+  "split": "test",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1962.157.2",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1962.157.2/1962.157.2_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1962.157.2"
+  },
+  "catalogue_title": "Landscapes in Various Styles after Old Masters"
+}

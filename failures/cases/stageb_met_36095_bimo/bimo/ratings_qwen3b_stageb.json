@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36095_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：模型称左侧树冠“轮廓清晰”、右侧山坡“轮廓模糊”，与参考“树冠外缘由点簇形成不规则起伏、山坡坡缘与转折由线条显出”相悖；遗漏点簇起伏、顺坡长线与局部深墨只扣strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "命中树冠笔触较密、墨色较浓及山坡笔触较疏、墨色较淡，但“轮廓清晰/模糊”缺乏依据，且遗漏点簇起伏、山坡斜向长线、线条表现坡缘转折及局部深墨等细节。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "仅命中了树冠密集墨浓、山坡稀疏墨淡等基本对比，严重遗漏了笔触形态（点簇、顺坡长线）、轮廓构成特征及两处各自的局部浓淡疏密变化。"
+  }
+}

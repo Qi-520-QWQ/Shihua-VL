@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_134789_mingwu",
+  "artwork_id": "cma_134789",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "a3b96b7b59baa9f6ccc76ed13dba432b14d49f0cf20f7cc53b95cdb020459d5d",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5088,
+  "max_new_tokens": 768,
+  "seconds": 25.7,
+  "peak_mem_gb": 9.87,
+  "answer": "画面中体量较大的端坐人物身前，承托其身体的是一个方形基座。这个基座位于人物的正前方，其上有复杂的装饰图案，包括几何纹样和可能象征吉祥的符号。这种基座通常被称为“宝座”或“法座”，在佛教绘画中常见，象征着佛祖或菩萨的神圣地位。宝座的设计往往复杂且富丽堂皇，以表现其尊贵与权威。",
+  "error": "",
+  "ts_cst": "2026-11-30 21:57:25"
+}

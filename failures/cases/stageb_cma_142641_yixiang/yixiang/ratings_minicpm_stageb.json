@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_142641_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到山体层叠、林木茂密及点景微小，但未说明山体占中上部、人物位于下部及近景粗树干和交错枝条，也未指出人小衬山雄伟或密林幽深；“山体高耸入云”、细节可触摸及点景可能是建筑等均无依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答多为套话，未能结合具体画面指出山体、人物、密林与近景粗干交错枝条的具体位置与尺度对比事实，且臆测点景可能是建筑。"
+  }
+}

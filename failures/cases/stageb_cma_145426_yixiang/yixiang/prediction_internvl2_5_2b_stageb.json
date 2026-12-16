@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_145426_yixiang",
+  "artwork_id": "cma_145426",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "e248f6756ffbc9f98e2194372606832fd4603317f8db1f95df4888803af76477",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 11.8,
+  "peak_mem_gb": 5.95,
+  "answer": "这幅画通过树木的倾斜姿态和远近景物的隐现，营造出一种宁静而略带神秘的氛围。树木的倾斜姿态可能象征着自然的力量和时间的流逝，给人一种时光荏苒、岁月如梭的感觉。远近景物的隐现则增强了画面的深度感，仿佛在诉说着历史和文化的沉淀。\n\n画面中，树木的枝叶在风中摇曳，仿佛在向观者诉说着岁月的变迁。远处的山峦和近处的建筑，通过光影的变化，营造出一种朦胧的氛围，仿佛在提醒观者时间的流逝和历史的痕迹。\n\n树木的倾斜姿态和远近景物的隐现，不仅展现了自然的美景，还蕴含着深刻的象征意义，让人联想到生命的无常和历史的厚重。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:08:03"
+}

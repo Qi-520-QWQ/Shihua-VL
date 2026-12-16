@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_148671_yixiang",
+  "artwork_id": "cma_148671",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "7ac028fdac3a49dd91533a3742b4dda60b69c6aad474d6814fc4f505c7d88fd8",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4968,
+  "max_new_tokens": 768,
+  "seconds": 58.9,
+  "peak_mem_gb": 10.09,
+  "answer": "人物的姿态、神情与周围水势共同营造了一种超凡脱俗、神秘莫测的氛围。画面中的人物手持葫芦，似乎在进行某种仪式或修炼，给人一种仙风道骨的感觉。周围的云海和波涛汹涌的水势进一步增强了这种意境，仿佛人物正处在一片仙境之中，远离尘世的喧嚣。这种描绘可能象征着人物的高洁品质和超然物外的精神境界。\n\n然而，由于这是古代绘画作品，具体象征意义可能会因时代背景和个人理解而有所不同。因此，我们不能确定唯一的象征含义，但可以肯定的是，这幅画通过人物的姿态、神情以及周围环境的描绘，成功地营造出了一种超凡脱俗、神秘莫测的氛围。",
+  "error": "",
+  "ts_cst": "2026-12-10 10:53:42"
+}

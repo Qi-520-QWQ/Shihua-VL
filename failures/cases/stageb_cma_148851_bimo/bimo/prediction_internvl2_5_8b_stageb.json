@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_148851_bimo",
+  "artwork_id": "cma_148851",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "61ee3eee60b0bf654a16ed922fff765484c8e64c9646c6a71840b11b9747f70e",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 43.5,
+  "peak_mem_gb": 10.78,
+  "answer": "这幅中国古画展示了花瓣与枝叶的用线、设色特点，以及花朵的疏密分布。\n\n1. **花瓣与枝叶的用线**：\n   - 花瓣：花瓣的线条细腻柔和，呈现出自然的花瓣形态，线条流畅，没有明显的硬朗转折。\n   - 枝叶：枝叶的线条较为刚劲有力，叶脉清晰，表现出植物的生机。\n\n2. **设色特点**：\n   - 花瓣：花瓣的颜色柔和，以淡粉色、白色为主，色彩过渡自然，层次分明。\n   - 枝叶：枝叶的颜色以绿色为主，色彩均匀，表现出叶子的健康状态。\n\n3. **花朵的疏密分布**：\n   - 画面中花朵的分布较为均匀，既有密集的花簇，也有单独的花朵，形成视觉上的平衡。\n   - 画面中央偏左位置的花朵较为密集，形成视觉焦点，而右侧和下方则相对稀疏，形成对比，使画面更加生动。\n\n整体来看，这幅画通过细腻的线条和柔和的色彩，以及合理的疏密分布，营造出一种自然和谐的氛围。",
+  "error": "",
+  "ts_cst": "2026-11-21 08:15:40"
+}

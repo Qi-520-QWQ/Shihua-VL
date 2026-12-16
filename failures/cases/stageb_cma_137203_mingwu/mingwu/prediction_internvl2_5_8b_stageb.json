@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137203_mingwu",
+  "artwork_id": "cma_137203",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c6bdbedd45b156cb04ee21e93a9e28007405bd7e90e1956655994cc1740fedd1",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 17.2,
+  "peak_mem_gb": 10.75,
+  "answer": "这幅画中的建筑位于画面中央偏左的位置。从屋顶的轮廓、开口的形状和围合方式来看，它可能对应一种传统的中式建筑形制，如亭子或楼阁。屋顶是典型的歇山顶或悬山顶，有明显的飞檐和翘角，建筑四周有围栏或栏杆，符合亭子或楼阁的特征。",
+  "error": "",
+  "ts_cst": "2026-11-21 14:17:52"
+}

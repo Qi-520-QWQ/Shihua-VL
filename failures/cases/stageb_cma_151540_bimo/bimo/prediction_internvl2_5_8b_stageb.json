@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_151540_bimo",
+  "artwork_id": "cma_151540",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "70dc9620f21acdc6397e657910bc82dc66bbf7f3af03645e1b7ddb9be4f4ba3f",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 10,
+  "max_new_tokens": 768,
+  "seconds": 75.2,
+  "peak_mem_gb": 12.18,
+  "answer": "这幅中国古画展示了人物衣纹与树木枝叶的线条和墨色特点。\n\n1. **人物衣纹**：\n   - **线条**：衣纹的线条流畅，具有明显的曲线和转折，表现出衣物的柔软和动态。\n   - **墨色**：墨色较为均匀，线条清晰，没有明显的浓淡变化，显示出一种简洁和典雅的风格。\n\n2. **树木枝叶**：\n   - **线条**：树木枝叶的线条细腻，有明显的分叉和层次，表现出枝叶的繁茂和自然。\n   - **墨色**：墨色较深，线条较粗，显示出树木的厚重感和立体感。\n\n这些特点共同营造出一种古朴典雅的氛围，体现了传统中国画的艺术风格。",
+  "error": "",
+  "ts_cst": "2026-11-23 14:31:59"
+}

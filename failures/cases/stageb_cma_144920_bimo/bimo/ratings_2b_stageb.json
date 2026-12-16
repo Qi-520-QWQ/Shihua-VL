@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_144920_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测无据断言近处树石“以干湿结合的技法表现”，属无据的具体技法断言；参考明确具体皴法无法判断。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答出近浓远淡及空间区分，但未提松针细短线、留白、遮叠和人物位置，并无依据地断言干湿结合、远峰笔触柔和且层次分明，未说明具体皴法无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "答出了近浓远淡及空间深度感，但遗漏了松针细线特征、遮叠、大片留白、小人物位置以及皴法无法判断等多数必须事实。"
+  }
+}

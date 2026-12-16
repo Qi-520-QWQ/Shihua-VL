@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_159731_bimo",
+  "artwork_id": "cma_159731",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "山体与树丛在用笔疏密、墨色浓淡及设色上有何可见差异，这些处理如何组织远近层次？图像细节不足之处可答“无法判断”。",
+  "split": "val",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1997.106",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1997.106/1997.106_web.jpg",
+    "accessed_at": "2026-11-16",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1997.106"
+  },
+  "catalogue_title": "Hall of Lofty Pines"
+}

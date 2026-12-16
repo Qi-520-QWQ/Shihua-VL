@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149391_bimo",
+  "artwork_id": "cma_149391",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "7512018ec2b690b43f2b4342b75aa2f042e7098070466f91b98df99a93d39589",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 14.6,
+  "peak_mem_gb": 6.99,
+  "answer": "人物面部与衣纹的线条在粗细、转折和浓淡上有明显的不同。面部线条较为细长，转折处较为柔和，整体显得简洁。而衣纹线条则较为粗重，转折处较为明显，且有浓淡变化，表现出衣物的质感和层次感。这种对比使得人物形象更加立体和生动。",
+  "error": "",
+  "ts_cst": "2026-11-29 09:05:54"
+}

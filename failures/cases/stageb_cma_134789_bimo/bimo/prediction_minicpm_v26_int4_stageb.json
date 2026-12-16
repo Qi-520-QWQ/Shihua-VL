@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_134789_bimo",
+  "artwork_id": "cma_134789",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "a3b96b7b59baa9f6ccc76ed13dba432b14d49f0cf20f7cc53b95cdb020459d5d",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 20.6,
+  "peak_mem_gb": 7.04,
+  "answer": "人物衣纹的线条、墨色与设色特点：这幅画中的人物衣纹线条流畅，墨色深浅不一，表现出不同的质感和层次。设色方面，人物的服饰颜色较为柔和，主要以淡雅的色调为主，显得典雅庄重。\n\n人物群的疏密安排对画面层次的影响：人物群的疏密安排使得画面具有明显的层次感。前景中的人物较为密集，细节丰富，吸引视线；中景和背景中的人物相对稀疏，层次分明，营造出深远的空间感。这种安排使得画面既有深度又有层次，增强了视觉效果。",
+  "error": "",
+  "ts_cst": "2026-11-23 00:20:05"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149390_yixiang",
+  "artwork_id": "cma_149390",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "6afe2a205f3673654d9bfba76a32625039839b6a48fd8f9231f8dfa76fca5944",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4840,
+  "max_new_tokens": 768,
+  "seconds": 34.8,
+  "peak_mem_gb": 9.49,
+  "answer": "这幅画中的人物姿态优雅而宁静，神情淡然，给人一种超脱世俗的感觉。她盘腿而坐，身体微微前倾，似乎在冥想或祈祷。周围的大片空白营造出一种空旷和静谧的氛围，仿佛将观者的思绪引向内心深处，引发对生命、宇宙和精神世界的思考。这种空白不仅突出了人物的形象，还赋予了画面一种神秘感和深邃感。\n\n从画面细节来看，人物的线条简洁流畅，没有过多的装饰，这进一步强化了画面的简约和纯净感。同时，人物头顶的光环象征着神圣或超凡，暗示其可能是一位宗教或哲学意义上的圣人或智者。整体而言，这幅画通过人物的姿态、神情以及周围的大片空白，传达出一种宁静、超脱和深邃的精神境界。",
+  "error": "",
+  "ts_cst": "2026-12-01 13:27:40"
+}

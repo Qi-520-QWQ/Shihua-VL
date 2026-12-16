@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149414_mingwu",
+  "artwork_id": "cma_149414",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "cd14ac000bbf115a6b50354dda37c7e5d090f8162cea51f14cad1e8664354e21",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 18.0,
+  "peak_mem_gb": 6.29,
+  "answer": "在画面的右侧，有一座明显的建筑，位于园林的中心位置。这座建筑是一座传统的中国亭子，具有典型的中国园林建筑风格。亭子的屋顶是弯曲的，这是中国古典建筑中常见的设计，旨在模仿自然形态，如山峰或云朵。支撑亭子的柱子是方形的，这在古代中国建筑中很常见，因为方形柱子提供了稳定性和耐久性。亭子周围的园林景观，包括池塘、桥梁和各种植物，表明它可能是一个供人们休闲和欣赏自然美景的场所，这是中国园林设计的典型特征。这种建筑形制和园林传统反映了中国古代对自然和谐与美学的追求。",
+  "error": "",
+  "ts_cst": "2026-11-23 00:29:59"
+}

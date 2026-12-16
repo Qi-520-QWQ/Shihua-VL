@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_130497_mingwu",
+  "artwork_id": "cma_130497",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画中以少量线条描出的较小横向物象是什么？请指出其位置与辨认细节，并说明它与哪类传统题材或形制相关。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1953.247",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1953.247"
+  },
+  "catalogue_title": "Fish and Rocks"
+}

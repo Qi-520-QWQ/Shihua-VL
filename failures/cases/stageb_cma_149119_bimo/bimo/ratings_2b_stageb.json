@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149119_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "只提到整体无明显艳丽色彩，未说明建筑直线、人物细小轮廓、屋顶深浅对比及灰褐浅褐色调；还编称人物面部和衣饰墨色变化丰富、轮廓清晰，未承认衣褶细节与服饰设色无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅命中了无艳丽色彩，未命中梁柱直深线条、屋顶深浅对比及灰褐色调，且编造了人物面部与衣饰墨色层次丰富的幻觉细节，未能按要求说明无法辨识之处。"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_147008_mingwu",
+  "artwork_id": "cma_147008",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "7bf3a55210403d8ed412764dafe397b7d11ec18528bb99fd0e4718feac3208cf",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 8,
+  "n_tiles": 4,
+  "max_new_tokens": 768,
+  "seconds": 46.8,
+  "peak_mem_gb": 9.85,
+  "answer": "这幅画中的主要人物穿着传统的僧袍，衣饰宽松，袖子宽大，衣领和袖口有细致的装饰。人物坐在一块石头上，旁边有另一个小人物，可能是在进行某种宗教或修行活动。\n\n位置上，主要人物位于画面的中央偏下位置，周围有山石和树木，环境显得宁静而自然。\n\n这些细节可能指向禅宗或佛教的传统，僧袍和打坐的姿势是典型的禅修或佛教修行场景。",
+  "error": "",
+  "ts_cst": "2026-11-26 03:59:53"
+}

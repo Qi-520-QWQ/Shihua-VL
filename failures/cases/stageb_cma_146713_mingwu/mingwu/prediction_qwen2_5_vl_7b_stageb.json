@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_146713_mingwu",
+  "artwork_id": "cma_146713",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "cc220691df3a1b70462ef9bca180e394aec4853d78db3f38826bb30154253da7",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4928,
+  "max_new_tokens": 768,
+  "seconds": 29.5,
+  "peak_mem_gb": 9.62,
+  "answer": "画中插有枝叶的器物是竹子，位于画面右下角，靠近人物的脚边。竹子细长，枝叶繁茂。\n\n竹子与人物的关系紧密，竹子的存在可能象征着高洁、坚韧不拔的精神品质，常用于表现佛教中的菩萨形象。在佛教造像中，竹子有时被用来象征佛门弟子的修行环境，或是象征佛门弟子的清修生活。因此，这幅画可能描绘的是一个佛教菩萨的形象，竹子作为装饰元素，可能象征着菩萨的修行环境或象征其精神品质。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:55:26"
+}

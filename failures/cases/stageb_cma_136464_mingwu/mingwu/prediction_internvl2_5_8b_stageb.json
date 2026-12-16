@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_136464_mingwu",
+  "artwork_id": "cma_136464",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c380bdfc1357acca5083ec93984433fe066ef6f9e93af2b7f8732798d2a22974",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 13,
+  "max_new_tokens": 768,
+  "seconds": 48.9,
+  "peak_mem_gb": 13.95,
+  "answer": "这幅画中的两只动物分别是野猪和鹿。\n\n1. **野猪**：\n   - **位置**：画面左侧，靠近画面中央。\n   - **特征**：体型较大，有明显的獠牙，正在低头觅食。\n   - **指向**：野猪通常出现在山林或田野中，觅食是其常见行为。\n\n2. **鹿**：\n   - **位置**：画面右侧，靠近树干。\n   - **特征**：体型较小，有角，正在低头觅食。\n   - **指向**：鹿常见于山林或草地上，觅食是其日常活动。\n\n**传统生活场景**：\n- 这幅画描绘了人与自然和谐共处的场景。人物在树下休息，而野猪和鹿在周围觅食，体现了古代人们与野生动物在自然环境中的互动。这种场景常见于古代文人画，表达了对自然的热爱和对田园生活的向往。\n\n**不确定性**：\n- 由于画作年代久远，动物的具体种类和行为可能存在一定解释空间，但整体场景较为明确。",
+  "error": "",
+  "ts_cst": "2026-11-21 14:11:41"
+}

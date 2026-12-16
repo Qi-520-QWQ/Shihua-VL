@@ -1,0 +1,41 @@
+{
+  "id": "stageb_cma_136572_yixiang",
+  "answer": "中央阿弥陀佛体量较大，左右两位菩萨较小，三尊平稳静立、姿态端肃，形成庄严而安静的秩序感。围绕人物的彩光与层叠盘旋的云气，与静立的人物形成动静对照，可让人感到三尊仿佛在超凡空间中显现。两侧菩萨相伴的布局也可引出慈悲护持的联想，但这只是结合画面的一种理解，并非唯一寓意。",
+  "required_facts": [
+    "中央阿弥陀佛的体量大于两侧菩萨。",
+    "两位菩萨分列阿弥陀佛左右。",
+    "三尊均以端肃的站立姿态呈现。",
+    "人物周围有彩光。",
+    "人物周围有层叠盘旋的云气。",
+    "静立姿态与盘旋云气可形成动静对照。",
+    "人物的姿态与大小关系可营造宁静庄严的氛围。",
+    "彩光与云气可营造超凡显现的意境。",
+    "两侧菩萨相伴可引发慈悲护持的联想。"
+  ],
+  "forbidden_claims": [
+    "中央阿弥陀佛比左右两位菩萨小。",
+    "三尊都盘腿坐着，而非站立。",
+    "两位菩萨都位于阿弥陀佛的同一侧。",
+    "人物周围没有彩光，也没有云气。",
+    "三尊以相互搏斗的姿态呈现激烈冲突。",
+    "慈悲护持是画面唯一确定的寓意。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1961.135",
+      "page": "CMA 馆方页",
+      "quote": "This hanging scroll illustrates an apparition of Buddha Amitābha (阿彌陀 in Chinese) and two attendant bodhisattvas, in the midst of colorful light and swirling clouds."
+    },
+    {
+      "url": "https://clevelandart.org/art/1961.135",
+      "page": "CMA 馆方页",
+      "quote": "Amita is flanked by a pair of bodhisattvas, compassionate beings who aid others to reach enlightenment."
+    }
+  ],
+  "accepted_variants": [
+    "主尊居中而较大，两侧菩萨较小，形成庄重的中心秩序。",
+    "三尊安静站立，与流转的云气相衬，呈现动中有静的意境。",
+    "人物似在彩光旋云中显现，带有超凡的意味。",
+    "菩萨在两侧相伴，可理解为慈悲护持，但不必认定这是唯一寓意。"
+  ]
+}

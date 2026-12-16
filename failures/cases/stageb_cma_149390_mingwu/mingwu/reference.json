@@ -1,0 +1,36 @@
+{
+  "id": "stageb_cma_149390_mingwu",
+  "answer": "人物头部周围的圆形轮廓可辨作头光（光环）。它位于坐像头部的后方，处在上方题字之下。结合圆环环绕头部的可见形态及馆方对白衣观音的说明，它可能与佛教观音菩萨的造像传统相关。",
+  "required_facts": [
+    "圆形轮廓可辨作头光（光环）。",
+    "光环位于人物头部后方。",
+    "光环位于上方题字之下。",
+    "馆方将画中人物说明为白衣观音。",
+    "这一光环可能与佛教观音菩萨造像传统相关。"
+  ],
+  "forbidden_claims": [
+    "圆形轮廓是天空中的月亮。",
+    "圆形轮廓是人物头上佩戴的冠饰。",
+    "圆形轮廓位于人物脚下。",
+    "圆形轮廓位于上方题字之上。",
+    "这道光环证明人物是道教神仙而非观音。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1978.47.1",
+      "page": "CMA 馆方页",
+      "quote": "Guanyin, the bodhisattva of infinite compassion (Avalokiteshvara, in Sanskrit), reveals himself in many forms."
+    },
+    {
+      "url": "https://clevelandart.org/art/1978.47.1",
+      "page": "CMA 馆方页",
+      "quote": "According to Buddhist belief, one such manifestation is the white-robed Guanyin sitting on a rock on the island of Putuo (Potalaka, in Sanskrit), located along the coast not far from Ningbo, in Zhejiang Province, China."
+    }
+  ],
+  "accepted_variants": [
+    "头部周围的圆环可称为头光或光环。",
+    "圆环在人物头后、上方题字下方。",
+    "画中人物是馆方所述的白衣观音。",
+    "结合白衣观音身份，这一圆环可理解为与佛教观音菩萨造像传统有关。"
+  ]
+}

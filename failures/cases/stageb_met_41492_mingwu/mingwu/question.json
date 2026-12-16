@@ -1,0 +1,17 @@
+{
+  "id": "stageb_met_41492_mingwu",
+  "artwork_id": "met_41492",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画面右下方轮廓曲折的块状物象是什么？请说明它与周围花叶的位置关系，并依据可辨形态指出其可能关联的传统或形制。",
+  "split": "train",
+  "source": {
+    "institution": "met",
+    "object_url": "https://www.metmuseum.org/art/collection/search/41492",
+    "image_url": "https://images.metmuseum.org/CRDImages/as/original/DP-36812-002.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (Met Open Access: object isPublicDomain=true)",
+    "rights_evidence": "https://www.metmuseum.org/art/collection/search/41492"
+  },
+  "catalogue_title": "Hibiscus, Lotus, and Rock"
+}

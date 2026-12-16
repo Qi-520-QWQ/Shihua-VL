@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149125_mingwu",
+  "artwork_id": "cma_149125",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "5e9892102c6cf19e441ffbfce09d9c031e79b248ec679965a76321ab07652472",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4888,
+  "max_new_tokens": 768,
+  "seconds": 28.1,
+  "peak_mem_gb": 9.56,
+  "answer": "画中体量最大的动物是鲤鱼，位于画面中央偏左位置。其形态细节包括大而圆的眼睛、细长的身体、宽大的尾鳍和背鳍。鲤鱼周围有几条小鱼游动，以及一些水草点缀。\n\n这种组合可以联系到中国传统绘画中的“鱼藻图”题材。鱼藻图通常描绘鱼在水中游动，藻类漂浮其中，象征着吉祥和富足。画作的形制为立轴，常见于古代文人画家的作品中。",
+  "error": "",
+  "ts_cst": "2026-12-01 13:25:04"
+}

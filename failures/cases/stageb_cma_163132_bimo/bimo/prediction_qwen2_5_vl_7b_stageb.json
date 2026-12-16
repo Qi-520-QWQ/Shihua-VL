@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_163132_bimo",
+  "artwork_id": "cma_163132",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "086c5d8cf0ef35c7374fa201df7f9030df28405a36e0a30ce0c8c224956d03a7",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4884,
+  "max_new_tokens": 768,
+  "seconds": 35.4,
+  "peak_mem_gb": 9.56,
+  "answer": "这幅画中的人物衣纹与云气轮廓的线条简洁流畅，主要以细线勾勒，线条轻盈且富有弹性。衣纹线条多为流畅的曲线，表现了衣服的飘逸感。云气轮廓的线条同样简洁，以虚实相间的方式描绘，使得画面中有云雾缭绕的效果。\n\n在墨色处理上，整体画面以淡墨为主，线条和背景都采用了淡墨渲染，使得画面显得柔和而富有层次感。部分人物的服饰和背景处使用了稍重的墨色，以突出重点或增加立体感。这种处理方式使得画面整体色调较为统一，但又不失变化画面的丰富性。\n\n由于画面细节较多，有些地方的墨色处理较为细微，难以分辨具体的墨色深浅变化，因此对于某些细节的处理情况难以准确判断。",
+  "error": "",
+  "ts_cst": "2026-12-01 13:52:45"
+}

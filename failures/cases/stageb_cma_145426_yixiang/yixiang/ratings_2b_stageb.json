@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_145426_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到树木倾斜及远近景物隐现，但未命中斜向雨幕、远山模糊和近岸村舍较清楚等关键事实，且将其解释为时间流逝、历史沉淀等缺乏依据的象征。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答未结合斜向雨幕、风雨动荡及近舍远山的清晰度对比等画面细节，泛泛套用空话，且编造了光影变化与宁静氛围。"
+  }
+}

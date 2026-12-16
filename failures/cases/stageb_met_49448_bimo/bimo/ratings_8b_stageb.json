@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_49448_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：“花瓣线条纤细”与参考答案“花瓣多呈圆润的淡墨面”直接相悖（线 vs 面，技法事实）；“透明/轻盈/柔和”等通用印象词本身不计。遗漏折扇裱册页、右下主干宽及深浅变化、细枝转折与花心深线墨点只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "回答仅笼统说枝干粗壮墨浓、花瓣纤细墨淡，命中少量对比事实，但缺折扇册页、右下主干宽及深浅变化、细枝转折、花心深线墨点等关键事实，且“花瓣线条纤细”“枝干线条粗壮有力”等属参考答案不支持的编造描述。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答仅泛泛指出枝干浓、花瓣淡，未能结合右下主干、两侧细枝、花瓣面状笔痕及花心等具体部位说明，且遗漏了形制信息。"
+  }
+}

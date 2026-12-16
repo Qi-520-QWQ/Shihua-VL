@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_150728_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "答对竹子及其有节、叶细长成簇，但位置只说右侧，遗漏中部和枝叶延伸至左侧，也未提风竹及书法运笔；关于高洁、坚韧的象征含义不受参考答案支持。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "仅命中了植物为竹子和部分位置，漏掉了墨竹/风竹题材、风吹偏向、笔触近于书法等核心事实，并编造了参考答案未提及的四君子与品格寓意。"
+  }
+}

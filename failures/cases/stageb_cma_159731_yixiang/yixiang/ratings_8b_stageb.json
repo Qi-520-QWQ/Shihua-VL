@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_159731_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答只泛泛提到山峦、建筑与无人活动，未命中任何必须事实（如卷首河岸低丘、高松伸出画框、励杜纳两次出现、作画意图），且声称画中无明确人物活动、山间云雾缭绕等属编造或与参考答案冲突。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未命中任何必须事实，泛泛而谈，且错误断言画中没有明确的人物活动，存在事实幻觉。"
+  }
+}

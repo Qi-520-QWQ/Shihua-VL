@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_143776_yixiang",
+  "artwork_id": "cma_143776",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "3123e4eb2592bb64d17eff56a7cf268f54ce17bb5d4606f323220abc750bec13",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 11,
+  "max_new_tokens": 768,
+  "seconds": 93.0,
+  "peak_mem_gb": 12.74,
+  "answer": "这幅中国古画通过山体、云雾与水面的空间关系，营造出一种宁静而神秘的氛围。\n\n1. **山体与云雾**：画面中的山体高耸入云，云雾缭绕，给人一种超然世外的感觉。山体与云雾的结合，使得画面显得层次分明，仿佛山体从云雾中浮现，增强了画面的纵深感。\n\n2. **水面与船只**：水面的波纹细腻，船只静静地漂浮在水面上，给人一种宁静祥和的感觉。水面的波纹与山体的线条形成对比，使得画面动静结合，动静相宜。\n\n3. **意境感受**：整体画面给人一种宁静、悠远、神秘的意境。山体的巍峨与云雾的飘渺，让人感受到自然的伟大与神秘；水面的平静与船只的静谧，则让人感受到一种内心的平和与宁静。\n\n这种空间关系和细节处理，使得画面充满了诗意，让人仿佛置身于一个远离尘嚣的世外桃源。",
+  "error": "",
+  "ts_cst": "2026-11-22 08:10:06"
+}

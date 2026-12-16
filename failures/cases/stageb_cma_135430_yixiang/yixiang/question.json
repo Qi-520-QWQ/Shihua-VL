@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_135430_yixiang",
+  "artwork_id": "cma_135430",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "两幅画各呈现怎样的氛围，并置后又可能引发哪些象征联想？请以主体姿态、周围景物等画面细节支持一种或多种合理解读，不必认定唯一寓意。",
+  "split": "val",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1958.427",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1958.427/1958.427_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1958.427"
+  },
+  "catalogue_title": "Dragon; Tiger"
+}

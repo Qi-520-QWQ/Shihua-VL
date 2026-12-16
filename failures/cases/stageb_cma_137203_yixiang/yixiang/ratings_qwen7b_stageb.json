@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137203_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 2.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言左侧山峰“直指云霄”并将右侧空白臆测为“天空或远景”，均为参考未言明的具体高度与所指断言（参考仅言左侧陡直崖壁、右下部大片留白），属无据的具体归属；“季节变换、荒凉”亦为无据的象征附加；遗漏中右部山石层叠只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 2,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "答出疏树、大片空白及宁静孤寂的意境，但把左侧崖壁说成直指云霄的山峰、把右侧空白臆测为天空或远景，并将树枝解读为季节变换或荒凉，均缺少依据；且未说明中右部山石层叠起伏。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 2,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "未提及中右部山石层叠起伏且留白未明确指明在右下部，但命中了左侧山势、疏树细枝及清疏幽寂的意境解读。"
+  }
+}

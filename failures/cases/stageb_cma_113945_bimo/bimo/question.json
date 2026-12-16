@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_113945_bimo",
+  "artwork_id": "cma_113945",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "近景与远景在用笔、墨色及虚实处理上有哪些可见差别，它们如何组织空间层次？不能辨明的技法细节可答“无法判断”。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1933.220",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1933.220"
+  },
+  "catalogue_title": "Cloudy Mountains"
+}

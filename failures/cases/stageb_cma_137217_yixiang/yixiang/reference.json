@@ -1,0 +1,45 @@
+{
+  "id": "stageb_cma_137217_yixiang",
+  "answer": "普贤安坐于莲座之上（莲座承于象背），手持莲花，花上有经卷；头后的圆形光轮与象旁下方较小的侍者，衬出主像的突出地位。背景较为简素，配合安定的坐姿，可让人感到宁静、肃穆。馆方转述《法华经》末章中普贤乘六牙象降临人间、自称信众保护者的叙述，因此这一骑象形象也可理解为护佑信众的呈现。",
+  "required_facts": [
+    "普贤坐于莲座之上，莲座承于象背。",
+    "普贤手持莲花。",
+    "莲花上有经卷。",
+    "普贤头后有圆形光轮。",
+    "侍者位于象旁下方。",
+    "侍者的画面体量小于主像。",
+    "背景较为简素。",
+    "安定的坐姿与简素背景可支持宁静、肃穆的氛围解读。",
+    "馆方描述称《法华经》末章描写普贤乘六牙象。",
+    "馆方描述称《法华经》末章描写普贤降临人间。",
+    "馆方转述《法华经》称普贤自称信众的保护者。",
+    "骑象形象可结合馆方描述解读为护佑信众。"
+  ],
+  "forbidden_claims": [
+    "主像站在地面上，而不是坐在象背上。",
+    "普贤手持刀剑而非莲花。",
+    "莲花上没有经卷。",
+    "侍者位于主像头顶上方。",
+    "背景铺满可辨识的山峰与楼阁。",
+    "馆方称普贤是信众的惩罚者。",
+    "骑象形象只能象征出征杀伐。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1962.161",
+      "page": "CMA 馆方页",
+      "quote": "Samantabhadra holds a lotus with a sutra on top of the blossom."
+    },
+    {
+      "url": "https://clevelandart.org/art/1962.161",
+      "page": "CMA 馆方页",
+      "quote": "In the last chapter of the Lotus Sutra, one of the principal Buddhist texts, the great Bodhisattva Samantabhadra is described advancing to earth, riding on a six-tusked elephant, and proclaiming himself protector of the faithful."
+    }
+  ],
+  "accepted_variants": [
+    "普贤端坐象背，所持莲花的花上托有经卷。",
+    "圆光与低处较小的侍者凸显了普贤的主像地位。",
+    "简素背景与静坐姿态可营造安静、庄严的氛围。",
+    "结合馆方转述的普贤自称信众保护者的内容，可读出护佑信众的意味。"
+  ]
+}

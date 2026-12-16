@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_149076_mingwu",
+  "artwork_id": "cma_149076",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画中有角的动物是什么，相伴人物可能扮演何种角色，它们分别位于何处？请结合动物外形与人物动作，说明这一组合指向何种传统生活场景或题材。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1977.200",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1977.200/1977.200_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1977.200"
+  },
+  "catalogue_title": "Water Buffalo and Herdboys"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_144829_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "识别出古琴且场景为弹琴，但未说明位于画面下部偏左、横放等关键位置形制，并编造了琴码、手持琴弦等参考答案不支持且与画面不符的细节。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "识别出古琴及文人弹琴活动，但遗漏了偏左、横放、坐姿等位置与外形事实，且脑补了画面无法看清的“手持琴弦”等细节。"
+  }
+}

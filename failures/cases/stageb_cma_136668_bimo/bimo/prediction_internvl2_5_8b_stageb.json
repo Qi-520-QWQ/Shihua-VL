@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_136668_bimo",
+  "artwork_id": "cma_136668",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "3f05b4b8c9981b424989875d30fe1dfdad470e5704c39bdb9713a092265aa8c2",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 13,
+  "max_new_tokens": 768,
+  "seconds": 37.4,
+  "peak_mem_gb": 13.97,
+  "answer": "这幅中国古画展示了以下特点：\n\n1. **人物轮廓**：人物轮廓线条流畅，具有明显的中国画风格，线条粗细变化自然，表现出人物的动态和姿态。\n\n2. **衣褶用线**：衣褶线条细腻，墨色浓淡变化丰富，表现出衣物的质感和层次感。线条的疏密安排得当，使人物显得生动。\n\n3. **墨色浓淡**：墨色运用上，有明显的浓淡变化，增强了画面的立体感和空间感。\n\n4. **人物间的疏密安排**：人物之间的疏密安排合理，既有密集的群体，也有单独的人物，使画面富有节奏感。\n\n这些特点共同构成了画面的整体美感，展示了中国古画的独特魅力。",
+  "error": "",
+  "ts_cst": "2026-11-21 08:34:47"
+}

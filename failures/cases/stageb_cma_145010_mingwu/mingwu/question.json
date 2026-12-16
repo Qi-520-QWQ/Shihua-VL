@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_145010_mingwu",
+  "artwork_id": "cma_145010",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画中人物所披的衣物是什么，位于画面何处？请结合衣缘、衣褶及披裹方式，说明其可能指向哪类传统服饰或造像形制。",
+  "split": "val",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1970.2",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1970.2/1970.2_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1970.2"
+  },
+  "catalogue_title": "Shakyamuni Emerging from the Mountains"
+}

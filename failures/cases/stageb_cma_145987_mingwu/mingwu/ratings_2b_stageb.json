@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_145987_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测将桥的位置说成“画面中下方、横跨画面中央”，与参考相矛盾（桥位于画面左下方近景）；且编造“桥墩”结构，参考为桥面下细长的竖向支柱。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答出构筑物是跨水桥，但位置说成画面中下方，且编造桥墩与桥身结构；未说明栏柱、横栏、无拱券及有栏木构梁桥形制。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答确认了构筑物为跨水桥梁，但遗漏了竖向支柱、栏柱横栏细节、未见拱券以及木构梁桥的具体形制。"
+  }
+}

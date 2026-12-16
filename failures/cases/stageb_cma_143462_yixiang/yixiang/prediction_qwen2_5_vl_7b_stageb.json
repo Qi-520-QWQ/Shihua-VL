@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_143462_yixiang",
+  "artwork_id": "cma_143462",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "3b1538f8a47a3b671396df97843d942a104f5737d72df1f4544bced4718b7126",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5040,
+  "max_new_tokens": 768,
+  "seconds": 30.5,
+  "peak_mem_gb": 9.79,
+  "answer": "这幅画给人一种宁静而淡雅的氛围。画面左侧的水仙花枝条细长，花朵含苞待放，给人一种静谧的感觉。右侧的百合花则显得更加开放，花瓣舒展，似乎在轻风中摇曳，增添了几分生机。两组花卉之间留有大片空白，仿佛是空间的延展，象征着一种自由和开放的状态。这种空白不仅使画面不显拥挤，还赋予了画面更多的想象空间，让人联想到自然界的广阔与无限可能。整体上，这种构图和色彩处理营造出一种超脱世俗、回归自然的意境。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:48:41"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149612_bimo",
+  "artwork_id": "cma_149612",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "12e3230b7c500da04633c7177477be6d16bdd39971fd7fc4c746944700bd2d4d",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5016,
+  "max_new_tokens": 768,
+  "seconds": 61.1,
+  "peak_mem_gb": 10.16,
+  "answer": "画中线条的粗细、墨色的浓淡与设色配合得当，表现出不同的物象质感。例如，荷花的花瓣和荷叶的边缘使用了细腻的笔触和浓淡相间的墨色，显示出其柔软和透明的质感。而岩石则通过粗犷的线条和深沉的墨色来表现其坚硬和粗糙的质感。\n\n具体依据如下：\n1. 荷花的花瓣和荷叶的边缘使用了细腻的笔触和浓淡相间的墨色，显示出其柔软和透明的质感。\n2. 岩石则通过粗犷的线条和深沉的墨色来表现其坚硬和粗糙的质感。\n\n无法判断之处：无法确定是否所有物象都采用了这种表现手法。",
+  "error": "",
+  "ts_cst": "2026-12-10 11:12:58"
+}

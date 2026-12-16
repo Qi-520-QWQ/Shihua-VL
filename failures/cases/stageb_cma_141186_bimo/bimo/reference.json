@@ -1,0 +1,34 @@
+{
+  "id": "stageb_cma_141186_bimo",
+  "answer": "枝干以较粗、曲折的笔线和淡灰墨面展开，局部轮廓与纹理较深，形成浓淡变化。叶簇则多由细短、交错放射的针状线组成，聚集处色调较深，疏处较轻透。枝干的曲折穿插、叶簇的聚散及其间留白共同形成疏密层次，粗细与浓淡的对照使横卷呈现开合、升降的节奏。",
+  "required_facts": [
+    "枝干的笔线总体比叶簇的线条粗。",
+    "枝干的笔线随枝势曲折。",
+    "枝干上较深的轮廓、纹理与较淡的灰墨面相间。",
+    "叶簇由细短的针状线组成。",
+    "叶簇中的细线可见向外放射的排列。",
+    "叶簇密集处的色调较深。",
+    "密集叶簇与枝叶间的留白形成疏密对照。",
+    "横卷具有开合、升降相互呼应的节奏。"
+  ],
+  "forbidden_claims": [
+    "枝干全部由等粗的直线组成，没有曲折。",
+    "枝干与叶簇的线条粗细完全相同。",
+    "叶簇由宽阔叶片平涂而成，没有针状细线。",
+    "全卷墨色一律浓黑，没有淡灰墨色。",
+    "叶簇均匀密布全卷，枝叶之间没有留白。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1964.43",
+      "page": "CMA 馆方页",
+      "quote": "Here the natural appearance of a gnarled and vine-entangled pine has been transformed into a rhythmic abstraction of brushstrokes and ink tonalities, with unifying opposites—opening and closing, rising and falling—that provide the design across the horizontal scroll."
+    }
+  ],
+  "accepted_variants": [
+    "粗曲的枝干笔线与纤细的针叶线形成对照。",
+    "枝干有深色纹理与淡墨面的变化，叶针聚集处显得更浓密。",
+    "密集叶簇与疏开的空处交替，以粗细、浓淡组织画面层次。",
+    "枝势的起伏与枝叶的聚散形成横卷中的开合、升降节奏。"
+  ]
+}

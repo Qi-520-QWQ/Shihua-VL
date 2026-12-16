@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_156183_bimo",
+  "artwork_id": "cma_156183",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "ca98d98d3581b1574472b513d3a3653ae3d1e985602d8afa95efb31f3cda6d25",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 11,
+  "max_new_tokens": 768,
+  "seconds": 15.2,
+  "peak_mem_gb": 6.73,
+  "answer": "这幅画展示了一幅山水画，山体轮廓、坡面笔触与墨色浓淡有以下特点：\n\n1. **山体轮廓**：山体轮廓线条柔和，呈现出自然的起伏和连绵，表现出山体的起伏变化。\n\n2. **坡面笔触与墨色浓淡**：坡面笔触细腻，墨色浓淡有致，表现出山体的层次感和立体感。\n\n3. **左右两侧的疏密安排**：左右两侧的疏密安排较为均衡，左侧树木较为密集，右侧则有较为开阔的坡地和远处的山峦，表现出自然景观的层次和空间感。\n\n整体来看，这幅画通过细腻的笔触和墨色的变化，成功地表现了山川景色的自然之美。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:10:48"
+}

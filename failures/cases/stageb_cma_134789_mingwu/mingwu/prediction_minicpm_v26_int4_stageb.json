@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_134789_mingwu",
+  "artwork_id": "cma_134789",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "a3b96b7b59baa9f6ccc76ed13dba432b14d49f0cf20f7cc53b95cdb020459d5d",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 17.5,
+  "peak_mem_gb": 7.03,
+  "answer": "画面中体量较大的端坐人物身下，承托其身体的物件是一个高台或基座。这个基座位于画面的左下角，人物坐在上面，显得非常庄严和尊贵。基座的细节包括雕刻的花纹和边缘的装饰，显示出古代中国绘画中常见的尊贵人物坐具形式。这种座具在图像传统中通常象征着权力和地位，常用于描绘皇帝、高僧或重要人物的坐姿。",
+  "error": "",
+  "ts_cst": "2026-11-23 00:19:44"
+}

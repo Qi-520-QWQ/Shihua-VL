@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_152555_mingwu",
+  "artwork_id": "cma_152555",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "6bd460a60e23d8495d872337de3127abc8c7263270a687241bdc4ec3a34d0e49",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4944,
+  "max_new_tokens": 768,
+  "seconds": 28.5,
+  "peak_mem_gb": 9.64,
+  "answer": "画中有一处临水构筑物位于画面右侧，靠近前景的树木旁。根据其轮廓和结构细节，可以判断它是一座典型的中国传统建筑——亭子。亭子通常具有开放式的屋顶，四面有柱子支撑，供人们休息或观赏风景之用。具体来说，这座亭子可能属于“攒尖顶”式样，因为其屋顶呈锥形，由多条屋檐组成，最终汇聚于一点，形成一个尖顶。这种设计常见于江南园林中的亭台楼阁。",
+  "error": "",
+  "ts_cst": "2026-12-01 13:43:27"
+}

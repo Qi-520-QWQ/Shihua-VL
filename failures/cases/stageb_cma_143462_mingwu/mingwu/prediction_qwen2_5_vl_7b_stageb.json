@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_143462_mingwu",
+  "artwork_id": "cma_143462",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "3b1538f8a47a3b671396df97843d942a104f5737d72df1f4544bced4718b7126",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5040,
+  "max_new_tokens": 768,
+  "seconds": 23.5,
+  "peak_mem_gb": 9.79,
+  "answer": "画面中花瓣外卷、花蕊细长的花卉可能是百合。它位于画面右侧，花瓣呈外卷状，花蕊细长。枝叶的呈现方式与传统花卉画形制中的“写意”风格相近，线条简洁流畅，注重表现花卉的神韵而非细节。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:47:40"
+}

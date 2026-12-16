@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_129861_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "位置答对了右下角，但将杖误称为剑并编造其象征身份、地位或防身用途，且遗漏行杖及视觉引导飞雁的信息。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答误将手杖断定为剑或武器，直接触犯禁止断言，且未命中绝大部分必须事实。"
+  }
+}

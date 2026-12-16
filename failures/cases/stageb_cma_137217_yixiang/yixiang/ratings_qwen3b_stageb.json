@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137217_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅泛泛提到主像坐在大象上及肃穆、保护意味，漏掉莲座、莲花经卷、光轮、侍者位置体量、经文背景等关键事实；将手中物称为法器并猜测为观音或君主等均缺乏依据，且把背景说成深色。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未能识别普贤身份及莲花、经卷、光轮、馆方《法华经》考据等关键事实，且误判主像为女性或古代君主。"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_147008_mingwu",
+  "artwork_id": "cma_147008",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画中主要人物的衣饰是什么，有哪些可辨认的形制细节？请指出人物所在的位置，并说明这些细节可能指向何种传统。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1972.41",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1972.41/1972.41_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1972.41"
+  },
+  "catalogue_title": "Bodhidharma Meditating Facing a Cliff"
+}

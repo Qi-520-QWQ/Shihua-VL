@@ -1,0 +1,17 @@
+{
+  "id": "stageb_met_35994_mingwu",
+  "artwork_id": "met_35994",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画面水域中的细长物象是什么，具体位于何处？请结合其轮廓及其上小形象的细节，指出它对应的器物形制或生活传统。",
+  "split": "train",
+  "source": {
+    "institution": "met",
+    "object_url": "https://www.metmuseum.org/art/collection/search/35994",
+    "image_url": "https://images.metmuseum.org/CRDImages/as/original/DP153848.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (Met Open Access: object isPublicDomain=true)",
+    "rights_evidence": "https://www.metmuseum.org/art/collection/search/35994"
+  },
+  "catalogue_title": "Landscape with fisherman"
+}

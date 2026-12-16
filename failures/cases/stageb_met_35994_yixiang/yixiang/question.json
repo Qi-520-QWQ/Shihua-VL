@@ -1,0 +1,17 @@
+{
+  "id": "stageb_met_35994_yixiang",
+  "artwork_id": "met_35994",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "画中树岸、水域与细小形象的关系可能营造怎样的氛围或意境？请结合至少两处可见细节阐释，不同的合理解读均可。",
+  "split": "train",
+  "source": {
+    "institution": "met",
+    "object_url": "https://www.metmuseum.org/art/collection/search/35994",
+    "image_url": "https://images.metmuseum.org/CRDImages/as/original/DP153848.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (Met Open Access: object isPublicDomain=true)",
+    "rights_evidence": "https://www.metmuseum.org/art/collection/search/35994"
+  },
+  "catalogue_title": "Landscape with fisherman"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_136295_yixiang",
+  "artwork_id": "cma_136295",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "人物与动物的姿态、彼此间距及周围留白，营造了怎样的氛围或意境？请结合画面依据提出合理解读，也可给出不同的解释。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1960.181",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1960.181/1960.181_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1960.181"
+  },
+  "catalogue_title": "Three Horses and Four Grooms"
+}

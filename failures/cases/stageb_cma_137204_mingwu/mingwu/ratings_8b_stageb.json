@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137204_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测将建筑定性为“乡村小屋/民居”，与参考“水阁或水榭一类”不符，属具体形制误判；并列举“歇山顶”为可能制式，触及参考禁断言（屋顶细部简略、不能确证具体制式）；遗漏水岸、松树、檐口外伸、正面大开口、格状窗线只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "只提到左下位置和坡顶可能性，遗漏水岸、松树、檐口外伸、正面开口及格状窗线等关键事实；将建筑称为乡村民居并断言可能为歇山顶，缺乏依据且触及禁止断言。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "仅命中了位置在左下角、坡顶及无法确证形制等部分事实，遗漏了临水、松树、水阁水榭、正面大开口及窗格等关键细节。"
+  }
+}

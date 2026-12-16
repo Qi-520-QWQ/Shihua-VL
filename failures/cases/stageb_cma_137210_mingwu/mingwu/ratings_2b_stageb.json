@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137210_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：“位于中部偏右、靠近山体之间”与参考答案“右上部远处水面”相悖，属具体位置误断；遗漏低矮弯曲船身与桅杆帆形只扣strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "识别为船并提到传统舟船，但位置误称中部偏右，且未说明远处水面、低矮弯曲船身及桅杆旁帆形线条；“靠近山体之间”不受参考答案支持。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "仅笼统指出物象是船，位置判断不够准确（答中部偏右而非右上部水面），且遗漏了底部舟形轮廓、上部桅杆与帆形线条的细节描述。"
+  }
+}

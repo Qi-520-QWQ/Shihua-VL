@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_145010_yixiang",
+  "artwork_id": "cma_145010",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "21897a7d2eb8450a07cee831d113cf4112324f9e30c65b4513ceeeaea3f3efd7",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4876,
+  "max_new_tokens": 768,
+  "seconds": 22.1,
+  "peak_mem_gb": 10.83,
+  "answer": "人物的神情、姿态及周围空间营造了一种宁静、超脱的意境。人物的姿态显得沉静而内敛，似乎在深思或冥想，给人一种远离尘世喧嚣的感觉。周围的环境虽然简单，但通过人物的姿态和神态，传达出一种超然物外的意境。\n\n画面中的人物穿着长袍，衣袂飘飘，仿佛在风中轻舞，这种姿态与背景的简洁形成了鲜明对比，突显了人物的孤独与高洁。背景中的山石和云雾也增加了画面的层次感，使整个画面更加深远和空灵。\n\n总体来说，这幅画通过人物的神情、姿态以及周围的环境，成功地营造了一种宁静、超脱的意境，让人感受到一种心灵的宁静与自由。",
+  "error": "",
+  "ts_cst": "2026-12-01 22:08:08"
+}

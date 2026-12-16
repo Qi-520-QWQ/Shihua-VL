@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_132017_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测确定断言小屋“具有飞檐翘角的设计”，为参考未言明的具体形制特征（参考仅言亭阁屋檐向外伸出、房舍坡屋顶），属无据的具体事实断言；其余小屋辨认与位置大致相合，遗漏亭阁支柱、带栏通道、左下小桥只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "仅笼统提到中下部偏右的小屋，未命中亭阁、支柱、坡屋顶、带栏通道、左下小桥等具体事实，且飞檐翘角等描述缺乏参考答案支持，属编造。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "仅模糊提及中部偏右下方的房舍，遗漏了亭阁建筑及其结构细节、带栏曲折通道以及左下小桥等大部分人工构筑物。"
+  }
+}

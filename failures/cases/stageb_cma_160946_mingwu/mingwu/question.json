@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_160946_mingwu",
+  "artwork_id": "cma_160946",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "两幅画中成组出现的动物是什么，分别位于哪里？请结合角形、体态或动作等可见细节辨认，并说明它们指向哪类传统生活题材。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1999.216",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1999.216/1999.216_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1999.216"
+  },
+  "catalogue_title": "Herdboys and Buffalo in Landscapes"
+}

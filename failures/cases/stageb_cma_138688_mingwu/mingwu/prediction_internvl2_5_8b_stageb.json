@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_138688_mingwu",
+  "artwork_id": "cma_138688",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "b2a3dbc5b39b1b336f0deea0b57613b8f7cc226c0f841f50d9d1fc1ac9cbbbe3",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 26.3,
+  "peak_mem_gb": 10.75,
+  "answer": "在这幅画中，树下人物身前有一件器物，位于画面中间偏右的位置。这件器物是一个长方形的桌子，上面摆放着一些物品。结合外形与使用情境，它指向传统的中式桌子形制。\n\n1. **位置**：位于画面中间偏右，树下人物身前。\n2. **外形**：长方形，四条腿支撑，桌面平整。\n3. **使用情境**：桌上有物品，可能用于放置茶具、书籍或其他日常用品。\n\n这种桌子常见于古代文人雅士的聚会或日常使用，符合传统中式家具的风格。",
+  "error": "",
+  "ts_cst": "2026-11-21 23:27:17"
+}

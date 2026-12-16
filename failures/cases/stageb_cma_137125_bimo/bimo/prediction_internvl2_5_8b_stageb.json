@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137125_bimo",
+  "artwork_id": "cma_137125",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "82920ae6cdf36afd7da34c10bdb4d240234109bbc48ba42129d5ee097dbb9a81",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 11,
+  "max_new_tokens": 768,
+  "seconds": 53.3,
+  "peak_mem_gb": 12.75,
+  "answer": "这幅画中的山石、树木与人物在勾线、墨色和设色上有明显的差异。\n\n1. **山石**：\n   - 山石的勾线较为粗犷，线条流畅，表现出山石的轮廓和质感。\n   - 墨色上，山石使用了较深的墨色，表现出山石的厚重感和立体感。\n\n2. **树木**：\n   - 树木的勾线较为细腻，线条柔和，表现出树叶的层次和细节。\n   - 墨色上，树木使用了较浅的墨色，表现出树叶的轻盈和层次感。\n   - 设色上，树木使用了淡绿色和淡黄色，表现出树叶的生机和色彩变化。\n\n3. **人物**：\n   - 人物的勾线较为精细，线条流畅，表现出人物的动态和表情。\n   - 墨色上，人物使用了较深的墨色，表现出人物的轮廓和质感。\n   - 设色上，人物使用了鲜艳的颜色，如红色和蓝色，表现出人物的服饰和身份。\n\n综上所述，山石、树木和人物在勾线、墨色和设色上存在明显的差异，山石和树木的线条和墨色较为粗犷和深沉，而人物的线条和墨色较为精细和鲜艳。",
+  "error": "",
+  "ts_cst": "2026-11-21 08:07:31"
+}

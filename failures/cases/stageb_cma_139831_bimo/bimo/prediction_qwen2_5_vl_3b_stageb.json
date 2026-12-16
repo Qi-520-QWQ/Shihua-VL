@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_139831_bimo",
+  "artwork_id": "cma_139831",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "e69181a9a8ef9401190656e550c3fe9e57ac0a6e476ce7e51ffb8bc76789faf2",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4992,
+  "max_new_tokens": 768,
+  "seconds": 19.7,
+  "peak_mem_gb": 11.0,
+  "answer": "画中山石与树木的线条、墨色浓淡和疏密配合得当，形成了明显的前后层次。山石的线条较为粗犷，墨色较浓，显示出其厚重感，而树木的线条则较为细长，墨色较淡，显得轻盈。通过这些对比，使得画面中的景物层次分明，远近相宜。\n\n在画面中，山石占据了画面的大部分空间，给人一种深远的感觉。树木则分布在山石的周围和远处，增加了画面的层次感。画面的留白部分较多，尤其是天空和地平线处，使得画面更加开阔，增强了画面的空间感。\n\n由于画面中有许多红色印章，可能会影响对线条和墨色的辨认，但总体来看，这些元素的搭配使得画面具有很强的艺术效果。",
+  "error": "",
+  "ts_cst": "2026-12-02 11:47:53"
+}

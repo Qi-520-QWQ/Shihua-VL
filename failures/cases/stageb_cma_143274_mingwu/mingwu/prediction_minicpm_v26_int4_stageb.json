@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_143274_mingwu",
+  "artwork_id": "cma_143274",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "9318a7a3432283e388b3f9fb23a79ad614f711681e6d52aa27a3be97f5241c7d",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 17.3,
+  "peak_mem_gb": 7.09,
+  "answer": "画中人物身旁竖起的细长器物是一根手杖或拂尘。具体位置位于左侧人物的手中，顶端为圆形，杆身为细长的直线。这种形制在中国传统文化中常见于僧侣或道士的手中，用作行走时支撑身体或在修行时驱赶蚊虫。根据画中人物的服饰和姿态，可以推测这可能是一位僧侣或道士。",
+  "error": "",
+  "ts_cst": "2026-11-23 00:25:50"
+}

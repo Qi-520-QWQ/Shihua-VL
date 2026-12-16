@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_160138_mingwu",
+  "artwork_id": "cma_160138",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c2a35771a63f1f876667e7230acf08c79bda662f7052d9465815eb2c0780e154",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4968,
+  "max_new_tokens": 768,
+  "seconds": 36.2,
+  "peak_mem_gb": 10.09,
+  "answer": "画面中段偏左、山坡间的一组人工构筑物是两座小亭子。具体位置在画面左侧，靠近山脚处。根据可见的结构细节，这两座小亭子可能具有传统的中式建筑风格，屋顶为典型的翘角式样，周围有树木环绕，显得古朴典雅。这种建筑形式常见于中国古代园林中，用于供游客休息观赏风景。",
+  "error": "",
+  "ts_cst": "2026-12-10 11:51:51"
+}

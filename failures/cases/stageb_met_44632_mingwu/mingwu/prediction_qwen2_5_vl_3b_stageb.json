@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_44632_mingwu",
+  "artwork_id": "met_44632",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "cb916f519a481bad88a9b4fb901e99981b2d4b9fa481e5cc1e358c446c524cf0",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4920,
+  "max_new_tokens": 768,
+  "seconds": 16.8,
+  "peak_mem_gb": 10.89,
+  "answer": "画面下半部可辨认出两匹马。一匹马位于画面左侧，正在低头吃草，另一匹马则站在右侧，面向画面右侧。这两匹马的形象可以联系中国传统绘画中的“四马图”或“四马奔腾图”，这类题材通常描绘四匹马在奔跑或跳跃的姿态，象征着力量与速度。",
+  "error": "",
+  "ts_cst": "2026-12-01 21:49:38"
+}

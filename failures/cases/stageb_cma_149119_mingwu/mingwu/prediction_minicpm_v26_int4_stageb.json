@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149119_mingwu",
+  "artwork_id": "cma_149119",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "24fd74ff628c994ca4fdd018ed1a33b471054383226027bb4949c41b080852dd",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 18.3,
+  "peak_mem_gb": 6.85,
+  "answer": "在古画中，屋舍的屋顶和支撑构件展示了传统的中国建筑风格。屋顶的瓦片呈弯曲状，这是中国古典建筑中常见的特征，有助于排水。屋顶的檐角向上翘起，这是为了防止雨水渗入屋内。支撑构件包括梁柱，梁柱的末端有装饰性的斗拱，这是中国建筑中用来支撑屋檐的结构，同时具有装饰性。这些特征表明，这幅画可能描绘了宋代或元代的建筑风格，这些时期以这种建筑风格而闻名。",
+  "error": "",
+  "ts_cst": "2026-11-23 00:27:50"
+}

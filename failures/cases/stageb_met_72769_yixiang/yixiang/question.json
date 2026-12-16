@@ -1,0 +1,17 @@
+{
+  "id": "stageb_met_72769_yixiang",
+  "artwork_id": "met_72769",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "画中人物的动作、彼此关系与周围环境营造了怎样的氛围或意境？请结合具体画面细节解释你的理解，允许多种合理解读。",
+  "split": "val",
+  "source": {
+    "institution": "met",
+    "object_url": "https://www.metmuseum.org/art/collection/search/72769",
+    "image_url": "https://images.metmuseum.org/CRDImages/as/original/DP120736.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (Met Open Access: object isPublicDomain=true)",
+    "rights_evidence": "https://www.metmuseum.org/art/collection/search/72769"
+  },
+  "catalogue_title": "Rice Culture, or Sowing and Reaping"
+}

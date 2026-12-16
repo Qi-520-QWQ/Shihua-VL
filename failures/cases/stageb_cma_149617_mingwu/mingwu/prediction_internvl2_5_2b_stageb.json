@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_149617_mingwu",
+  "artwork_id": "cma_149617",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c063e9b371bb4c41f05b8f726b809ff7d4dd120cb7c94cda2895c387108acd2d",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 10,
+  "max_new_tokens": 768,
+  "seconds": 11.5,
+  "peak_mem_gb": 6.53,
+  "answer": "画中人物手持的细长物件是一个“算盘”。它在画面的左下角位置，人物坐着，算盘置于其右手中，算盘头上有一个珠子，下面有多个杆，这是算盘的典型特征，通常用于计算和商业用途。算盘传统上与算术和商业相关，可能暗示画中人物在从事与商业或计算相关的工作。",
+  "error": "",
+  "ts_cst": "2026-11-19 08:31:37"
+}

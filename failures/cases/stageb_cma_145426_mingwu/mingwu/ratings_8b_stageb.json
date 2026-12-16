@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_145426_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答只提飞檐翘角，未命中任何必须事实，且飞檐翘角属参考答案不支持的编造细节。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未命中必须事实清单中的关键形制细节，且捏造了画面中不存在的“飞檐翘角”细节。"
+  }
+}

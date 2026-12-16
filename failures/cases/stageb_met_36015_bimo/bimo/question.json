@@ -1,0 +1,17 @@
+{
+  "id": "stageb_met_36015_bimo",
+  "artwork_id": "met_36015",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "鸟羽与花枝的线条、墨色和设色有哪些可见特点？请结合具体部位说明，难以辨清之处可答“无法判断”。",
+  "split": "train",
+  "source": {
+    "institution": "met",
+    "object_url": "https://www.metmuseum.org/art/collection/search/36015",
+    "image_url": "https://images.metmuseum.org/CRDImages/as/original/DP-33899-002.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (Met Open Access: object isPublicDomain=true)",
+    "rights_evidence": "https://www.metmuseum.org/art/collection/search/36015"
+  },
+  "catalogue_title": "Cockatoo"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_144920_mingwu",
+  "artwork_id": "cma_144920",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "bd70829be05ecdfd9529fe2cf1286e36ee19231384db65cecd6a039a42f77ec1",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 11,
+  "max_new_tokens": 768,
+  "seconds": 101.0,
+  "peak_mem_gb": 12.75,
+  "answer": "这幅画作中，画面下部两位人物的头部形貌与装束存在一些可辨认的差异。\n\n1. **左侧人物**：\n   - **形貌**：头部较为圆润，面部特征较为柔和。\n   - **装束**：穿着较为宽松的袍子，衣袖宽大，衣领较高。\n\n2. **右侧人物**：\n   - **形貌**：头部较为方正，面部特征较为刚毅。\n   - **装束**：穿着较为紧身的袍子，衣袖较窄，衣领较低。\n\n**关联的传统身份或服饰形制**：\n- **左侧人物**：这种宽松的袍子和高领的装束可能与古代文人的装束有关，通常文人穿着较为宽松，以示闲适和雅致。\n- **右侧人物**：这种紧身的袍子和低领的装束可能与古代武士或官员的装束有关，通常这些人物穿着较为紧身，以示威严和身份。\n\n这些细节可能反映了画中人物的社会地位和身份，左侧人物可能为文人，右侧人物可能为武士或官员。",
+  "error": "",
+  "ts_cst": "2026-11-22 08:16:24"
+}

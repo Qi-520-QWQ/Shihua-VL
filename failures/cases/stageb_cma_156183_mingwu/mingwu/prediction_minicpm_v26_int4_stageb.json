@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_156183_mingwu",
+  "artwork_id": "cma_156183",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "ca98d98d3581b1574472b513d3a3653ae3d1e985602d8afa95efb31f3cda6d25",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 20.5,
+  "peak_mem_gb": 7.06,
+  "answer": "这幅画作展示了一幅典型的中国传统山水画，其中包含了许多自然元素和小型构筑物。坡脚林间的小型构筑物可能是一个亭子或类似的建筑。它位于画面的中下部，靠近前景的右侧。根据其外形，亭子通常有四根支柱和一个顶部的屋顶，可能还有栏杆围绕。这种建筑形式在中国园林和山水画中很常见，通常用于供人休息和观赏风景。亭子的外形细节，如支柱和屋顶的轮廓，虽然在画作中较为简略，但足以辨认其为亭子的典型特征。",
+  "error": "",
+  "ts_cst": "2026-11-23 00:58:09"
+}

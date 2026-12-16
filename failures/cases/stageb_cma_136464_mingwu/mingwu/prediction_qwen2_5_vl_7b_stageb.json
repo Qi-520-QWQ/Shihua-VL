@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_136464_mingwu",
+  "artwork_id": "cma_136464",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c380bdfc1357acca5083ec93984433fe066ef6f9e93af2b7f8732798d2a22974",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4992,
+  "max_new_tokens": 768,
+  "seconds": 25.2,
+  "peak_mem_gb": 9.72,
+  "answer": "画面中有两只动物，分别是牛和小牛。牛位于画面左侧，小牛则在右侧靠近树根处。牛的体型较大，有角，而小牛较小，无角。它们与画面右上角的人物互动，人物似乎在喂食或照顾小牛。这种场景指向了传统的农耕生活，其中牧童照料家畜是常见的生活片段。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:20:26"
+}

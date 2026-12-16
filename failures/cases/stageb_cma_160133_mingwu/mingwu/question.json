@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_160133_mingwu",
+  "artwork_id": "cma_160133",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画面中轮廓曲折、带有孔洞的物象是什么，位于何处？请依据其外形，说明它可联系何种传统或形制。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1997.91",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1997.91/1997.91_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1997.91"
+  },
+  "catalogue_title": "Quails and Sparrows in an Autumn Scene"
+}

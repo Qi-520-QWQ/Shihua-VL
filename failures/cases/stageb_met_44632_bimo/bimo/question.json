@@ -1,0 +1,17 @@
+{
+  "id": "stageb_met_44632_bimo",
+  "artwork_id": "met_44632",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "动物轮廓与周围草石的线条在粗细、转折和疏密上有何差异，墨色层次是否明显？请依据可见细节作答，难以辨认之处可答“无法判断”。",
+  "split": "test",
+  "source": {
+    "institution": "met",
+    "object_url": "https://www.metmuseum.org/art/collection/search/44632",
+    "image_url": "https://images.metmuseum.org/CRDImages/as/original/DP355646.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (Met Open Access: object isPublicDomain=true)",
+    "rights_evidence": "https://www.metmuseum.org/art/collection/search/44632"
+  },
+  "catalogue_title": "One Hundred Horses"
+}

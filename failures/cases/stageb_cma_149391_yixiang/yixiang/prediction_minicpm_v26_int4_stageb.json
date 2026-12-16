@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149391_yixiang",
+  "artwork_id": "cma_149391",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "7512018ec2b690b43f2b4342b75aa2f042e7098070466f91b98df99a93d39589",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 25.9,
+  "peak_mem_gb": 6.99,
+  "answer": "这幅画展示了一位坐姿的佛教僧侣，周围有大量留白。人物的姿态显得宁静而安详，似乎在冥想或祈祷。这种姿态和周围的大面积留白共同营造出一种宁静、空灵的氛围。画中人物的服饰和光环进一步强化了神圣和超脱的感觉。\n\n画面依据：\n1. 人物的坐姿：人物盘腿而坐，双手合十，这种姿势通常与冥想、祈祷或冥思有关，传达出一种内心的平静和专注。\n2. 环光：光环是佛教艺术中常见的元素，象征着神圣和超凡脱俗，进一步增强了画中人物的神圣感。\n\n不确定性说明：\n虽然画中人物的姿态和光环传达出宁静和神圣的氛围，但这种解读并非唯一可能。不同的观众可能会根据自己的经历和信仰背景，对这幅画产生不同的感受和理解。",
+  "error": "",
+  "ts_cst": "2026-11-29 09:06:20"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137209_mingwu",
+  "artwork_id": "cma_137209",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "703cb9ebc89af9c3e5b9d2ee3cb1fa0ade464993feda9201b012c6cac35ae270",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 16.9,
+  "peak_mem_gb": 7.08,
+  "answer": "这幅画中的植物是松树，位于画面的右侧。松树在传统中国绘画中常被视为坚韧和长寿的象征，常被用来表达对自然的崇敬和对长寿的祝愿。松树的枝叶形态独特，枝干苍劲有力，叶片细长交错，符合松树的典型特征。",
+  "error": "",
+  "ts_cst": "2026-11-27 05:02:08"
+}

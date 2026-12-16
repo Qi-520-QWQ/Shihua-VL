@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_134789_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到庄严敬仰及人物间距，但未命中佛陀莲座、朝向、间隔礼敬、领头者与人数等关键细节；编造法轮、法槌及说法或开光等情境，且将人物群说成围绕端坐者展开。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未能命中领头者双雉羽冠、奉香炉、16名朝拜者人数细节及外国使节朝贡等核心事实，且编造了手持法轮、法槌等画面细节。"
+  }
+}

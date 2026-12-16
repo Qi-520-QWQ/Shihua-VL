@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_148395_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答出线条简洁流畅及人物大致分布，但未提及白描辅以设色、发髻较深和组间留空，且编造衣纹浓重、人物密集及具体左右区域活动状态；未承认细微衣纹与局部墨色层次无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未命中大部分核心事实，编造了衣褶墨色层次与局部构图细节，且未对受图质限制无法辨认处表达不确定。"
+  }
+}

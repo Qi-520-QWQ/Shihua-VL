@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_136759_bimo",
+  "artwork_id": "cma_136759",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "edbefbc60be9f1381a22f1c1f9a1fd2e33e64bf4c7d1280be15290e3da0b3cfc",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 31.6,
+  "peak_mem_gb": 7.15,
+  "answer": "人物衣纹与树石的用线、墨色及设色特点如下：\n\n1. **用线**：人物的衣纹线条流畅，多为细线勾勒，表现出轻盈感。树石的线条较为粗重，勾勒出其形态，显得厚重有力。\n\n2. **墨色**：人物的衣纹主要使用了淡墨勾勒，显得柔和自然。树石部分则使用了较深的墨色，表现出层次感和立体感。\n\n3. **设色**：人物的服饰颜色多样，有红色、绿色、蓝色等，色彩鲜艳且对比明显。树石部分则以墨色为主，没有明显的设色，显得简洁。\n\n通过对比人物和树石的用线、墨色及设色特点，可以看出画家在人物和树石的处理上有着明显的区分，人物部分注重色彩和线条的细腻表现，而树石部分则强调墨色的层次感和厚重感。",
+  "error": "",
+  "ts_cst": "2026-11-27 04:56:14"
+}

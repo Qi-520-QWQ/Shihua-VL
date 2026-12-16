@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_152555_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "回答只笼统提到宁静悠远，未命中水面舒展、岸地低洼、圆润连山、渔船位置等必须事实，还编造了倒影、树木岩石清晰对比、探索未知等参考答案不支持的内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅泛化提及宁静悠远意境，遗漏了低洼岸地、圆润山峦及村边渔船等核心细节，且臆造了倒影、岩石等未经支持的细节。"
+  }
+}

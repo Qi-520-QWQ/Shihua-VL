@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_150728_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：原图验看——叶丛受风牵向同一侧（向左倾垂），预测“叶丛自然下生、走向从左至右延伸”与参考“叶丛受风牵向同一侧”及原图方向相悖。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到留白、流动感和生命延续等相关联想，但未说明竹叶受风而一致偏向、右侧石头提示园林环境及竹四季常青；“叶丛自然下生”“从左至右延伸”等画面描述缺乏参考依据，并将君子品格等象征说得较确定。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答未完成且遗漏了右侧石头提示园林环境、竹叶受风向同侧牵曳、竹四季常青等多个必须事实。"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_147906_mingwu",
+  "artwork_id": "cma_147906",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "30282460952a66d3c4ed25357f2a3447f41e298a15887f8cb17a9db8af709e32",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 9,
+  "max_new_tokens": 768,
+  "seconds": 29.7,
+  "peak_mem_gb": 11.66,
+  "answer": "这幅画中的开花的树木是梅花。它位于画面的中央偏左位置，辨认依据是树枝上开满了白色的小花，这是梅花的典型特征。梅花在中国传统花木题材中象征着坚韧和高洁，常用于表现冬季的景象和品格。",
+  "error": "",
+  "ts_cst": "2026-11-22 08:33:26"
+}

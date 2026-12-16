@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149391_bimo",
+  "artwork_id": "cma_149391",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "7512018ec2b690b43f2b4342b75aa2f042e7098070466f91b98df99a93d39589",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4960,
+  "max_new_tokens": 768,
+  "seconds": 25.0,
+  "peak_mem_gb": 9.67,
+  "answer": "粗细：人物面部的线条较为均匀，而衣纹的线条则有较细。转折：面部线条较为柔和，转折处不明显；衣纹线条则有转折较多，形成流畅的曲线。浓淡：面部线条较为均匀，没有明显的浓淡变化；衣纹线条则有有明显的浓淡变化，尤其是衣褶处更为明显。无法判断。",
+  "error": "",
+  "ts_cst": "2026-12-01 13:28:27"
+}

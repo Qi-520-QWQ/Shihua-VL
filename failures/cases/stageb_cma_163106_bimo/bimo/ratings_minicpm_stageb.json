@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_163106_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答称建筑轮廓线条较粗犷、墨色较淡并强调未形成明显层次，与参考答案的细线勾勒及轻微深浅层次不符，且遗漏发髻等密集线纹较深及细微渲染无法判断等要点，含编造事实。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "错误地将建筑用线描述为粗犷，编造了人物墨深建筑墨淡的对比，且未指出更细微的浓淡渲染无法判断等核心事实。"
+  }
+}

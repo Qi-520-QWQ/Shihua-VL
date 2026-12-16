@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_151540_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到人物相对位置和宁静氛围，但误称左侧人物在书写或绘画、未识别抚琴与香炉烟气及知音意境，并编造竹林、山石等细节；对可判断内容无须以不确定性回避。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未能识别核心活动（弹琴/听琴），误认为书写或绘画，遗漏了伯牙钟子期典故、知音相契、香炉等关键事实，且编造了竹林、书写绘画等画面内容。"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_853797_bimo",
+  "artwork_id": "met_853797",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "faa9450633216c7d952ba5da31291fba49e03e8d69f840a976a64a0c6ca004b5",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4864,
+  "max_new_tokens": 768,
+  "seconds": 60.4,
+  "peak_mem_gb": 9.93,
+  "answer": "树干的笔触较为粗犷，线条有力且有力度。叶丛部分使用了淡墨，显得清新自然。右侧山石则以淡墨为主，表现出了山石的质感和层次感。\n\n墨色浓淡方面，树干和叶丛部分多为淡墨，而右侧山石则使用了较浓的墨色，增加了画面的立体感和深度。\n\n设色方面，树干和叶丛主要使用了绿色和蓝色，表现出松树的生机勃勃。右侧山石则使用了棕色和灰色，增强了画面的质感和对比度。\n\n综合来看，这幅画在用笔、墨色浓淡和设色上都表现出了高超的艺术技巧，展现了画家对自然景观的深刻理解和细腻描绘能力。",
+  "error": "",
+  "ts_cst": "2026-12-10 12:52:43"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_135595_bimo",
+  "artwork_id": "cma_135595",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "0ad247c6661b819e67c9c070dfc5f00a7db418a9ec12100410ef8c5cee0aed12",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 2420,
+  "max_new_tokens": 768,
+  "seconds": 15.3,
+  "peak_mem_gb": 8.06,
+  "answer": "人物轮廓与衣纹的用线、墨色，以及图像与文字之间的空间安排，有以下可见特点：\n\n1. **人物轮廓与衣纹的用线**：\n   - 人物的轮廓线条清晰，衣纹的线条细腻，显示出高超的绘画技巧。\n   - 人物的面部特征和服饰细节通过精妙的线条表现出来。\n\n2. **墨色**：\n   - 墨色的运用丰富多样，从淡雅到浓重不等，突出了人物的不同身份和情感状态。\n   - 某些部分使用了浓墨，使得人物形象更加突出和立体。\n\n3. **图像与文字之间的空间安排**：\n   - 图像和文字之间留有足够的空白，使画面显得疏朗而不拥挤。\n   - 文字的位置合理，既不影响人物的形象，又便于阅读。\n\n这些特点共同构成了这幅画作的艺术魅力。",
+  "error": "",
+  "ts_cst": "2026-12-02 11:27:07"
+}

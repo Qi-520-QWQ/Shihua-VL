@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_136572_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称佛像“居高临下”、菩萨“谦逊恭顺”，与参考“三尊平稳静立、姿态端肃”直接相悖，属具体的姿态错断；遗漏彩光、动静对照、慈悲护持只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 2,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "命中主尊较大、菩萨分列两侧及云气营造庄严宁静、超凡意境等要点，但未提彩光和动静对照，并将人物描述为“居高临下”、菩萨“谦逊恭顺”，这些姿态解读缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "命中大小对比、左右分列、云气及庄严超凡氛围，但遗漏站立姿态、彩光、动静对照及慈悲护持等要点。"
+  }
+}

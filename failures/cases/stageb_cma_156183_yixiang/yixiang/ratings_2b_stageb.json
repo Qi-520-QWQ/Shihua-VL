@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_156183_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言“山势峻峭、林木疏朗”，与参考相矛盾（山势层叠向上、笔触柔和圆润，林木沿坡成簇分布），属对山势与林木形态的具体错误断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "命中宁静悠远及留白带来空间感，但未说明山势层叠、圆润笔触、坡地成簇林木及南方夏季气息；“林木疏朗”和空白可能用于更多景物等说法不受参考答案支持。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "仅命中了深远悠远的意境解读与笼统留白，未命中层叠向上山势、柔和圆润笔触、沿坡成簇林木、画面左侧留白及南方夏季等关键事实。"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_143237_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称花叶“饱满丰盈”，与参考“略显枯萎”直接相悖。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答只笼统提到疏密与留白，未命中花色浅淡、芍药萎弱、花头倾垂、左上疏右下密、题款寄寓昔日荣光、淡红脉络及隐语等关键事实，且编造花瓣饱满丰盈等不支持描述。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "待评回答仅泛泛谈及留白和疏密带来宁静感，未命中花色浅淡、略显枯萎、右下倾垂、左上疏右下密、题款寄寓昔日荣光、折枝淡红脉络及可能含有隐语等绝大多数关键事实，且将花朵描述为饱满丰盈与参考答案相悖。"
+  }
+}

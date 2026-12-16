@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_163132_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到云气墨色较淡及可能模糊，但未命中衣纹细线、膝前长弧褶线、云气相接圆弧等关键事实；称衣服墨色浓重及线条有力、衣领袖口清晰等缺乏依据，且未恰当说明笔锋和原有墨色难以判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "回答多为泛泛套话，遗漏了细线勾勒、膝前长弧线、相接圆弧等关键特征，且错误断言衣服墨色较为浓重。"
+  }
+}

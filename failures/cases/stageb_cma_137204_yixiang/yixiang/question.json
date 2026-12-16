@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_137204_yixiang",
+  "artwork_id": "cma_137204",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "画中山峰、树木与大片浅淡区域的组合营造了怎样的氛围或意境？请结合至少两处可见细节提出一种或多种合理解读，不必认定唯一含义。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1962.157.10",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1962.157.10/1962.157.10_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1962.157.10"
+  },
+  "catalogue_title": "Landscapes in Various Styles after Old Masters"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_132015_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到树石、留白及孤寂空旷感，但未命中人物位于中下部、面向梅树、梅枝从右侧斜伸、月下观梅及隐逸联想等关键事实；并编造人物手持拐杖、站在岩石上及下方大片留白等细节。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "回答命中了上方留白及超然隐逸等部分感受，但遗漏了人物位置、梅树、右侧伸入梅枝、馆方月下观梅等核心事实，且编造了手持拐杖及下方大片留白。"
+  }
+}

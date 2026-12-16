@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_136572_bimo",
+  "artwork_id": "cma_136572",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "2db0a6fc4aaefab99619e82e4550332c00ce0ceda05d29def72ff27c46c877f3",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5076,
+  "max_new_tokens": 768,
+  "seconds": 24.8,
+  "peak_mem_gb": 9.85,
+  "answer": "人物衣纹使用细密的线条勾勒，线条流畅自然，富有动感。衣纹的颜色以红色为主，部分区域有金色点缀，显得华丽而庄重。\n\n下方云气部分，线条较为柔和，色彩以暖色调为主，主要为棕色和黄色，与人物服饰颜色相呼应，整体画面和谐统一。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:22:11"
+}

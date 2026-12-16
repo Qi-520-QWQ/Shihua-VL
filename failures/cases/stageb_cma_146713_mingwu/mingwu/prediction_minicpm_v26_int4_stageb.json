@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_146713_mingwu",
+  "artwork_id": "cma_146713",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "cc220691df3a1b70462ef9bca180e394aec4853d78db3f38826bb30154253da7",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 18.5,
+  "peak_mem_gb": 7.06,
+  "answer": "画中插有枝叶的器物位于人物右侧，看起来像是一棵小树或盆景。它位于一个圆形的盆或容器中，盆的边缘有明显的圆形轮廓。这种器物在传统中国画中常用来象征长寿、繁荣或作为装饰，与人物的宁静和超然形象相呼应。它可能指向的传统用途是作为装饰品，象征着自然与生命的和谐，同时也可能具有宗教或精神上的象征意义，代表了对自然的崇敬和对宁静生活的追求。",
+  "error": "",
+  "ts_cst": "2026-11-29 08:54:09"
+}

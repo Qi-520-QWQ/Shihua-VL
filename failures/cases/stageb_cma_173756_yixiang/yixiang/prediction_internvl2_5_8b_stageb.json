@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_173756_yixiang",
+  "artwork_id": "cma_173756",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "9efe8f87d32982b5ebab622b34f08f8167454386e19af160e548272c7706ef2e",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 89.3,
+  "peak_mem_gb": 10.77,
+  "answer": "这幅中国古画通过两只禽鸟的姿态、曲折的枝干以及周围的花叶，营造出一种宁静、和谐的氛围。\n\n1. **禽鸟的姿态**：两只禽鸟的姿态自然，一只站立，另一只似乎在觅食或观察周围环境。这种姿态表现出一种悠闲和自得的状态，仿佛它们在享受这片宁静的自然环境。\n\n2. **曲折的枝干**：枝干曲折有致，形成一种自然的韵律感。这种设计不仅增加了画面的层次感，还引导观者的视线在画面中流动，增强了画面的动态感。\n\n3. **周围的花叶**：画面中的花叶繁茂，尤其是红色的花朵和绿色的叶子，为画面增添了生机和色彩。这些花叶与枝干和禽鸟相互映衬，形成了一种和谐的自然景象。\n\n综合来看，这幅画通过细腻的描绘和巧妙的构图，营造出一种宁静、和谐、自然的美感。观者可以感受到一种与自然融为一体的宁静与安详。",
+  "error": "",
+  "ts_cst": "2026-11-24 00:15:05"
+}

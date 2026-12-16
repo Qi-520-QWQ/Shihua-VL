@@ -1,0 +1,43 @@
+{
+  "id": "stageb_cma_143237_yixiang",
+  "answer": "花朵显得浅淡而略有萎弱之态，右下花丛向左伸出的花头呈倾垂之姿。左上花枝较疏、右下枝叶较密，两丛之间及周围的大片留白，可使人联想到清疏宁静的花间小景。浅淡的花色与略显枯萎的姿态，也可带来盛放中含有衰飒的感伤。馆方指出题款以花寄寓昔日荣光，并提示这些花及折枝间的淡红脉络可能传递隐语，因此怀旧也是有据的联想，但隐语之说仍属推测，怀旧并非唯一解读。",
+  "required_facts": [
+    "花色显得浅淡。",
+    "馆方称芍药略显枯萎。",
+    "右下花丛向左伸出的花头呈倾垂之态。",
+    "左上花枝相对疏落。",
+    "右下枝叶相对密集。",
+    "两丛花枝之间有大片留白。",
+    "留白可引发清疏宁静的联想。",
+    "略显枯萎的花姿可引发衰飒感伤的联想。",
+    "题款以花寄寓昔日荣光。",
+    "折枝间有淡红脉络。",
+    "这些花的表现可能含有隐语。"
+  ],
+  "forbidden_claims": [
+    "花枝密布全幅，花丛之间没有留白。",
+    "最浓密的枝叶位于画面右上角。",
+    "所有花头都笔直向上，没有倾垂的花朵。",
+    "花朵全是浓艳鲜红，完全没有浅淡或略显枯萎的观感。",
+    "折枝间的淡红脉络已被馆方确认为确定无疑的暗号。",
+    "花朵只寄寓未来荣光，与往昔无关。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1967.192",
+      "page": "CMA 馆方页",
+      "quote": "The herbaceous peonies here appear somewhat withered and pale, with faint reddish veins running through its broken branches, perhaps a coded message."
+    },
+    {
+      "url": "https://clevelandart.org/art/1967.192",
+      "page": "CMA 馆方页",
+      "quote": "The inscription indicates that Yun turns the flower into a motif representing the glorious past."
+    }
+  ],
+  "accepted_variants": [
+    "略显浅淡、萎弱的花朵，可让人联想到盛放中的衰微。",
+    "左上疏枝与右下密叶相对，花间空白使画面显得疏朗安静。",
+    "题款赋予花朵追忆往日荣光的含义，可据此联想到怀旧。",
+    "略枯浅淡的花姿与折枝淡红脉络或许含有隐语，而非确证的暗号。"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_163127_bimo",
+  "artwork_id": "cma_163127",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "f4539f497252886881882448a9795c830ab64d6b1e95e216cc62a78f96c832d0",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 22.4,
+  "peak_mem_gb": 7.21,
+  "answer": "人物衣纹与台阶、栏杆的线条在曲直、疏密和墨色深浅上有明显的区别。人物衣纹线条流畅，曲线优美，表现出人物的动态和服饰的飘逸感。而台阶和栏杆的线条则较为方正，直线和曲线结合，表现出建筑的结构感和稳重感。衣纹的线条较为密集，墨色较深，强调了人物的立体感和层次感，而台阶和栏杆的线条较为疏朗，墨色较浅，突出了建筑的简洁和大气。这种对比使得人物和建筑在画面中形成了鲜明的对比，增强了画面的视觉效果。",
+  "error": "",
+  "ts_cst": "2026-11-23 00:36:27"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_147906_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称树木位于“画面中央偏左”，与参考“粗干从右下方伸入画面、中部盘曲上升”直接相悖；又称“开满白色花朵”，与参考墨梅（水墨单色）相悖，属具体的颜色与数量错断；“坚韧不拔象征”为宽泛联想不计；遗漏月下月亮、枝条弯曲只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答出梅花，但位置、枝干走势、月轮与夜间情境及墨梅题材均未命中；“中央偏左”“开满白色花朵”缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "仅答对开花树木为梅树，遗漏了右下方伸入的主干位置、细枝形态、月轮夜景及墨梅题材等绝大多数核心事实。"
+  }
+}

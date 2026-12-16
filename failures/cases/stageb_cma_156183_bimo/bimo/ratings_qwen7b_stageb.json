@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_156183_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答将左右疏密关系说反（左密右疏），且编造了“墨色从上到下逐渐加深”等不支持内容，仅“层次分明”与部分墨色层次有一点点对应。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答不仅遗漏了大部分核心笔墨特征，且将画面疏密关系完全颠倒（答成左密右疏），存在严重事实错误与幻觉。"
+  }
+}

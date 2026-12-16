@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_137212_bimo",
+  "artwork_id": "cma_137212",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "近处山坡与远处山体的笔触、墨色浓淡有何差异，这些差异怎样影响空间层次？请结合具体位置说明，无法从图像确定的部分可答“无法判断”。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1962.157.9",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1962.157.9/1962.157.9_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1962.157.9"
+  },
+  "catalogue_title": "Landscapes after Various Styles of Old Masters"
+}

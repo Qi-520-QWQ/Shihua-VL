@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_111789_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "识别出伞及宽大伞面，但未给出准确位置、红褐色和伞面微隆特征，也遗漏骑猎关联及仪仗等级不确定性；“伞顶的伞帽”及节庆仪式用途缺乏材料支持。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "命中了器物为伞及伞面宽大等部分特征，但遗漏了红褐色、精准方位与契丹女真骑猎背景，且编造了节庆仪式象征的内容，未说明等级不能确定。"
+  }
+}

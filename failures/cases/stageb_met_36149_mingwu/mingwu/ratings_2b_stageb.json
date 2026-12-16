@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36149_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "将细线物象说成树和塔、并定位于靠近左侧，均与参考答案不符；未命中屋舍及坡顶轮廓等事实，且“塔”为无依据断言。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "物象误认为树和塔、位置误判在左侧，且未答出坡顶建筑与寺院等形制，核心事实全错。"
+  }
+}

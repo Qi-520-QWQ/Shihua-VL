@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137208_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称松树位于“中心偏左”、枝叶繁茂、云雾缭绕，均与参考相悖或无据（参考：松树位于画面下部、墨色较浓，远山淡墨隐约，未言云雾与枝叶繁茂），属具体的错断；遗漏亭屋在松旁、右侧坡石、留白、停憩与空寂联想只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到远山朦胧、景物疏密与虚实，但遗漏松树墨色较浓、亭屋在松旁、右侧坡石、留白及停憩或空寂联想，并编造松树象征坚韧、云雾缭绕及画家敬畏自然等内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "仅命中了远山朦胧虚实、松树作为视觉焦点等少量事实，缺失松树位于下部、墨色浓淡对照、大片留白、坡石右展以及停憩与空寂的意境解读。"
+  }
+}

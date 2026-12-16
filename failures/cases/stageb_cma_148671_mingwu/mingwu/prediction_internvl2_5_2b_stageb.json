@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_148671_mingwu",
+  "artwork_id": "cma_148671",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "7ac028fdac3a49dd91533a3742b4dda60b69c6aad474d6814fc4f505c7d88fd8",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 11,
+  "max_new_tokens": 768,
+  "seconds": 12.2,
+  "peak_mem_gb": 6.72,
+  "answer": "画中人物托举的小物是一个茶碗。它位于人物的右手中。依据其外形，这可能指向了传统的茶碗，即东亚用来盛茶的器皿，通常造型简洁，以突出茶文化的重要性。人物图像中托举茶碗的动作可能反映了与茶道相关的仪式性动作，这在东亚艺术中常见。",
+  "error": "",
+  "ts_cst": "2026-11-19 10:11:03"
+}

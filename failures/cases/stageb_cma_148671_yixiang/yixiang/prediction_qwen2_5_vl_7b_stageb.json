@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_148671_yixiang",
+  "artwork_id": "cma_148671",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "7ac028fdac3a49dd91533a3742b4dda60b69c6aad474d6814fc4f505c7d88fd8",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4968,
+  "max_new_tokens": 768,
+  "seconds": 31.0,
+  "peak_mem_gb": 9.68,
+  "answer": "这幅画中的人物姿态轻松自然，神情从容不迫，似乎在云间漫步。他手中握着一串佛珠，脚踏云雾缭绕的地面，给人一种超脱尘世、逍遥自在的感觉。周围的水势如同波涛汹涌，却并未影响人物的宁静，反而衬托出一种静谧与和谐。这种氛围可能传达了一种超凡脱俗、心如止水的意境，表现了人物内心的平和与对自然的敬畏。具体来说，这幅画可能象征着修行者在追求精神境界上的自由与超脱，以及与自然界的和谐共处。",
+  "error": "",
+  "ts_cst": "2026-12-01 13:21:34"
+}

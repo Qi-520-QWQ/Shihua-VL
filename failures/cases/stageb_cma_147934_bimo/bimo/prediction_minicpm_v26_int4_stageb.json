@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_147934_bimo",
+  "artwork_id": "cma_147934",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "e357cfba3c36867b3f375807bb4ed31f3ad82862fcb86cddf7dde4784bbec1f1",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 17.7,
+  "peak_mem_gb": 7.01,
+  "answer": "人物轮廓与衣纹的线条具有明显的曲线和流畅感，显示出古代中国绘画中常见的写意风格。线条的粗细变化和转折处的处理，显示出画家对线条的熟练掌握。衣纹的描绘细致，层次分明，显示出衣物的质感和褶皱。设色方面，人物的服饰以红色和绿色为主，色彩鲜艳，与背景的深褐色形成鲜明对比，突出了人物形象。背景的简洁处理使得人物更加突出，整体画面和谐统一。",
+  "error": "",
+  "ts_cst": "2026-11-29 08:58:16"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_853797_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到宁静氛围、树枝伸展、禽鸟与留白，但未命中松干斜伸、三只鸟在左侧不同高度栖枝及疏密对照等关键细节；称鸟儿自由飞翔缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答空泛套话较多，未命中关于松干形态、三只小鸟具体位置及留白方位的画面细节事实，且捏造了鸟儿飞翔的错误细节。"
+  }
+}

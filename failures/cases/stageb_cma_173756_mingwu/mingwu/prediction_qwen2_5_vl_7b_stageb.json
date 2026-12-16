@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_173756_mingwu",
+  "artwork_id": "cma_173756",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "9efe8f87d32982b5ebab622b34f08f8167454386e19af160e548272c7706ef2e",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4968,
+  "max_new_tokens": 768,
+  "seconds": 23.8,
+  "peak_mem_gb": 9.68,
+  "answer": "画中的两只禽鸟是鹰。左边的鹰位于画面左侧的岩石上，右边的鹰位于画面中央偏右的位置。它们的喙尖锐，爪子有力，羽毛上有明显的斑点和条纹。这种形象可以联系到传统绘画中常见的鹰的形象，通常象征着勇猛和智慧。",
+  "error": "",
+  "ts_cst": "2026-12-01 13:55:32"
+}

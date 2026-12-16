@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_163106_bimo",
+  "artwork_id": "cma_163106",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "f762bf14cc84682ed9121ef33fb791a2e7faa7732e82d59bc0bb88dd44641c16",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4896,
+  "max_new_tokens": 768,
+  "seconds": 79.7,
+  "peak_mem_gb": 9.98,
+  "answer": "人物衣纹与建筑轮廓的用线在整体上较为细腻，线条流畅且富有表现力。人物衣纹的线条通常较为细密，以突出衣物的褶皱和质感，而建筑轮廓的线条则更为粗犷，强调结构和空间感。\n\n墨色浓淡方面，画面中确实形成了一定的层次感。人物的服饰和背景中的树木等部分使用了较深的墨色，而前景和地面则使用了较浅的墨色，使得画面层次分明。\n\n具体细节：\n1. 人物的衣纹线条细腻，突出了衣物的褶皱和质感。\n2. 建筑轮廓的线条粗犷，强调了结构和空间感。\n3. 人物的服饰和背景中的树木等部分使用了较深的墨色，而前景和地面则使用了较浅的墨色，形成了明显的层次感。\n\n结论：该画作的人物衣纹与建筑轮廓的用线在整体上较为细腻，线条流畅且富有表现力。墨色浓淡形成了一定的层次感，突出了画面的立体效果。",
+  "error": "",
+  "ts_cst": "2026-12-10 12:00:04"
+}

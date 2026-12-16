@@ -1,0 +1,17 @@
+{
+  "id": "stageb_met_35984_bimo",
+  "artwork_id": "met_35984",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "画中树木与右侧山石的用笔、墨色或设色有哪些可见特点，如何形成画面层次？请结合局部细节作答，辨认不清之处可答“无法判断”。",
+  "split": "train",
+  "source": {
+    "institution": "met",
+    "object_url": "https://www.metmuseum.org/art/collection/search/35984",
+    "image_url": "https://images.metmuseum.org/CRDImages/as/original/DP153841.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (Met Open Access: object isPublicDomain=true)",
+    "rights_evidence": "https://www.metmuseum.org/art/collection/search/35984"
+  },
+  "catalogue_title": "Dwelling in landscape"
+}

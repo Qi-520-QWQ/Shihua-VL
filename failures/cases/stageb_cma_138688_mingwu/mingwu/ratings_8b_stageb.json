@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_138688_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称桌子“四条腿支撑”且“可能用于放置茶具、书籍或其他日常用品”，前者为参考未言明的具体结构断言，后者与参考“执笔、铺纸、砚墨水滴的书写情境”不符；遗漏手卷右部、纸与砚墨水滴、文房书案定性只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答出树下人物身前有桌案及大致位置，但未命中手卷右部、纸与砚墨水滴等事实，并臆称四条腿、茶具及其他用途，未识别为传统书案。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "辨认出了桌子及身前位置，但遗漏了纸、砚、墨条、水滴等案上具体陈设，且未结合执笔书写情境将其定性为传统书案。"
+  }
+}

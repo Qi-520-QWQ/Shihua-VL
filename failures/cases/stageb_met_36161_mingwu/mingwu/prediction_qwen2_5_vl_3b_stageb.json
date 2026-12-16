@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_36161_mingwu",
+  "artwork_id": "met_36161",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "3fa8aeb4bb0b4d0715f54e0274077aab65de523c528a8c8d9cdd8c15f75f5ffe",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5000,
+  "max_new_tokens": 768,
+  "seconds": 30.0,
+  "peak_mem_gb": 10.14,
+  "answer": "画中最显眼的花卉是红色的花朵，位于画面中央偏左的位置。它的花瓣呈长条状，颜色鲜艳，花蕊为黄色，形状细小而密集。叶子较大且边缘有锯齿状，颜色为绿色。这种花卉可能是牡丹，象征着富贵和繁荣。",
+  "error": "",
+  "ts_cst": "2026-12-10 12:34:03"
+}

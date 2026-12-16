@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_173756_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言禽鸟“姿态自然舒展”，与参考相矛盾（两鹰收翅安然栖于高处，翅为收拢而非舒展），属对姿态的具体错误断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 2,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "命中宁静和谐、枝干曲折及花叶等部分要点，但未明确两鹰收翅并栖于高处、刚柔相衬及馆方象征性解读；“羽毛细致描绘”“静静观察”“花朵象征生命繁荣”等无依据，且对可判断的氛围提出无端不确定性。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "命中了枝干曲折、花叶细节及宁静氛围等部分事实，但遗漏了收翅、栖于高处、刚柔相衬以及馆方关于贤明帝后象征的解读。"
+  }
+}

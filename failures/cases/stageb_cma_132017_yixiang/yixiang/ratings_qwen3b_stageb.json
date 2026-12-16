@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_132017_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到山峰高耸、层叠及林木繁茂，但未指出近景与山坡间林木密集，也未说明疏淡水面与浓墨山林的对照；波光粼粼、倒影、山影投水及枝叶摇曳等细节缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "命中部分山峰高耸层叠与山林意境，但遗漏近景林木、左侧山脚空疏水面及墨色浓淡对照等核心事实，并严重编造了倒影、光影效果等画面不存在的细节。"
+  }
+}

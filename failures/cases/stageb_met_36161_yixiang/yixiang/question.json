@@ -1,0 +1,17 @@
+{
+  "id": "stageb_met_36161_yixiang",
+  "artwork_id": "met_36161",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "花叶的姿态、疏密与空白区域的安排，使画面呈现怎样的氛围或意境？请用具体画面细节支持你的解读，也可提出不同的合理解释。",
+  "split": "train",
+  "source": {
+    "institution": "met",
+    "object_url": "https://www.metmuseum.org/art/collection/search/36161",
+    "image_url": "https://images.metmuseum.org/CRDImages/as/original/DP161401.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (Met Open Access: object isPublicDomain=true)",
+    "rights_evidence": "https://www.metmuseum.org/art/collection/search/36161"
+  },
+  "catalogue_title": "Peony"
+}

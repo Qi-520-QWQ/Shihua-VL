@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_41492_mingwu",
+  "artwork_id": "met_41492",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "01a25587fc833762f0b9f29c6b15a1cc0c3f344f29dda984bb17d9b6c4419b04",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4860,
+  "max_new_tokens": 768,
+  "seconds": 36.7,
+  "peak_mem_gb": 9.93,
+  "answer": "画面右下方轮廓曲折的块状物象是石块。它位于画面的下部，形状不规则且有明显的凹凸感，与周围的花叶相比显得更为突出。根据可辨形态，这块石块可能与传统园林中的假山相似，具有一定的观赏价值和装饰作用。然而，由于画面中没有明确的背景信息，无法确定其具体位置和用途。",
+  "error": "",
+  "ts_cst": "2026-12-10 12:40:04"
+}

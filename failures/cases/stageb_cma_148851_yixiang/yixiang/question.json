@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_148851_yixiang",
+  "artwork_id": "cma_148851",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "画面营造了怎样的氛围或意境，可能引出哪些象征联想？请结合花色、花朵的开合状态与枝叶布局提供依据，允许多种合理解读。",
+  "split": "val",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1976.90",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1976.90/1976.90_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1976.90"
+  },
+  "catalogue_title": "Peonies"
+}

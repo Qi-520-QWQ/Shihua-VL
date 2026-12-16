@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_148671_bimo",
+  "artwork_id": "cma_148671",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "7ac028fdac3a49dd91533a3742b4dda60b69c6aad474d6814fc4f505c7d88fd8",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4968,
+  "max_new_tokens": 768,
+  "seconds": 27.6,
+  "peak_mem_gb": 9.68,
+  "answer": "人物的衣纹线条流畅，用淡墨描绘，设色为浅黄色。周围水纹线条细腻，用深墨描绘，设色为深棕色。衣纹与水纹在用线上有明显区别，前者细密，后者粗犷；在墨色上，前者较淡，后者较浓；在设色上，前者为浅色，后者为深色。这些差异体现了画家对不同元素的处理手法，使得画面层次分明。",
+  "error": "",
+  "ts_cst": "2026-12-01 13:21:03"
+}

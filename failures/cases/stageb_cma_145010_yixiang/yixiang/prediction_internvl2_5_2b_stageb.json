@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_145010_yixiang",
+  "artwork_id": "cma_145010",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "21897a7d2eb8450a07cee831d113cf4112324f9e30c65b4513ceeeaea3f3efd7",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 11,
+  "max_new_tokens": 768,
+  "seconds": 12.7,
+  "peak_mem_gb": 6.72,
+  "answer": "这幅画描绘了一位低头沉思的女性形象，营造了一种宁静、孤寂的氛围。她低头，神情专注，似乎在思索或怀念，这种姿态常见于表现内心情感。她身着长袍，姿态自然，周围没有其他人物，空间处理简洁，背景模糊，使观者集中注意于人物本身。这种处理方式常用于表现一种超脱或孤独感，营造出一种深沉的意境。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:07:34"
+}

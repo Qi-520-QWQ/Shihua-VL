@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_148851_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言花朵“中央偏左密集、右侧下方稀疏”，与参考“上部相隔较开、中部至中下部集中、右下浅色大花、下部中央偏右紫花”直接矛盾（同 2B 线 148851_mingwu 花色分布先例）；“枝叶线条刚劲有力”为通用词，不另计；遗漏年代、红紫花位置、灰褐主干、叶缘叶脉深线只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答仅泛泛提到细线、淡粉白、绿叶和疏密，未命中年代、红花/紫花位置、灰褐主干、叶缘叶脉深线、上疏中下密等关键事实，且编造'中央偏左密集''右侧下方稀疏'等分布，并称枝叶线条刚劲有力，属无据断言。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答仅泛泛提及花瓣细线、白与淡粉设色、叶脉及层次，漏掉了年代、具体部位红紫花、主干灰褐色、深浅绿、上疏中下密等多数关键事实，且疏密分布方位描述不准确。"
+  }
+}

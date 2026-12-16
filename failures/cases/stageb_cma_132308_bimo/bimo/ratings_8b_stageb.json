@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_132308_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测确定断言“浓墨用于描绘主要景物，淡墨用于背景或次要景物”，为参考未言明的具体墨色分工；并确定断言“线条流畅、粗细变化明显”，而参考明言细部笔锋与具体皴法无法判断；两处均为无据的具体事实断言，非通用笔法词。未提“无法判断”只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答涉及部分线墨浓淡与留白层次，但未说明无法辨认细部笔锋与具体皴法，且编造了线条流畅、粗细变化明显及具体墨色分工等事实。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "回答提到了浓淡对比、留白及空间层次，但遗漏了线条密集位置的具体说明，且未按照要求指出细节不清（无法辨认细部笔锋和具体皴法）。"
+  }
+}

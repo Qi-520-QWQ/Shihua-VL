@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_147934_yixiang",
+  "artwork_id": "cma_147934",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "e357cfba3c36867b3f375807bb4ed31f3ad82862fcb86cddf7dde4784bbec1f1",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 9,
+  "max_new_tokens": 768,
+  "seconds": 104.8,
+  "peak_mem_gb": 11.67,
+  "answer": "这幅画的上部文字、环绕人物的弧线以及三人的站位营造了一种庄重而神秘的氛围。\n\n1. **文字与弧线**：\n   - 上部成列的文字排列整齐，给人一种秩序井然的感觉，可能象征着智慧或知识的传承。\n   - 环绕人物的弧线将视线引向中心人物，增强了画面的集中感，可能暗示着中心人物的重要地位或神圣性。\n\n2. **人物站位**：\n   - 三位人物分别站在弧线的不同位置，形成一种平衡与和谐的布局。\n   - 中间人物穿着红色长袍，姿态端庄，可能代表权威或领袖。\n   - 两侧人物穿着华丽，姿态恭敬，可能象征侍从或追随者。\n\n3. **综合解读**：\n   - 整体氛围庄重而神秘，可能与宗教、哲学或历史事件有关。\n   - 文字与弧线的结合可能象征着智慧与神圣的结合，人物站位则强调了中心人物的重要性。\n\n这种氛围可能与古代的宗教仪式或哲学讨论有关，表达了对智慧、权威和神圣的敬仰。",
+  "error": "",
+  "ts_cst": "2026-11-22 15:52:48"
+}

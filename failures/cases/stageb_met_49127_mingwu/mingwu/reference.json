@@ -1,0 +1,43 @@
+{
+  "id": "stageb_met_49127_mingwu",
+  "answer": "画中是黄山的松树，位于画面中部偏左的峭壁顶端及崖侧。其树干粗劲、盘曲扭折，枝端细长如针的叶子密集成簇，形态可读作传统的“蟠龙松”式苍劲古松造型。本件为仿弘仁的松石单景，按本次题材口径记作花鸟。",
+  "required_facts": [
+    "画中植物是松树。",
+    "作品描绘黄山奇松。",
+    "松树位于画面中部偏左的峭壁顶端及崖侧。",
+    "松树枝干呈盘曲扭折的形态。",
+    "松叶细长如针。",
+    "松叶在枝端成簇。",
+    "盘曲的古松形态可读作传统的“蟠龙松”式造型。",
+    "本件为仿弘仁之作。",
+    "本次按松石单景将作品归入花鸟题材。"
+  ],
+  "forbidden_claims": [
+    "画中植物是柏树。",
+    "枝端长着宽大的片状阔叶。",
+    "松树位于画面右下角的平地上。",
+    "松干笔直挺立，枝条没有盘曲。",
+    "本件是弘仁亲笔真迹。",
+    "画面以成片松林和层叠远景山水为主体，而非松石单景。"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/49127",
+      "page": "Met 馆方页",
+      "quote": "This monumental work is one of the monk-painter Hongren's many portraits of the powerfully eccentric pines on Mount Huang, a scenic spot in Anhui Province."
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/49127",
+      "page": "Met 馆方页",
+      "quote": "Coiled above a mountain peak, his physique is superb."
+    }
+  ],
+  "accepted_variants": [
+    "所画为松树，是黄山的奇松。",
+    "松树依附画幅中部偏左的崖顶和崖侧。",
+    "枝干虬曲盘绕，枝梢松针簇生。",
+    "呈现如蟠龙屈曲的苍劲古松造型。",
+    "本件是仿弘仁作品。",
+    "以松石为主体的单景，按本次口径记为花鸟题材。"
+  ]
+}

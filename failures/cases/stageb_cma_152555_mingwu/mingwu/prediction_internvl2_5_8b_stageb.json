@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_152555_mingwu",
+  "artwork_id": "cma_152555",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "6bd460a60e23d8495d872337de3127abc8c7263270a687241bdc4ec3a34d0e49",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 9,
+  "max_new_tokens": 768,
+  "seconds": 37.0,
+  "peak_mem_gb": 11.68,
+  "answer": "这幅画中，临水构筑物位于画面左侧，靠近水边。它是一个亭子，具有典型的传统中式建筑风格。亭子的轮廓和结构细节，如飞檐翘角和柱子的排列，显示出它可能是“八角亭”或“六角亭”，常见于古代园林中供人休憩和观景。",
+  "error": "",
+  "ts_cst": "2026-11-23 14:34:50"
+}

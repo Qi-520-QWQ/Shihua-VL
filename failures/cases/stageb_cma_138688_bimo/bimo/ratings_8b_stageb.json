@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_138688_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "命中衣纹较细、树干较粗重及衣面设色较淡等部分信息，但把衣纹墨色说成较淡，且泛称树干纹理清晰、坡岸线条与设色浅淡，未说明规定的局部色块和短笔痕，也未承认细小运笔变化无法判断；其中衣纹墨色较淡及树干纹理清晰为参考答案不支持的断言。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答多为泛泛而谈的套话，未指出具体局部细节与设色色块，衣纹墨色断言错误（称墨色较淡而非深色线），且未按要求对辨不清的运笔细节做无法判断的说明。"
+  }
+}

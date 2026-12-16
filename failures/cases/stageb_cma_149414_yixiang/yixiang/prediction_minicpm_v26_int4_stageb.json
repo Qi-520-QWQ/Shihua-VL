@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149414_yixiang",
+  "artwork_id": "cma_149414",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "cd14ac000bbf115a6b50354dda37c7e5d090f8162cea51f14cad1e8664354e21",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 15.6,
+  "peak_mem_gb": 6.38,
+  "answer": "这幅中国古画通过横向展开的景物，营造出一种延绵不绝的自然景观，给人一种宁静、悠远的意境。画面左侧的书法部分，通过文字的流动感，与右侧的山水画形成呼应，共同构成了一幅完整的艺术作品。景物位置的疏密变化，使得画面具有层次感，远处的山峦和近处的树木、建筑，通过空间关系，给人一种深远的视觉体验。这种布局不仅展示了画家对自然景观的细腻观察，也体现了中国传统文化中对自然与人文和谐共处的追求。",
+  "error": "",
+  "ts_cst": "2026-11-23 00:30:27"
+}

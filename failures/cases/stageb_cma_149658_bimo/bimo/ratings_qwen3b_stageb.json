@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149658_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：模型称山石线条“粗犷”、水面“墨色均匀”并“形成视觉焦点”，与参考“山石细线较密、水流呈蜿蜒浅白带、局部较疏淡细曲线”相悖；遗漏浅白水带与上下部山形差异只扣strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "命中山石较深较密、水流较浅较疏及空间体积感等部分事实，但未提及浅白蜿蜒水带、上下部山形差异等要点，并无依据地称水面墨色均匀、线条粗犷及形成视觉焦点。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "命中了山石与水流在墨色深浅、线条疏密对比及增强体积感等部分事实，但遗漏了下部大石清楚、上部山形较淡、蜿蜒浅白带以及水道串联前后空间层次等关键事实。"
+  }
+}

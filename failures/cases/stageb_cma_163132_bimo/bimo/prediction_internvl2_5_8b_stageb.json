@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_163132_bimo",
+  "artwork_id": "cma_163132",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "086c5d8cf0ef35c7374fa201df7f9030df28405a36e0a30ce0c8c224956d03a7",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 10,
+  "max_new_tokens": 768,
+  "seconds": 111.4,
+  "peak_mem_gb": 12.18,
+  "answer": "这幅中国古画的人物衣纹与云气轮廓的线条、墨色处理有以下特点：\n\n1. **线条处理**：\n   - 人物衣纹的线条流畅，富有动感，表现出衣物的柔软和飘逸。\n   - 云气轮廓的线条较为柔和，与人物衣纹形成对比，增强了画面的层次感。\n\n2. **墨色处理**：\n   - 人物衣纹的墨色较为浓重，特别是在衣摆和袖口处，突显了衣物的质感。\n   - 云气轮廓的墨色相对较淡，与背景融合，营造出轻盈飘逸的效果。\n\n3. **细节表现**：\n   - 人物衣纹的线条在转折处有明显的顿挫感，增加了立体感。\n   - 云气轮廓的线条较为纤细，与背景的线条形成对比，使云气显得更加轻盈。\n\n4. **不确定性**：\n   - 由于图像的分辨率和清晰度有限，一些细节可能难以辨明，如墨色的具体深浅和线条的细微变化。\n\n综上所述，这幅画通过流畅的线条和浓淡相间的墨色处理，成功地表现了人物衣纹的质感和云气的轻盈感。",
+  "error": "",
+  "ts_cst": "2026-11-24 00:08:57"
+}

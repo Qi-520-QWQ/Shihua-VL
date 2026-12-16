@@ -1,0 +1,64 @@
+{
+  "id": "stageb_cma_136464_mingwu",
+  "answer": "左下方的大动物是母水牛，双角弯曲上挑、体躯粗壮，臀部还画有圆形旋毛。它右侧、靠近右边树根的小动物是牛犊，体形较小，角不如大牛显著。牧童坐在画面右侧树下看护这两只牛，身边有一只宠养的八哥。画面可读作传统的田园牧牛场景，结合馆方所述水牛助耕的用途，也可联系到农耕生活。",
+  "required_facts": [
+    "大动物是母水牛。",
+    "母水牛位于画面左下方。",
+    "母水牛的双角弯曲上挑。",
+    "母水牛体躯粗壮。",
+    "水牛臀部画有圆形旋毛。",
+    "小动物是牛犊。",
+    "牛犊位于母水牛右侧。",
+    "牛犊靠近画面右侧的树根。",
+    "牛犊体形比母水牛小。",
+    "牛犊的角不如母水牛显著。",
+    "牧童坐在树下。",
+    "牧童位于画面右侧。",
+    "牧童看护母牛和牛犊。",
+    "牧童身边有一只八哥。",
+    "八哥是牧童的宠物。",
+    "画面可读作田园牧牛场景。",
+    "馆方描述水牛帮助耕田。"
+  ],
+  "forbidden_claims": [
+    "大动物是黄牛而不是水牛。",
+    "小动物是山羊。",
+    "大水牛位于画面右上方。",
+    "牛犊位于大水牛左侧。",
+    "大牛长着分叉的鹿角。",
+    "人物骑在水牛背上。",
+    "牧童身旁的鸟是仙鹤。",
+    "水牛臀部没有旋毛细节。",
+    "画中两只牛正在拉犁耕田。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1960.41",
+      "page": "CMA 馆方页",
+      "quote": "Here, a herdboy tending a cow with a calf is sitting beneath a tree with his pet myna bird."
+    },
+    {
+      "url": "https://clevelandart.org/art/1960.41",
+      "page": "CMA 馆方页",
+      "quote": "The painting can be read as a pastoral scene."
+    },
+    {
+      "url": "https://clevelandart.org/art/1960.41",
+      "page": "CMA 馆方页",
+      "quote": "As the water buffalo helped plow the fields, it was perceived as an animal that endures hard work without gain for itself, often interpreted as a metaphor for the official."
+    },
+    {
+      "url": "https://clevelandart.org/art/1960.41",
+      "page": "CMA 馆方页",
+      "quote": "Li You included such tiny details as circular patterns of hair on the buffalo's hindquarters."
+    }
+  ],
+  "accepted_variants": [
+    "大的是水牛母牛，小的是牛犊，也可称小牛。",
+    "大牛在左下方，小牛在它右边、近树根处。",
+    "水牛体形壮实，牛角向上弯曲。",
+    "牛臀部绘有圆形毛旋或旋毛纹。",
+    "牧童在右侧树下照看两牛，旁边有宠养的八哥。",
+    "此景可理解为田园牧牛生活，并可与水牛助耕的农耕生活相联系。"
+  ]
+}

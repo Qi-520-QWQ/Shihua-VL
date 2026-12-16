@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_173756_bimo",
+  "artwork_id": "cma_173756",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "禽鸟羽毛与树干、山石在用线、墨色和设色上有哪些可见差异？请结合具体部位作答，难以辨明的技法可答“无法判断”。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1915.710",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1915.710/1915.710_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1915.710"
+  },
+  "catalogue_title": "Eagles"
+}

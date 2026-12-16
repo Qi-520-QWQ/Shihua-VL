@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_152555_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：模型称远山“用笔粗犷、轮廓模糊”，与参考“远山笔墨更概括、轮廓总体圆缓、内部多淡墨、个别山脊较深”相悖；“树木质感、岩石纹理”亦无依据，且未说明皴法与干湿无法判断。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "命中近景较细致、轮廓清晰、墨色较重及远山较淡和近实远虚等部分要点，但将远山概括为粗犷、轮廓模糊，遗漏圆缓轮廓、个别较深山脊及皴法和干湿无法判断；“树木质感、岩石纹理”等细节也缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "命中近景轮廓清晰、浓淡对比及近实远虚等部分事实，但遗漏远山轮廓圆缓、个别山脊深墨等要点，且完全未说明皴法与干湿无法判断。"
+  }
+}

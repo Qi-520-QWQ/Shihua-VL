@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_142641_bimo",
+  "artwork_id": "cma_142641",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "dcf34062fe2f118330a63eb15bbdb3cab1a84e0d858bd6a715eea913fe40d29e",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 9,
+  "max_new_tokens": 768,
+  "seconds": 12.4,
+  "peak_mem_gb": 6.34,
+  "answer": "画面上部山石以较为厚重、沉稳的线条勾勒，墨色浓重，层次分明，表现出山石的坚硬与稳重。而下部林木则使用了较为细腻的笔触，墨色较淡，层次不甚分明，表现出树木的疏密和层次感。\n\n这些差异通过线条的粗细、墨色的深浅和疏密的对比，影响了空间层次，上部山石显得更加厚重和集中，而下部的林木则显得更加松散和自然。这种处理方式使得画面上下部分形成对比，增加了空间层次感。",
+  "error": "",
+  "ts_cst": "2026-11-19 08:26:06"
+}

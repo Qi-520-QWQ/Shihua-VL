@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_145426_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答提到树木倾斜和远山隐约，但氛围解读偏静谧忧郁而非风雨动荡，未命中雨幕斜向、近岸村舍清晰度对比等必须事实，并含参考答案不支持的'小船停泊'、'水面'等编造细节。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅提及树木枝干倾斜和远山隐约，完全遗漏了斜向雨幕、近岸村舍及风雨动荡感等核心事实，并编造了小船等细节。"
+  }
+}

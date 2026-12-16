@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_130361_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答提到山峦层叠、布局宽广等部分符合，但未命中全部必须事实（如横向展开、水面疏淡），且编造了云雾缭绕、小舟、树木等画面不可见细节，并出现禁止断言“宁静”式的唯一化表述。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未命中横向展开、疏淡水面与密集山体对照等核心事实，且编造了小舟、云雾缭绕等参考依据中未体现的细节。"
+  }
+}

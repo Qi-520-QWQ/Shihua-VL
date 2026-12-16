@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_39557_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到山势层次、淡色空隙及宁静深远，但未命中林木密集、雾气朦胧和桥下坐憩行脚者引出的休憩与内省联想；将人物说成行走于小路上，缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅涉及部分山势层次与淡色空隙，遗漏了林木密集、雾气朦胧感、桥下坐憩及向内自省等事实，并编造了人物在小路上行走的细节。"
+  }
+}

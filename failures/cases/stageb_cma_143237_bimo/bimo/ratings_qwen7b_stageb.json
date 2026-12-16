@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_143237_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言“从浅粉到深粉渐变”，与参考色谱（左侧大花近白、右上淡粉、右侧灰褐）直接相悖（无深粉、无渐变），属具体的设色错断；“花瓣边缘淡淡墨色晕染”亦为参考未言明的具体特征（参考仅言叶缘卷曲、叶脉细暗）；遗漏墨色淡深相衬、留白只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到花叶有细线、叶片以绿色为主，但将花色概括为浅粉至深粉渐变并称叶缘有墨色晕染，缺乏依据，且未说明近白花、灰褐花、叶脉及无法判断项。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "回答多为套话，遗漏了左侧近白/右侧灰褐花朵、叶脉细线、叶缘卷曲等具体事实，且未对纯墨与落笔先后等无法判断的内容进行说明。"
+  }
+}

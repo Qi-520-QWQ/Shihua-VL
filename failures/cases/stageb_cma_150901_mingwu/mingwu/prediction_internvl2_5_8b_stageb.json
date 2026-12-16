@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_150901_mingwu",
+  "artwork_id": "cma_150901",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "5d594cdd068f5944605bed41ca97d5771cfc5f6d411909e3d07ba8a7d9c7fe8c",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 8,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 41.5,
+  "peak_mem_gb": 10.77,
+  "answer": "左幅人物身侧向下延伸的长形物件是一根拐杖。它在画面中的具体位置是人物右手边，从人物腰部向下延伸。拐杖的形制细节包括杖身较细，杖头呈弯曲状，可能带有装饰。\n\n这种拐杖在传统人物图像中常见，通常与年长或地位较高的人物形象相关联，象征着智慧和经验。",
+  "error": "",
+  "ts_cst": "2026-11-26 04:01:41"
+}

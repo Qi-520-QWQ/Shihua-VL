@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_132015_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：“手持长物”为无据的具体画面细节断言，“枝条延伸至画面上方”亦无依据；其余遗漏只扣strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到树石、留白及宁静孤独等氛围，但未说明人物位于中下部、面向梅树、山石围衬、右侧梅枝及月下观梅等关键关系；手持长物、枝条延伸至画面上方等细节无参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "待评回答提到了留白、树石与自然和谐等感受，但遗漏了大部分核心事实（人物在中下部、面向梅树、梅枝从右侧伸入、山石围衬、馆方月下观梅背景、隐逸联想等），且细节描述泛化（如“手持长物”未在事实清单中明确）。"
+  }
+}

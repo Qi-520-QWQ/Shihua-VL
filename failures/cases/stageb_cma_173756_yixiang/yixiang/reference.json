@@ -1,0 +1,39 @@
+{
+  "id": "stageb_cma_173756_yixiang",
+  "answer": "两鹰收翅安然栖于高处，可给人宁静、稳重而不失力量的感觉。曲折的枝干显得苍劲，周围的花朵与叶片又添柔和生机，刚柔相衬，因而可把画面理解为清幽、和谐的自然意境。馆方还提出，双鹰可能是贤明帝后的理想化形象，但这只是可能的象征性解读，并非定论。",
+  "required_facts": [
+    "两鹰呈收翅停栖的姿态。",
+    "两鹰安然栖息于高处。",
+    "画面中的枝干曲折。",
+    "禽鸟周围可见花朵。",
+    "禽鸟周围可见叶片。",
+    "两鹰的安然姿态可给人宁静稳重的感受。",
+    "枝干与花叶的对照可被理解为刚柔相衬。",
+    "馆方提出两鹰可能是贤明帝后的理想化形象。"
+  ],
+  "forbidden_claims": [
+    "画面中只有一只鹰。",
+    "两鹰正在展翅互相扑击。",
+    "画中的主要枝干笔直，没有曲折。",
+    "禽鸟周围没有开花的植物。",
+    "双鹰确定代表贤明帝后，这是画面唯一的寓意。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1915.710",
+      "page": "CMA 馆方页",
+      "quote": "Two eagles, painted in fine brushwork, perch on top of rocks surrounded by water, flowering camellia, and other vegetation, brushed in sweeping and broad strokes."
+    },
+    {
+      "url": "https://clevelandart.org/art/1915.710",
+      "page": "CMA 馆方页",
+      "quote": "In this painting, the two eagles are depicted peacefully resting in a lofty position, perhaps an idealistic image for a wise emperor and empress."
+    }
+  ],
+  "accepted_variants": [
+    "双鹰安静地收翅停栖于高处，显出平和而稳重的气息。",
+    "曲折枝干的苍劲与花叶的柔和相互映衬，使画面兼具力量与生机。",
+    "可将这一景象理解为清幽、安宁而和谐的自然意境。",
+    "馆方提示，双鹰或许是贤明帝后的理想化形象，但这一寓意尚属推测。"
+  ]
+}

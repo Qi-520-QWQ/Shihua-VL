@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_72769_bimo",
+  "artwork_id": "met_72769",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "09f9aebf995a46a5b8648beb3f0d8356c831e6a68d282bbeb04f30a05b1a910b",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 13,
+  "max_new_tokens": 768,
+  "seconds": 38.4,
+  "peak_mem_gb": 13.95,
+  "answer": "在这幅画中，人物轮廓与成片植株在用线和墨色处理上有明显不同：\n\n1. **人物轮廓**：\n   - 使用较为细腻的线条勾勒，线条较为清晰、流畅，强调人物的形态和动态。\n   - 墨色较为浓重，特别是在人物衣物的描绘上，墨色层次分明，表现出衣物的质感和褶皱。\n\n2. **成片植株**：\n   - 使用较为简练的线条，线条较为粗放，强调整体的形态和结构。\n   - 墨色较为淡雅，呈现出一种朦胧的效果，与背景融为一体，突出自然环境的氛围。\n\n这种处理方式使得人物在画面中更加突出，而植物则更多地作为背景，营造出一种和谐的视觉效果。",
+  "error": "",
+  "ts_cst": "2026-11-21 08:54:27"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149414_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅提到画面左侧有建筑，且将敞口亭编造成方形尖顶塔楼及相关形制，未命中其余关键事实，也未承认无法确认。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答将画心左端的敞口亭严重误判为尖顶厚重塔楼，未命中任何必须事实且存在编造幻觉。"
+  }
+}

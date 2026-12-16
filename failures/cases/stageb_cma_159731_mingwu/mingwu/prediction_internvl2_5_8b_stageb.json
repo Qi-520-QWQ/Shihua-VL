@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_159731_mingwu",
+  "artwork_id": "cma_159731",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "cbc002b6f5abe759bf55c905c283adb9ad843dd6a8320d3fb6f33fe6ff8dcfed",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 13,
+  "max_new_tokens": 768,
+  "seconds": 28.4,
+  "peak_mem_gb": 13.96,
+  "answer": "这幅画中的林木掩映处，可以辨认出一个人工构筑物，位于画面的中下部偏右位置。根据其顶部轮廓和建筑细节，这个构筑物可能对应的是传统的中式亭子。\n\n具体位置：画面中下部偏右，被树木环绕。\n\n建筑形制：顶部轮廓呈多边形，有明显的屋檐和柱子，符合中式亭子的特征。\n\n不确定性说明：由于画面细节有限，具体建筑形制可能存在一定的不确定性。",
+  "error": "",
+  "ts_cst": "2026-11-21 08:38:06"
+}

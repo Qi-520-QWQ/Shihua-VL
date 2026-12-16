@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_148395_yixiang",
+  "artwork_id": "cma_148395",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "人物的姿态、相互间距与周围留空营造了怎样的氛围或意境？请结合画面细节支持你的解读，不必限定为唯一解释。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1976.1",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1976.1/1976.1_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1976.1"
+  },
+  "catalogue_title": "In the Palace"
+}

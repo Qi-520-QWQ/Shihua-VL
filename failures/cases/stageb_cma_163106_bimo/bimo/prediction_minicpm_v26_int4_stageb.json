@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_163106_bimo",
+  "artwork_id": "cma_163106",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "f762bf14cc84682ed9121ef33fb791a2e7faa7732e82d59bc0bb88dd44641c16",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 21.4,
+  "peak_mem_gb": 7.14,
+  "answer": "人物衣纹与建筑轮廓的用线在细节和粗细上有所不同。人物衣纹线条较为细腻，勾勒出衣物的褶皱和层次感，显示出人物的动态和服饰的质感。而建筑轮廓线条较为粗犷，勾勒出建筑的结构和框架，显得更加坚固和稳定。墨色浓淡方面，人物衣纹的墨色相对较深，而建筑轮廓的墨色相对较淡，形成了一定的层次感，但并不明显。整体来看，人物衣纹和建筑轮廓的用线和墨色处理各有特点，但并未形成明显的层次感。",
+  "error": "",
+  "ts_cst": "2026-11-29 09:22:52"
+}

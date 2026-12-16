@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_160946_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未提及树干曲折线、右幅浓墨叶簇、坡岸长而平缓及牛身圆浑浓淡塑形等关键事实，且编造左右两侧树木、坡岸和动物的墨色差异及相关效果，也未说明细小笔痕无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答完全脱离画作实际特征，采用公式化的‘左粗浓/右细淡’编造内容，未命中事实清单中的关键考据点，且未体现无法判断笔痕的恰当拒答。"
+  }
+}

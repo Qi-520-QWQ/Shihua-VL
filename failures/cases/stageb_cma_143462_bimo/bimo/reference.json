@@ -1,0 +1,52 @@
+{
+  "id": "stageb_cma_143462_bimo",
+  "answer": "花卉只用水墨表现，花瓣以浅细线勾出轮廓和脉络；可见花蕊的细线成束聚拢，末端短笔的墨色比花瓣轮廓稍重。叶片也以细线勾出边缘与叶脉，部分叶面的墨色晕染比花瓣更深，以细微深浅变化略示形体。右侧花叶较集中，左侧长叶向外疏展；两组花卉之间及枝叶周围留有空白，使局部密集的线条与整体疏朗形成对照。",
+  "required_facts": [
+    "花卉只用水墨表现。",
+    "花瓣轮廓由浅细墨线勾出。",
+    "花瓣内部脉络以细线表现。",
+    "可见花蕊的细线成束聚拢。",
+    "可见花蕊末端短笔的墨色比花瓣轮廓稍重。",
+    "叶片边缘以细线勾出。",
+    "叶脉以细线表现。",
+    "部分叶面的墨色晕染比花瓣更深。",
+    "细腻墨色晕染略示形体。",
+    "右侧花叶较集中。",
+    "左侧长叶向外舒展。",
+    "左侧长叶分布较疏。",
+    "两组花卉之间留有空白。",
+    "枝叶周围留有空白。"
+  ],
+  "forbidden_claims": [
+    "花瓣完全由厚重黑墨块涂成，没有细线勾勒。",
+    "花蕊线条疏散，末端墨色比花瓣轮廓更淡。",
+    "叶片没有细线勾出的叶脉。",
+    "所有叶片都比花瓣更淡，叶面没有墨色晕染。",
+    "左侧长叶比右侧花叶更密集。",
+    "花卉之间及枝叶周围被墨色填满，没有留白。",
+    "花瓣和叶片分别用红色、绿色重彩填染。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1967.36",
+      "page": "CMA 馆方页",
+      "quote": "Zhao Zhong's flowers, each paired with a poem, echo the fine-style colored flowers of the academic tradition, but instead he used only ink."
+    },
+    {
+      "url": "https://clevelandart.org/art/1967.36",
+      "page": "CMA 馆方页",
+      "quote": "Fine lines define the contours of each plant, as well as the veins within each petal and leaf."
+    },
+    {
+      "url": "https://clevelandart.org/art/1967.36",
+      "page": "CMA 馆方页",
+      "quote": "Careful ink washes give subtle modeling to the forms."
+    }
+  ],
+  "accepted_variants": [
+    "花卉用水墨描绘，以细线勾勒并辅以轻柔墨晕。",
+    "花瓣淡线勾形，花蕊线条集中成束，末端短墨笔略重。",
+    "叶缘、叶脉皆用细线表现，部分叶面施墨较花瓣深。",
+    "右侧花叶较密，左侧长叶疏展，花卉间及周围的留白使整体显得疏朗。"
+  ]
+}

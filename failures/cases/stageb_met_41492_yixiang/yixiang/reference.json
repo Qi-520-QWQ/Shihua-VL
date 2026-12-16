@@ -1,0 +1,43 @@
+{
+  "id": "stageb_met_41492_yixiang",
+  "answer": "右上花朵开放，叶片俯仰交错，给人丰茂、舒放而有生机的感受。中部细长枝叶由右侧斜向左方伸展，与中左部的留白相映，既有伸展的动势，又在繁盛中保留疏朗与宁静。结合馆方将莲与芙蓉的花朵联系于青春丰盈的解说，以及年迈的石涛似借所题苏轼诗句自嘲仍赏夏花的描述，也可读出对青春生机的眷恋与迟暮感慨并存的意味。",
+  "required_facts": [
+    "画面右上部可见开放的花朵。",
+    "画中叶片呈不同的俯仰姿态。",
+    "画面中部的细长枝叶由右侧斜向左方伸展。",
+    "画面中左部留有空白。",
+    "花叶与留白的对照可被理解为繁盛中含有宁静。",
+    "馆方将莲与芙蓉的花朵与青春的丰盈相联系。",
+    "馆方描述中的石涛已年迈。",
+    "石涛所题诗句出自苏轼。",
+    "馆方描述石涛似乎在自嘲仍欣赏浓盛的夏花。",
+    "画面也可被理解为青春生机与迟暮感慨并存。"
+  ],
+  "forbidden_claims": [
+    "花朵全部位于画幅左上部，右上部没有花。",
+    "中部枝叶全都垂直向上，没有斜向伸展。",
+    "画面中左部被花叶填满，不存在留白。",
+    "石涛所题诗句是他自己创作的。",
+    "馆方明确断言石涛是在自嘲，不含任何推测。",
+    "留白必然象征死亡，这是画面唯一的意境。"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/41492",
+      "page": "Met 馆方页",
+      "quote": "Recalling a beautiful woman in their blushing colors and delicate shapes, the blossoms of the lotus and hibiscus epitomize the exuberance and fullness of youth."
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/41492",
+      "page": "Met 馆方页",
+      "quote": "Seeming to mock himself for continuing to admire such lush summer flowers, the aging Shitao inscribed the lines by the renowned Song dynasty poet Su Shi (1036–1101): \"As I grow older, I have stopped having lush dreams, Even one hibiscus tree by the pond is too much for me.\""
+    }
+  ],
+  "accepted_variants": [
+    "花朵舒展、叶片俯仰相间，可让人感到蓬勃的生命力。",
+    "斜向伸出的枝叶带来动势，中左部的留白则带出疏朗的静气。",
+    "在馆方解说中，莲与芙蓉的花朵体现青春的旺盛与丰盈。",
+    "石涛题写的是苏轼的诗句，他似乎借此自嘲仍眷赏繁盛夏花。",
+    "也可将此景读为对青春生机的眷恋与晚年感慨交织。"
+  ]
+}

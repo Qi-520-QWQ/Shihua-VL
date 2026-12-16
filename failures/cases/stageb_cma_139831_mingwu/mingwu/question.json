@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_139831_mingwu",
+  "artwork_id": "cma_139831",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "请选择画幅边缘的一处朱红色标记，说明它是什么、位于画面何处，并据其轮廓和内部布局判断它指向何种传统形制或使用习惯。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1963.589",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1963.589/1963.589_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1963.589"
+  },
+  "catalogue_title": "Travelers in Autumn Mountains"
+}

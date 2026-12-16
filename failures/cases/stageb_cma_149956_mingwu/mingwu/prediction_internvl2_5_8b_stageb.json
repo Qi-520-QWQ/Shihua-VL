@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149956_mingwu",
+  "artwork_id": "cma_149956",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c2c403e8ef4c9065a181caaba33458e255470431053767d892bad4af88123150",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 22.2,
+  "peak_mem_gb": 10.77,
+  "answer": "这幅中国古画左端的建筑上部有一个几何格状构件，具体位置在建筑的上部，靠近屋檐下方。这个构件呈方形，由多个小格子组成，看起来像是窗棂或窗格。\n\n这种几何格状构件通常与传统的中式建筑有关，尤其是宫殿、庙宇等重要建筑。它可能用于装饰或通风，具有典型的中式建筑风格特征。\n\n不确定性说明：由于图像的分辨率和清晰度有限，具体细节可能存在一定的解释空间。",
+  "error": "",
+  "ts_cst": "2026-11-20 23:01:11"
+}

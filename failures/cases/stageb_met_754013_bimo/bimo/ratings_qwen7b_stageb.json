@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_754013_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称叶脉“颜色深浅分明”、花叶“由中心向外渐淡”，与参考“叶脉多以较浅的细线显出”“瓣尖瓣缘红色较浓、向较浅的瓣内逐渐过渡”直接相悖（渐变方向亦相反）；又无端称无法判断花瓣浓淡过渡，属不当拒答。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到花瓣由外向内变淡和花叶过渡自然，但未说明花瓣边缘红色细线、浅色放射分叉叶脉及荷叶灰绿色深浅变化；将叶脉说成颜色深浅分明、花叶由中心向外渐淡缺乏依据，且无端称无法判断花瓣浓淡过渡。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "遗漏了花瓣红色轮廓线、叶脉放射分叉等核心事实，且将本可观察的花瓣浓淡过渡错误拒答，未对敷色遍数进行恰当存疑。"
+  }
+}

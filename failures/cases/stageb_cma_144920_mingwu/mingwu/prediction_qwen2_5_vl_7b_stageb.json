@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_144920_mingwu",
+  "artwork_id": "cma_144920",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "bd70829be05ecdfd9529fe2cf1286e36ee19231384db65cecd6a039a42f77ec1",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4968,
+  "max_new_tokens": 768,
+  "seconds": 28.1,
+  "peak_mem_gb": 9.68,
+  "answer": "画面下部的两位人物，一位是圆头，另一位是尖头。圆头人物穿着宽大的长袍，而尖头人物则穿着更为紧身的长袍。这些差异可能表明他们的不同身份或服饰形制。圆头长像可能代表僧侣或道士，因为在中国传统中，他们通常会剃光头或留有特定的发式。而尖头头像可能代表文人或士绅，因为他们在古代社会中通常会保留头发并梳理成特定的发型。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:51:52"
+}

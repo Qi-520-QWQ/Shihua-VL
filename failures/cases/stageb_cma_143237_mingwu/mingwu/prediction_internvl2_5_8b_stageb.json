@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_143237_mingwu",
+  "artwork_id": "cma_143237",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "d60a1e499c442694840b2917ae23128288e01769a99a0bdbc10227c5af274d98",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 27.1,
+  "peak_mem_gb": 10.76,
+  "answer": "这幅画中的主要花卉是牡丹。画面中牡丹花分别位于左上角和右下角。\n\n辨认依据：\n1. **花形**：牡丹的花瓣层叠，形态饱满，颜色丰富，从白色到粉色不等。\n2. **叶形**：叶片宽大，边缘有锯齿，叶脉清晰，这是牡丹叶的典型特征。\n3. **茎枝**：茎干较粗，分枝明显，与牡丹的茎枝特征相符。\n\n传统花卉画形制：\n这幅画采用了工笔重彩的技法，注重细节描绘，色彩鲜艳，线条流畅，符合传统牡丹画的特点。",
+  "error": "",
+  "ts_cst": "2026-11-21 23:40:37"
+}

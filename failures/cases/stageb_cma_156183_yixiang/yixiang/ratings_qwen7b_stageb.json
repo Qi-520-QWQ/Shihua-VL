@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_156183_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答提到宁静深邃与清幽氛围，但未命中层叠向上山势、柔和圆润笔触、沿坡成簇林木、左侧留白等核心事实，且'山峰直指云霄''树木稀疏''广阔天空'等为参考答案不支持的编造描述。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "遗漏了山势层叠、笔触柔和、左侧留白及南方夏季等多数关键事实，且将丰茂成簇的林木误述为稀疏点缀。"
+  }
+}

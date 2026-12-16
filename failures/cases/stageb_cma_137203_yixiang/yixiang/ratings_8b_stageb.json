@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137203_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到山势高耸、树木稀疏和空旷宁静，但未命中左侧陡壁、中右部层叠山石、疏落细枝及右下大片留白等具体事实，并将留白误称为左侧；还编造了建筑及人与自然和谐等画面信息。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "仅命中了意境概括与树木稀疏，缺失了多项关键位置细节，将留白错置于画面左侧并编造了下方房屋等细节。"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36002_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提及开阔水面、远山、岸树及宁静氛围，但将系泊渔舟说成缓缓行驶，并编造树木摇曳、云层和光线等细节，且遗漏馆方寓意与隐逸联想。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "命中了开阔水面、远山、树木及宁静氛围，但遗漏了馆方对系泊渔舟的解读与隐逸寓意，且将静泊误写为缓缓行驶并臆测天空云层。"
+  }
+}

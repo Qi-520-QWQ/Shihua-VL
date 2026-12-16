@@ -1,0 +1,17 @@
+{
+  "id": "stageb_met_36000_bimo",
+  "artwork_id": "met_36000",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "近处树石与远处山峦的笔触、墨色及轮廓处理有何差异，它们怎样组织空间层次？请依据可见痕迹作答，难以辨明的细节可答无法判断。",
+  "split": "train",
+  "source": {
+    "institution": "met",
+    "object_url": "https://www.metmuseum.org/art/collection/search/36000",
+    "image_url": "https://images.metmuseum.org/CRDImages/as/original/DP153851.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (Met Open Access: object isPublicDomain=true)",
+    "rights_evidence": "https://www.metmuseum.org/art/collection/search/36000"
+  },
+  "catalogue_title": "River landscape"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_136464_bimo",
+  "artwork_id": "cma_136464",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c380bdfc1357acca5083ec93984433fe066ef6f9e93af2b7f8732798d2a22974",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 13,
+  "max_new_tokens": 768,
+  "seconds": 16.3,
+  "peak_mem_gb": 7.18,
+  "answer": "这幅画描绘了一头水牛和一个人在树下，从线条、墨色层次和疏密安排上来看：\n\n1. **线条**：水牛的线条较为粗糙、流畅，而树干的线条则更为细腻、密集。\n2. **墨色层次**：水牛的墨色层次较浅，显得较为平滑，而树干的墨色层次更深，表现出立体感和纹理。\n3. **疏密安排**：水牛的体态和四肢显得较为松散，而树干的枝叶则显得更加紧密和细致。\n\n这些差异可能由于绘画风格、笔触和用墨方式的不同而产生。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:33:42"
+}

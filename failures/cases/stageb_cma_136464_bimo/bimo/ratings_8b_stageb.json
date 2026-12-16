@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_136464_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅笼统提到树干有转折起伏及深浅变化，未命中多项具体事实；将动物说成猪，并称动物墨色均匀、线条密集且树木枝叶较稀疏，与参考答案相悖。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "待评回答将画面主体动物误认为猪，且对墨色层次、疏密关系的判断与参考答案事实截然相反，未命中核心事实并产生明显幻觉。"
+  }
+}

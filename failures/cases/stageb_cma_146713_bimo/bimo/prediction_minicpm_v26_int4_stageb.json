@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_146713_bimo",
+  "artwork_id": "cma_146713",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "cc220691df3a1b70462ef9bca180e394aec4853d78db3f38826bb30154253da7",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 17.9,
+  "peak_mem_gb": 7.06,
+  "answer": "人物的衣纹用线较为流畅，线条轻盈，墨色由淡到浓，表现出衣物的层次感和质感。周围枝叶的用线较为粗重，墨色较浓，线条较为厚重，表现出竹子的挺拔和坚韧。岩石的用线则较为简练，墨色较淡，线条较为松散，表现出岩石的坚硬和自然的质感。这些用线和墨色的差异，使得画面层次分明，富有立体感和空间感。",
+  "error": "",
+  "ts_cst": "2026-11-29 08:54:27"
+}

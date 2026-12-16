@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_129859_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测确定断言水面“倒映着周围的景物”，原图目检右侧开阔水面为空白淡色、无任何景物倒影，属无据的具体画面事实断言（同 2B 线错安先例）；“远处山峰若隐若现”可作远峰淡墨的通用表述、不单独计；遗漏右侧水面方位、屋舍旁聚集人物、桃花源故事只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提及高耸山峰、林间屋舍及宁静意境，但未提右侧开阔水面、屋舍旁聚集的人物或馆方桃花源故事；“倒映周围景物”“远处山峰若隐若现”等细节缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "命中群峰高耸与林木掩映屋舍，但遗漏了右侧开阔水面、空地人物聚集以及馆方桃花源故事等核心事实。"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_145010_yixiang",
+  "artwork_id": "cma_145010",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "人物的神情、姿态及周围空间营造了怎样的氛围或意境？请结合具体画面依据提出合理解读，不必限定为一种解释。",
+  "split": "val",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1970.2",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1970.2/1970.2_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1970.2"
+  },
+  "catalogue_title": "Shakyamuni Emerging from the Mountains"
+}

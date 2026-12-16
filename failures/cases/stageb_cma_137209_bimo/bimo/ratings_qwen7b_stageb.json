@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137209_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言“大片留白占据了画面主要部分”，为参考未言明的具体比例断言（参考仅言左下及枝条之间大片留白，而右侧枝干及右下石块一带笔墨较密），属无据的具体归属；“轮廓线细长”为松散线形词不单独计。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到深浅墨迹、留白及空间层次，但未命中具体线条、枝干墨点、石块、小竹和留白位置等事实；“留白占画面主要部分”等说法无参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答皆为空泛套话，未结合画中枯木、石块、小竹及具体位置特征作答，必须事实绝大部分未命中。"
+  }
+}

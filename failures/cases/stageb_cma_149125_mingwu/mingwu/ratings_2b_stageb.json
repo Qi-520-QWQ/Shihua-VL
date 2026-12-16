@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149125_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "只提到鱼、眼睛、鳞片、鱼鳍及周围鱼群，未明确鲤鱼身份、位置朝向、弯曲姿态、水草和题材解读；“鱼卵”和相关生态解释无参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未明确认出鲤鱼及鱼藻题材、鲤跃龙门等核心解读，遗漏大量必须事实，且臆测了‘散落的鱼卵’与‘产卵场景’。"
+  }
+}

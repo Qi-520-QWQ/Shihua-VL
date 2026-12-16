@@ -1,0 +1,35 @@
+{
+  "id": "stageb_met_44632_yixiang",
+  "answer": "此为白描稿，并非设色成品。左侧马匹相互遮叠，可见低头贴近草丛的姿态，容易让人感到群聚相伴的亲近；右侧一匹马较独立地站着，则给人从容、安静的感觉。疏落的草木与较大的留空使这种疏密对照显得开阔而舒缓，既可理解为马群闲适共处的氛围，也可联想到相伴与独处并置的意境，不必将其限定为孤独的象征。",
+  "required_facts": [
+    "此件为白描稿。",
+    "此件不是设色成品。",
+    "左侧马匹相互遮叠。",
+    "左侧可见马匹低头贴近草丛。",
+    "右侧一匹马较独立地站立。",
+    "马匹周围可见疏落的草木。",
+    "画面有较大的留空。"
+  ],
+  "forbidden_claims": [
+    "此件是以浓重色彩绘成的设色成品。",
+    "左侧马匹彼此完全分离，没有遮叠。",
+    "右侧的马被左侧马群遮住。",
+    "右侧的马正在疾驰或跃起。",
+    "马匹周围布满密不透风的树林，画面几乎没有留空。",
+    "右侧独立站立的马确定象征作者的孤独，这是画面的唯一寓意。"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/44632",
+      "page": "Met 馆方页",
+      "quote": "This monumental scroll, a unique example of a Castiglione preparatory drawing, is the model for one of Castiglione's most famous paintings, the One Hundred Horses scroll preserved in the National Palace Museum, Taipei."
+    }
+  ],
+  "accepted_variants": [
+    "这是白描准备稿，而不是设色完成画。",
+    "左侧马匹彼此掩映，可见低头靠近草丛的姿态。",
+    "右侧的马较为独立地静立，与左侧群聚形成对照。",
+    "散布的草木与留空形成疏密相间的空间。",
+    "这种对照可以读出闲适宁静，也可以让人联想到群聚与独处并存。"
+  ]
+}

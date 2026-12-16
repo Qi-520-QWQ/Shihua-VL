@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_129859_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言“水面静谧如镜，倒映着周围的景色”，为参考未言明的具体画面特征（参考仅言右侧较开阔的水面），属无据的具体归属；遗漏右侧水面位置、屋舍旁人物聚集、桃花源故事只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 2,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到高耸山峰、林间屋舍及远离尘嚣的意境，但未说明右侧开阔水面、屋舍旁人物聚集或桃花源故事；“水面静谧如镜、倒映周围景色”缺乏参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "命中了群峰高耸和林间屋舍等部分事实，但遗漏了右侧开阔水面、空地人物聚集以及馆方桃花源故事背景等关键事实。"
+  }
+}

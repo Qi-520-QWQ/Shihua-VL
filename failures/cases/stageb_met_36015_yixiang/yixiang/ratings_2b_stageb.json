@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36015_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到展开翅膀与留白营造宁静，但漏掉倒悬、鸟足与上方斜杆垂链相连及孤寂、灵动与受限的张力；还编造自由翱翔、下方装饰物开花及相关象征。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答仅命中了羽翼展开和留白营造宁静感，但严重编造了鸟下方悬挂链条连接开花装饰物等画面细节，且未能识别出鸟头朝下倒悬与受束缚的张力。"
+  }
+}

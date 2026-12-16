@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_148671_yixiang",
+  "artwork_id": "cma_148671",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "人物的姿态、神情与周围水势共同营造了怎样的氛围或意境？请结合画面细节提出一种或多种合理解读，不必认定唯一的象征含义。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1976.13",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1976.13/1976.13_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1976.13"
+  },
+  "catalogue_title": "Zhongli Quan Crossing the Ocean"
+}

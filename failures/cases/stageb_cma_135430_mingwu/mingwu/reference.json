@@ -1,0 +1,69 @@
+{
+  "id": "stageb_cma_135430_mingwu",
+  "answer": "按原图排列，左幅的主要形象是近景中的虎，躯体厚重，低头舐爪，尾巴卷曲在前景。右幅的主要形象是龙，处于波涛与云雾层叠的背景中，较亮的龙首从暗处显出，细窄的身躯蜿蜒如蛇。二者并置为龙虎配对，可联系到阴阳对立而互补的观念。在原有禅宗语境中，这对画轴可能分列一幅中央图像的两侧，如观音菩萨像。",
+  "required_facts": [
+    "原图左幅的主要形象是虎。",
+    "虎以近景呈现。",
+    "虎的躯体显得厚重。",
+    "虎低头舐爪。",
+    "虎尾卷曲在前景。",
+    "原图右幅的主要形象是龙。",
+    "龙处于波涛与云雾层叠的背景中。",
+    "龙首较明亮。",
+    "龙首从较暗的部分显出。",
+    "龙的躯体细窄。",
+    "龙的躯体蜿蜒如蛇。",
+    "龙虎并置可联系到阴阳对立而互补的观念。",
+    "在原有禅宗语境中，这对画轴可能分列于中央图像两侧。",
+    "观音菩萨像是馆方举出的可能居中图像的例子。"
+  ],
+  "forbidden_claims": [
+    "原图左幅是龙，右幅是虎。",
+    "虎抬头咆哮而非低头舐爪。",
+    "虎尾平直地伸向远景。",
+    "龙身短粗而不蜿蜒。",
+    "龙虎只表示彼此冲突，不包含互补关系。",
+    "画中确定描绘的是东方青龙和西方白虎两位方位神。",
+    "这对画轴原来必定分列观音像两侧。",
+    "现图两幅之间画有观音菩萨像。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1958.427",
+      "page": "CMA 馆方页",
+      "quote": "By contrast, the close-up view of the tiger emphasizes its bulk."
+    },
+    {
+      "url": "https://clevelandart.org/art/1958.427",
+      "page": "CMA 馆方页",
+      "quote": "The tiger bends its head to lick its paw while its tail curls in the foreground."
+    },
+    {
+      "url": "https://clevelandart.org/art/1958.427",
+      "page": "CMA 馆方页",
+      "quote": "The dragon occupies a tiered background of waves and mist."
+    },
+    {
+      "url": "https://clevelandart.org/art/1958.427",
+      "page": "CMA 馆方页",
+      "quote": "Its luminous head emerges from the darker passages, and its narrow twisting body is serpent-like."
+    },
+    {
+      "url": "https://clevelandart.org/art/1958.427",
+      "page": "CMA 馆方页",
+      "quote": "The dragon and tiger are tied to the philosophical concept of yin and yang, which describes opposite but complementary forces."
+    },
+    {
+      "url": "https://clevelandart.org/art/1958.427",
+      "page": "CMA 馆方页",
+      "quote": "In their original Chan Buddhist context, this pair of scrolls likely flanked a central image, like the Bodhisattva Guanyin."
+    }
+  ],
+  "accepted_variants": [
+    "依图中排列，左边是近景的虎，右边是波涛云雾中的龙。",
+    "虎低头舔爪，尾巴在前景卷曲。",
+    "龙头较亮，从暗色中显露，身躯细窄曲折，呈蛇形。",
+    "龙虎配对可理解为阴阳相反相成、彼此互补。",
+    "在原来的禅宗语境里，两幅可能夹置于一幅中央图像两侧，观音菩萨像是馆方所举的例子。"
+  ]
+}

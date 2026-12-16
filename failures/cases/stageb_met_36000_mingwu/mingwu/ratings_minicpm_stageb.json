@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36000_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：模型断言屋顶有“翘角”；原图所见为单层临水亭榭、坡状屋顶且无明显翘角，参考答案亦明言具体屋顶类型无法仅凭画面确认——“翘角”为无据的具体细节断言；“小楼”亦误定建筑形制（单层亭榭非楼）；遗漏水阁/水榭、临水、树丛左侧与屋顶类型无法确认只扣strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "只概括了建筑在画面中间偏下及亭子可能性，未说明水阁/水榭、临水和树丛左侧等关键位置，也未承认具体屋顶类型无法确认；“小楼”和屋顶翘角缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "仅模糊答出位置偏下、柱架及可能为亭等部分细节，遗漏了明末清初、水阁/水榭、临水及无法仅凭画面确认具体屋顶类型等多数核心事实。"
+  }
+}

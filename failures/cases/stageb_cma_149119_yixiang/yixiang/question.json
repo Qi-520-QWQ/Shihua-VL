@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_149119_yixiang",
+  "artwork_id": "cma_149119",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "人物活动与屋舍布局共同营造了怎样的氛围或意境？请以画面中的具体细节支持你的解读，可以有多种合理解释。",
+  "split": "test",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1977.5",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1977.5/1977.5_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1977.5"
+  },
+  "catalogue_title": "Sericulture (The Process of Making Silk)"
+}

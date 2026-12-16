@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_167661_mingwu",
+  "artwork_id": "cma_167661",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "a36ba73ef0deeda4eb49ac25484e5e8f7b07a2ec535f4a7f924599b6f9d0ab81",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 13,
+  "max_new_tokens": 768,
+  "seconds": 17.9,
+  "peak_mem_gb": 7.16,
+  "answer": "这幅画展示了两侧画幅中主像下方的动物，它们分别是：\n\n1. 左侧：一只狮子。\n   - 位置：位于主像的下方，靠近左侧边缘。\n   - 可辨特征：狮子的头部和前爪。\n   - 图像传统：狮子在东亚文化中常被视为力量和保护的象征，常见于佛教题材的艺术作品中。\n\n2. 右侧：一只狮子。\n   - 位置：位于主像的下方，靠近右侧边缘。\n   - 可辨特征：狮子的头部和前爪。\n   - 图像传统：与左侧狮子相似，狮子在佛教艺术中也常作为护法神出现，象征力量和保护。\n\n这两只狮子指向了佛教图像中的护法形象，常见于描绘佛祖或菩萨的静谧场景中，以守护和保护。",
+  "error": "",
+  "ts_cst": "2026-11-19 10:28:43"
+}

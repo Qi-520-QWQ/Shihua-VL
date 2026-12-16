@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_167661_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未提及红绿衣饰、云气的淡赭灰黄及团曲层叠轮廓，也未说明起收笔和晕染无法判断；声称云气边缘模糊、主要为灰白色及集中于人物上方，均无参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答通篇泛泛而谈，完全未命中参考答案中的具体人物、色彩（红、绿、淡赭等）及云气弧线形态，且编造了具体部位特征，未能针对起收笔与晕染作恰当拒答。"
+  }
+}

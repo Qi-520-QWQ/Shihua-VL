@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_143274_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅提到左侧竖立，未命中侍者手持、深色细杆、顶端分叉/结节、无文字及无法确认锡杖等关键事实；将顶端编造为鸟形装饰并断言为如意，属幻觉。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅答出位于左侧和杆身笔直等粗略信息，未能准确指出手持人物、顶端细节及馆方未命名/无法确认为锡杖等事实，并臆造了鸟状装饰与如意形制。"
+  }
+}

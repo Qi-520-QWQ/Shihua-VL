@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_136668_mingwu",
+  "artwork_id": "cma_136668",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "请从画面人物所携的物件中选出一件可辨认的器物，说明它是什么、位于画面何处，并结合外形细节判断它指向何种传统或器物形制。",
+  "split": "val",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1961.206",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1961.206/1961.206_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1961.206"
+  },
+  "catalogue_title": "The Lantern Night Excursion of Zhong Kui"
+}

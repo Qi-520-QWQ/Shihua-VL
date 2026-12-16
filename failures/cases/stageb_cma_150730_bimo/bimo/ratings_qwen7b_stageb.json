@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_150730_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答仅提到水面浅淡稀疏等部分特征；树冠墨色深、山石轮廓转折及岩面短线等关键事实缺失，并将树木说成墨色较浅、山石说成线条粗重且误指局部，均无参考支持，也未说明细部起收和皴法无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "遗漏了长卷叙事方向及细节无法判断的说明，且将树木与山石的浓淡关系说反，仅命中水面清淡稀疏等少数要点。"
+  }
+}

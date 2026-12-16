@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_151005_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称鸟在“画面下方偏左”，与 A03 目检记录“151005 中上偏左喜鹊”不符，属具体位置错述。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提及枝叶线条细长、墨色较淡及留白形成虚实对比，但未说明鸟背翼浓墨成片、鸟身中部浅色斑块、叶痕细瘦、墨色深浅变化及馆方所述雨雾效果；将鸟的位置说成画面下方偏左，参考答案不支持。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "命中枝叶细长淡墨及与鸟浓墨对比等部分事实，但遗漏鸟身浅色斑块、具体空白方位（右侧与下方）、雨雾意境及对辨认不清细节的免责说明。"
+  }
+}

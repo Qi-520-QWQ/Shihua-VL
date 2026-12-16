@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36047_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称枝叶“墨色较为淡雅”，与参考“叶墨比部分竹竿、细枝更浓”方向相反；又断言枝叶“笔触湿润、湿润感和光泽”，与参考“实际运笔时的含水量无法判断”直接相背；遗漏狭长尖收、断续短线、点状墨痕、石腹淡墨、露白偏干只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答笼统描述枝叶细腻流畅、墨色淡雅、笔触湿润，与参考答案中竹叶狭长尖收、叶墨较浓、笔痕连续匀实不符，且编造了枝叶湿润光泽及石面粗犷厚重等不支持细节；未命中具体部位与石面断续露白等关键事实，仅在石面偏干一点上部分接近。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "回答多为泛泛空话，未结合具体部位说明笔触与墨色浓淡，遗漏了绝大部分必须事实且未能恰当指出用笔含水量无法判断。"
+  }
+}

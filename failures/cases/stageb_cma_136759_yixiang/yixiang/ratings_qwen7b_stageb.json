@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_136759_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到热闹有序、人物动作多样及树木带来的对照，但未命中儿童分群、模仿成人、配饰特点、构图连贯及饰石等事实，并编造打伞、跳舞、乐器、散步交谈和建筑方位等细节。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未识别出画面主体为儿童，漏掉了儿童分群、模仿成人、配饰各异、避免重叠、饰石等多数核心事实，且臆造了建筑框架与社会阶层生活等内容。"
+  }
+}

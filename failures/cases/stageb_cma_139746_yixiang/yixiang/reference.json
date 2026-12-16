@@ -1,0 +1,48 @@
+{
+  "id": "stageb_cma_139746_yixiang",
+  "answer": "右端画心中，竹枝与细长兰叶在岩石旁相映，周围留白使这组小景显得疏朗、清幽，也可引起幽独之感。结合馆方对母题的说明，竹的“弯而不折”可联想到正直、坚忍与忠诚，兰可联想到谦逊与学养，石则常被视为山岳的微型形态，因此三者相伴也可读作幽静中守持品格的意象。也可以不取德性寓意，只欣赏枝叶与岩石的形态对照，把空白理解为一种宁静的空间安排，而非唯一、确定的象征。",
+  "required_facts": [
+    "右端画心中的竹兰与岩石相邻。",
+    "右端画心中的兰叶细长。",
+    "右端画心的物象周围留有空白。",
+    "周围留白可支持清幽氛围的解读。",
+    "馆方将竹的弯而不折与正直联系起来。",
+    "馆方将竹的弯而不折与坚忍联系起来。",
+    "馆方将竹的弯而不折与忠诚联系起来。",
+    "馆方将兰与谦逊联系起来。",
+    "馆方将兰与学养气息联系起来。",
+    "石常被视为山岳的微型形态。"
+  ],
+  "forbidden_claims": [
+    "竹、石、兰位于长卷左端，右端只有题跋。",
+    "右端画心的背景被浓墨填满，没有留白。",
+    "竹在此象征软弱屈服与背叛。",
+    "兰在此象征傲慢与炫耀。",
+    "画中的岩石可以确定为泰山。",
+    "周围空白只能象征孤独，不能作清幽宁静的理解。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1963.515",
+      "page": "CMA 馆方页",
+      "quote": "Bamboo that bends but does not break stands for moral integrity, endurance, and loyalty."
+    },
+    {
+      "url": "https://clevelandart.org/art/1963.515",
+      "page": "CMA 馆方页",
+      "quote": "Wild, fragrant orchids that bloom in the shadow symbolize modesty and the aura of learnedness."
+    },
+    {
+      "url": "https://clevelandart.org/art/1963.515",
+      "page": "CMA 馆方页",
+      "quote": "Rocks are often considered to be miniature versions of mountains that form the universe."
+    }
+  ],
+  "accepted_variants": [
+    "竹、兰与石在右端相伴，周围空白可令人感到清静、疏朗，也略有幽独之意。",
+    "竹的弯而不折可寓正直、坚韧和忠诚。",
+    "兰可使人联想到谦逊及学养气息。",
+    "石往往被看作微缩的山岳。",
+    "也可不作德性象征解读，只谈枝叶与岩石的相映，以及留白形成的安静空间感。"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149390_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 2,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答命中衣褶线条简洁均匀、转折柔和、题字在上方且有较大留白等事实，但缺少用笔迅速、局部衣角较尖折转、面部线比衣褶更细更浅淡、面部细小转折无法判断及上下呼应等要点，并编造了面部表情宁静、突出题字内容等参考答案不支持的内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "命中了题字在上、粗细均匀、转折柔和等部分事实，但遗漏了用笔迅速、局部尖折、五官线条比衣褶更细更淡及上下呼应，且未对面部无法辨明处进行合refusal，存在主观编造。"
+  }
+}

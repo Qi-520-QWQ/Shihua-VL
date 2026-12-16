@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_130497_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到疏密、留白营造空旷感，但未命中横向游动、浓墨石块、水域边界及遗民寓意，且编造鱼游动方向各异、云间穿梭和鱼群密集等细节。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答未命中绝大部分必须事实（如横向游动、浓墨石块、遗民象征等），且严重编造了云间穿梭、云雾及鱼儿密集等画面内容。"
+  }
+}

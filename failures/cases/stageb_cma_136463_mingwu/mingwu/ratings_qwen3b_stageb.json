@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_136463_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "将白菜误认作菊花并错置位置，且编造菊花象征长寿、高洁及菊花茶酒等关联，未命中关键事实。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答将植物完全误判为菊花并错误描述其位置与物产关联，未命中任何必须事实且含有严重编造。"
+  }
+}

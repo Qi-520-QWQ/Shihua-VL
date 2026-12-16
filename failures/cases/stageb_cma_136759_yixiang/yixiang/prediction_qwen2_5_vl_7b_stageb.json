@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_136759_yixiang",
+  "artwork_id": "cma_136759",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "edbefbc60be9f1381a22f1c1f9a1fd2e33e64bf4c7d1280be15290e3da0b3cfc",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4992,
+  "max_new_tokens": 768,
+  "seconds": 34.0,
+  "peak_mem_gb": 9.72,
+  "answer": "这幅画给人一种热闹而有序的氛围。画面中的人物分布密集但不杂乱，许多人在活动，如打伞、跳舞等，显示出一种节日的气氛。背景中的建筑和树木则为场景增添了宁静与自然的气息，形成对比，使得画面更加生动。具体来说，左侧的建筑和右侧的树木为画面提供了稳定的框架，而中间活跃的人群则充满活力，两者相得益彰。\n\n从另一个角度看，画面中人物的互动和动作多样，可能象征着社会的和谐与繁荣。例如，一些人手持乐器，可能在进行某种表演或庆祝活动，而另一些人则在悠闲地散步或交谈，展现了不同层次的社会生活。这种多样性和互动性共同营造出一种充满生机和活力的氛围。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:24:07"
+}

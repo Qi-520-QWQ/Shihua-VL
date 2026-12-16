@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_145907_mingwu",
+  "artwork_id": "cma_145907",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "460cd3b4fa68264810b404a5eca5cfd46d08b63f7d9bf10928de56c9a6da70a5",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 11,
+  "max_new_tokens": 768,
+  "seconds": 53.1,
+  "peak_mem_gb": 12.75,
+  "answer": "这幅画中的轮廓凹凸、体量较大的物象是一块岩石。岩石位于画面的中下部，形态细节包括其不规则的轮廓和明显的凹凸起伏。岩石周围有竹子、植物和几只鸟，营造出一种自然、宁静的氛围。\n\n这些特征可能指向中国园林中的假山造景传统。假山在园林中不仅起到装饰作用，还象征着自然山水的意境，强调人与自然的和谐。通过这种造景形式，画家表达了对自然山水的向往和追求，同时也体现了文人画中的“可居可游”理念。",
+  "error": "",
+  "ts_cst": "2026-11-22 08:21:43"
+}

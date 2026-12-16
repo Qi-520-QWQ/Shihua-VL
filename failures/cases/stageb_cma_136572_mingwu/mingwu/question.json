@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_136572_mingwu",
+  "artwork_id": "cma_136572",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画中人物身后相套的圆形与尖顶形轮廓是什么？请指出其在画面中的具体位置，并说明这种组合可能指向何种造像传统或形制。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1961.135",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1961.135/1961.135_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1961.135"
+  },
+  "catalogue_title": "Amitābha Triad"
+}

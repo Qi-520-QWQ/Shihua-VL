@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_132308_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测确定断言“题跋和印章分布在画卷的各个部分，包括画卷的上方、下方和侧面”，与参考“长段诗文题跋接续在画心左侧”直接矛盾；另确定断言“画卷两侧有明显的装裱边，边缘有装饰性线条”，为参考未言明的具体装裱事实，无据。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "回答仅笼统称为长卷/卷轴，未命中画心在右、大字题名在画心右侧并视为引首、诗文题跋在画心左侧构成拖尾、竖行排列、诗书画结合等关键事实，且编造了题跋印章分布及装裱边等参考答案不支持的内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "回答多为空泛套话，未能指出引首、画心位置、拖尾以及诗书画合璧等具体形制与装裱细节。"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_143462_yixiang",
+  "artwork_id": "cma_143462",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "花叶姿态与两组花卉之间的空白给你怎样的氛围或意境感受？请结合至少两处画面细节阐释你的理解，不必认定唯一寓意。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1967.36",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1967.36/1967.36_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1967.36"
+  },
+  "catalogue_title": "Ink Flowers"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "stageb_met_36095_bimo",
+  "artwork_id": "met_36095",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "0e11c992f7cef8be79cf849f50d59893d65ac89d0868d65021124d2ec8541022",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 11,
+  "max_new_tokens": 768,
+  "seconds": 13.1,
+  "peak_mem_gb": 6.73,
+  "answer": "左侧树冠：笔触较为密集，墨色较浓，轮廓线条分明，细节描绘较为细致，如树枝的纹理和树叶的层次感。\n\n右侧山坡：笔触较为稀疏，墨色较淡，轮廓线条较为柔和，细节描绘不如左侧清晰，整体显得较为模糊。\n\n异同：左侧树冠的笔触和墨色较为浓重，细节丰富，而右侧山坡的笔触和墨色较为稀疏，整体轮廓较为柔和，细节处理不如左侧精细。",
+  "error": "",
+  "ts_cst": "2026-11-19 10:33:45"
+}

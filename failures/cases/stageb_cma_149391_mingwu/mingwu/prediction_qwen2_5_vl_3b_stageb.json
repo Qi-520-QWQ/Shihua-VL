@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149391_mingwu",
+  "artwork_id": "cma_149391",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "7512018ec2b690b43f2b4342b75aa2f042e7098070466f91b98df99a93d39589",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4960,
+  "max_new_tokens": 768,
+  "seconds": 36.1,
+  "peak_mem_gb": 10.08,
+  "answer": "画中人物头部外侧的独立轮廓表现了头光。这一细节位于画作的上部中央位置。头光是佛教艺术中常见的元素，通常用于突出佛像或菩萨的形象，象征着神圣和庄严。这种设计在印度佛教艺术中尤为常见，后来被广泛应用于东亚佛教艺术中，如日本、韩国和中国的佛教雕塑和绘画作品中。",
+  "error": "",
+  "ts_cst": "2026-12-10 11:08:40"
+}

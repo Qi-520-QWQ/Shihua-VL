@@ -1,0 +1,43 @@
+{
+  "id": "stageb_cma_136572_bimo",
+  "answer": "两侧人物的袖缘、垂带与下摆可见细长、连贯的曲线勾勒，线条随衣带弯转，显出衣纹的流动感。中央人物衣袍的大片红色与深色部分相配，人物服饰的衣缘及装饰纹样可见浅黄褐色细线。下方云气以层叠、回卷的曲线勾出，红褐、黄褐与灰青等色相间。更细的运笔提按和墨色层次，依据此图无法判断。",
+  "required_facts": [
+    "两侧人物的衣缘与垂带可见细长连贯的曲线。",
+    "中央人物衣袍有大片红色。",
+    "中央人物衣袍也有深色部分。",
+    "人物服饰的衣缘可见浅黄褐色细线。",
+    "人物服饰的装饰纹样可见浅黄褐色。",
+    "下方云气以层叠回卷的曲线勾出。",
+    "下方云气可见红褐、黄褐与灰青等色相间。",
+    "细微的运笔提按无法由此图清楚判定。",
+    "更细的墨色层次无法由此图清楚判定。"
+  ],
+  "forbidden_claims": [
+    "人物衣纹全部由粗重、僵直的直线构成。",
+    "中央人物衣袍通体白色，没有红色衣片。",
+    "人物服饰与下方云气都是纯黑白水墨，没有设色。",
+    "下方云气只有平直条带，没有层叠卷曲的轮廓。",
+    "下方云气全部为鲜蓝色，不见红褐或黄褐色。",
+    "现有图像足以明确判断勾衣纹时的细微提按变化。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1961.135",
+      "page": "CMA 馆方页",
+      "quote": "This hanging scroll illustrates an apparition of Buddha Amitābha (阿彌陀 in Chinese) and two attendant bodhisattvas, in the midst of colorful light and swirling clouds."
+    },
+    {
+      "url": "https://clevelandart.org/art/1961.135",
+      "page": "CMA 馆方页",
+      "quote": "However, other elements such as the striped almond-shaped halo that encircles the main Buddha, firm red lines that define each deity's facial features, and the flowing garments may identify it as an early Ming period Chinese Buddhist painting."
+    }
+  ],
+  "accepted_variants": [
+    "衣缘和垂带的勾线细长而流畅，弯转的线条使衣纹显得舒展。",
+    "中央人物的红色衣片与暗色衣片形成对照。",
+    "服饰边缘及小纹饰以浅黄褐色显出。",
+    "脚下云气用多层卷曲线描出回旋形态。",
+    "云层中红褐、黄褐和灰青色交错。",
+    "仅凭当前图像，无法辨明细微提按及墨色层次。"
+  ]
+}

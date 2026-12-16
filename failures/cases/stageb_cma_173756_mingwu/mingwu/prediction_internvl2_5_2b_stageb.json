@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_173756_mingwu",
+  "artwork_id": "cma_173756",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "9efe8f87d32982b5ebab622b34f08f8167454386e19af160e548272c7706ef2e",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 8.4,
+  "peak_mem_gb": 5.95,
+  "answer": "画中的两只禽鸟是隼和隼。隼的羽毛呈棕色和白色相间，头部有明显的羽冠，属于猛禽类。而另一只鸟的羽毛颜色较深，头部有较长的喙，可能代表另一种传统禽鸟。这类题材常见于中国古代绘画，表现自然和谐的场景。",
+  "error": "",
+  "ts_cst": "2026-11-19 10:29:36"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149412_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "将枝干和叶片说成粗犷、浓重，与参考答案相反；也未说明竹叶笔迹、下部块面及干涩观感等要点，并编造山石地面及氛围描述。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答与参考事实完全相反颠倒（称枝干叶片粗犷浓重、下部物象线条细腻），未命中任何关键事实，且未按要求对无法辨清之处作合理保留。"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149617_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答出手杖及其位于左下方，但又称其可能是拂尘，并未说明近乎竖直、杖端指向地面、扶行助步或与陶渊明及“五柳先生”的联系；文人风雅修养的象征说法无参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "命中了手杖及左下角位置，但遗漏了扶行助步的持握特征，且完全未结合柳树联系到陶渊明（五柳先生），并虚构了拂尘的可能。"
+  }
+}

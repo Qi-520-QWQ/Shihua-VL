@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137205_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测确定断言屋顶为“平顶”、支撑“通过横梁相连”，均为参考未言明的具体形制特征（参考仅言屋顶沿廊道连续展开、廊段转折处相接），属无据的具体事实断言；“廊”的辨认大致相合，遗漏折转方向与跨水不确定性只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅指出位于下方偏左，未命中折转方向、连续屋顶、转折相接等关键事实；将屋顶说成平顶并称横梁相连缺乏依据，未讨论曲廊/廊桥及跨水不确定性。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "回答仅指出了画面下方位置及立柱支撑的廊，遗漏了向右下折转、柱间开敞、曲廊/廊桥形制以及无法确定是否跨水等大部分关键事实。"
+  }
+}

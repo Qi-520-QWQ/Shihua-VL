@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_151540_bimo",
+  "artwork_id": "cma_151540",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "70dc9620f21acdc6397e657910bc82dc66bbf7f3af03645e1b7ddb9be4f4ba3f",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5040,
+  "max_new_tokens": 768,
+  "seconds": 65.2,
+  "peak_mem_gb": 10.2,
+  "answer": "人物衣纹与树木枝叶的线条、墨色各有以下可见特点：\n\n1. **人物衣纹**：\n   - 人物的衣纹线条流畅，表现出衣服的褶皱和质感。\n   - 衣服的颜色主要是深色，如黑色或深灰色，细节部分使用了淡墨来表现衣物的层次感。\n\n2. **树木枝叶**：\n   - 树木的枝叶线条简洁，以粗细不一的线条勾勒出树干和树枝。\n   - 枝叶的墨色较为浓重，显示出树叶的浓密和生机勃勃的特点。\n\n3. **不确定性的说明**：\n   - 由于图像的分辨率和角度限制，某些细节可能难以辨认，因此在描述时会注明“无法判断”。\n\n这些特征共同构成了画面中的人物和树木的生动形象。",
+  "error": "",
+  "ts_cst": "2026-12-10 11:42:00"
+}

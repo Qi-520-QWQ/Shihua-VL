@@ -1,0 +1,35 @@
+{
+  "id": "stageb_cma_151005_mingwu",
+  "answer": "画中长尾、身带浅色斑块的禽鸟是喜鹊，位于画面中上部偏左，栖在斜向右下延伸的细枝上。辨认线索是修长的尾羽和深色羽体上的浅色斑块。周围细长下垂的柳枝柳叶与喜鹊相配，构成传统花鸟画中的柳枝喜鹊题材。",
+  "required_facts": [
+    "画中禽鸟是喜鹊。",
+    "喜鹊位于画面中上部偏左。",
+    "喜鹊栖在斜向右下延伸的细枝上。",
+    "喜鹊的尾羽修长。",
+    "喜鹊的羽体呈深色。",
+    "喜鹊身上可见浅色斑块。",
+    "周围枝叶为柳树的枝叶。",
+    "喜鹊与柳枝的组合属于传统花鸟画题材。"
+  ],
+  "forbidden_claims": [
+    "画中长尾禽鸟是孔雀。",
+    "画面中有两只喜鹊。",
+    "喜鹊位于画面右下角。",
+    "喜鹊站在地面上。",
+    "周围枝叶是竹枝竹叶。",
+    "此画属于人物画而非花鸟画。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1982.53",
+      "page": "CMA 馆方页",
+      "quote": "The *Willow and Magpie* is the product of a mindset that combines knowledgeable observation of birds in general and magpies in particular with an image-making process using a sophisticated ink technique to suggest the nature of the bird, the general characteristics of willow, and the visual effect of rain and mist."
+    }
+  ],
+  "accepted_variants": [
+    "画中的长尾鸟是喜鹊，也可简称鹊。",
+    "喜鹊位于画幅左侧的中上段，栖于斜枝上。",
+    "长尾及深色羽体与浅色羽斑的对比，是可见的辨认依据。",
+    "柳枝与喜鹊构成柳鹊题材的花鸟画。"
+  ]
+}

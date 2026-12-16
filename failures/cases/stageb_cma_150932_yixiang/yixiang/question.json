@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_150932_yixiang",
+  "artwork_id": "cma_150932",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "山体的显隐、大片空阔区域与细小物象的尺度关系，可能营造怎样的氛围或意境？请结合至少两处画面细节阐释你的理解，允许不同的合理解读。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1982.34",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1982.34/1982.34_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1982.34"
+  },
+  "catalogue_title": "Landscape Ink-Play"
+}

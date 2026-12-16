@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_145010_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "虽提到面部线条细腻、衣纹较淡，但误称面部笔触较重且墨色较浓，且未指出眉眼局部较深、衣缘及主要衣褶较宽较深和衣纹浓淡粗细变化；这些判断与参考答案不符。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答将面部与衣纹的墨色浓淡关系完全颠倒（错称面部墨色较浓、衣纹墨色较淡），违背事实且未命中核心要点。"
+  }
+}

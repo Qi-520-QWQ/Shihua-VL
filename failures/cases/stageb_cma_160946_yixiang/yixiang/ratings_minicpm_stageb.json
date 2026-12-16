@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_160946_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称动物“悠闲行走”，与参考左牛相抵、右牛涉溪的动作相悖，动作描述错误。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "回答只泛泛提到树木伸展、大片疏空和动物悠闲行走，未命中左幅两牛低头相斗、右幅水牛共同涉溪、牛体庞大、强大力量、田园景观等关键事实，且将动物姿态误读为悠闲行走，属于编造/错误描述。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答过于笼统套话，仅提及树木伸展、大片疏空和田园意境，完全遗漏了左幅两牛相斗、右幅水牛涉溪以及牛体庞大强劲等核心画面事实。"
+  }
+}

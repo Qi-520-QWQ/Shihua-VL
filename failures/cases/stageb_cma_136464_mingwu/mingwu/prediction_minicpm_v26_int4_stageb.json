@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_136464_mingwu",
+  "artwork_id": "cma_136464",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c380bdfc1357acca5083ec93984433fe066ef6f9e93af2b7f8732798d2a22974",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 20.1,
+  "peak_mem_gb": 7.15,
+  "answer": "画面中较大的动物是一头猪，位于画面的左侧，正在行走。较小的动物是一只狗，位于画面的右侧，靠近树下的人物。这些动物与人物的互动，以及它们的自然环境，暗示了一个田园生活的场景，可能描绘了农耕社会中常见的日常活动，如放牧和与动物的互动。这种场景在传统中国艺术中很常见，反映了对自然和乡村生活的欣赏。",
+  "error": "",
+  "ts_cst": "2026-11-27 04:53:27"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "stageb_cma_147927_yixiang",
+  "answer": "人物独自站在画幅下部，左手持钵、右手执杖，面带平和慈笑，姿态显得安定端正。周围尤其上方的大面积空阔背景使人物更显突出，与安定的站姿相配，可营造清静、庄重的氛围。慈和的笑意又可带来温厚、亲近的感受，因此不必把这种空阔与独处仅仅解读为孤苦悲伤。",
+  "required_facts": [
+    "画中仅有一名人物。",
+    "人物呈站立姿态。",
+    "人物位于画幅下部。",
+    "人物左手持钵。",
+    "人物右手执杖。",
+    "人物面带平和慈笑。",
+    "人物周围及上方有大面积空阔背景。",
+    "安定站姿与空阔背景可营造清静庄重的氛围。",
+    "慈和笑意可带来温厚亲近的感受。"
+  ],
+  "forbidden_claims": [
+    "人物盘腿坐在山石上。",
+    "人物左手持杖、右手持钵。",
+    "人物面带愤怒的表情。",
+    "画面中有多人围聚，呈现喧闹场面。",
+    "人物周围布满密集的山石、林木与寺院。",
+    "大片空阔背景唯一表达了人物的孤苦与绝望。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1974.29",
+      "page": "CMA 馆方页",
+      "quote": "Monk Yuanzhao, with the honorific title Dazhi Lüshi, Great Wisdom Master of Vinaya, is depicted here as an itinerant monk, holding his alms bowl in the left and staff in the right."
+    },
+    {
+      "url": "https://clevelandart.org/art/1974.29",
+      "page": "CMA 馆方页",
+      "quote": "A master of the Lü sect of Buddhism, with a calm benevolent smile on his face, Yuanzhao was active on Mount Tiantai and in Hangzhou."
+    }
+  ],
+  "accepted_variants": [
+    "僧人独自立于画面偏下方。",
+    "人物左手托钵，右手持杖。",
+    "人物神情平静而慈和，站姿安稳。",
+    "疏空的背景与安定的站姿相互衬托，可呈现清寂、肃穆的意境。",
+    "面上的慈笑可令庄重的画面带有温和亲切之感，空阔不必等于悲苦。"
+  ]
+}

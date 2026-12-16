@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_152556_mingwu",
+  "artwork_id": "cma_152556",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "dda1ce2be5e5cfe1c6187543e217f7ef9870570ad74072e9b988e21546e3d22f",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 10,
+  "max_new_tokens": 768,
+  "seconds": 11.0,
+  "peak_mem_gb": 6.53,
+  "answer": "画中开浅色花的植物是梅花。梅花常在冬季开放，其特点是花形小巧，花蕾细瘦，枝态孤傲，这些特征符合画中梅花的状态。梅花在传统中国绘画中常关联于高洁、坚韧的精神象征，常见于表现清高、孤傲的题材。",
+  "error": "",
+  "ts_cst": "2026-11-19 08:32:59"
+}

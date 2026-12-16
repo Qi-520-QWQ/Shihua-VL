@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_138688_bimo",
+  "artwork_id": "cma_138688",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "人物衣纹、树干与坡岸在线条粗细及墨色、设色浓淡上有哪些可见差异？请举局部细节说明，辨不清的部分可答“无法判断”。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1963.102",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1963.102/1963.102_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1963.102"
+  },
+  "catalogue_title": "Zhao Mengfu Writing the Heart (Hridaya) Sutra in Exchange for Tea"
+}

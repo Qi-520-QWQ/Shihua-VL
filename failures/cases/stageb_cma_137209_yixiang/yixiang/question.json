@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_137209_yixiang",
+  "artwork_id": "cma_137209",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "曲折的物象轮廓与大片空白带来怎样的氛围或意境？请结合具体画面细节作答，可提出多种有依据的解读。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1962.157.6",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1962.157.6/1962.157.6_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1962.157.6"
+  },
+  "catalogue_title": "Landscapes in Various Styles after Old Masters"
+}

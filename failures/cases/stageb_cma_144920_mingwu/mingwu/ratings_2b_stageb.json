@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_144920_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "只提到宽袍及可能的僧侣身份等少量相关内容，未说明两人的具体位置、头部差异、右者披裹衣褶及对应许询与支遁；跪地、半跪、官员、官府等说法均无参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答未说明人物具体位置与相对高低关系，未能指出右侧人物似剃发的核心差异，且臆造了跪地/半跪姿态及官员身份与帽子，事实命中极少且存在明显编造。"
+  }
+}

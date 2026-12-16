@@ -1,0 +1,39 @@
+{
+  "id": "stageb_met_35994_mingwu",
+  "answer": "这幅明末扇面中，水域里的细长物象是一叶小渔舟，位于画面中部偏右、岸边树丛右侧的水面。舟身轮廓狭长、低平，舟上偏左可见一名坐姿渔翁，可辨为载渔人的小型扁舟。结合馆方说明，这一舟一人的形象可理解为孤渔翁静坐水上、自觉离群并潜心修身的中国画经典母题。",
+  "required_facts": [
+    "水域中的细长物象是小渔舟。",
+    "小舟位于画面中部偏右的水面。",
+    "小舟位于岸边树丛右侧。",
+    "舟身轮廓狭长。",
+    "舟身低平。",
+    "舟上只有一名渔翁。",
+    "渔翁位于舟身偏左处。",
+    "渔翁呈坐姿。",
+    "馆方将孤渔翁静坐水上的形象称为中国画的经典主题。",
+    "馆方描述渔翁自觉远离社会。",
+    "馆方描述渔翁转向潜心修身。"
+  ],
+  "forbidden_claims": [
+    "细长物象是一段浮木。",
+    "细长物象是一座连接两岸的桥梁。",
+    "小舟位于扇面左侧水域。",
+    "舟上有两名站立的渔人。",
+    "舟上小形象是一只水鸟。",
+    "画中渔翁可确定为姜太公。"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/35994",
+      "page": "Met 馆方页",
+      "quote": "In this lyrical painting, Qi has presented a classic theme in Chinese painting: a lone fisherman who sits contemplatively on the water, having consciously decided to turn away from society toward the quiet work of self-cultivation."
+    }
+  ],
+  "accepted_variants": [
+    "一叶扁舟、小舟或小渔船。",
+    "位于扇面中右部、岸树右方的水域。",
+    "船体细长而低平。",
+    "舟上左部坐着一位渔人。",
+    "孤渔翁水上静坐、离群修身的经典绘画母题。"
+  ]
+}

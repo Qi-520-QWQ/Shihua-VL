@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_151540_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "只泛泛描述了宁静氛围，未命中抚琴者、听者及侍童的正确位置，也未提松荫、炉烟或知音解读；将人物说成老者思考休息、中间人物可能交谈、画有竹子等缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未能识别出核心的抚琴与听琴主题及知音典故，且错误描述了人物位置、姿态和竹子等不存在的细节。"
+  }
+}

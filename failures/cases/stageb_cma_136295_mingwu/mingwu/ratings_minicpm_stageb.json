@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_136295_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测将所问细长物件答为“马勒”，与必须事实“牵马用的缰绳”直接相悖；“皮革或金属制成”“与骑手相连”亦无依据；遗漏画面右半部、深色马、红衣马夫、绳身下垂呈弧线等具体定位只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "虽提到马头与缰绳相连，但将物件称为马勒并补充皮革或金属材质、骑手连接等无依据细节，且未指出画面具体位置及弯垂形态。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "误将物件主体答为马勒而非缰绳，且完全遗漏画面右半部、深色马、红衣马夫以及绳身下垂呈弧线等具体画面定位事实。"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_146713_bimo",
+  "artwork_id": "cma_146713",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "cc220691df3a1b70462ef9bca180e394aec4853d78db3f38826bb30154253da7",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 11,
+  "max_new_tokens": 768,
+  "seconds": 73.2,
+  "peak_mem_gb": 12.74,
+  "answer": "这幅画中的衣纹、枝叶和岩石在用线和墨色上存在明显差异。\n\n1. **衣纹**：衣纹部分线条较为细腻，墨色较淡，显得柔和流畅。衣纹的线条较为纤细，表现出衣物的轻盈和柔软。\n\n2. **周围枝叶**：枝叶部分线条较为粗重，墨色较浓，显得有力而生动。枝叶的线条较为粗壮，表现出竹子的坚韧和挺拔。\n\n3. **岩石**：岩石部分线条较为粗重，墨色较浓，显得坚硬而稳重。岩石的线条较为粗壮，表现出岩石的坚硬和稳重。\n\n这些差异使得画面中的不同元素在视觉上具有明显的层次感，衣纹的柔和与枝叶、岩石的刚劲形成对比，增强了画面的立体感和生动性。",
+  "error": "",
+  "ts_cst": "2026-11-22 08:27:28"
+}

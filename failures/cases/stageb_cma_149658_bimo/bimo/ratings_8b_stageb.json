@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149658_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言山石“线条粗重”与参考答案“细线较密”直接相悖；断言“高处墨色较深”与“上部部分山形较淡”直接相悖，均为与参考答案矛盾的具体事实断言。遗漏浅白水带、疏淡细曲线、下部大石清楚与水道串联层次只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答泛泛描述山石线条粗重、墨色浓重且高处更浓，未命中细线较密、灰墨较水流深、浅白水带、疏淡细曲线、下部大石清楚、上部山形偏淡、水道串联层次等关键事实，并含参考答案不支持的高处/边缘墨色更深及粗重笔触等编造性描述。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "仅命中了山石墨深线密、水流墨淡线疏及对比显厚重等宏观事实，遗漏了水流呈蜿蜒浅白带、下部大石较清晰上部山形较淡，以及曲折水道串联前后空间层次等关键事实。"
+  }
+}

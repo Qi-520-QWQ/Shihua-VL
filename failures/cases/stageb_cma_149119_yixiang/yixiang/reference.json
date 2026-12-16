@@ -1,0 +1,29 @@
+{
+  "id": "stageb_cma_149119_yixiang",
+  "answer": "画中人物成组在屋内从事蚕织劳作，敞开的屋舍将几处劳作场景并置在同一屋顶之下，让各处活动同时可见。人物活动与这种空间安排相结合，可读出忙碌而有条理的劳动日常。也可以把它理解为对普通生产生活的平实呈现，感受到朴素、平和的生活气息。",
+  "required_facts": [
+    "画中人物成组在屋内从事蚕织劳作。",
+    "数处蚕织场景被并置在敞开结构的同一屋顶下。",
+    "人物活动与屋舍布局可被解读为忙碌而有条理的劳动日常。",
+    "这一场景也可给人朴素、平和的生活感受。"
+  ],
+  "forbidden_claims": [
+    "画中人物都在屋外宴饮赏乐，没有蚕织劳作。",
+    "屋舍四壁封闭，室内人物的活动完全不可见。",
+    "每处蚕织场景都置于独立的封闭房屋中，没有在同一屋顶下并置。",
+    "画中人物正在战斗或逃难，直接表现北方战乱。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1977.5",
+      "page": "CMA 馆方页",
+      "quote": "However, in the Cleveland painting the artist groups several scenes of sericulture together under the roof of an open structure."
+    }
+  ],
+  "accepted_variants": [
+    "人物群像在屋内从事蚕织劳动。",
+    "敞开式屋舍将多处蚕织活动并置在一处屋檐下。",
+    "可读为忙而有序的日常劳作景象。",
+    "也可理解为朴实、平和的劳动生活图景。"
+  ]
+}

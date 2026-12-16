@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_143274_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言人物衣纹“纤细且均匀”，与参考相矛盾（衣身细淡线较疏，领口与部分衣缘有较粗较浓墨线），属对线条变化的确定性否定。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "答出人物线条较细、树木线条较粗且有变化，但误称人物衣纹均匀，且未说明衣纹多数较淡、衣身疏密、领缘浓墨及树干纹理密集、墨色深浅和左上块状墨迹。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "仅指出了衣纹纤细与树木线条有变化，遗漏了墨色浓淡对比、线条疏密对比、领口重墨及枝叶块状墨迹等多项必须事实。"
+  }
+}

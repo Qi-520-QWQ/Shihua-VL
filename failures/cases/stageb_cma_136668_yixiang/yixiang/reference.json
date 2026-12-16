@@ -1,0 +1,45 @@
+{
+  "id": "stageb_cma_136668_yixiang",
+  "answer": "自右向左展开的行列中，击鼓、举石、倒立等夸张姿态与卷末钟馗举手指挥的动作相呼应，可能营造出热闹、戏谑的出游氛围。人物周围较多的留白把各人的动作和行列关系衬托得更醒目，也可能使热闹中带有空旷、幽异的意味。结合馆方所述扮鬼游街、驱邪迎春的新年习俗，这些怪诞表演也可理解为民俗节庆的一部分，而不必仅看成恐怖场景。",
+  "required_facts": [
+    "人物行列自右向左展开。",
+    "队伍中有人击鼓。",
+    "队伍中有人举起大石。",
+    "队伍中有人倒立。",
+    "钟馗位于卷末。",
+    "钟馗举手指挥。",
+    "人物周围有较多留白。",
+    "馆方将扮鬼游街说明为新年习俗。",
+    "馆方所述游街习俗意在驱邪。",
+    "馆方所述游街习俗意在迎春。"
+  ],
+  "forbidden_claims": [
+    "人物行列按自左向右的顺序展开。",
+    "钟馗位于行列右端，亲自击鼓领队。",
+    "所有人物都静坐不动，没有杂耍表演。",
+    "人物周围画满密集的山林与楼阁，几乎没有留白。",
+    "画面只能理解为真实恶鬼围攻钟馗，与节庆游街毫无关系。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1961.206",
+      "page": "CMA 馆方页",
+      "quote": "From right to left, a demonic figure leads the procession and beats a drum; another lifts a large rock; one stands on his hands trying to drink; one balances a jar on his elbow; three hold and wield weapons; one carries a folded chair covered by a cow's skin; another holds Zhong Kui's qin (zither), books, brush, and inkstone."
+    },
+    {
+      "url": "https://clevelandart.org/art/1961.206",
+      "page": "CMA 馆方页",
+      "quote": "At the end of the scroll, two figures offer a cup and bottle of wine to Zhong Kui, who lifts his hand in command."
+    },
+    {
+      "url": "https://clevelandart.org/art/1961.206",
+      "page": "CMA 馆方页",
+      "quote": "In fact, a New Year custom in cities of southeast China had the poor, disguised as demons, process through the streets and play their tricks to clear households of evil spirits and welcome the spring."
+    }
+  ],
+  "accepted_variants": [
+    "由右向左铺开的队列中，击鼓、举石和倒立的表演与钟馗抬手发令相呼应，可读出喧闹、诙谐的气氛。",
+    "人物周围的留白突出了各自的姿态，也可带来空旷、幽异的感受。",
+    "依据扮鬼游街、驱邪迎春的新年习俗，可将怪诞的场面理解为民俗庆典，而不只是恐怖的鬼怪场景。"
+  ]
+}

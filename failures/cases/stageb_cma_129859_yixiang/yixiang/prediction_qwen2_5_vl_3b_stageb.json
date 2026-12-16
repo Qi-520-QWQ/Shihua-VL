@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_129859_yixiang",
+  "artwork_id": "cma_129859",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c44596d63a94ff04e42949579cabe8270d802b42089c06051b62a6a04674543a",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4896,
+  "max_new_tokens": 768,
+  "seconds": 22.2,
+  "peak_mem_gb": 10.86,
+  "answer": "这幅画描绘了一幅宁静而幽美的山水景色。画面中，高耸入云的山峰挺拔而峻峭，给人一种壮丽的感觉。山间隐约可见几座小屋，它们被茂密的树木环绕，显得十分幽静。这些小屋可能是古代的隐士居所或是修行者的小院，增添了画面的神秘感。\n\n水面上有一艘小船，似乎在缓缓行驶，给整个画面增添了一种动态感。船上的帆影在水中轻轻摇曳，仿佛在诉说着一段古老的故事。远处的山峦连绵起伏，云雾缭绕，给人一种超脱尘世的感觉。\n\n总体来说，这幅画营造出一种远离喧嚣、回归自然的意境。山峰的高大、树林的茂密、小屋的静谧以及水中的小船，共同构成了一幅宁静致远的画面，让人感受到大自然的美丽与和谐。",
+  "error": "",
+  "ts_cst": "2026-12-02 11:21:37"
+}

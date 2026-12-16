@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_35994_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：模型称细小形象“可能是人物或动物”，参考已明言舟中渔人，动物之说属错认；又称画面强调“自然的伟大与人类的渺小”、引发“生命意义的思考”，均无参考依据；遗漏明末、左密右疏与馆方避世修身主题只扣strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到树岸较密、细小形象与宁静孤独等部分要点，但未指出左中部树岸、右侧空阔水域及渔人处于舟中，也遗漏馆方远离社会、静心修身的主题；将形象说成可能是动物及强调自然宏大、人类渺小均无参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答泛泛而谈，仅命中细小形象（渔人）与周围对比、营造宁静氛围等部分内容，完全缺失了明末断代、左密右疏的具体构图方位以及馆方关于独渔人主动避世、静心修身的阐释。"
+  }
+}

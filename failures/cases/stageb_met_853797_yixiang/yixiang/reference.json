@@ -1,0 +1,36 @@
+{
+  "id": "stageb_met_853797_yixiang",
+  "answer": "本册各叶仿古对象不一，就图示这一叶而言，可感到清静而有生机的氛围。松干自下部斜向上伸展，枝条曲折横出，可让人联想到苍劲的生命力或历经曲折的韧性。三只小鸟在左侧枝间高低错落地栖停，使画面静中有生机；左上方较大片的留白又与较密的松针、枝干相对，带来疏朗、舒展的感受。这些只是结合可见细节提出的读法，不是唯一确定的象征寓意。",
+  "required_facts": [
+    "本册各叶的仿古对象不一。",
+    "松干自画面下部斜向上伸展。",
+    "松枝呈曲折横出的形态。",
+    "画中有三只小鸟。",
+    "小鸟栖在画面左侧不同高度的枝间。",
+    "画心左上方有较大片留白。",
+    "较密的枝叶与留白形成疏密对照。",
+    "曲折伸展的松干可引发生命韧性的联想。",
+    "小鸟的错落栖停可营造宁静而有生机的感受。"
+  ],
+  "forbidden_claims": [
+    "画中只有一只禽鸟。",
+    "三只鸟都集中在右上方空中飞翔。",
+    "松干完全笔直竖立，枝条没有横向伸展。",
+    "画心左上方被枝叶全部填满，没有留白。",
+    "这幅画唯一确定的寓意是长寿祝寿。",
+    "全册各叶都仿同一位古代画家。"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/853797",
+      "page": "Met 馆方页",
+      "quote": "This album reveals Wu to be a gifted stylist capable of working in a wide range of different manners, from the spare, linear mode favored by other Anhui masters to densely colored compositions of blue and green."
+    }
+  ],
+  "accepted_variants": [
+    "各叶仿古对象不同，这里的意象解读仅针对图示册叶。",
+    "斜伸的松干与曲折横出的枝条，可读出苍劲而坚韧的生命姿态。",
+    "三只鸟在左侧高低错落地栖枝，带来静中有生机的感觉。",
+    "左上部的留白与较密的枝叶相对，使画面显得疏朗、宁静而舒展。"
+  ]
+}

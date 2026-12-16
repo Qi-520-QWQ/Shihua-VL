@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_136668_mingwu",
+  "artwork_id": "cma_136668",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "3f05b4b8c9981b424989875d30fe1dfdad470e5704c39bdb9713a092265aa8c2",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 3872,
+  "max_new_tokens": 768,
+  "seconds": 17.4,
+  "peak_mem_gb": 8.19,
+  "answer": "这幅画中，最明显的可辨认物件是位于第二个人物手中的长柄武器，看起来像是一把长矛。它可能指向的是古代中国军队中的步兵装备，具体来说，这种长矛通常用于步兵战斗，作为近战武器使用。",
+  "error": "",
+  "ts_cst": "2026-11-30 22:30:09"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149076_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测确定断言“画中没有人物”，与馆方描述童子给水牛饮水（参考答案 required_facts 明列）直接矛盾；并臆造“牛在田间劳作或休息”的象征解读，参考答案只言饮水/洗浴与农家牧牛生活。漏掉两头水牛数量与左侧洗浴只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅笼统提到右侧一牛，漏掉两头水牛、弯曲牛角、左侧池中洗浴、右下饮水及牧童等必须事实，且称画中无人物与馆方描述冲突，并编造休息/农耕象征等未支持内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "仅识别出右侧水边饮水的一头牛及农耕题材，遗漏了左侧洗浴的水牛、两头牛的数量特征、馆方所述牧童及禅宗隐喻等大量事实。"
+  }
+}

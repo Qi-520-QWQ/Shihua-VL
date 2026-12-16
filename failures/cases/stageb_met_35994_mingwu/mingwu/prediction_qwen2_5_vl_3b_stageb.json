@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_35994_mingwu",
+  "artwork_id": "met_35994",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "7e63fe3185051e8a6cbf3e43e4ffb45babc310b4b9a39c26c55b6472be4a690e",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4992,
+  "max_new_tokens": 768,
+  "seconds": 53.9,
+  "peak_mem_gb": 10.13,
+  "answer": "画面中水域中的细长物像是船桨。它位于画面右下角，形状细长，呈弯曲状，上面有一个小人形的细节。根据其轮廓和细节，可以判断这是古代船只上的桨。\n\n生活传统：\n1. **古代船只**：古代船只通常使用桨作为主要的推进工具。\n2. **水手操作**：在古代，水手会使用桨来推动船只前进。\n3. **文化象征**：桨在古代航海文化中具有重要的象征意义，代表了人类对海洋的探索和征服。\n\n结论：画面中的细长物象是古代船只上的桨，具体位于画面右下角。",
+  "error": "",
+  "ts_cst": "2026-12-10 12:17:32"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36000_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言远山“轮廓较为模糊”，与参考相矛盾（远山山脊轮廓连绵而概括，轮廓在场且有明确形态），属对轮廓特征的具体错误断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答出近景较浓密清晰、远山较淡及前后对比，但误称远山轮廓模糊、笔触柔和且称中景层次分明，未说明树石遮挡、水面疏空，也未承认具体皴法无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "命中近景浓密勾勒与远景淡墨的大致对比，但遗漏了年代、树石遮挡、水面疏空以及具体皴法无法判断等多个必须事实。"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149606_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 2,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "命中宁静萧瑟、树木与景物间留白等部分要点，但未提及树木多无叶、枝干曲折、左下竹丛、左上留白及不见人物；“风中摇曳”“远处山峦和云雾”等细节缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答命中宁静萧瑟的氛围、枯木竹子对比及留白空间感，但遗漏了左下竹丛、右侧树石、左上留白、不见人物等具体位置依据，且编造了参考答案未支持的山峦和云雾。"
+  }
+}

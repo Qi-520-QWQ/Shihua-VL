@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137217_yixiang",
+  "artwork_id": "cma_137217",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "dfd7889adca1c5616a191af690ad9af0a70cab0d7a2921b689a1164033bd6c7f",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5100,
+  "max_new_tokens": 768,
+  "seconds": 35.3,
+  "peak_mem_gb": 9.89,
+  "answer": "这幅画中的主像姿态端庄，坐于莲花座上，象征着纯洁与神圣。其周围有护法神和侍从，显示出主像的威严与保护。背景简单，以深色为主，突出主像的形象。整体氛围庄严而神秘，象征着佛菩萨的慈悲与力量。\n\n画面依据：\n1. 主像坐姿稳重，莲花座象征纯洁。\n2. 周围护法神和侍从的存在，表明主像受到保护。\n3. 背景简约，突出主体形象。\n\n4. 服饰华丽，色彩鲜艳，象征高贵与神圣。\n\n不同解读：\n1. 可能是表现佛菩萨的慈悲与护佑。\n2. 也可能象征着权力与权威，因为护法神的存在显示了主像的重要性。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:37:05"
+}

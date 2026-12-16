@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149682_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "只答对动物是松鼠；位置描述不符合参考答案，并将栗蓬误称为松果，还编造松鼠与松果象征长寿吉祥。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "错误地将栗蓬断定为松果（触发禁止断言），遗漏了两只松鼠的数量及各自位置与动作，画题亦误判为松鼠与松果。"
+  }
+}

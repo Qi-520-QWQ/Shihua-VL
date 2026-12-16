@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36000_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到宁静、悠远及树丛和远山，但未命中水面大片少着墨、树丛旁临水小阁及远山较淡等关键细节；水面波纹、岸边植被描绘细腻、枝叶繁茂和山峰起伏等均无参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答多为泛泛套话，遗漏了水面少着墨留白、临水小阁、远山墨色较淡等核心画面细节与对应联想，且编造了水面波纹等细节。"
+  }
+}

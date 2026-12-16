@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_135595_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "命中人物轮廓、衣纹细线及图文留白，但未说明白描与书法性，也未提及墨色和运笔细节无法判断、竖行文字分区及十一节和各节先图后诗；关于小篆、动态姿态、衣带等描述无依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅命中了细线勾勒和图文留白等部分事实；遗漏了十一节结构、白描书法性及无法判断墨色细节的说明，且虚构了文字为小篆字体等内容。"
+  }
+}

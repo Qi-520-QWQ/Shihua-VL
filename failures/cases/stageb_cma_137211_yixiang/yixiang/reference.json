@@ -1,0 +1,42 @@
+{
+  "id": "stageb_cma_137211_yixiang",
+  "answer": "近岸树石与开阔水面形成疏密对照，可读出清寂、疏阔而略带秋凉的意境。高起的山嘴基部隐在密集的枯秋树丛中，大片水面上则有两只小船，近景的密实与水面的空阔相互衬托。山顶人物在两株松树下避风望海，也可使人联想到悠然静观的情趣，而不必将这份清寂认定为悲凉。",
+  "required_facts": [
+    "近岸有高起的山嘴。",
+    "山嘴基部被密集的枯秋树丛遮住。",
+    "画中水面开阔。",
+    "海面上有两只船。",
+    "人物在山顶两株松树下避风。",
+    "人物望向海上的两只船。",
+    "近岸树石与开阔水面形成疏密对照。"
+  ],
+  "forbidden_claims": [
+    "近岸树木枝叶繁茂，没有枯秋树丛。",
+    "水面上有三只船。",
+    "山顶只有一株松树。",
+    "人物正在俯瞰黄山云海，而非望向海上的船。",
+    "画面唯一确定的意境是失意隐士的悲凉。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1962.157.8",
+      "page": "CMA 馆方页",
+      "quote": "This leaf presents a rising promontory in the near distance, whose base is hidden by a dense grove of barren, autumnal trees."
+    },
+    {
+      "url": "https://clevelandart.org/art/1962.157.8",
+      "page": "CMA 馆方页",
+      "quote": "A gentle incline emerges from the lower right, with a small path leading to its summit, where a gentleman is sheltered from the wind by two pines."
+    },
+    {
+      "url": "https://clevelandart.org/art/1962.157.8",
+      "page": "CMA 馆方页",
+      "quote": "Instead of looking down on the \"Sea of Clouds,\" though, as one who scales Huangshan's peak would, this gentleman is looking out at two boats on an actual sea."
+    }
+  ],
+  "accepted_variants": [
+    "近处枯秋树丛密集，遮住山嘴根部，与空阔水面形成反差。",
+    "开阔海面上的两只小舟，可衬出清旷、寂静的感觉。",
+    "两株松树下避风望海的人物，可使人联想到静观自然的情趣，而非必然悲伤。"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149612_mingwu",
+  "artwork_id": "cma_149612",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "12e3230b7c500da04633c7177477be6d16bdd39971fd7fc4c746944700bd2d4d",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 17.5,
+  "peak_mem_gb": 7.13,
+  "answer": "画中体量最大、轮廓凹凸且表面有纵向沟槽的物象是位于画面中央的岩石。根据其外形，这种岩石在中国传统园林造景中常被称为“假山”，是模仿自然山石的造景元素，常用于营造山水画的意境。假山在中国园林中不仅具有观赏价值，还象征着自然与人文的和谐，体现了中国传统文化中对自然的敬畏和对理想生活的追求。",
+  "error": "",
+  "ts_cst": "2026-11-29 09:06:37"
+}

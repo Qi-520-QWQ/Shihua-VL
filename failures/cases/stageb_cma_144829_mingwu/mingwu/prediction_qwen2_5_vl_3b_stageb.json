@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_144829_mingwu",
+  "artwork_id": "cma_144829",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "40e4d75564830950239ad7f3e71e29f792da79099182ac672f092071dccea2f9",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4876,
+  "max_new_tokens": 768,
+  "seconds": 14.7,
+  "peak_mem_gb": 10.83,
+  "answer": "画面下部树旁人物身前的器物是水车。它位于画面的右下方，靠近人物的脚边。根据其外形和人物的姿态，可以推测这是一个用于灌溉农田的水车。这种水车通常由人力驱动，通过转动轮子将水从低处引至高处，以实现灌溉的目的。",
+  "error": "",
+  "ts_cst": "2026-12-02 11:54:17"
+}

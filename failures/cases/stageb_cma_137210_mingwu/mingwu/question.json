@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_137210_mingwu",
+  "artwork_id": "cma_137210",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "水面上带竖向构件的细小物象是什么，位于画面何处？请结合其底部轮廓与上部结构，指出它对应的传统器物形制。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1962.157.7",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1962.157.7/1962.157.7_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1962.157.7"
+  },
+  "catalogue_title": "Landscapes in Various Styles after Old Masters"
+}

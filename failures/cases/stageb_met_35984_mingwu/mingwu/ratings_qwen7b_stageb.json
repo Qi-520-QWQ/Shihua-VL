@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_35984_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未提及茅屋、松树下的园居及楼上二人，且编造重檐歇山顶、四面墙壁和亭子或楼阁的判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未命中茅屋、高松、园居及楼上两人交谈等核心事实，且错误断言屋顶为重檐歇山顶及四面有墙壁围合，存在明显幻觉。"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137121_bimo",
+  "artwork_id": "cma_137121",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "f96b96fab7977b7fcfa5d6f207413b0bd2481ac9c58e9aff78b99e1610bef650",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 13,
+  "max_new_tokens": 768,
+  "seconds": 63.1,
+  "peak_mem_gb": 13.97,
+  "answer": "这幅中国古画展示了人物衣纹与周围树石在用线、墨色和设色上的特点：\n\n1. **人物衣纹**：\n   - **用线**：人物衣纹线条流畅，细腻，富有韵律感，表现出衣物的质感和动态。\n   - **墨色**：墨色浓淡相间，层次分明，突显出衣物的层次感和立体感。\n   - **设色**：设色柔和，以淡雅的色调为主，与人物肤色和衣纹形成对比，使人物形象更加鲜明。\n\n2. **周围树石**：\n   - **用线**：树石的线条较为简练，但富有力度，表现出树木的坚韧和石头的坚硬。\n   - **墨色**：墨色较重，层次丰富，表现出树石的质感和立体感。\n   - **设色**：设色较为简朴，以墨色为主，辅以淡绿和淡蓝，使树石显得古朴自然。\n\n通过这些特点，可以看出画作在表现人物和自然景物时，注重线条的流畅和墨色的层次，设色则以淡雅为主，营造出一种和谐、宁静的氛围。",
+  "error": "",
+  "ts_cst": "2026-11-20 22:12:15"
+}

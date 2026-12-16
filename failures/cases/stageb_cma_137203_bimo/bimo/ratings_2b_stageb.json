@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137203_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "仅提到近景和远峰的空间对比；将远峰说成浓墨、色彩较浓且线条粗犷，与参考相悖，并臆述树木和建筑形成前景。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答完全颠倒了近实远淡的笔墨与设色关系，误称近处淡墨、远处浓墨且色彩较浓，触犯禁止断言。"
+  }
+}

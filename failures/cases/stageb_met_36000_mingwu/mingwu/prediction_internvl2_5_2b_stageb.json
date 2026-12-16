@@ -1,0 +1,19 @@
+{
+  "id": "stageb_met_36000_mingwu",
+  "artwork_id": "met_36000",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "6d9c1bc4f2c2d07d7ad481efc60ac4d43b2e426f05996909e9a9c04086d5573e",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 9,
+  "max_new_tokens": 768,
+  "seconds": 9.6,
+  "peak_mem_gb": 6.33,
+  "answer": "这幅画中的小型建筑看起来像是一个亭子。它位于画面下方偏右的位置，坐落在树木之间。从屋顶的曲线和柱子的样式来看，它可能属于传统的中国建筑形制，如江南水乡常见的亭子。",
+  "error": "",
+  "ts_cst": "2026-11-19 10:32:08"
+}

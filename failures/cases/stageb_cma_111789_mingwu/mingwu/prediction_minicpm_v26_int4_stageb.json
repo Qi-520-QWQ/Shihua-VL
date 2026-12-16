@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_111789_mingwu",
+  "artwork_id": "cma_111789",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "8ebb38be742960c46abf3a3d30d85aeeda9038b6c3ad7a540170c553613c835f",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 26.4,
+  "peak_mem_gb": 7.09,
+  "answer": "这幅画中位于人马队伍上方的器物是一把伞，具体来说是一把红色的伞。伞的外形特征包括伞面呈红色，伞骨和伞柄可能由金属或竹子制成。这把伞位于队伍的上方，表明它可能是为队伍中的重要人物或尊贵人士准备的，可能是为了遮阳或避雨。在中国古代，伞常被用作仪仗的一部分，特别是在宫廷或贵族出行中，以显示身份和地位。这幅画可能描绘的是一个历史或神话故事中的场景，伞的出现表明了出行的仪式性和尊贵性。",
+  "error": "",
+  "ts_cst": "2026-11-23 00:13:22"
+}

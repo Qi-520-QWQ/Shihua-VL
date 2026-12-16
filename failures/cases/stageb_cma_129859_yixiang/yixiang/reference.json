@@ -1,0 +1,40 @@
+{
+  "id": "stageb_cma_129859_yixiang",
+  "answer": "这组景物可读作清幽、安宁而远离尘扰的桃源意境。高耸的群峰与浓密林木掩映屋舍，仿佛将村落护在山中；右侧较开阔的水面与密集山林形成疏密对照，让空间显得舒展。屋舍旁空地上聚集的人物增添了生活气息，呼应馆方所述村民和谐生活、不受外界纷扰的桃花源故事，也可着重体会雄峻山势与幽静村居的对照。",
+  "required_facts": [
+    "画中群峰高耸。",
+    "屋舍掩映在林木之间。",
+    "画面右侧可见较开阔的水面。",
+    "屋舍旁的空地上有人物聚集。",
+    "馆方描述画作取意于桃花源故事。",
+    "馆方所述故事中的村民和谐生活。",
+    "馆方所述故事中的村落不受外界纷扰。"
+  ],
+  "forbidden_claims": [
+    "屋舍全部位于毫无林木遮掩的空旷平原上。",
+    "主要水面位于画面左上方。",
+    "水面翻涌着巨浪，表现出激烈风暴。",
+    "画面中没有任何人物，村落完全无人居住。",
+    "馆方所述的桃花源村民正受到外界纷争的侵扰。",
+    "这组景物只能表达恐惧与压迫，不可能有清幽安宁的解读。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1952.283",
+      "page": "CMA 馆方页",
+      "quote": "A miniature inspired by the \"Peach Blossom Spring,\" this painting illustrates the well-known tale written by the poet-recluse Tao Yuanming (365–427 CE), in which a fisherman accidentally discovers a hidden utopian village where residents live in harmony, untouched by the outside world's troubles."
+    },
+    {
+      "url": "https://clevelandart.org/art/1952.283",
+      "page": "CMA 馆方页",
+      "quote": "Some fifty inhabitants of the Peach Blossom Spring gather in a small clearing surrounded by thatched huts and cottages."
+    }
+  ],
+  "accepted_variants": [
+    "山林掩映下的屋舍可让人联想到幽静、远离尘扰的居处。",
+    "右侧较开阔的水面与繁密山林相对，可带来舒展与宁静之感。",
+    "屋舍旁聚集的人物使幽静村落仍有生活气息。",
+    "可以联系馆方所述桃花源故事，理解为和谐而不受外界纷扰的生活境地。",
+    "也可以侧重感受高峻山峰与幽静村居之间的对照。"
+  ]
+}

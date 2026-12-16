@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_173756_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言羽毛“淡雅的棕色和白色为主”、树石“深褐色和灰色为主”，与参考答案“鹰翼深褐、树石黄褐至深褐、具体颜料无法判断”不符，属无据的具体设色断言。遗漏弧形羽缘、尾羽顺向细线与下部山石深浅色面只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答只笼统说羽毛细、树石粗，未命中弧形羽缘、尾部细线、深浅色面等具体事实，且编造墨色浓淡与色彩细节（如淡棕白、灰色）并称无法判断的颜料皴法则给出了断言，含不支持的编造。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "回答多为套话泛泛而谈，未能结合具体部位（如弧形羽缘、尾羽顺向线条、右侧横伸树干等），且未按要求对难以辨明的颜料与皴法注明无法判断。"
+  }
+}

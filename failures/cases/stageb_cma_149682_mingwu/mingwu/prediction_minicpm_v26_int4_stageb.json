@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149682_mingwu",
+  "artwork_id": "cma_149682",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "3e532d266a6247c86de751032b4087b47529f3033873ea67e3d897cc37ca3544",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 18.1,
+  "peak_mem_gb": 6.99,
+  "answer": "画中的尾部蓬松的小动物是松鼠，位于左下角和右下角。带刺团状物是刺果，位于右上角和左上角。松鼠和刺果的组合可以联系到中国画中常见的“松鼠与刺果”主题，象征着丰收和繁荣，因为松鼠以刺果为食，刺果是松树的果实。这种组合通常出现在寓意吉祥的画作中，传达了对富足和好运的祝愿。",
+  "error": "",
+  "ts_cst": "2026-11-29 09:08:42"
+}

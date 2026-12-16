@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137207_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称松树“挺拔”“直指云霄”，与参考“松干曲折上伸”直接相悖，树干姿态误读；其余坚韧、空白空旷与参考相合，遗漏枝条横展、山石棱角、主体偏右、左下留白只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答提到空白有空旷辽远感，但未命中松干曲折、枝条横展、山石在松下方、松石偏右、左下大片留白等关键事实，且将松树误读为挺拔直指云霄，与参考答案的曲折上伸不符，属于编造/误读。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "仅命中了松树象征坚韧及空白营造空旷意境的解读，遗漏了松干曲折上伸、枝条横展、山石在下方且棱角突出、主体偏右及左下留白等关键画面依据。"
+  }
+}

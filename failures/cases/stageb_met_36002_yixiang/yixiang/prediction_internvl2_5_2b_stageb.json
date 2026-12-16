@@ -1,0 +1,19 @@
+{
+  "id": "stageb_met_36002_yixiang",
+  "artwork_id": "met_36002",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "22296652d7c2e66c40b3bdd7a9dfce445f011562fb1f58b9ddba060e363c9d30",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 9,
+  "max_new_tokens": 768,
+  "seconds": 10.4,
+  "peak_mem_gb": 6.33,
+  "answer": "这幅画营造了一种宁静、悠远的意境。开阔的水面与远山结合岸边的树木，给人一种宁静、悠远的感觉，仿佛时间在这里静止。水面的倒影和远山的朦胧感，增添了画面的深度和空间感。岸边的树木和船只，则带来了一丝生机和人文气息，使画面更加丰富。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:12:38"
+}

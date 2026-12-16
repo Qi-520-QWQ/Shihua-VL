@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_167661_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未说明衣纹的细深色线条、云气的淡赭灰黄色及圆弧团曲层叠形态，也未承认细节不清；并编造中央云气浓密鲜艳及多处人物红绿配色等不支持的细节。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答未结合具体正确部位（如左幅下方人物、中幅红袍），且遗漏云气色彩（淡赭、灰黄）、云气圆弧团曲形态及细部细节不清无法判断的事实，反而严重泛化编造三位佛陀的云气与衣饰红绿对比，存在明显幻觉。"
+  }
+}

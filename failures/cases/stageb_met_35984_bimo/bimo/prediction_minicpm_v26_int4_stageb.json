@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_35984_bimo",
+  "artwork_id": "met_35984",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "9bbf23ab1cda8dd004f3b5a52a9aa45f27bb3b592b4b0183aed7a8339005bc25",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 17.8,
+  "peak_mem_gb": 6.94,
+  "answer": "画中树木的用笔较为细腻，线条流畅，呈现出松树的松针状。墨色上，树木部分使用了淡墨，表现出松树的层次感和质感。右侧山石的用笔较为粗犷，墨色较重，表现出山石的厚重感和质感。通过树木的细腻用笔和山石的粗犷用笔，形成了画面的层次感，树木显得轻盈，而山石显得厚重，增强了画面的立体感和空间感。",
+  "error": "",
+  "ts_cst": "2026-11-29 09:32:16"
+}

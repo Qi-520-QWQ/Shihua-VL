@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_141200_yixiang",
+  "artwork_id": "cma_141200",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c010b3159ac3f87cd69d208bf551fee90f8c6ffd8fed295afb7c3e8debb4bd5d",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 20.3,
+  "peak_mem_gb": 7.06,
+  "answer": "这幅画中人物的姿势，低头沉思，可能传达出内省、沉思或忧郁的情绪。这种姿态通常与思考或沉思的状态相关联，可能暗示人物正在反思或陷入沉思。线条的简洁和人物与周围环境的孤立可能象征着孤独或与世隔绝，强调人物的内心状态。此外，人物的服饰和背景的简约可能象征着简朴或对物质财富的漠视，这可能暗示人物的哲学或精神追求。总的来说，这幅画可能传达出一种宁静、内省或超然的情绪，反映了人物的内心世界。",
+  "error": "",
+  "ts_cst": "2026-11-29 08:46:45"
+}

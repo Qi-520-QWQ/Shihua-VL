@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137217_mingwu",
+  "artwork_id": "cma_137217",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "download",
+  "image_sha256": "dfd7889adca1c5616a191af690ad9af0a70cab0d7a2921b689a1164033bd6c7f",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 18.8,
+  "peak_mem_gb": 7.05,
+  "answer": "画中承托主像的动物是一只狮子，位于主像的下方，位于画面的底部。狮子的形态包括其威严的姿势，鬃毛和尾巴的细节，以及它所坐的云朵状基座。这种狮子形象通常与佛教图像相关，象征着力量和保护。它可能指向佛教图像传统，因为狮子经常被描绘为佛陀的坐骑或守护者，象征着佛教的权威和保护。",
+  "error": "",
+  "ts_cst": "2026-11-27 05:07:42"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_145987_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言远处山体整体淡墨模糊，与参考“中央主峰仍有较深的墨色，并非远山一律淡墨”直接矛盾；遗漏叶丛点簇、浅淡带云雾遮隔只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答只笼统说近处墨浓、远处墨淡，未命中近处勾勒清楚、叶丛点簇、中央主峰仍有深墨、浅淡带云雾遮隔等关键事实，且称远处山体整体淡墨模糊，漏掉主峰深墨，属不完整并有偏差。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "命中了近景线条清晰墨浓、远山淡墨模糊及空间层次等事实，但遗漏了近处叶丛密集点簇、中央主峰仍有深墨以及浅淡带似云雾遮隔等关键考据点。"
+  }
+}

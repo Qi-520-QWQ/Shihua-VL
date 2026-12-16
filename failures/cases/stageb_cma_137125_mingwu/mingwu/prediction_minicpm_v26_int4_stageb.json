@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137125_mingwu",
+  "artwork_id": "cma_137125",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "82920ae6cdf36afd7da34c10bdb4d240234109bbc48ba42129d5ee097dbb9a81",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 17.5,
+  "peak_mem_gb": 7.06,
+  "answer": "画面中部人物的衣冠中，可辨认的物件或形制细节包括红色的披风和蓝色的长袍。这些服饰细节在画面中部的人物身上清晰可见。红色披风在画面中部人物的背部，蓝色长袍在画面中部人物的下身。这些服饰形制可能对应中国传统服饰中的披风和长袍，披风通常用于保暖和装饰，而长袍则是古代中国常见的正式服装，尤其在汉服体系中。",
+  "error": "",
+  "ts_cst": "2026-11-23 00:50:18"
+}

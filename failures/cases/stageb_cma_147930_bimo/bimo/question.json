@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_147930_bimo",
+  "artwork_id": "cma_147930",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "树干、垂下的细枝与鸟羽在用线、墨色浓淡和设色上有哪些可见差异？请结合具体部位作答，无法辨认的细节可答“无法判断”。",
+  "split": "val",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1974.31",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1974.31/1974.31_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1974.31"
+  },
+  "catalogue_title": "Birds Gather under the Spring Willow"
+}

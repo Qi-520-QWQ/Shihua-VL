@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_144829_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "将器物臆断为方桌及茶具，并称人物在品茶；未命中古琴、横置形态及抚琴场景。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答误将古琴识别为方桌与茶具，将抚琴解读为品茶活动，未命中必须事实且存在编造。"
+  }
+}

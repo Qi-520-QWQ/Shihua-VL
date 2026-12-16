@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137203_mingwu",
+  "artwork_id": "cma_137203",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c6bdbedd45b156cb04ee21e93a9e28007405bd7e90e1956655994cc1740fedd1",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4988,
+  "max_new_tokens": 768,
+  "seconds": 13.6,
+  "peak_mem_gb": 11.0,
+  "answer": "画面中内部可见人影的建筑是四合院。根据屋顶轮廓、开口与围合方式，可以判断它可能对应的是四合院这种传统建筑形制。",
+  "error": "",
+  "ts_cst": "2026-12-02 11:35:16"
+}

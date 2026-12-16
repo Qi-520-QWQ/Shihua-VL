@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_129861_yixiang",
+  "artwork_id": "cma_129861",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "飞鸟、岸边人物与空阔背景带来怎样的氛围或意境？请结合景物位置、人物姿态等画面依据说明，可提出多种合理解读。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1952.285",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1952.285/1952.285_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1952.285"
+  },
+  "catalogue_title": "Landscape with Flying Geese"
+}

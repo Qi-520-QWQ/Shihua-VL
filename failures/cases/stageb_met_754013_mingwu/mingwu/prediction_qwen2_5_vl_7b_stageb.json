@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_754013_mingwu",
+  "artwork_id": "met_754013",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "1a33785520ce20c912000ccfed0a8fff80ace79e2645a9791f58aad25b6973ed",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5040,
+  "max_new_tokens": 768,
+  "seconds": 27.8,
+  "peak_mem_gb": 9.79,
+  "answer": "画中花瓣层叠、伴有阔大叶片的植物是荷花。荷花位于画面中央偏左的位置，有三朵盛开的荷花和两朵含苞待放的荷花。荷花的花瓣层层叠叠，叶片宽大且呈深绿色。\n\n这一物象组合可联系到中国传统绘画中的“花鸟画”题材，尤其是“荷花图”。荷花象征高洁、清雅，常被画家用来表达对美好生活的向往和对高尚品德的追求。",
+  "error": "",
+  "ts_cst": "2026-12-01 14:13:02"
+}

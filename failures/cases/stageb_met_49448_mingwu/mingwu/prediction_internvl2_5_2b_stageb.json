@@ -1,0 +1,19 @@
+{
+  "id": "stageb_met_49448_mingwu",
+  "artwork_id": "met_49448",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "278521e3751cfc8405ccf8ab2a562c33a707e38bc33ebe63e8d0ad9aa778347f",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 7.8,
+  "peak_mem_gb": 5.95,
+  "answer": "这幅画展示了一把团扇。识别依据是扇形的轮廓与纸面的线条痕迹，特别是在右下角有明显的红色印章印泥痕迹，这是中国书画装裱中常见的做法。团扇是中国传统绘画和礼仪用具，常用于文人雅士的书法和绘画作品。",
+  "error": "",
+  "ts_cst": "2026-11-19 10:37:35"
+}

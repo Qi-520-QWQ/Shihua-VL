@@ -1,0 +1,48 @@
+{
+  "id": "stageb_cma_151540_yixiang",
+  "answer": "左侧士子坐着抚琴，右侧听者与他相向而坐，侍童静立在听者右侧，这些从容的姿态可使人感到专注、安静而亲近。松荫与香炉袅袅的烟气烘托出清凉幽静的听琴氛围。结合馆方提及的伯牙为钟子期弹琴的故事，两人的关系也可解读为知音相契、以音乐沟通心灵的意境。",
+  "required_facts": [
+    "左侧士子坐着抚琴。",
+    "右侧听者与抚琴者相向而坐。",
+    "侍童站在听者右侧。",
+    "松荫使听琴环境显得清凉。",
+    "香炉烟气烘托听琴的氛围。",
+    "从容的人物姿态可使场景显得安静而亲近。",
+    "馆方描述说此画令人联想到伯牙为钟子期弹琴的故事。",
+    "两人的关系可解读为知音相契。",
+    "音乐可解读为沟通演奏者与听者心灵的媒介。"
+  ],
+  "forbidden_claims": [
+    "抚琴者在画面右侧，听者在画面左侧。",
+    "三个人物都站立着。",
+    "侍童坐在两位士子之间弹琴。",
+    "周围没有松树或香炉。",
+    "馆方已确认画中两位士子就是伯牙与钟子期本人。",
+    "画面唯一表现的是知音去世后的哀恸。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1983.85",
+      "page": "CMA 馆方页",
+      "quote": "*Listening to the Qin* recalls the story of Bo Ya, a musician who loved to play the *qin* (a seven-stringed zither) for Zhong Ziqi, who was a discerning listener."
+    },
+    {
+      "url": "https://clevelandart.org/art/1983.85",
+      "page": "CMA 馆方页",
+      "quote": "The cool shade of the pine trees and the incense wafting from the burner complemented the atmosphere created by the music."
+    },
+    {
+      "url": "https://clevelandart.org/art/1983.85",
+      "page": "CMA 馆方页",
+      "quote": "The intimate format of the album leaf focuses on the music as the key to stir the heart and soul of both player and listener."
+    }
+  ],
+  "accepted_variants": [
+    "弹琴者居左而坐，听琴者在右侧与他相对。",
+    "童子静静站在听者右边。",
+    "松阴与袅袅炉烟营造出清凉幽静的听琴环境。",
+    "人物平静、专注的姿态可让人感到亲近的交流氛围。",
+    "画面令人联想到伯牙与钟子期的知音故事。",
+    "可将两人的关系理解为知音相契，以琴声会心。"
+  ]
+}

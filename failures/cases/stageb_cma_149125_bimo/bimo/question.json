@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_149125_bimo",
+  "artwork_id": "cma_149125",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "主体的轮廓、内部纹理与下部细枝状物象，在用笔、墨色或设色上有何可见差异？请结合局部细节作答，无法辨明的部分可答“无法判断”。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1977.55",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1977.55/1977.55_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1977.55"
+  },
+  "catalogue_title": "Leaping Carp"
+}

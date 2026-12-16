@@ -1,0 +1,41 @@
+{
+  "id": "stageb_cma_150728_mingwu",
+  "answer": "画中是竹子：竹干有节，细长竹叶成簇，高竹的主干主要位于画心中部和右侧，枝叶延伸至左侧。叶片受风牵引，皆偏向同一侧，与传统水墨画中的墨竹、尤其风竹题材相关。馆方指出，描绘风竹所需的笔触与技巧近于书法运笔。",
+  "required_facts": [
+    "画中的植物是竹子。",
+    "竹干有节。",
+    "竹叶细长。",
+    "竹叶成簇。",
+    "高竹的主干主要位于画心中部和右侧。",
+    "枝叶延伸至画心左侧。",
+    "竹叶随风皆偏向同一侧。",
+    "此画与传统墨竹中的风竹题材相关。",
+    "描绘风竹所需的笔触与技巧类似书法运笔。"
+  ],
+  "forbidden_claims": [
+    "画中的植物是芦苇，而不是竹子。",
+    "竹干全部集中在画心左下角。",
+    "竹叶宽阔而圆，不呈细长簇生状。",
+    "竹叶没有随风偏向同一侧。",
+    "画中描绘的是梅花题材，而非墨竹题材。",
+    "馆方明确认定画中竹子象征忠贞不屈。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1982.150.1",
+      "page": "CMA 馆方页",
+      "quote": "The painting depicts high bamboo stems in a breeze with leaves all torn in one direction."
+    },
+    {
+      "url": "https://clevelandart.org/art/1982.150.1",
+      "page": "CMA 馆方页",
+      "quote": "Monochrome bamboo with leaves blown in the wind was a popular subject as its depiction demanded brushstrokes and techniques similar to writing calligraphy."
+    }
+  ],
+  "accepted_variants": [
+    "所绘为竹，茎干分节，叶片细长而簇生。",
+    "竹干主要分布在画心中央及右部，枝叶伸展到左边。",
+    "竹叶受风而朝同一方向偏转，可联系传统水墨画中的风竹题材。",
+    "风竹画的用笔和技巧与书法相近。"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_136759_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：“人物的挥舞动作”与“树下的阴影部分”为无据的具体细节断言；遗漏线色浅、红绿具体部位与皴法不可判断只扣strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提及人物衣纹细腻、树干用浓墨及树石色调沉稳等部分特点，但未说明衣纹线色较浅、具体红绿部位、枝条与花点、石块轮廓及墨色变化和皴法不可判断；另编造衣服鲜艳、树下阴影及衣纹粗细变化等细节。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "回答仅泛泛提及人物衣饰有红绿设色、树石色调沉稳及树干浓墨，但缺失了具体部位的线色粗细对比（如中左、中下、右侧、左下角石块等精细考据），且未按要求对石块皴法进行无法判断的表述。"
+  }
+}

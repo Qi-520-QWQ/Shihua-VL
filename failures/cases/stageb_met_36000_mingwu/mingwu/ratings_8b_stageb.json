@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36000_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "位置说成中央偏右且未提近岸树丛左侧、临水，屋顶武断定为歇山顶，属禁止断言且含编造细节，仅亭子与柱架部分相符。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "建筑方位判断错误（误作偏右），遗漏时代、临水等关键事实，且违背参考断定具体屋顶为歇山顶，未能恰当指出屋顶类型无法确认。"
+  }
+}

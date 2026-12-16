@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137121_bimo",
+  "artwork_id": "cma_137121",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "f96b96fab7977b7fcfa5d6f207413b0bd2481ac9c58e9aff78b99e1610bef650",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 24.1,
+  "peak_mem_gb": 7.04,
+  "answer": "人物衣纹与周围树石在用线、墨色和设色上有明显区别。人物衣纹线条流畅，用线细腻，勾勒出衣褶的轻盈感。墨色上，人物的衣纹主要以淡墨为主，显得柔和自然。设色方面，人物服饰颜色丰富，有红色、绿色、蓝色等，色彩鲜艳，与背景的淡雅形成对比。\n\n树石部分，用线较为粗犷，墨色深沉，表现出树石的苍劲有力。设色上，树石以墨色为主，没有明显的色彩变化，显得古朴自然。整体来看，人物与树石在用线、墨色和设色上形成了鲜明的对比，突出了人物的生动和树石的苍劲。",
+  "error": "",
+  "ts_cst": "2026-11-23 00:21:12"
+}

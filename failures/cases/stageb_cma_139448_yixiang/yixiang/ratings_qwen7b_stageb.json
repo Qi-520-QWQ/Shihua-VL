@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_139448_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答出宁静悠闲的氛围及隐居、亲近自然的意趣，但未提茅亭、亭边人物仅作点景或沿水岸林木疏密等依据，并编造了山峦云雾、小径柳树及建筑细节。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "命中了宁静悠闲的氛围与生活意趣，但未指出茅亭与水岸林木等具体画面依据，且凭空编造了山峦云雾、蜿蜒小径和摇曳柳树等细节。"
+  }
+}

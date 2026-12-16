@@ -1,0 +1,19 @@
+{
+  "id": "stageb_met_40080_bimo",
+  "artwork_id": "met_40080",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "2236a5eed7122a837476991cfa37d8d3bcb9de3014bbadab2b351ee42c1d74dc",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 9,
+  "max_new_tokens": 768,
+  "seconds": 13.4,
+  "peak_mem_gb": 6.33,
+  "answer": "这幅画展示了干、枝、细枝和花朵的用笔和墨色差异。\n\n1. **干**：干是用较重的墨色勾勒，线条坚定有力，笔触饱满。\n2. **枝**：枝的线条较细，笔触轻盈，墨色较淡，表现出轻盈和柔韧。\n3. **细枝**：细枝的线条介于干和枝之间，笔触稍显轻盈，但比枝更细，墨色介于干和枝之间。\n4. **花朵**：花朵的笔触细腻，线条柔和，墨色较淡，表现出花朵的柔美和精致。\n\n这些差异体现在线条的粗细、笔触的轻重和墨色的浓淡上。",
+  "error": "",
+  "ts_cst": "2026-11-19 10:35:59"
+}

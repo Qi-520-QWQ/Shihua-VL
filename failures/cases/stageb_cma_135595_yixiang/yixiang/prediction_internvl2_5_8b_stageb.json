@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_135595_yixiang",
+  "artwork_id": "cma_135595",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "0ad247c6661b819e67c9c070dfc5f00a7db418a9ec12100410ef8c5cee0aed12",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 13,
+  "max_new_tokens": 768,
+  "seconds": 48.4,
+  "peak_mem_gb": 13.95,
+  "answer": "这幅中国古画通过人物的姿态、周围景物和留白，营造出一种宁静、悠远的氛围。\n\n1. **人物姿态**：画中人物姿态各异，有的站立，有的行走，有的似乎在沉思。这些姿态表现出一种自然、放松的状态，仿佛在享受当下的宁静。\n\n2. **周围景物**：画中的景物描绘细腻，树木、山石、云雾等元素相互映衬，营造出一种和谐的自然环境。这些景物不仅丰富了画面的层次感，还增强了整体的宁静感。\n\n3. **留白**：画中的留白部分较多，给人一种空灵、开阔的感觉。留白不仅使画面显得不拥挤，还引导观者的视线，让人感受到一种无限延展的空间感。\n\n综合来看，这幅画通过细腻的笔触和巧妙的构图，营造出一种宁静、悠远的意境。人物与自然和谐共处，留白部分则增强了画面的空灵感，使观者仿佛置身于一个远离尘嚣的世外桃源。",
+  "error": "",
+  "ts_cst": "2026-11-21 09:29:52"
+}

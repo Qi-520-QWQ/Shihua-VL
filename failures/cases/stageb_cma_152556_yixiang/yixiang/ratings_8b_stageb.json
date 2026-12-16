@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_152556_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言花枝“分布均匀”，与参考“疏密相间地分布”直接矛盾；其余鸟栖枝、留白多、宁静意境与参考方向一致；“含苞花蕾”有据（同幅 mingwu 参考称花蕾近球形），不另计；遗漏单鸟、蜷身、左下向右上斜枝、白梅、早春只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "回答笼统描述了栖枝、留白等，但未命中单鸟、蜷身、左下至右上斜枝、白梅、疏密相间、早春等关键事实，且加入花蕾、生命循环、均匀分布等参考答案不支持的内容，属小幻觉。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答仅泛泛提及留白与鸟栖树枝的静谧感，未命中鸟蜷身、白梅枝、左下向右上斜伸、疏密相间及早春等关键事实细节。"
+  }
+}

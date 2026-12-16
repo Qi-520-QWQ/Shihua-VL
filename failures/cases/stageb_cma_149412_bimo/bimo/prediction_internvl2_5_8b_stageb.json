@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149412_bimo",
+  "artwork_id": "cma_149412",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "41269ff8e27a9709ed5ed7f884ecda9f2cbe98d52caf6b160a4cba89e4ea1f7b",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 62.7,
+  "peak_mem_gb": 10.78,
+  "answer": "这幅画中的枝干、叶片与下部块状物象在线条和墨色上有明显的异同。\n\n1. **枝干**：\n   - 线条：枝干部分线条较为粗壮，笔触有力，显示出较强的力量感。\n   - 墨色：墨色较浓，显得厚重，有明显的笔墨痕迹。\n\n2. **叶片**：\n   - 线条：叶片的线条相对纤细，笔触较为轻盈，显得灵动。\n   - 墨色：墨色较淡，显得通透，有层次感。\n\n3. **下部块状物象**：\n   - 线条：块状物象的线条较为柔和，笔触细腻，显得自然。\n   - 墨色：墨色较淡，显得轻盈，有朦胧感。\n\n**用笔及浓淡、干湿特点**：\n- 枝干用笔较为粗重，墨色浓重，显得沉稳有力。\n- 叶片用笔较为轻盈，墨色淡雅，显得灵动自然。\n- 下部块状物象用笔细腻，墨色轻盈，显得柔和自然。\n\n**不确定性说明**：\n- 由于图像分辨率的限制，某些细节可能无法完全辨认，但总体特征较为明显。\n\n综上所述，这幅画通过不同的线条和墨色处理，展现了枝干、叶片和下部块状物象的不同质感和层次感。",
+  "error": "",
+  "ts_cst": "2026-11-20 22:29:26"
+}

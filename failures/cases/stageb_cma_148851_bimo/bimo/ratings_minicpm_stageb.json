@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_148851_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称“花朵疏密分布较为均匀”，与参考答案“上部大花相隔较开、中部至中下部较集中”直接不符；“深色背景”亦无参考依据；遗漏浅色花乳白带淡粉紫、红紫花具体位置、叶缘叶脉深线与灰褐主干。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提及花瓣细线及叶片深浅绿色，但未说明浅色花瓣乳白带淡粉紫、花朵具体位置与疏密关系、叶缘叶脉深线和灰褐主干；并编造深色背景、花朵疏密均匀及大小花分布等不受支持的描述。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "回答多为泛泛的套话，未结合具体部位指出红花、紫花的具体位置，遗漏了年代信息、叶缘与叶脉线、灰褐色主干等多数事实，且未对无法辨清的笔墨处理声明无法判断。"
+  }
+}

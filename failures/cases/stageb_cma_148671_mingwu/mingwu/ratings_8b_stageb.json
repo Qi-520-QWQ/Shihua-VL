@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_148671_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "只提到似小瓶/罐，未命中葫芦外形、束腰、双鼓腹、顶端突起、位置中部偏右、掌心托举、钟离权及馆方说明等关键事实，并编造为道教丹药/仙丹及炼丹象征，属无据推断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答未指出葫芦外形特征、画面位置及馆方对钟离权/八仙的说明，且将小物断言为丹药或仙丹，存在未经支持的推测。"
+  }
+}

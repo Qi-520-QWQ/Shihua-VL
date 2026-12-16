@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_143237_bimo",
+  "artwork_id": "cma_143237",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "d60a1e499c442694840b2917ae23128288e01769a99a0bdbc10227c5af274d98",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 22.3,
+  "peak_mem_gb": 7.02,
+  "answer": "这幅中国古画展示了花瓣与叶片在轮廓、墨色和色彩层次上的特点。花瓣的轮廓清晰，线条流畅，显示出画家对细节的精准把握。墨色层次丰富，从淡墨到浓墨，表现出花瓣的立体感和层次感。色彩上，花瓣采用了淡雅的色彩，如白色、粉色和紫色，叶片则以绿色为主，色彩搭配和谐，体现了中国传统绘画中对自然美的追求。用笔方面，花瓣的描绘细腻，叶片的勾勒则略显粗犷，显示出画家在不同元素上的处理手法。整体来看，这幅画通过细腻的用笔和色彩的巧妙运用，展现了中国传统绘画的高超技艺。",
+  "error": "",
+  "ts_cst": "2026-11-29 08:47:23"
+}

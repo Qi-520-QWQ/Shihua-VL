@@ -1,0 +1,29 @@
+{
+  "id": "stageb_cma_137125_mingwu",
+  "answer": "可选画面中部上层人物群中，许旌阳身上的红色衣服。其袖部轮廓较宽，衣身向下垂落，外形似传统宽袖长袍一类，但具体服饰名称尚不能确认。",
+  "required_facts": [
+    "所选衣物是许旌阳身上的红衣。",
+    "许旌阳位于画面中部的上层人物群中。",
+    "红衣的袖部轮廓较宽。",
+    "红衣的衣身向下垂落。",
+    "红衣的外形可能对应传统宽袖长袍一类。"
+  ],
+  "forbidden_claims": [
+    "许旌阳身穿蓝色衣服。",
+    "所选红衣属于画面下部搬运物品的仆从。",
+    "这件红衣是窄袖短衫。",
+    "这件红衣可以确认为道教法衣。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1961.90",
+      "page": "CMA 馆方页",
+      "quote": "Xu Jingyang, wearing red, is in the upper register of figures, while below his servants transport a rooster, dog, and other supplies."
+    }
+  ],
+  "accepted_variants": [
+    "中部较高一组人物中，许旌阳穿着红衣。",
+    "这件红衣袖部宽松，衣身下垂。",
+    "从外形看，红衣似宽袖袍服，但不能确定具体服制。"
+  ]
+}

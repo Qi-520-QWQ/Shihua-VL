@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_152556_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：称花朵“分布均匀”，与参考的“疏密相间地分布”直接相悖；“含苞待放的花蕾”为无据的具体细节；遗漏蜷身、单鸟、梅枝走向、白梅与早春只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到鸟栖枝、花枝分布与留白，并解读为宁静，但未命中蜷身、单鸟、梅枝方向、白梅及疏密相间等关键事实；“花蕾”“分布均匀”等细节缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "回答泛泛而谈，遗漏了禽鸟蜷身、梅花为白梅、梅枝由左下向右上伸展、疏密相间及馆方所述早春等多数必须事实。"
+  }
+}

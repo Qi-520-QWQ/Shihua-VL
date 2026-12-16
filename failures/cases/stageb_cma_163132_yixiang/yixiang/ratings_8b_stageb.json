@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_163132_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_b",
+    "adjudication_basis": "rater_b正确（本批反向分歧）：预测称下方人物“姿态较为放松”，与参考答案“下方可见跪地人物”及敬畏/受制解读直接相悖，属对跪姿的具体事实错述。遗漏高背座椅、右侧俯身者与十王惩罚亡者说明只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答命中端坐高位、侍立、高低分层、权威与敬畏的解读，但未明确提及主位右侧俯身者、下方跪地人物及馆方十王惩罚亡者说明，故未全中必须事实，仅部分正确。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "遗漏了高背座椅、右侧人物俯身、下方跪地人物以及馆方关于十王题材的背景，且错误将下方人物姿态描述为‘较为放松’。"
+  }
+}

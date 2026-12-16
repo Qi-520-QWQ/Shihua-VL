@@ -1,0 +1,17 @@
+{
+  "id": "stageb_met_853797_yixiang",
+  "artwork_id": "met_853797",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "树木的伸展、禽鸟的分布与留白使你感受到怎样的氛围，或产生何种寓意联想？请结合至少两处画面细节说明，可提出多种合理解读。",
+  "split": "train",
+  "source": {
+    "institution": "met",
+    "object_url": "https://www.metmuseum.org/art/collection/search/853797",
+    "image_url": "https://images.metmuseum.org/CRDImages/as/original/DP-22862-001.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (Met Open Access: object isPublicDomain=true)",
+    "rights_evidence": "https://www.metmuseum.org/art/collection/search/853797"
+  },
+  "catalogue_title": "Paintings after old masters"
+}

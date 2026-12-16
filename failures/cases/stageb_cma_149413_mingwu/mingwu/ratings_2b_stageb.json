@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149413_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答出两条船及划桨活动，但未说明小舟狭长、舟端上翘和两舟的正确相对位置，并将右下角作为一舟位置，与参考答案不符。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "误将另一条小舟描述为位于右下角（实则两条均在左下方），且遗漏了舟身狭长、舟端上翘及渔人活动等要点。"
+  }
+}

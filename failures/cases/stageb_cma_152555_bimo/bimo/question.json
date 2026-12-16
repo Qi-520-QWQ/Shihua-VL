@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_152555_bimo",
+  "artwork_id": "cma_152555",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "近处树石与远处山峦在用笔、墨色和轮廓处理上有何可见差异，这些处理如何表现空间层次？无法辨明之处可答“无法判断”。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1985.370",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1985.370/1985.370_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1985.370"
+  },
+  "catalogue_title": "Water Village"
+}

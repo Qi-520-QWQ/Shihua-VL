@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149682_bimo",
+  "artwork_id": "cma_149682",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "3e532d266a6247c86de751032b4087b47529f3033873ea67e3d897cc37ca3544",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4840,
+  "max_new_tokens": 768,
+  "seconds": 24.8,
+  "peak_mem_gb": 9.49,
+  "answer": "小动物的身体与尾部使用了浓淡相间的笔触，身体部分较为密集，尾部则较为稀疏。树干的笔触粗犷，墨色深沉，表现了树皮的质感。叶片的笔触细腻，墨色由浓转淡，边缘有虚实变化，表现出叶子的立体感。这些差异使得画面层次分明，富有生机。",
+  "error": "",
+  "ts_cst": "2026-12-01 13:32:15"
+}

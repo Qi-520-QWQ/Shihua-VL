@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_138688_bimo",
+  "artwork_id": "cma_138688",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "b2a3dbc5b39b1b336f0deea0b57613b8f7cc226c0f841f50d9d1fc1ac9cbbbe3",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 38.1,
+  "peak_mem_gb": 10.76,
+  "answer": "这幅中国古画在人物衣纹、树干与坡岸的线条粗细及墨色、设色浓淡上有明显的差异。\n\n1. **人物衣纹**：\n   - 人物衣纹的线条较为纤细，墨色较淡，显得轻盈流畅。\n   - 衣纹的设色也较为淡雅，与背景的色调相协调。\n\n2. **树干**：\n   - 树干的线条较为粗壮，墨色较浓，显得有力而稳重。\n   - 树干上的纹理清晰，设色较为深沉，与背景形成对比。\n\n3. **坡岸**：\n   - 坡岸的线条较为柔和，墨色较淡，显得自然流畅。\n   - 坡岸的设色较为浅淡，与背景的色调相融合，显得和谐统一。\n\n这些差异使得画面在整体上既有层次感，又富有变化，体现了画家的高超技艺。",
+  "error": "",
+  "ts_cst": "2026-11-21 23:27:55"
+}

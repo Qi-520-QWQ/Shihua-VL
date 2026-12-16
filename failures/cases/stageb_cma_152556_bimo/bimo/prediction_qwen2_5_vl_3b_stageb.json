@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_152556_bimo",
+  "artwork_id": "cma_152556",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "dda1ce2be5e5cfe1c6187543e217f7ef9870570ad74072e9b988e21546e3d22f",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5040,
+  "max_new_tokens": 768,
+  "seconds": 23.1,
+  "peak_mem_gb": 11.08,
+  "answer": "枝干：左上角的枝干较细，线条较为清晰，右下角的枝干较粗，线条较为模糊。左上角的枝干上的花苞线条较为清晰，右下角的枝干上的花苞线条较为模糊。\n\n花瓣：左上角的花瓣线条较为清晰，右下角的花瓣线条较为模糊。左上角的花瓣颜色较为鲜艳，右下角的花瓣颜色较为淡雅。\n\n禽鸟羽毛：左上角的禽鸟羽毛线条较为清晰，右下角的禽鸟羽毛线条较为模糊。左上角的禽鸟羽毛颜色较为鲜艳，右下角的禽鸟羽毛颜色较为淡雅。\n\n视觉作用：通过枝干、花瓣与禽鸟羽毛的用线、墨色和设色的差异，可以区分出不同的部分，使画面更加生动有趣。",
+  "error": "",
+  "ts_cst": "2026-12-01 21:46:36"
+}

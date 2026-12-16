@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_145426_mingwu",
+  "artwork_id": "cma_145426",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "e248f6756ffbc9f98e2194372606832fd4603317f8db1f95df4888803af76477",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 12.1,
+  "peak_mem_gb": 10.78,
+  "answer": "画面右下临水屋舍的屋顶有明显的飞檐翘角，这是中国传统建筑中常见的细节。这种形制通常出现在宫殿、庙宇和传统民居的屋顶上，用于增加建筑的美观和排水功能。",
+  "error": "",
+  "ts_cst": "2026-11-21 08:11:24"
+}

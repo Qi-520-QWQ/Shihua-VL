@@ -1,0 +1,17 @@
+{
+  "id": "stageb_met_36002_mingwu",
+  "artwork_id": "met_36002",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画面水边数个拱形、带分格线的结构属于什么物象？请指出它们的具体位置，并结合可见外形说明其对应的传统器物形制。",
+  "split": "val",
+  "source": {
+    "institution": "met",
+    "object_url": "https://www.metmuseum.org/art/collection/search/36002",
+    "image_url": "https://images.metmuseum.org/CRDImages/as/original/DP153885.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (Met Open Access: object isPublicDomain=true)",
+    "rights_evidence": "https://www.metmuseum.org/art/collection/search/36002"
+  },
+  "catalogue_title": "Riverscape with moored boats"
+}

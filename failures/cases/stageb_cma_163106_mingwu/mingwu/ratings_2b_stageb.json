@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_163106_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测确定断言长柄器物“是戟”，与参考相矛盾（器头刃片弯曲近似月牙、可能对应斧钺形，馆方仅称兵器、未给出具体专名），属对器物专名的具体错误断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "指出了左右下方人物持长柄器物，但断言器物是戟，并补充姿态象征、军事礼仪等无依据内容；未说明器头弯刃、斧钺形可能性、馆方未定专名及主尊称谓差异。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "仅指出了左右下方人物持兵器，遗漏了头部月牙状弯刃细节、主尊座台位置、人间帝王仪卫参照以及馆方对主尊身份的两处不同说法等核心事实。"
+  }
+}

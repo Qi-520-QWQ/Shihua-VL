@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_141186_mingwu",
+  "artwork_id": "cma_141186",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "fe77da61b44375b8501cfbd899d113b56bbc754722e8ccc078616ea08042cb2d",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4992,
+  "max_new_tokens": 768,
+  "seconds": 17.5,
+  "peak_mem_gb": 11.0,
+  "answer": "画中所绘的是松树。支持这一辨认的细节包括松树的针叶形态、枝干的弯曲以及树根的盘曲。这些特征与传统的松树造型图式相符，如松树通常有细长的针叶和弯曲的枝干，且常以盘曲的树根为特点。\n\n结论：画中的树木是松树，其特征符合传统的松树造型图式。",
+  "error": "",
+  "ts_cst": "2026-12-01 21:33:49"
+}

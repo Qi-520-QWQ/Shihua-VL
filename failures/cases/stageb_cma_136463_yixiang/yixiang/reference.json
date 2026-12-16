@@ -1,0 +1,50 @@
+{
+  "id": "stageb_cma_136463_yixiang",
+  "answer": "菊花花叶局部成簇，与细竹的纤长疏朗相衬，白菜叶片则舒展；这些植物集中成组而不铺满纸面，可读出清疏、闲适而朴淡的气息。画景被特意置于纸段之首，余处供宾客题诗，留白因而也可理解为诗与画相互呼应的空间。联系题诗，这份意境还可带出士大夫的正直操守与恤民之责，但不必把每一种植物姿态都解释为唯一的象征。",
+  "required_facts": [
+    "菊花花叶局部成簇。",
+    "竹干纤长。",
+    "细竹的分布较为疏朗。",
+    "白菜叶片舒展。",
+    "画景置于纸段之首。",
+    "画景之外的纸面供宾客题诗。",
+    "疏密与留白可支持清疏闲适、朴淡的意境解读。",
+    "预留的题诗空间可理解为诗画相互呼应的空间。",
+    "诗画整体涉及士大夫的正直操守。",
+    "诗画整体涉及士大夫对贫民的关怀。"
+  ],
+  "forbidden_claims": [
+    "菊花、细竹与白菜密密麻麻铺满全卷，周围没有题诗空间。",
+    "余白只是尚未画完的背景，与宾客题诗无关。",
+    "白菜一段的题诗全部赞颂富贵享乐。",
+    "细竹的姿态被馆方明确解释为官位升迁的唯一象征。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1960.40",
+      "page": "CMA 馆方页",
+      "quote": "The first depicts chrysanthemums, slender bamboo stalks, and a rock in monochrome ink."
+    },
+    {
+      "url": "https://clevelandart.org/art/1960.40",
+      "page": "CMA 馆方页",
+      "quote": "Tao applied light colors for the second painting that depicts cabbage."
+    },
+    {
+      "url": "https://clevelandart.org/art/1960.40",
+      "page": "CMA 馆方页",
+      "quote": "Tao deliberately placed the images on the first sections of the paper so that his honorable guests could add their poetic inscriptions inspired by his imagery."
+    },
+    {
+      "url": "https://clevelandart.org/art/1960.40",
+      "page": "CMA 馆方页",
+      "quote": "Taken together, the poems and paintings allude to the life and responsibilities of the scholar-official: the importance of both an upright character and a concern for the poor citizens in order to achieve good government."
+    }
+  ],
+  "accepted_variants": [
+    "菊花的聚簇与细竹的疏朗相映，白菜叶片舒开，整体可读为清淡闲适。",
+    "植物局部聚集，周围纸面舒展开来，形成疏密有致、朴淡自在的观感。",
+    "画景放在纸段开头，余处留给宾客题诗，使留白成为诗画对话的空间。",
+    "结合题诗，可以理解为士大夫守正与关怀贫民的寄意，而非每一处植物姿态的固定象征。"
+  ]
+}

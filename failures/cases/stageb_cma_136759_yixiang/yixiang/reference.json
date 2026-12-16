@@ -1,0 +1,48 @@
+{
+  "id": "stageb_cma_136759_yixiang",
+  "answer": "众多儿童分成若干小群嬉戏，多数模仿成人的活动，而各自的配饰、动作又不相同，可感到热闹活泼、童趣盎然的气氛。人物虽多却避免彼此重叠，能够逐个细看，又组成连贯的整体，使这份热闹带有清晰、有序的节奏。园庭中的花木与饰石衬在儿童周围，与活跃的人物形成动静对照，也可读作安宁环境中的融洽欢聚。",
+  "required_facts": [
+    "画中儿童分成若干小群。",
+    "多数儿童模仿成人的活动。",
+    "各个人物的配饰各具特点。",
+    "各个人物的动作各具特点。",
+    "人物布局避免相互重叠。",
+    "全体人物被组织成连贯的构图。",
+    "园庭中可见花木。",
+    "园庭中可见饰石。"
+  ],
+  "forbidden_claims": [
+    "画中恰好有一百名儿童。",
+    "所有儿童的配饰和动作完全相同。",
+    "人物层层重叠，无法逐个看清。",
+    "儿童置身于没有花木和饰石的荒凉空地。",
+    "画面确定描绘了某个婴儿的百日庆典。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1961.261",
+      "page": "CMA 馆方页",
+      "quote": "A majority of the children here imitate the dress, manners, and activities of the adult world."
+    },
+    {
+      "url": "https://clevelandart.org/art/1961.261",
+      "page": "CMA 馆方页",
+      "quote": "With seemingly inexhaustible invention, the artist characterized each performer in the colorful pageant with unique accoutrements and action."
+    },
+    {
+      "url": "https://clevelandart.org/art/1961.261",
+      "page": "CMA 馆方页",
+      "quote": "The avoidance of overlapping allows each figure to be seen in clear detail, while all the figures are organized into a coherent composition."
+    },
+    {
+      "url": "https://clevelandart.org/art/1961.261",
+      "page": "CMA 馆方页",
+      "quote": "Garden settings with decorative rocks, blossoming shrubs, graceful willows, and lotus ponds had become fairly standard environments for late 12th- to 13th-century scenes of palace ladies as well as of playing children."
+    }
+  ],
+  "accepted_variants": [
+    "儿童成群嬉戏，多数模仿成人世界的活动，给人活泼而富于童趣的感觉。",
+    "人物的配饰和动作各有特点，彼此少有遮挡，可理解为热闹而不杂乱的群像。",
+    "花木、饰石与嬉戏儿童形成动静对照，可感到安宁园庭中的融洽欢聚。"
+  ]
+}

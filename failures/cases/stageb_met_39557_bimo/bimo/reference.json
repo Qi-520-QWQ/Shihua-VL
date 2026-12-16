@@ -1,0 +1,35 @@
+{
+  "id": "stageb_met_39557_bimo",
+  "answer": "下部右侧山石与两侧树丛的笔线较密，树叶可见聚集的较浓墨点，使近处树石显得清楚而厚实。中上部主峰仍有密集纹线，但局部岩面较淡；左后方远峰则墨色较浅，内部纹理也较少。山体间浅淡的空隙与浓密树石相衬，配合峰峦的遮叠，使近处树石较清晰、左后远峰较隐约，形成前后空间层次。",
+  "required_facts": [
+    "下部右侧山石的笔线较密。",
+    "下部两侧树丛的笔线较密。",
+    "下部树丛的叶部可见较浓的点状墨迹。",
+    "中上部主峰有密集的纹线。",
+    "中上部主峰的局部岩面墨色较淡。",
+    "左后方远峰的墨色较浅。",
+    "左后方远峰的内部纹理较少。",
+    "山体间可见浅淡的空隙。",
+    "峰峦之间存在遮叠关系。",
+    "浓密树石与浅淡远峰的对比形成前后层次。"
+  ],
+  "forbidden_claims": [
+    "下部右侧山石只有稀疏的轮廓线，没有密集纹线。",
+    "近处树丛全以均匀淡墨平涂，叶部不见点状墨迹。",
+    "左后方远峰比前景树石更浓、更密、更清楚。",
+    "中上部主峰通体浓黑，没有浅淡的岩面。",
+    "山体之间没有浅淡空隙，峰峦也没有相互遮叠。"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/39557",
+      "page": "Met 馆方页",
+      "quote": "Kuncan's landscapes, painted in the densely textured style of the Yuan master Wang Meng (ca. 1308–1385), are often accompanied by inscriptions that describe a physical, as well as spiritual, mountain journey."
+    }
+  ],
+  "accepted_variants": [
+    "前景右侧山石纹线密集，近处树丛的叶部呈较深的点状墨迹。",
+    "主峰的密集纹线与局部浅淡岩面形成对比，左后方远峰则浅淡简略。",
+    "浓密树石与山间浅淡空隙相衬，加上峰峦遮叠，拉开了近处树石与远峰的距离。"
+  ]
+}

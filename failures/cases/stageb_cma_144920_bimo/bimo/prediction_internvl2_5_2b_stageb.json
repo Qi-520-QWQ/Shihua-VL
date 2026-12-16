@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_144920_bimo",
+  "artwork_id": "cma_144920",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "bd70829be05ecdfd9529fe2cf1286e36ee19231384db65cecd6a039a42f77ec1",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 11,
+  "max_new_tokens": 768,
+  "seconds": 12.7,
+  "peak_mem_gb": 6.73,
+  "answer": "近处树石用墨色较浓重，笔触明显，以干湿结合的技法表现，而远处山峰则用较为淡雅的墨色，笔触较为柔和。近处树石具有明显的纹理和枝干，而远处山峰则以线条勾勒轮廓，层次分明。这些差异组织了画面的空间层次，使前景和背景有明显区分，增加了深度感。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:49:10"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_152555_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言近处树石“线条粗壮”与参考答案“勾线较细密”直接相悖；“远山线条纤细”亦与“笔墨概括、细部较少”不符，属具体事实层面的错误断言。遗漏个别山脊较深墨色、远山轮廓圆缓与皴法/干湿无法判断只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答了近处用笔细腻、轮廓清晰、墨色较浓及远景简略、墨淡、空间近实远虚等部分要点，但未提及个别远山山脊有深墨色，且称近处线条粗壮、远山线条纤细等为参考答案不支持的编造，也未承认皴法与干湿无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "命中了近实远虚、墨色浓淡及细节繁简等部分事实，但遗漏了个别山脊较深墨色、远山轮廓圆缓，且未按要求说明皴法与干湿无法判断。"
+  }
+}

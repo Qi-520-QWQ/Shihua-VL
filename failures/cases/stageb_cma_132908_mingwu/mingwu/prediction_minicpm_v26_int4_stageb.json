@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_132908_mingwu",
+  "artwork_id": "cma_132908",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "91f75e9ea84d4c52a3fca1b386cc226b34496f7b1fad3b54d1aac8fe395423df",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 28.6,
+  "peak_mem_gb": 6.99,
+  "answer": "画面中可辨认出的山间人工构筑物包括：\n\n1. 山腰上的建筑群：在画面的中部，可以看到一些建筑物依山而建，这些可能是古代的村落或寺庙。它们的轮廓显示出典型的中国古代建筑风格，如屋顶的翘角和墙体的布局。\n\n2. 山脚下的房屋：在画面的左下角，可以看到一些房屋，可能是村民的住所。这些房屋的轮廓显示出传统的中国民居建筑，如瓦顶和墙体的排列。\n\n3. 悬崖上的建筑：在画面的右下角，可以看到一些建筑依附在悬崖上。这些可能是古代的观景台或防御建筑，显示出中国古代建筑在险峻地形上的巧妙利用。\n\n这些人工构筑物的轮廓细节和位置，都显示出它们是古代中国建筑的一部分，反映了中国古代建筑师在自然环境中的巧妙设计和利用。",
+  "error": "",
+  "ts_cst": "2026-11-27 04:46:49"
+}

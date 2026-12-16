@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_141200_bimo",
+  "artwork_id": "cma_141200",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c010b3159ac3f87cd69d208bf551fee90f8c6ffd8fed295afb7c3e8debb4bd5d",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 5,
+  "max_new_tokens": 768,
+  "seconds": 44.1,
+  "peak_mem_gb": 10.09,
+  "answer": "这幅中国古画展示了人物衣纹与面部轮廓的用笔和墨色特点。\n\n1. **衣纹**：\n   - **用笔**：衣纹的线条流畅，笔触细腻，显示出画家对线条的熟练掌握。衣纹的线条较为柔和，没有明显的顿挫感，表现出一种自然流畅的效果。\n   - **墨色**：衣纹的墨色较为均匀，没有明显的浓淡变化，显示出一种平和的色调。墨色较为淡雅，与背景的色调相协调。\n\n2. **面部轮廓**：\n   - **用笔**：面部轮廓的线条较为简练，笔触较为粗犷，显示出一种简练的风格。面部轮廓的线条较为清晰，没有过多的细节描绘，表现出一种简洁的效果。\n   - **墨色**：面部轮廓的墨色较为浓重，与衣纹的墨色形成对比。墨色较为深沉，与背景的色调形成对比，突出了面部的轮廓。\n\n综上所述，这幅画作中的人物衣纹与面部轮廓的用笔和墨色特点，表现出一种简练、自然、流畅的风格，墨色较为淡雅，与背景的色调相协调。",
+  "error": "",
+  "ts_cst": "2026-11-21 23:39:30"
+}

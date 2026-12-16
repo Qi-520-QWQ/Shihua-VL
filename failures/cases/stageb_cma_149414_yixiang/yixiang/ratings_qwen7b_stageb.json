@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149414_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答仅泛泛提到横向展开与宁静氛围，未命中左端敞亭篱笆畦地、中段密树小径、右端树下小筑水岸、人物散置、司马光独乐园等必须事实，且编造竹林、水面山峦等参考答案不支持的内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅命中了横向展开与闲适宁静的氛围，遗漏了左中右具体景物布局及司马光独乐园相关事实，且凭空编造了茂密竹林、连绵山峦等画面细节。"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "stageb_met_49448_mingwu",
+  "artwork_id": "met_49448",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "从画幅外轮廓与纸面线痕看，可辨认出哪一种器物形制？请指出识别依据在画面的何处，并说明它所关联的传统绘画形式。",
+  "split": "train",
+  "source": {
+    "institution": "met",
+    "object_url": "https://www.metmuseum.org/art/collection/search/49448",
+    "image_url": "https://images.metmuseum.org/CRDImages/as/original/DT8379.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (Met Open Access: object isPublicDomain=true)",
+    "rights_evidence": "https://www.metmuseum.org/art/collection/search/49448"
+  },
+  "catalogue_title": "Apricot"
+}

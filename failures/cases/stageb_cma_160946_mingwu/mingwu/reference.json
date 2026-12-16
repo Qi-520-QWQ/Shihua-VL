@@ -1,0 +1,56 @@
+{
+  "id": "stageb_cma_160946_mingwu",
+  "answer": "两幅中成组出现的动物都是水牛，弯曲的牛角和硕大厚重的体躯可作为辨认依据。左幅的水牛位于画面下部近景，低头抵角相斗；右幅的水牛位于画面下部的溪流中，结伴涉水。结合牧童和曲溪田园环境，可归入传统的牧童牧牛、乡村放牧生活题材。",
+  "required_facts": [
+    "两幅中成组出现的动物均为水牛。",
+    "水牛的角呈弯曲形。",
+    "水牛的体躯硕大厚重。",
+    "左幅水牛位于画面下部近景。",
+    "左幅水牛呈抵角争斗姿态。",
+    "右幅水牛位于画面下部的溪流中。",
+    "右幅水牛结伴涉水。",
+    "画面表现传统的牧童牧牛生活题材。"
+  ],
+  "forbidden_claims": [
+    "两幅中成组出现的动物是鹿群。",
+    "左幅水牛正在结伴涉水。",
+    "右幅水牛正在抵角相斗。",
+    "两幅水牛都位于画面上部远景。",
+    "这些动物长有鹿角式的分叉角。",
+    "画面表现水牛拉犁耕田的场景。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1999.216",
+      "page": "CMA 馆方页",
+      "quote": "Herdboys tend their buffalo in a bucolic landscape by a winding stream."
+    },
+    {
+      "url": "https://clevelandart.org/art/1999.216",
+      "page": "CMA 馆方页",
+      "quote": "Guo Min emphasizes the massive forms and mighty power of the animals, transforming them into forces of nature."
+    },
+    {
+      "url": "https://clevelandart.org/art/1999.216",
+      "page": "CMA 馆方页",
+      "quote": "The bulls are engaging in fighting, Cautiously, each seeks to overcome the other."
+    },
+    {
+      "url": "https://clevelandart.org/art/1999.216",
+      "page": "CMA 馆方页",
+      "quote": "Together, they wade through the middle of the stream, Mindless of perils in the journey."
+    },
+    {
+      "url": "https://clevelandart.org/art/1999.216",
+      "page": "CMA 馆方页",
+      "quote": "Tending water buffalos has traditionally been the task of young boys and can still be seen in rural areas of Southern China today."
+    }
+  ],
+  "accepted_variants": [
+    "成组动物可称为水牛群。",
+    "牛身庞大厚实，牛角弯曲。",
+    "左幅近景下方的水牛低头顶角相斗。",
+    "右幅下方溪水中的水牛正在共同涉渡。",
+    "题材可表述为牧童放牛或乡村牧牛生活。"
+  ]
+}

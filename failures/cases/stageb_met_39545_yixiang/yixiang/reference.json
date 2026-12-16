@@ -1,0 +1,44 @@
+{
+  "id": "stageb_met_39545_yixiang",
+  "answer": "一人伸臂朝山林示意并回望同伴，另一人面向他、身后携着筐篮，姿态似在交谈或寻路。左侧树木、后方淡墨山石和疏空的背景，使场景显得清幽而远离尘世，也可读出探入陌生境地的意味。此卷由宋宗室画家赵苍云绘制，讲述刘晨、阮肇误入仙境的传说；联系馆方对二人失去家园与仙境的解释，这份幽静还可引出宋亡后许多中国精英的迷失与疏离之感，但不必认定为唯一含义。",
+  "required_facts": [
+    "画中一名人物伸臂向山林示意。",
+    "两名人物彼此相向。",
+    "另一名人物身后携有筐篮。",
+    "画面左侧有树木。",
+    "人物后方可见淡墨山石。",
+    "人物周围的背景较为疏空。",
+    "人物动作与疏淡山林可被解读为清幽的山中探寻情境。",
+    "赵苍云是宋宗室画家。",
+    "此卷讲述刘晨、阮肇误入仙境的传说。",
+    "馆方将传说中二人失去家园与仙境的遭遇联系于宋亡后许多中国精英的迷失与疏离。"
+  ],
+  "forbidden_claims": [
+    "画中有三名人物正在交谈。",
+    "两名人物正在拔剑厮杀。",
+    "筐篮由左侧伸臂的人携带。",
+    "画面左侧是宫殿楼阁，没有树木。",
+    "赵苍云不属于宋宗室。",
+    "人物动作确定表示他们正在举行悼宋仪式，画面只能理解为亡国哀悼。"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/39545",
+      "page": "Met 馆方页",
+      "quote": "Painted by a member of the Song royal family who lived through the Mongol conquest, this handscroll, which revives the monochrome drawing style of the scholar-artist Li Gonglin (ca. 1041–1106), chronicles the legend of two men of the Han dynasty who stumble upon a magical realm of immortals."
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/39545",
+      "page": "Met 馆方页",
+      "quote": "The men's loss of home and paradise evokes the disorientation and alienation felt by many of the Chinese elite following the fall of the Song dynasty in 1279."
+    }
+  ],
+  "accepted_variants": [
+    "一人朝林间伸臂，另一人转向他，两人的姿态似在入山途中交谈。",
+    "另一位同行者身后带着篮筐。",
+    "树木、淡墨山石与疏空背景营造出幽静的环境，可读作远离尘世的探寻。",
+    "赵苍云为赵氏宋宗室画家。",
+    "刘晨、阮肇误入仙境是本卷所述的传说。",
+    "结合馆方对失去家园与仙境的解释，也可联想到宋亡后许多中国精英的迷惘与疏离，而非唯一含义。"
+  ]
+}

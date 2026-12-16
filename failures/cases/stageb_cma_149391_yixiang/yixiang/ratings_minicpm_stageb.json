@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149391_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言“盘腿而坐，双手合十”，属无据的具体姿态断言（同句式前案 35989_mingwu 已判幻觉）；且定言“佛教僧侣”身份，与白衣观音相悖。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "回答提到坐姿、留白和光环，但编造了佛教僧侣、盘腿、双手合十等参考答案不支持的具体事实，且未命中衣袍宽松铺展、光环金色细绘及人物位于画幅下部等关键事实。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "命中了独身、坐姿、光环与留白等部分事实，但遗漏了画幅下部、金色细绘、衣袍宽松铺展及上方题字等关键细节。"
+  }
+}

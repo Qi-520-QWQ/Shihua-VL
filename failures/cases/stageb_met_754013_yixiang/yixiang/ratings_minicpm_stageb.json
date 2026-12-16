@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_754013_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称“荷叶的聚散分布在整个画面中”，与参考荷叶中下部交叠成片、上方与右上方大片空白的布局直接相悖，分布描述错误。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答泛泛提到盛开荷花与含苞花蕾、留白与宁静，但没有命中具体位置（中下部偏右红莲舒展、上部红莲收拢、下方小花苞、中下部荷叶交叠、上方和右上方大片空白），也没有提及馆方莲/年、鱼/余及年年有余的解读；'荷叶聚散分布在整个画面'与参考答案不符，属编造性描述。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "待评回答仅泛泛谈及花苞与盛开、生机、留白意境，未结合具体方位细节（如中下部偏右红莲、上部收拢、上方大片空白），且完全遗漏了馆方关于莲/年、鱼/余谐音及“年年有余”新年吉祥祝愿的核心事实。"
+  }
+}

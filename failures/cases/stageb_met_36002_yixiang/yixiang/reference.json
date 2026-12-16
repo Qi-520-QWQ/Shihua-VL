@@ -1,0 +1,37 @@
+{
+  "id": "stageb_met_36002_yixiang",
+  "answer": "开阔的水面、远山与岸树相映，可营造清幽、疏朗而远离尘嚣的意境。空阔水面与远山拉开了空间层次，岸边树木和静泊的渔舟则强化了江岸的安静感。结合馆方对系泊渔舟寓意解脱尘世烦恼的说明，也可将它理解为隐逸的寄托，但不必归结为唯一含义。",
+  "required_facts": [
+    "画面有开阔的水面。",
+    "画面远处有山。",
+    "岸边有树木。",
+    "渔舟系泊于水边。",
+    "这些景物可营造清幽、疏朗的氛围。",
+    "馆方将系泊渔舟解释为解脱尘世烦恼的意象。",
+    "画面可引发隐逸的联想。"
+  ],
+  "forbidden_claims": [
+    "画中水面挤满疾驶的舟船，表现繁忙喧闹的江上交通。",
+    "画面没有远山，岸边也没有树木。",
+    "馆方认为系泊渔舟象征追逐功名利禄。",
+    "画面确定只表达隐逸，不能有其他意境解读。"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/36002",
+      "page": "Met 馆方页",
+      "quote": "During this period, images of reclusion became particularly poignant, as people experienced the wrenching pain of dynastic collapse and reconstruction."
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/36002",
+      "page": "Met 馆方页",
+      "quote": "Moored by the water's edge, unseen except by passing birds, these fishing boats represented release from worldly troubles."
+    }
+  ],
+  "accepted_variants": [
+    "大面积水域与远山使画面显得空阔宁静。",
+    "岸树和水边停泊的渔舟可加强远离尘嚣的感觉。",
+    "系泊渔船被馆方解读为摆脱世俗烦恼的意象。",
+    "可以联想到隐逸生活，但不必认定为唯一含义。"
+  ]
+}

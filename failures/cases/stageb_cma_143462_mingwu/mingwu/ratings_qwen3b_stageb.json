@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_143462_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "将花卉误称为水仙并置于左侧，且遗漏反卷花瓣、细长外伸花蕊及枝叶勾线、叶脉、淡墨晕染和白描墨花等要点；“折枝花卉”说法不受参考答案支持。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答误认花卉为水仙，触发了'位于画面左半部'的禁止断言，且未能命中百合、院体工细设色、墨色晕染及白描墨花等核心事实。"
+  }
+}

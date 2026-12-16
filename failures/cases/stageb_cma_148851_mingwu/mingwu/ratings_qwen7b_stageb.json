@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_148851_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅正确指出牡丹题材，但遗漏木本特征、花瓣叠覆、裂片叶、木质分叉枝干及具体花色位置，并编造白色/粉色/红色分布与宽大椭圆形叶等参考答案不支持的信息。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "识别出牡丹及传统题材，但遗漏了木质灌木形态、裂片叶、紫色花及年代等大量关键事实，且将叶片误述为椭圆形。"
+  }
+}

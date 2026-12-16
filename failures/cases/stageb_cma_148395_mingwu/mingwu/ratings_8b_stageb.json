@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_148395_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "回答将画作定为《唐宫仕女图》并称高髻为唐代常见发式、宽袖长裙及发簪发钗等，均超出参考答案；虽提及高髻但人物位置未准确对应中部与右部案几附近，且未命中馆方描述繁复发式与流动长袍等全部必须事实。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未命中案几位置、馆方描述及发髻轮廓成团等事实，且擅自断言画名并臆测了发簪、刺绣等未支持的服饰细节。"
+  }
+}

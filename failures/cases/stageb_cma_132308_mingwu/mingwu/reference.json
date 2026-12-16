@@ -1,0 +1,37 @@
+{
+  "id": "stageb_cma_132308_mingwu",
+  "answer": "全幅横向狭长，图像与文字分段接续，呈手卷形制。卷右为小幅山水画心，其右侧的大字题名区可视为画前的引首；画心左侧接续大片竖行书写的诗文题跋，构成画后的拖尾部分。画前题名、画心与画后题跋连缀成卷，体现传统书画手卷中诗、书、画合璧的形式。",
+  "required_facts": [
+    "全幅呈横向狭长的手卷形制。",
+    "山水画心位于卷的右部。",
+    "画心只占全幅较小部分。",
+    "大字题名位于画心右侧。",
+    "画前的大字题名区可视为引首。",
+    "长段诗文题跋接续在画心左侧。",
+    "题跋文字呈竖行排列。",
+    "画后的题跋部分构成拖尾。",
+    "作品结合了绘画、书法与诗文。"
+  ],
+  "forbidden_claims": [
+    "全幅为纵向悬挂的立轴。",
+    "全幅为扇形扇面。",
+    "大字题名位于画心左侧的卷末。",
+    "长段诗文题跋位于画心右侧。",
+    "山水画心占据全幅绝大部分，文字只占很小一段。",
+    "画心之后没有接续题字或跋文。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1954.791",
+      "page": "CMA 馆方页",
+      "quote": "Dedicated to an ascetic named Du, this work combines painting, calligraphy, and poetry; following the painting are more than 20 poems and essays written by notable scholars, one of whom was the calligrapher Yang Weizhen."
+    }
+  ],
+  "accepted_variants": [
+    "全幅为横向长卷，属于手卷形式。",
+    "右部的小景山水是画心。",
+    "画心右侧的大字题名处于卷首题字或引首的位置。",
+    "画心之后向左延伸的竖行诗文题跋构成拖尾。",
+    "绘画、书法与诗文接续成卷，呈现诗书画合璧的形式。"
+  ]
+}

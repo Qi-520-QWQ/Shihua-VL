@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149658_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言“人物坐在山间”，与参考相矛盾（画面左下的两位白衣小人物为点景，参考未载坐姿），属无据的具体姿态断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到人物渺小及山石流水营造宁静感，但未说明两位白衣人物位于左下、水流曲折而下或九条白龙的比喻；“人物坐在山间”等细节不受参考答案支持。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答仅提及人物显得渺小这一对比关系，遗漏了两位人物、着白衣、画面左下、水流曲折而下及馆方九条白龙比拟等大部分必须事实。"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137206_bimo",
+  "artwork_id": "cma_137206",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "0f481997a4e71a8f32082a24401a221cd80db967f145982fa4ea0c45a75a90de",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5104,
+  "max_new_tokens": 768,
+  "seconds": 26.2,
+  "peak_mem_gb": 9.89,
+  "answer": "近处的崖壁使用了浓重的墨色，笔触细腻，表现出岩石的质感。远处的山峰则采用了淡雅的水墨，笔触较为松散，表现出了山峰的朦胧感。山间的空白参与构图，形成虚实对比，使得画面更加开阔，富有层次感。无法判断的部分是画面右下角的红色印章的具体含义。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:27:40"
+}

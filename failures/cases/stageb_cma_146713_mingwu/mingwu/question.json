@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_146713_mingwu",
+  "artwork_id": "cma_146713",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画中插有枝叶的器物是什么，位于何处，有哪些可辨认的器形细节？请结合它与人物的关系，说明其可能指向的传统用途或造像形制。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1972.160",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1972.160/1972.160_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1972.160"
+  },
+  "catalogue_title": "White-Robed Guanyin"
+}

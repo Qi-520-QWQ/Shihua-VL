@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_147934_mingwu",
+  "artwork_id": "cma_147934",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "e357cfba3c36867b3f375807bb4ed31f3ad82862fcb86cddf7dde4784bbec1f1",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 9,
+  "max_new_tokens": 768,
+  "seconds": 9.1,
+  "peak_mem_gb": 6.33,
+  "answer": "画面下部有粉红色花瓣状的承托物，位于两位站立人物的脚下。这种形制与唐代洛阳白菜像的形制有关，用于托举和装饰佛像或圣像。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:53:27"
+}

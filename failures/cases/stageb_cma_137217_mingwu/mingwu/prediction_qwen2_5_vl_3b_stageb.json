@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137217_mingwu",
+  "artwork_id": "cma_137217",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "dfd7889adca1c5616a191af690ad9af0a70cab0d7a2921b689a1164033bd6c7f",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5100,
+  "max_new_tokens": 768,
+  "seconds": 17.7,
+  "peak_mem_gb": 11.17,
+  "answer": "画中承托主像的动物是一头大象。它位于画面中央偏下位置，占据了画面的主要部分。大象身上有红色和绿色的装饰，头上戴着一个大大的帽子，脖子上挂着一个铃铛。大象的背上站着一个人，这个人穿着红色的衣服，手里拿着一根棍子。\n\n这种大象通常出现在佛教艺术中，尤其是与观音菩萨相关的图像中。在佛教艺术中，大象常常象征着智慧和力量，同时也是观音菩萨的常见坐骑。因此，这幅画很可能描绘的是观音菩萨的形象，而大象则作为她的坐骑出现。",
+  "error": "",
+  "ts_cst": "2026-12-02 11:43:50"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_134789_bimo",
+  "artwork_id": "cma_134789",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "a3b96b7b59baa9f6ccc76ed13dba432b14d49f0cf20f7cc53b95cdb020459d5d",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5088,
+  "max_new_tokens": 768,
+  "seconds": 34.5,
+  "peak_mem_gb": 9.87,
+  "answer": "这幅古画中的人物衣纹线条流畅，多以淡墨勾勒，线条细密且富有变化势。衣纹的墨色从淡到浓，表现出不同的质感和立体感。设色方面，人物服饰色彩丰富，主要使用了红色、蓝色、绿色等鲜艳的颜色，尤其是佛像和部分人物的服饰采用了重彩描绘。\n\n在人物群的安排上，画面左侧密集排列着数位人物，而右侧则相对稀疏，形成一种虚实对比的效果。这种安排使得画面层次分明，既有主体突出的感觉，也有整体协调的布局。具体来说，左侧密集的人物群作为画面的前段，而右侧稀疏的人物群则作为背景，营造出一种空间深度感。这种疏密安排不仅增加了画面的视觉趣味，也还能引导观者的视线自然地从前景过渡到背景。",
+  "error": "",
+  "ts_cst": "2026-11-30 21:57:59"
+}

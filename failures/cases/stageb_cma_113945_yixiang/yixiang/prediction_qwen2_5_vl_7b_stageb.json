@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_113945_yixiang",
+  "artwork_id": "cma_113945",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "7b19896e7cbea12187cf1f37293e20363364a6937ded514fb92066eb1f74adeb",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5040,
+  "max_new_tokens": 768,
+  "seconds": 24.5,
+  "peak_mem_gb": 9.79,
+  "answer": "这幅画通过山体的层叠、水面的平静以及其间稀疏的云雾营造出一种宁静、悠远的意境。山体层层叠叠，仿佛连绵不绝，给人一种深邃的感觉；水面如镜，倒映着山色，静谧而深沉；稀疏的云雾缭绕于山间，增添了画面的朦胧感，仿佛置身于仙境之中。整体画面给人一种超脱尘世、心旷神怡的感受。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:06:48"
+}

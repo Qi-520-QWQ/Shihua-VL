@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_148852_mingwu",
+  "artwork_id": "cma_148852",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "6baa940af8a52c8d46bf1468079b8bbb796339678362d560c4c9c9629b9cc92c",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 11,
+  "max_new_tokens": 768,
+  "seconds": 13.7,
+  "peak_mem_gb": 6.72,
+  "answer": "画中与人物相联系的圆形轮廓是“法轮”。它位于画面的中部偏下位置，环绕着人物。这种圆形法轮在中国艺术中常见，通常象征佛法或轮回。\n\n依据：法轮的形状和位置与画中人物形成呼应，表示人物可能处于某种修行或悟道情境中。法轮的环绕和位置也暗示了佛教图像中的轮回观念，可能指向人物内心的修行或生命的轮回。\n\n不确定性说明：这种解释基于传统中国绘画中常见的象征手法，但具体人物和情境需要结合更多背景信息进行进一步分析。",
+  "error": "",
+  "ts_cst": "2026-11-19 10:11:53"
+}

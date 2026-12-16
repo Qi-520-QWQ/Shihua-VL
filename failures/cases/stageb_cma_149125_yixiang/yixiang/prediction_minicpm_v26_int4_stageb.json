@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149125_yixiang",
+  "artwork_id": "cma_149125",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "5e9892102c6cf19e441ffbfce09d9c031e79b248ec679965a76321ab07652472",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 25.3,
+  "peak_mem_gb": 7.01,
+  "answer": "这幅画的主体是一条鱼，它的弯曲姿态和周围小形象的分布，以及大片留白，可能营造出一种宁静、空灵的氛围。鱼的姿态优雅，似乎在水中自由游动，给人一种平和与自然的感觉。大片留白则增强了这种宁静感，仿佛在暗示水中的广阔空间和自由。\n\n从画面细节来看，鱼的姿态和周围小形象的分布可能象征着生命的循环和自然的和谐。鱼的姿态优雅，周围的小鱼和植物则象征着生命的延续和自然的生机。大片留白则可能象征着时间的流逝和空间的无限，给人一种深邃和思考的空间。\n\n不同的解读可能包括：鱼的姿态和周围小形象的分布象征着生命的循环和自然的和谐；大片留白则象征着时间的流逝和空间的无限，给人一种深邃和思考的空间。",
+  "error": "",
+  "ts_cst": "2026-11-29 09:04:09"
+}

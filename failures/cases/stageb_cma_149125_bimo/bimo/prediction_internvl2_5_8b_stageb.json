@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149125_bimo",
+  "artwork_id": "cma_149125",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "5e9892102c6cf19e441ffbfce09d9c031e79b248ec679965a76321ab07652472",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 9,
+  "max_new_tokens": 768,
+  "seconds": 103.6,
+  "peak_mem_gb": 11.69,
+  "answer": "这幅画的主体鱼与下部细枝状物象在用笔、墨色或设色上有明显差异。\n\n1. **主体鱼**：\n   - **轮廓**：主体鱼用线条勾勒，线条流畅，轮廓清晰。\n   - **内部纹理**：鱼身内部纹理细腻，通过线条的疏密变化表现鱼鳞的质感。\n   - **墨色**：主体鱼主要采用淡墨，墨色均匀，层次分明。\n\n2. **下部细枝状物象**：\n   - **轮廓**：细枝状物象的轮廓较为模糊，线条较细，不如主体鱼清晰。\n   - **内部纹理**：细枝状物象内部纹理不明显，线条较为简单，没有明显的纹理变化。\n   - **墨色**：细枝状物象的墨色较淡，与主体鱼相比，墨色更浅，显得更加朦胧。\n\n总结：主体鱼与下部细枝状物象在用笔、墨色上存在明显差异，主体鱼线条清晰，墨色较浓，而细枝状物象线条模糊，墨色较淡。",
+  "error": "",
+  "ts_cst": "2026-11-22 16:18:21"
+}

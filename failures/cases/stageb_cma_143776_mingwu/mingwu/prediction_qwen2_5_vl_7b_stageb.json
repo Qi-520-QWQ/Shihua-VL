@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_143776_mingwu",
+  "artwork_id": "cma_143776",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "3123e4eb2592bb64d17eff56a7cf268f54ce17bb5d4606f323220abc750bec13",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4872,
+  "max_new_tokens": 768,
+  "seconds": 21.4,
+  "peak_mem_gb": 9.54,
+  "answer": "画中的水上交通工具是一艘小船，位于画面下方偏左的位置。根据其形状和结构，可以判断这艘船属于传统的中式木舟，具有明显的桅杆和篷布，这是古代中国船只的典型特征。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:49:03"
+}

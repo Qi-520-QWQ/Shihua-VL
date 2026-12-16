@@ -1,0 +1,45 @@
+{
+  "id": "stageb_cma_149791_bimo",
+  "answer": "中部山石的轮廓线曲折回转，内部可见短线和深浅墨痕，较浅的石面与较浓的凹折、沟壑相间。右下部树丛可见细线交错的干枝，山腰及下部成片林木的墨色较重，与浅色岩面形成对照。上部峰峦与中段山体之间的横向浅色空带，以及左侧、左下的大片留白，为密集山体留下间隔，以疏密、浓淡对照帮助区分前后层次。这种安排呼应馆方强调的山形整体结构感，以及笔墨可独立于所绘形体而欣赏的特点。",
+  "required_facts": [
+    "中部山石的轮廓线曲折回转。",
+    "中部山石内部可见短线。",
+    "部分石面呈较浅的色调。",
+    "山石的凹折、沟壑处可见较重墨色。",
+    "右下部树丛可见细线描出的干枝。",
+    "山腰成片林木的墨色较浓。",
+    "上部峰峦与中段山体之间有横向浅色空带。",
+    "画面左下部有大片浅色留白。",
+    "浓淡与留白的对照有助于区分山体的前后层次。",
+    "馆方强调通过组织山形获得整体结构感。",
+    "馆方描述笔墨可独立于所绘形体而被欣赏。"
+  ],
+  "forbidden_claims": [
+    "中部山石的轮廓全部由平直线构成，没有曲折回转。",
+    "山石墨色完全均匀，凹折处与石面没有深浅差别。",
+    "右下树木全是实心浓墨块，不见细线描出的干枝。",
+    "上部峰峦与中段山体之间完全被浓墨填满，没有浅色空带。",
+    "画面左下部没有大片留白。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1980.10",
+      "page": "CMA 馆方页",
+      "quote": "He organizes the mountain forms to achieve an overall sense of structure, activating the flow of energy (*qi*) and the momentum of force (*shi*) throughout the pictorial design."
+    },
+    {
+      "url": "https://clevelandart.org/art/1980.10",
+      "page": "CMA 馆方页",
+      "quote": "In his art, brush and ink assume life independent of the depicted forms, so that the painting can be appreciated for \"the sheer marvels of brush and ink.\""
+    }
+  ],
+  "accepted_variants": [
+    "中段岩石以曲折、回转的勾线界定轮廓。",
+    "浅色石面与凹处的深墨形成明暗对照。",
+    "右下树木的枝干可见较细的描线。",
+    "山腰林丛以较重墨色聚成。",
+    "上部峰峦下方留有横向的浅色间隙。",
+    "左下的大片空白与密集山林形成疏密对照，有助于拉开空间层次。",
+    "馆方重视山形的结构安排，也强调笔墨自身的独立欣赏价值。"
+  ]
+}

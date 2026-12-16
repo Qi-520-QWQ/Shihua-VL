@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149606_mingwu",
+  "artwork_id": "cma_149606",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "381c2551550f89647166efd36307081987e9f1331b53ea601a1e155494945bec",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4884,
+  "max_new_tokens": 768,
+  "seconds": 17.2,
+  "peak_mem_gb": 10.84,
+  "answer": "画中叶片细长、成簇展开的植物是竹子，位于画面左侧。根据其枝叶形态及与周围物象的搭配，可能关联的传统题材是“岁寒三友”组合，即松、竹、梅。竹子常与松树一起象征坚韧不拔的精神，与梅花一起象征高洁的品质。",
+  "error": "",
+  "ts_cst": "2026-12-01 21:41:43"
+}

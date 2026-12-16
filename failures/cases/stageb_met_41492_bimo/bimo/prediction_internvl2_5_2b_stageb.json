@@ -1,0 +1,19 @@
+{
+  "id": "stageb_met_41492_bimo",
+  "artwork_id": "met_41492",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "01a25587fc833762f0b9f29c6b15a1cc0c3f344f29dda984bb17d9b6c4419b04",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 9.2,
+  "peak_mem_gb": 5.96,
+  "answer": "结论：右上花叶的线条较为粗重，墨色浓淡适中，疏密安排较为紧密。\n\n画面依据：图中右上部分的花叶线条较粗，笔触明显，墨色浓重，线条排列紧凑，叶片密集。\n\n不确定性说明：下部块面的线条较为细长，墨色相对淡一些，线条和叶子的疏密安排无法完全确认。",
+  "error": "",
+  "ts_cst": "2026-11-19 10:36:35"
+}

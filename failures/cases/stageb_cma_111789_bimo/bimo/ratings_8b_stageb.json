@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_111789_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答泛泛而谈且编造了红色黄色设色、马鞍颜色、人物马匹墨色较浓等参考答案不支持的内容，仅部分涉及轮廓清晰和地形淡墨，未命中多数具体事实，也未恰当说明面部细笔与皴法无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "遗漏了马匹部位颜色及具体皴法判断等多项事实，且虚构了人物衣着和马鞍有红黄鲜艳设色等画面不支持的内容。"
+  }
+}

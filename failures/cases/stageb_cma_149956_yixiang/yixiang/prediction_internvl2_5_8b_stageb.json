@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149956_yixiang",
+  "artwork_id": "cma_149956",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c2c403e8ef4c9065a181caaba33458e255470431053767d892bad4af88123150",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 38.2,
+  "peak_mem_gb": 10.77,
+  "answer": "这幅中国古画通过人物活动、屋舍与树木的组合，营造了一种宁静、闲适的生活氛围。\n\n1. **人物活动**：画中人物从事着日常活动，如在庭院中散步、在树下休息、在河边钓鱼等。这些活动表现出一种悠闲自得的生活状态，反映了古代人们追求自然、享受生活的态度。\n\n2. **屋舍**：画中的屋舍简单朴素，与自然环境和谐共存。屋舍的存在不仅提供了生活的场所，也象征着人类在自然中的安居乐业。\n\n3. **树木**：树木在画中占据重要位置，不仅作为背景，还与人物互动。树木的茂盛和自然环境相得益彰，营造出一种宁静、和谐的氛围。\n\n综上所述，这幅画通过人物活动、屋舍与树木的组合，营造了一种宁静、闲适、与自然和谐共处的生活氛围。这种氛围反映了古代人们追求自然、享受生活的理想。",
+  "error": "",
+  "ts_cst": "2026-11-20 23:02:52"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_40081_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测将建筑位置说成“画面中下方”，与参考相矛盾（位于画面左侧中部的水岸）；且称屋顶“曲线形”，与参考的坡面不符。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 2,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "命中亭榭、临水、屋顶翘角及栏杆等要点，但位置说成画面中下方而非左侧中部，且“曲线形”屋顶不符合参考答案的坡面描述。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "命中了亭子、水边、翘角和栏杆等特征，但位置误答为中下方（漏掉左侧），且遗漏了柱间敞开和坡面屋顶等要点。"
+  }
+}

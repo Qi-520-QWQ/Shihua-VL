@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149615_mingwu",
+  "artwork_id": "cma_149615",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "af8347a747749344958d04debb48146159a0c6851ab946eb140f10862c193b08",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 19.2,
+  "peak_mem_gb": 7.21,
+  "answer": "这幅画中的花卉是菊花，主要分布在画面的中央和右上方。菊花的花瓣细长且层层展开，叶片呈椭圆形，边缘有锯齿状。这种花卉题材在中国传统文化中象征高洁、长寿和坚韧不拔，常被用来表达文人雅士的品格。画面下方的物象是岩石，与菊花搭配，体现了中国画中常见的“四君子”题材，即梅、兰、竹、菊，象征着四季的风骨和品格。",
+  "error": "",
+  "ts_cst": "2026-11-23 00:31:47"
+}

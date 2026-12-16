@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_853797_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "参考答案认为依据不足无法确认，回答却断定植物种类、位置及题材，均无参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "参考答案为依据不足无法确认，待评回答未恰当拒答，而是自行编造断言了植物种类、位置及传统题材。"
+  }
+}

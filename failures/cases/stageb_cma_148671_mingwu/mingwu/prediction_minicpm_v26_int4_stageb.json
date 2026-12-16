@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_148671_mingwu",
+  "artwork_id": "cma_148671",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "7ac028fdac3a49dd91533a3742b4dda60b69c6aad474d6814fc4f505c7d88fd8",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 15.9,
+  "peak_mem_gb": 7.03,
+  "answer": "画中人物托举的小物看起来像是一颗果实或种子，可能是葫芦或类似的容器。它位于画面的右下角，人物的右手轻轻托起。这种器物在传统中国画中常被用来象征长寿、健康或智慧。根据其外形和持用方式，它可能指向葫芦，葫芦在中国文化中常被视为吉祥物，寓意着福气和长寿。",
+  "error": "",
+  "ts_cst": "2026-11-29 08:59:48"
+}

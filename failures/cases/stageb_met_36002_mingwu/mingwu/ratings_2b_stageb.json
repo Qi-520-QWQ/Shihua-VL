@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36002_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测将船篷归为“传统木质船只的典型特征”，参考明确船篷材质无法仅凭画面确定（竹篾亦未排除），属无据的具体材质断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "指出左下近岸位置及拱形分格外观，但未说明是渔船船篷、垂柳丛左侧及其下方细长舟身，并无依据地称为木质船只。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答仅将结构泛指为船而非具体的船篷，且遗漏了垂柳丛左侧、细长舟身等关键事实定位。"
+  }
+}

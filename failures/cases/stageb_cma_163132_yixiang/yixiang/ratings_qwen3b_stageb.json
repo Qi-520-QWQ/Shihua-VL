@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_163132_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：模型称上部人物周围有“侍卫和官员”、下方人物“行礼或汇报”，并提及“服饰、道具等细节”，参考只言两侧侍立、右侧一人俯身与下方跪地人物，身份、活动与服饰道具均为编造。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 2,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "命中了端坐、下方跪地及上下高低对照所体现的权威与敬畏、等级关系，但未提及右侧人物俯身和馆方十王惩罚亡者的说明；“周围有侍卫和官员”“行礼或汇报”及服饰、道具等细节缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "命中了上下高低对比、跪地人物、权威尊卑象征等要素，但遗漏了右侧一人俯身朝向坐者以及馆方关于十王惩罚亡者的说明。"
+  }
+}

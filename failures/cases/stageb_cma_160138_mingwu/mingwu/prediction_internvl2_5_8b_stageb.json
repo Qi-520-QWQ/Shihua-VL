@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_160138_mingwu",
+  "artwork_id": "cma_160138",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c2a35771a63f1f876667e7230acf08c79bda662f7052d9465815eb2c0780e154",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 41.2,
+  "peak_mem_gb": 10.77,
+  "answer": "画面中段偏左的山坡间有一组人工构筑物，看起来像是古代的亭台楼阁。这些建筑位于山腰，依山而建，与自然环境融为一体。从结构细节来看，这些建筑可能采用了传统的木结构，屋顶可能是歇山顶或悬山顶，常见于中国古代建筑中。这些建筑可能用于观景或作为寺庙的一部分，体现了古代中国建筑与自然景观的和谐共生。",
+  "error": "",
+  "ts_cst": "2026-11-23 14:43:08"
+}

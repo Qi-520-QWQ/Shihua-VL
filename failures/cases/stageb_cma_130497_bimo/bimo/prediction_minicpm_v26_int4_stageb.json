@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_130497_bimo",
+  "artwork_id": "cma_130497",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "4b5a7d99459bc8917e2dd3ea5cf5f1a8cae34bea688901fca857e70b7198b9ff",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 25.6,
+  "peak_mem_gb": 7.06,
+  "answer": "浓墨聚集处与线条勾勒处的用笔和墨色差异明显。浓墨聚集处，如山石的轮廓和飞鸟的翅膀，用笔厚重，墨色深沉，表现出浓重的质感和体积感。线条勾勒处，如山石的边缘和飞鸟的轮廓，用笔轻盈，墨色淡雅，表现出轻盈的质感和空间感。这种用笔和墨色的对比，增强了画面的层次感和立体感，使得画面更加生动和富有表现力。构图上，浓墨聚集处的厚重感和线条勾勒处的轻盈感，形成了强烈的对比，使得画面更加引人注目，同时也突出了画面的主题和重点。",
+  "error": "",
+  "ts_cst": "2026-11-27 04:44:30"
+}

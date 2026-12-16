@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_135595_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测将“云雾”列为画面描绘的元素之一，为确定性的具体画面内容断言；参考仅言部分画段有树石相伴、其余背景较空，未言明云雾；遗漏白描细线、十一节、图后接诗、《九歌》巫觋背景只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到人物姿态各异和留白较多，但编造了具体姿态、云雾及人物与自然和谐共处等细节，并遗漏白描、十一节及图文关系和《九歌》背景。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "命中了人物姿态不同、树木、山石和留白等部分画面特征，但遗漏了白描细线、全卷十一节、图后接诗句以及《九歌》巫觋仪式与神话背景等考据要点。"
+  }
+}

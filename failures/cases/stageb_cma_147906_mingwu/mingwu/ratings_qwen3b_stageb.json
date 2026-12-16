@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_147906_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称梅树“位于画面中央偏左”，与参考“粗干从画面右下方伸入、中部盘曲上升”直接相悖，属具体的位置错断；“花朵的颜色”亦非参考的辨认依据；遗漏月轮、夜景、墨梅与月下梅花只扣 strict（“高洁坚韧”等象征解读按口径不计）。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答出梅花及传统花木题材，但未说明树干位置、枝干走势、细枝小花、月轮与夜景，也未指出墨梅和月下梅花；关于花朵颜色及象征意义缺乏参考答案支持。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "仅答出树木为梅花，但遗漏了树干从右下伸入、中部盘曲、左上月轮及墨梅/月下梅题材等绝大部分关键事实，位置描述也不准确。"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_143462_mingwu",
+  "artwork_id": "cma_143462",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "3b1538f8a47a3b671396df97843d942a104f5737d72df1f4544bced4718b7126",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 13,
+  "max_new_tokens": 768,
+  "seconds": 22.0,
+  "peak_mem_gb": 13.97,
+  "answer": "这幅画中的花卉可能是兰花。辨认依据是花瓣外卷、花蕊细长，这是兰花的典型特征。兰花通常位于画面的右侧，其位置和形态与传统兰花画形制相近。枝叶的呈现方式也符合传统兰花画的风格，线条流畅，自然舒展。",
+  "error": "",
+  "ts_cst": "2026-11-21 23:42:11"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137211_yixiang",
+  "artwork_id": "cma_137211",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "ff2c91c970df03fc212c193b68b8239d46b757bd1af866fcd320277b9651c4df",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4988,
+  "max_new_tokens": 768,
+  "seconds": 30.7,
+  "peak_mem_gb": 9.71,
+  "answer": "这幅画通过近岸的枯树和岩石以及广阔的水面，营造出一种宁静而略带寂寥的氛围。枯树象征着季节更迭，暗示秋天的到来，而水面的广阔则给人一种宽广无垠的感觉。同时，画面右上角隐约可见的小船，为整个画面增添了一丝生动的气息，打破了静止感。\n\n另一种解读是，画面中的枯树和岩石可能象征着坚韧不拔的生命力，而广阔的水面则象征着广阔的世界和无限的可能性。小船的存在则代表着探索和追求，整体画面传达出一种对自然的敬畏和对生活的热爱。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:34:12"
+}

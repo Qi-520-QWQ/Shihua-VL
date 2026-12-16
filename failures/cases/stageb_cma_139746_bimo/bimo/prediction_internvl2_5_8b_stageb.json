@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_139746_bimo",
+  "artwork_id": "cma_139746",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "541d6e203ca5758eb549a8cb921e57320743a8b034910b9130e0498334f42c3e",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 13,
+  "max_new_tokens": 768,
+  "seconds": 38.9,
+  "peak_mem_gb": 13.96,
+  "answer": "这幅画的右侧绘画部分展示了以下特点：\n\n1. **线条粗细**：线条粗细变化明显，有的地方线条较粗，有的地方较细。例如，竹子部分，细线用于表现竹叶，粗线用于表现竹干。\n\n2. **墨色浓淡**：墨色浓淡对比强烈，有的地方墨色较浓，有的地方较淡。例如，岩石部分，浓墨用于表现岩石的阴影，淡墨用于表现岩石的亮面。\n\n3. **疏密布局**：整体布局疏密有致，有的地方密集，有的地方稀疏。例如，竹子部分，竹叶密集，竹干稀疏，形成对比。\n\n这些特点共同构成了画面的层次感和立体感，使画面更具生动性和艺术性。",
+  "error": "",
+  "ts_cst": "2026-11-21 23:32:07"
+}

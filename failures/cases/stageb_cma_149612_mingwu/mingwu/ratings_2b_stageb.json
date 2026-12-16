@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149612_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测将湖石的关联说成“山水画中的岩石”、配“诗意山水”，与参考相矛盾（外形联系的是传统园林湖石置景或案头供石），属对题材类别的具体错误断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答出石体的凹凸轮廓和纵向沟槽，但未说其为直立湖石、位置偏左及下端邻接水纹，也未联系园林湖石置景或案头供石；“山水画中的岩石”等说法缺乏参考答案支持。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "仅将物象答为中央岩石，遗漏直立、偏左、下接水纹等位置与形态特征，且未明确指出传统园林湖石置景及案头供石形制。"
+  }
+}

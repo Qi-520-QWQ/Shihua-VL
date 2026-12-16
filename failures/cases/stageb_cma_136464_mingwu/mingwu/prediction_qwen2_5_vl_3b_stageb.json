@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_136464_mingwu",
+  "artwork_id": "cma_136464",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c380bdfc1357acca5083ec93984433fe066ef6f9e93af2b7f8732798d2a22974",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4992,
+  "max_new_tokens": 768,
+  "seconds": 17.4,
+  "peak_mem_gb": 11.0,
+  "answer": "画面中有两头牛。一头牛位于画面左侧，体型较大，正在低头吃草。另一头牛位于画面右侧，体型较小，正向画面左侧走去。这两头牛都站在地上，没有站立起来。\n\n根据这些描述，可以推断出这幅画描绘的是古代农耕生活的场景。牛是古代农业生产中的重要工具，用于耕地、拉车等劳动。画面中的人物可能是一位农民或牧民，正在喂养或管理这些牛。这种场景反映了古代社会中农业活动的日常景象。",
+  "error": "",
+  "ts_cst": "2026-12-02 11:31:54"
+}

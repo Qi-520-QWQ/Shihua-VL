@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137208_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到亭子、支撑和开口，但误称位于右下角，未说明松树群右侧及屋顶中部高起、檐缘外展；关于国别、材料、对称性和用途的说法无参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答位置判定偏差（称在右下角且未提及松树群右侧），建筑形制多为宽泛推测（称中国或日本亭子或小屋），遗漏了屋顶中部高起、檐缘外展等关键细节，且包含过多未支持的臆测。"
+  }
+}

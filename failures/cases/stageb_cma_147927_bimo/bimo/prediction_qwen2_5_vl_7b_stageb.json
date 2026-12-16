@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_147927_bimo",
+  "artwork_id": "cma_147927",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "ef992c1f4b2085ac50aa1e10074b742051f5f9d96db3cdda4ad2c1f5de6422b8",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4968,
+  "max_new_tokens": 768,
+  "seconds": 24.4,
+  "peak_mem_gb": 9.68,
+  "answer": "异同：人物面部和手部使用细线勾勒，线条流畅，墨色淡雅。衣袍则以较粗的线条描绘，墨色较浓，形成对比。这种处理方式使得面部和手部显得更为细腻柔和，而衣袍则显得更加厚重。画面中无法判断面部的具体表情和手部的具体动作。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:59:31"
+}

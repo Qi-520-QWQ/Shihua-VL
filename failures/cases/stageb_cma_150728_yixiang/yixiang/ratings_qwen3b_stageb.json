@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_150728_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：模型称叶丛走向“从左上角向右下角延伸”、竹子“有的弯曲如龙”、生长环境在“山野之间”，参考只言叶丛同向受风、右侧石头提示园林环境，方向与山野说法均为编造。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到竹干高耸、留白及画面动感，但未说明叶丛一致受风牵向一侧、右侧石头和竹的四季常青，也遗漏持续生机与柔韧联想；另编造叶势方向、竹子形态及山野环境等画面细节。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "命中竹干高耸、动势氛围等少数事实，但遗漏了微风拂竹同向受风、右侧石头提示园林环境、竹四季常青及其生机联想、高竿顺风对比引发柔韧联想等关键事实。"
+  }
+}

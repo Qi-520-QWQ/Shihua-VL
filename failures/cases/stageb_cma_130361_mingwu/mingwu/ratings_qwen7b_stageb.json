@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_130361_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测将主体构筑物辨认为“小桥”，与参考的小亭（圆顶细柱）直接相悖，物象身份错误；另称“石桥”，与参考“横向木构步道”木构相悖。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答仅笼统提到右中部小桥并猜测廊桥或石桥，未命中圆顶细柱小亭、横向木构步道等必须事实，且将构筑物称为桥并引入石桥猜测，与参考答案不符。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "待评回答仅指出了右侧水面附近的桥梁/步道，完全遗漏了核心的小亭及其特征与馆方描述等多数事实，但承认了形制无法确定的不确定性。"
+  }
+}

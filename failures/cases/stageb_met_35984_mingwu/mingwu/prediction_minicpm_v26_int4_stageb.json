@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_35984_mingwu",
+  "artwork_id": "met_35984",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "9bbf23ab1cda8dd004f3b5a52a9aa45f27bb3b592b4b0183aed7a8339005bc25",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 17.3,
+  "peak_mem_gb": 6.94,
+  "answer": "这幅画中的建筑位于画面的右侧，是一座传统的中国建筑。根据其屋顶的形状和结构，可以判断这是一座典型的中国古代建筑，可能是一座庙宇或园林建筑。屋顶的翘角和多层次的结构显示出它可能属于中国古代的宫殿式建筑，这种建筑通常用于重要的宗教或文化场所。建筑周围的环境，包括树木和水体，进一步表明这可能是一个园林景观，可能是古代中国园林中的一部分。",
+  "error": "",
+  "ts_cst": "2026-11-29 09:31:59"
+}

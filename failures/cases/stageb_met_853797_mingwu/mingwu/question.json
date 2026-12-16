@@ -1,0 +1,17 @@
+{
+  "id": "stageb_met_853797_mingwu",
+  "artwork_id": "met_853797",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画中针状叶丛、狭长叶片与带点状细节的疏枝分别属于什么植物，各位于何处？它们的组合可联系何种传统题材，请给出形态依据。",
+  "split": "train",
+  "source": {
+    "institution": "met",
+    "object_url": "https://www.metmuseum.org/art/collection/search/853797",
+    "image_url": "https://images.metmuseum.org/CRDImages/as/original/DP-22862-001.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (Met Open Access: object isPublicDomain=true)",
+    "rights_evidence": "https://www.metmuseum.org/art/collection/search/853797"
+  },
+  "catalogue_title": "Paintings after old masters"
+}

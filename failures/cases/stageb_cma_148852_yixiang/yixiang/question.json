@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_148852_yixiang",
+  "artwork_id": "cma_148852",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "端坐者与左侧人物的姿态、相互关系及周围空间，带给你怎样的氛围或意境感受？请结合画面细节说明，可提出不同的合理解读。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1976.91",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1976.91/1976.91_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1976.91"
+  },
+  "catalogue_title": "Seated Arhat with Two Attendants"
+}

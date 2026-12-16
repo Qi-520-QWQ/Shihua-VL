@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_132308_yixiang",
+  "artwork_id": "cma_132308",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "b32aa118f2bbac56b8f4876845a60d47fd050ddcdbda891b5f86458a85f56067",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 1936,
+  "max_new_tokens": 768,
+  "seconds": 15.4,
+  "peak_mem_gb": 6.44,
+  "answer": "右侧的景物布局营造出一种宁静而悠远的意境。画面中，山峦起伏，树木葱郁，小间散布着几座简朴的建筑，与自然环境和谐相融。墨色淡雅，以浅灰色为主，给人一种清新脱俗的感觉。空间关系上，近处的建筑与远处的山峦形成层次分明的效果，使得画面既有深度又有广度。整体来看，这种布局和色彩处理都传达出一种远离尘嚣、回归自然的宁静氛围。",
+  "error": "",
+  "ts_cst": "2026-11-30 22:28:07"
+}

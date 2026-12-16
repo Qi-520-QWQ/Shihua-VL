@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_139831_mingwu",
+  "artwork_id": "cma_139831",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "e69181a9a8ef9401190656e550c3fe9e57ac0a6e476ce7e51ffb8bc76789faf2",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4992,
+  "max_new_tokens": 768,
+  "seconds": 23.4,
+  "peak_mem_gb": 9.72,
+  "answer": "画幅边缘的朱红色标记是印章，位于画面右上角。根据其轮廓和内部布局，可以判断它指向的是中国传统书画中的“边框”或“装裱”形式。这种边框通常用于界定画作的范围，并且在古代书画中起到保护和装饰的作用。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:41:24"
+}

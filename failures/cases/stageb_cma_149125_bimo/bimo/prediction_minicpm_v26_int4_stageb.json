@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149125_bimo",
+  "artwork_id": "cma_149125",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "5e9892102c6cf19e441ffbfce09d9c031e79b248ec679965a76321ab07652472",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 23.7,
+  "peak_mem_gb": 7.01,
+  "answer": "这幅画的主体轮廓、内部纹理与下部细枝状物象在用笔、墨色或设色上存在明显的差异。主体轮廓，即鱼的轮廓，用较为浓重的墨色勾勒，线条清晰，具有一定的粗细变化，显示出鱼的立体感和形态。内部纹理，特别是鱼鳞的描绘，采用了较为细腻的笔触，墨色层次分明，表现出鱼鳞的质感和光泽。下部细枝状物象，可能是水草或植物，用较为淡雅的墨色描绘，线条较为柔和，与鱼的浓墨重彩形成对比，表现出一种轻盈和自然的感觉。这些差异不仅增强了画面的层次感，也体现了中国传统绘画中对自然物象的细腻观察和表现手法。",
+  "error": "",
+  "ts_cst": "2026-11-29 09:03:43"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_136464_bimo",
+  "artwork_id": "cma_136464",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c380bdfc1357acca5083ec93984433fe066ef6f9e93af2b7f8732798d2a22974",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 26.6,
+  "peak_mem_gb": 7.15,
+  "answer": "这幅画展示了动物身体与树干、枝叶的描绘在线条、墨色层次和疏密安排上的显著差异。动物身体，特别是野猪，用较重的墨色和更粗的线条描绘，使其看起来更加立体和突出。相比之下，树干和枝叶用较轻的墨色和更细的线条描绘，营造出一种深度感和轻盈感。树干的描绘尤其细致，树枝和叶子的排列疏密有致，增加了画面的自然感。动物身体的描绘与树干和枝叶的描绘之间的差异不仅体现在墨色的深浅上，还体现在线条的粗细和疏密安排上，后者有助于区分前景的动物与背景的自然元素。",
+  "error": "",
+  "ts_cst": "2026-11-27 04:53:53"
+}

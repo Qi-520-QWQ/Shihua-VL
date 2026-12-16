@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_137211_mingwu",
+  "artwork_id": "cma_137211",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "ff2c91c970df03fc212c193b68b8239d46b757bd1af866fcd320277b9651c4df",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 7.4,
+  "peak_mem_gb": 5.95,
+  "answer": "水面上细线勾出的是几只飞鸟，位于画面中下方靠近悬崖之处。其轮廓与构件指向传统水墨画中的写意风格。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:39:24"
+}

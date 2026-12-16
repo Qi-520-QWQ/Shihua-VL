@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_163125_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到上下姿态对比及云气般轮廓，但未命中侍立者、官署式审判、鬼卒惩罚、分层空间与幽冥意味，并编造历史与现代交融、权力思考等解读。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅泛泛复述题干的端坐与姿态各异，遗漏死后审判、官僚程序、鬼卒惩罚及幽冥空间等核心事实，并编造了历史与现代融合等无据解读。"
+  }
+}

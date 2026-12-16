@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_132908_yixiang",
+  "artwork_id": "cma_132908",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "91f75e9ea84d4c52a3fca1b386cc226b34496f7b1fad3b54d1aac8fe395423df",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4968,
+  "max_new_tokens": 768,
+  "seconds": 39.2,
+  "peak_mem_gb": 9.68,
+  "answer": "这幅画通过起伏的山势、密集的树木以及大片留白，营造出一种宁静而深邃的意境。首先，山势的起伏变化给人一种自然的动态感，仿佛山峦在呼吸，赋予画面一种生机勃勃的感觉。其次，树木密布于山间，不仅丰富了画面的层次感，还象征着生命的繁茂与旺盛。最后，大片的留白则为观者提供了想象的空间，使得画面更加空灵，仿佛能听到山风轻拂的声音，感受到大自然的静谧与和谐。这种留白处理手法也使得画面不显得过于拥挤，反而更显开阔与辽远。\n\n具体来说，画面左上角的山峰高耸入云，山势险峻，给人一种壮丽的感觉；而画面下方的山脚则平缓开阔，山间散布着几棵松树，它们随风摇曳，仿佛在诉说着自然界的生生不息。这些细节共同营造出一种既雄浑又静谧的氛围。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:13:14"
+}

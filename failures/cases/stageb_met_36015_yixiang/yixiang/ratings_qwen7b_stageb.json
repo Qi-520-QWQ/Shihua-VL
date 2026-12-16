@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36015_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称鸟“在空中飞翔”、链子“在其下方”，与参考“白鹦鹉头朝下倒悬、链条从上方斜杆垂下与鸟足相连”直接相悖，属具体姿态与位置错述。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到留白带来的宁静、链条的束缚感及自由与受限的张力，但误称鸟在空中飞翔、链子在其下方，且未说明倒悬、张翼、链条与鸟足相连及上部花叶；将其解读为渴望自由和对人类关系的思考缺乏参考答案支持。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "命中了留白带来的宁静/孤寂感以及束缚与自由的张力解读，但漏掉了鸟头朝下倒悬的姿态、羽翼展开、上方花叶枝条及链条与足相连等关键画面细节。"
+  }
+}

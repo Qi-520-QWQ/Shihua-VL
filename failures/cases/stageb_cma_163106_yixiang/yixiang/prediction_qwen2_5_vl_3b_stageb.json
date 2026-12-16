@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_163106_yixiang",
+  "artwork_id": "cma_163106",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "f762bf14cc84682ed9121ef33fb791a2e7faa7732e82d59bc0bb88dd44641c16",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4896,
+  "max_new_tokens": 768,
+  "seconds": 71.1,
+  "peak_mem_gb": 9.98,
+  "answer": "中央坐者、周围人物与建筑空间的安排带来庄重肃穆的氛围。首先，中央坐者身着华丽服饰，头戴冠冕，手持权杖，显示出其尊贵的地位和权威。其次，周围的人物姿态各异，有的跪拜，有的侍立，都表现出对中央坐者的敬畏和服从。这些细节共同营造出一种庄严神圣的氛围。\n\n此外，建筑空间的设计也体现了这种氛围。中央坐者所坐的宝座高大而威严，两侧的屏风和装饰物增加了空间的层次感和庄重感。整体布局严谨有序，给人一种秩序井然的感觉。\n\n然而，画面中也有一些不确定的因素。例如，人物的表情和动作虽然传达了敬畏之情，但具体的情感状态可能因视角和光线等因素而有所不同。同时，画面中的细节如服饰、道具等也可能受到时代背景和个人风格的影响，因此在解读时需要综合考虑多种因素。",
+  "error": "",
+  "ts_cst": "2026-12-10 12:01:15"
+}

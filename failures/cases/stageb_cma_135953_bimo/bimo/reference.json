@@ -1,0 +1,35 @@
+{
+  "id": "stageb_cma_135953_bimo",
+  "answer": "山石轮廓多用较细、随形弯转的线条勾出，内部可见成组、层叠的曲线纹理。较深的勾线与较浅的底色相衬，整体设色清淡；细部笔触的干湿变化无法判断。大片水面色调浅淡、细节疏少，与两岸山石、林木和屋舍的密集处理形成对照，给人开阔、透气之感。",
+  "required_facts": [
+    "山石轮廓线较细。",
+    "山石轮廓线有随形弯转的变化。",
+    "山石内部可见成组、层叠的曲线纹理。",
+    "山石较深的勾线与较浅的底色相衬。",
+    "画面整体设色清淡。",
+    "细部笔触的干湿变化无法判断。",
+    "大片水面色调浅淡。",
+    "大片水面的细节较少。",
+    "水面的疏简与两岸景物的密集形成对照。"
+  ],
+  "forbidden_claims": [
+    "山石轮廓均由粗重、笔直的黑线构成。",
+    "山石内部完全没有线条纹理。",
+    "山石内外一律浓黑，没有深浅变化。",
+    "大片水面布满密集线条和景物，比两岸更繁密。",
+    "图中每一处山石笔触的干湿状态都能明确辨认。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1959.45",
+      "page": "CMA 馆方页",
+      "quote": "This masterfully composed landscape in light colors and delicate brushwork is an image of the water-rich Jiangnan region in southeast China, where Wu Bin was active as an artist."
+    }
+  ],
+  "accepted_variants": [
+    "山石以细线随形勾勒，内部曲线纹理层层叠出。",
+    "深色线纹与浅色底面相衬，整体用色清淡。",
+    "水面处理浅淡疏简，衬出两岸景物的繁密，使构图显得开阔。",
+    "凭此图无法可靠辨别细部用笔的干湿状态。"
+  ]
+}

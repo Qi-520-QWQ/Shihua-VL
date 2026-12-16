@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_132908_yixiang",
+  "artwork_id": "cma_132908",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "起伏的山势、树木的分布与大片留白营造了怎样的氛围或意境？请结合至少两处画面细节阐释，允许不同的合理解读。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1955.36",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1955.36/1955.36_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1955.36"
+  },
+  "catalogue_title": "Landscape after Guo Zhongshu"
+}

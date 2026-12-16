@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137205_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "正确提到宁静幽深及山石、树丛与建筑的组合，但未说明山石层叠高起、建筑下方横向延展且被遮掩及尺度对照；屋顶曲线、窗户排列、隐士文人生活和“天人合一”等均无参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "命中了幽深宁静氛围和树丛茂密，但遗漏了建筑横向延展、被树石遮掩、山石层叠高大与尺度对照等关键细节，且凭空编造了屋顶曲线与窗户排列等细节。"
+  }
+}

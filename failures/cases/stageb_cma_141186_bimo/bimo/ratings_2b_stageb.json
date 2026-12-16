@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_141186_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言枝干墨色浓重、叶簇墨色淡雅，与参考相反（枝干为淡灰墨面、局部较深；叶簇聚集处较深、疏处较轻透），属方向性错误的具体事实断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "只概括了枝干与叶簇疏密、浓淡的对比，遗漏曲折笔势、深浅墨面相间、针状放射线、聚集处较深及横卷开合升降节奏；且称枝干墨色较为浓重、叶簇较淡，过度概括并与事实清单不符。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答多为泛泛而谈的套话，未能命中针状线、向外放射、枝干曲折、留白及横卷开合升降等关键考据事实，墨色分析亦不准确。"
+  }
+}

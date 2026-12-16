@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137208_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到松树亭子、远山及疏密虚实和宁静感，但遗漏松树位置与浓淡、右侧坡石、留白、停憩及空寂等关键事实，并编造云雾缭绕、云雾流动和画面动感等参考答案不支持的内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答未命中绝大多数必须事实（如松树墨浓位于下部、右侧坡石、远山淡墨、留白、清幽疏朗与空寂等解读），且编造了参考答案不支持的云雾缭绕等细节。"
+  }
+}

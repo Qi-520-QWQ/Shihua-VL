@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_139448_yixiang",
+  "artwork_id": "cma_139448",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "78fc5172fb90fc39f3a59fce6a2bbc59dd9811aa017eec9b63bf8c63bbb0675e",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 18.1,
+  "peak_mem_gb": 6.62,
+  "answer": "这幅山水画营造出宁静、悠远的氛围，使人联想到隐居和自然的和谐。具体来说，画中左侧的竹林和右侧的山石，以及中间的建筑，都传达出一种远离尘嚣、回归自然的生活意趣。竹林象征着坚韧和高洁，而山石则代表了永恒和宁静。建筑的存在则暗示了人类与自然的和谐共处。这些元素共同营造出一种宁静致远的意境，让人联想到古代文人雅士追求的隐逸生活。",
+  "error": "",
+  "ts_cst": "2026-11-27 05:10:20"
+}

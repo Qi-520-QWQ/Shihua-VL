@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_132308_mingwu",
+  "artwork_id": "cma_132308",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "b32aa118f2bbac56b8f4876845a60d47fd050ddcdbda891b5f86458a85f56067",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 25.5,
+  "peak_mem_gb": 6.29,
+  "answer": "这幅中国古画展示了一种典型的卷轴装裱形式。卷轴装裱是中国传统书画作品常见的装裱方式，通常由纸或绢制成，卷起后可以展开欣赏。从图像中可以看到，这幅作品的边缘有卷轴的特征，即卷轴的轴心和轴头。轴心位于画作的右侧，轴头位于左侧，用于卷起和展开画作。\n\n卷轴的装裱细节包括：\n\n1. **轴心**：位于画作的右侧，用于卷起画作。\n2. **轴头**：位于画作的左侧，用于固定和卷起画作。\n3. **边框**：画作的边缘有装饰性的边框，通常用于保护画作的边缘，并增加美观性。\n4. **题跋和印章**：画作上有许多题跋和印章，这些是书画作品中常见的元素，用于表达作者的签名、题词和鉴赏意见。\n\n这种装裱形式体现了中国传统书画的美学和实用性，便于欣赏和保存。",
+  "error": "",
+  "ts_cst": "2026-11-23 00:47:04"
+}

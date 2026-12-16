@@ -1,0 +1,38 @@
+{
+  "id": "stageb_cma_141200_bimo",
+  "answer": "人物的勾写用笔简省、墨色偏淡，整体线条呈迅疾的笔意。衣纹中，身侧袍缘可见较长的弧线，衣摆处有回曲的线迹。面部轮廓可辨部分也较淡，但细部模糊，具体起收笔和细微粗细变化无法判断。",
+  "required_facts": [
+    "人物以少量笔触勾写。",
+    "人物线条的墨色较淡。",
+    "整体线条呈迅疾的笔意。",
+    "身侧袍缘可见较长的弧线。",
+    "衣摆处可见回曲的线迹。",
+    "面部轮廓可辨部分较淡。",
+    "面部轮廓的细微笔法因图像细节不清而无法判断。"
+  ],
+  "forbidden_claims": [
+    "衣袍以大片浓墨填满。",
+    "衣袍身侧外缘没有长弧线。",
+    "面部轮廓由均匀的浓黑粗线勾成。",
+    "本图能清楚辨认面部轮廓每一笔的起笔和收笔。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1964.44",
+      "page": "CMA 馆方页",
+      "quote": "Here, Bodhidharma is sketched in few pale brushstrokes."
+    },
+    {
+      "url": "https://clevelandart.org/art/1964.44",
+      "page": "CMA 馆方页",
+      "quote": "The diluted and swift lines on an empty ground emphasize the Chan idea that all things are illusionary."
+    }
+  ],
+  "accepted_variants": [
+    "人物用寥寥数笔简略勾出。",
+    "线条用墨浅淡，笔意轻快而疾。",
+    "袍子身侧的外轮廓以较长的曲线勾出。",
+    "衣袍下摆的线迹有回折。",
+    "面部轮廓较轻淡，细部起收笔和粗细变化无法辨明。"
+  ]
+}

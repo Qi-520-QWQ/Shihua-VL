@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_129859_yixiang",
+  "artwork_id": "cma_129859",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c44596d63a94ff04e42949579cabe8270d802b42089c06051b62a6a04674543a",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4896,
+  "max_new_tokens": 768,
+  "seconds": 24.2,
+  "peak_mem_gb": 9.57,
+  "answer": "这幅画给人一种宁静而深邃的感觉。首先，画面中的山峰高耸入云，形态各异，显示出自然的雄伟与壮丽。其次，林间的屋舍点缀其间，透露出一种人与自然和谐共存的生活气息。最后，水面静谧如镜，倒映着周围的景色，增添了画面的宁静感。这些元素共同营造出一种远离尘嚣、悠然自得的意境。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:07:55"
+}

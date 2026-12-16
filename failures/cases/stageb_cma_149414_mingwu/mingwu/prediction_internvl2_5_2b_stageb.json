@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_149414_mingwu",
+  "artwork_id": "cma_149414",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "cd14ac000bbf115a6b50354dda37c7e5d090f8162cea51f14cad1e8664354e21",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 13,
+  "max_new_tokens": 768,
+  "seconds": 13.5,
+  "peak_mem_gb": 7.18,
+  "answer": "在这幅中国古画中，画面左侧可辨认出一座塔楼建筑。这座塔楼位于画面的左下方，呈现出明显的方形轮廓，塔顶为尖顶结构，塔身较为厚重。根据这些特征，这座建筑可能对应的建筑形制是塔楼，属于传统的中国建筑之一。",
+  "error": "",
+  "ts_cst": "2026-11-19 08:29:24"
+}

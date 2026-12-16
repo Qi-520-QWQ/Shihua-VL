@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_36015_mingwu",
+  "artwork_id": "met_36015",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "365296b2fc4fd3b5e4372e0765eee4fff82448b44529ca060366027aeee6f3fd",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 19.5,
+  "peak_mem_gb": 6.96,
+  "answer": "这幅画中的细长物件是一根绳子，连接着鸟和上方的小器物。上方的小器物看起来像是一个鸟笼或鸟笼的一部分，可能是用来捕捉或饲养鸟的。这种装置在古代中国常用于捕捉鸟类，可能是为了观赏、研究或作为宠物。连接方式表明鸟被捕捉后被悬挂或固定，可能是为了展示或等待主人处理。这种捕捉和展示鸟类的习俗在古代中国很常见，尤其是在文人雅士中，他们喜欢通过捕捉和饲养鸟来表达对自然的热爱和对生活的品味。",
+  "error": "",
+  "ts_cst": "2026-11-29 09:34:20"
+}

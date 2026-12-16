@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_72769_mingwu",
+  "artwork_id": "met_72769",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "09f9aebf995a46a5b8648beb3f0d8356c831e6a68d282bbeb04f30a05b1a910b",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 13,
+  "max_new_tokens": 768,
+  "seconds": 22.2,
+  "peak_mem_gb": 13.96,
+  "answer": "这幅画中的装置是水车。它在画面中位于右侧，靠近河流的位置。水车是一种传统的水力机械，用于将水从低处提升到高处，常用于灌溉。其结构包括一个带有长斜槽的轮子，通过水流驱动旋转，从而带动装置工作。",
+  "error": "",
+  "ts_cst": "2026-11-21 08:53:49"
+}

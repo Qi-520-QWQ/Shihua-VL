@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_135430_bimo",
+  "artwork_id": "cma_135430",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "7750516dc6297d37b4efc8ee5a15d37b9634f602b151b26dfd508624c21f3b7e",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4988,
+  "max_new_tokens": 768,
+  "seconds": 23.9,
+  "peak_mem_gb": 11.0,
+  "answer": "两幅画的主体与背景在用线、墨色浓淡和边缘虚实上有以下可见特点：\n\n1. **用线**：\n   - 左边画中的老虎，线条较为粗重，尤其是头部和四肢的轮廓线明显。\n   - 右边画中的老虎，线条也较为粗重，但不如左边画中那么明显。\n\n2. **墨色浓淡**：\n   - 左边画中的老虎，整体色调较深，尤其是头部和四肢的部分，颜色更为浓重。\n   - 右边画中的老虎，整体色调也较深，但头部和四肢的颜色略浅一些。\n\n3. **边缘虚实**：\n   - 左边画中的老虎，边缘较为清晰，尤其是头部和四肢的轮廓线。\n   - 右边画中的老虎，边缘也较为清晰，但不如左边画中那么明显。\n\n这些特征帮助我们识别出这两幅画的主体与背景。",
+  "error": "",
+  "ts_cst": "2026-12-01 22:03:19"
+}

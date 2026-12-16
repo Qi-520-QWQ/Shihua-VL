@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149125_mingwu",
+  "artwork_id": "cma_149125",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "5e9892102c6cf19e441ffbfce09d9c031e79b248ec679965a76321ab07652472",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4888,
+  "max_new_tokens": 768,
+  "seconds": 43.3,
+  "peak_mem_gb": 9.97,
+  "answer": "画中体量最大的动物是鱼，位于画面中央偏右的位置。鱼的形态细节包括其身体呈流线型，尾部有明显的鳍，眼睛圆润且突出。\n\n这一组合可以联系传统的“四条屏”绘画题材。四条屏通常由四幅独立的画作组成，每幅画的主题不同，但共同构成一个完整的艺术作品。在这幅画中，鱼的形象与周围的植物元素相结合，形成了一个和谐的整体，符合四条屏的特点。",
+  "error": "",
+  "ts_cst": "2026-12-10 11:02:27"
+}

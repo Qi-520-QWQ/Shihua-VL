@@ -1,0 +1,19 @@
+{
+  "id": "stageb_met_36002_mingwu",
+  "artwork_id": "met_36002",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "22296652d7c2e66c40b3bdd7a9dfce445f011562fb1f58b9ddba060e363c9d30",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 9,
+  "max_new_tokens": 768,
+  "seconds": 9.7,
+  "peak_mem_gb": 6.33,
+  "answer": "画面水边数个拱形、带分格线的结构属于船。它们位于画面左下部分，靠近岸边，呈现出典型的传统船的形制。船的拱形结构和分格线是传统木质船只的典型特征。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:12:10"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_129859_mingwu",
+  "artwork_id": "cma_129859",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c44596d63a94ff04e42949579cabe8270d802b42089c06051b62a6a04674543a",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4896,
+  "max_new_tokens": 768,
+  "seconds": 13.9,
+  "peak_mem_gb": 10.86,
+  "answer": "画中有一处树木掩映的建筑，位于画面左侧。该建筑的屋顶为典型的歇山顶，屋檐下有明显的翘角，这是中国古代传统建筑中常见的形式之一。根据这些特征，可以判断这是一处具有中国传统建筑风格的建筑。",
+  "error": "",
+  "ts_cst": "2026-12-02 11:21:00"
+}

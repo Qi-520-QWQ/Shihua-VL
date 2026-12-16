@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_137204_mingwu",
+  "artwork_id": "cma_137204",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "请辨认画面中的建筑物象，说明它是什么、位于何处，并依据屋顶、开口等可见细节，判断它可能对应的传统建筑形制。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1962.157.10",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1962.157.10/1962.157.10_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1962.157.10"
+  },
+  "catalogue_title": "Landscapes in Various Styles after Old Masters"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149682_mingwu",
+  "artwork_id": "cma_149682",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "3e532d266a6247c86de751032b4087b47529f3033873ea67e3d897cc37ca3544",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4840,
+  "max_new_tokens": 768,
+  "seconds": 50.0,
+  "peak_mem_gb": 9.9,
+  "answer": "画中尾部蓬松的小动物是松鼠，它位于画面的上半部分。枝上的带刺团状物是松果，它位于画面的左上角。\n\n这一动植物组合可以联系“松鼠吃松果”这一传统画题。松鼠是常见的松树动物，它们常常在松树上寻找食物，如松果。松果是松树的果实，通常带有刺，这是松鼠常取食的对象之一。因此，这一组合生动地描绘了松鼠在松树上觅食的情景，符合“松鼠吃松果”的主题。",
+  "error": "",
+  "ts_cst": "2026-12-10 11:18:26"
+}

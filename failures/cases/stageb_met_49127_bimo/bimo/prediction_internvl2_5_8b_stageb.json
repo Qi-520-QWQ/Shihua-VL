@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_49127_bimo",
+  "artwork_id": "met_49127",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "6948c2d30a87543a5395122e0738d1192f5fc1be7a9635ef9faaee24fddcec90",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 9,
+  "max_new_tokens": 768,
+  "seconds": 100.4,
+  "peak_mem_gb": 11.68,
+  "answer": "这幅中国古画展示了枝干与岩壁的细腻描绘。具体特点如下：\n\n1. **笔线**：\n   - 枝干：线条流畅，有明显的转折和起伏，表现出自然生长的动态感。\n   - 岩壁：线条硬朗，有明显的棱角和轮廓，表现出岩石的坚硬质感。\n\n2. **墨色层次**：\n   - 枝干：墨色由浓到淡，表现出枝干的立体感和层次感。\n   - 岩壁：墨色较重，有明显的阴影和凹凸感，表现出岩壁的厚重感。\n\n3. **疏密布局**：\n   - 枝干：疏密有致，枝干上的松针分布均匀，有疏有密，增加了画面的生动感。\n   - 岩壁：岩壁上松针的分布较为密集，与岩壁的坚硬形成对比，增加了画面的层次感。\n\n这些特点通过细致的笔法和墨色的运用，使画面中的枝干和岩壁显得生动而富有立体感。",
+  "error": "",
+  "ts_cst": "2026-11-24 23:03:59"
+}

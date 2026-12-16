@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_148395_mingwu",
+  "artwork_id": "cma_148395",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "00548a55b544c216fd8ea8c55c88d8eb50872783bacd0a6c814c879a33195ee2",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 11,
+  "max_new_tokens": 768,
+  "seconds": 84.6,
+  "peak_mem_gb": 12.74,
+  "answer": "这幅画是《唐宫仕女图》，画中人物头部的深色造型可辨认为高髻。高髻是唐代妇女常见的发式，通常将头发高高盘起，并用簪子固定。\n\n对应人物的位置：\n- 图中左侧人物和中间人物的发髻较为明显。\n- 右侧人物的发髻也较为明显。\n\n关联的传统装束形制：\n- 高髻通常与唐代妇女的华丽服饰相搭配，如宽袖长裙，衣襟上常饰有花纹或刺绣。\n- 这些人物可能还佩戴有发簪、发钗等头饰，以增加整体造型的华丽感。\n\n不确定性说明：\n- 由于画作年代久远，部分细节可能因时间流逝而模糊不清。\n- 不同人物的头饰细节可能存在差异，但总体上仍可辨认为高髻。",
+  "error": "",
+  "ts_cst": "2026-11-22 15:54:12"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "stageb_met_49127_mingwu",
+  "artwork_id": "met_49127",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画面中枝干盘曲、枝端细叶成簇的植物是什么，位于何处，又体现了怎样的传统树木造型？请以可见的枝叶细节为依据作答。",
+  "split": "train",
+  "source": {
+    "institution": "met",
+    "object_url": "https://www.metmuseum.org/art/collection/search/49127",
+    "image_url": "https://images.metmuseum.org/CRDImages/as/original/DP-36802-002.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (Met Open Access: object isPublicDomain=true)",
+    "rights_evidence": "https://www.metmuseum.org/art/collection/search/49127"
+  },
+  "catalogue_title": "Dragon Pine on Mount Huang"
+}

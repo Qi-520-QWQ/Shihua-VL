@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_150901_bimo",
+  "artwork_id": "cma_150901",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "人物衣纹与树石的线条、墨色各有哪些可见特点，如何与周围的空白配合形成层次？难以辨清的部分可答“无法判断”。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1982.29",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1982.29/1982.29_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1982.29"
+  },
+  "catalogue_title": "Li Tieguai; Liu Haichan"
+}

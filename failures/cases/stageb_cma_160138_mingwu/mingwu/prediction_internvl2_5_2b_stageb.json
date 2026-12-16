@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_160138_mingwu",
+  "artwork_id": "cma_160138",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c2a35771a63f1f876667e7230acf08c79bda662f7052d9465815eb2c0780e154",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 8.4,
+  "peak_mem_gb": 5.95,
+  "answer": "画面中段偏左、山坡间的一组人工构筑物是寺庙。它们位于山坡的中部偏左位置，由山门、殿宇和围墙组成。根据其形制和布局，它们属于典型的中国佛教寺庙建筑，具有防御功能，体现了古代中国在山岳地区修建寺庙的传统。",
+  "error": "",
+  "ts_cst": "2026-11-19 10:24:35"
+}

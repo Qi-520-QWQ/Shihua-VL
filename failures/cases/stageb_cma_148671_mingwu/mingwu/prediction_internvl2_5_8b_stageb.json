@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_148671_mingwu",
+  "artwork_id": "cma_148671",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "7ac028fdac3a49dd91533a3742b4dda60b69c6aad474d6814fc4f505c7d88fd8",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 11,
+  "max_new_tokens": 768,
+  "seconds": 37.5,
+  "peak_mem_gb": 12.75,
+  "answer": "这幅画中的托举小物位于人物的右手，形状像是一个小瓶子或罐子。根据其外形和持用方式，它可能指向的器物形制或人物图像传统可能是道教中的丹药或仙丹。这种形象常见于道教绘画中，象征着长生不老或炼丹术。",
+  "error": "",
+  "ts_cst": "2026-11-22 15:58:51"
+}

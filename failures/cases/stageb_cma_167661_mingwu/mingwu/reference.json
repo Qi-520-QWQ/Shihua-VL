@@ -1,0 +1,36 @@
+{
+  "id": "stageb_cma_167661_mingwu",
+  "answer": "按观者视角，左侧画幅主像下方是象，长鼻和粗壮的腿足可辨。右侧画幅主像下方是狮，头颈部的鬃毛与足爪可辨。左幅对应普贤乘象，右幅对应文殊乘狮，体现佛教菩萨坐骑的图像传统。",
+  "required_facts": [
+    "观者左侧画幅主像下方的动物是象。",
+    "左幅象的长鼻可辨。",
+    "左幅象的腿足粗壮。",
+    "左幅的象是普贤的坐骑。",
+    "观者右侧画幅主像下方的动物是狮。",
+    "右幅狮的头颈部有鬃毛。",
+    "右幅狮的足爪可辨。",
+    "右幅的狮是文殊的坐骑。",
+    "此处动物与菩萨的配对属于佛教菩萨坐骑图像传统。"
+  ],
+  "forbidden_claims": [
+    "观者左侧画幅的动物是狮，右侧画幅的动物是象。",
+    "左侧骑象的主像是文殊。",
+    "右侧骑狮的主像是普贤。",
+    "左侧主像下方的长鼻动物是马。",
+    "右侧主像下方的动物是虎。",
+    "这两只动物属于道教仙人的坐骑配置。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/2009.342",
+      "page": "CMA 馆方页",
+      "quote": "It depicts the historic Buddha Shakyamuni flanked by two attending bodhisattvas, Manjushri (the bodhisattva of wisdom, riding a lion) and Samantabhadra (the bodhisattva of universal virtue, riding an elephant)."
+    }
+  ],
+  "accepted_variants": [
+    "以观看者的左右为准，左幅为普贤骑象，右幅为文殊骑狮。",
+    "左幅可由长鼻和粗壮的腿足辨出象。",
+    "右幅可由鬃毛和足爪辨出狮。",
+    "这是佛教图像中普贤乘象、文殊乘狮的坐骑组合。"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_40080_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：模型称粗干“位于画面左侧”、花朵“位于画面中部”，与参考“粗干由上部中央向中段偏左延伸、梅花在上部右侧及下部枝间”位置不符；遗漏粗干浅色间隙与馆方精细描绘、书法性笔意只扣strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提及粗干较粗重浓、细枝和花朵较淡且细致，但把粗干和花朵的位置说成左侧、画面中部，缺乏依据，且未指出浅色间隙及馆方所述技法。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "命中了粗干、细枝和花朵的笔墨粗细与浓淡对比，但遗漏了粗干浅色间隙、馆方评价，且未对花心细节等不清之处进行判断。"
+  }
+}

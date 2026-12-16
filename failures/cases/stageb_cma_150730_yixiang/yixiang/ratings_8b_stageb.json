@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_150730_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答只泛泛谈宁静悠远与人与自然和谐，未命中手卷连续叙事、自右向左、陶渊明归家、子女门边迎候、亭子位于岩岗高处、人物尺度极小等关键事实，并编造云雾缭绕、山峰高耸、蜿蜒小路等参考答案不支持的内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答多为套话，完全遗漏了陶渊明归家、由右向左连续叙事、子女门边等候、人物极小点景等核心事实，且臆造了高耸山峰和仙境云雾等画面特征。"
+  }
+}

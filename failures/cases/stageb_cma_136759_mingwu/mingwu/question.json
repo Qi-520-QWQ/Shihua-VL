@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_136759_mingwu",
+  "artwork_id": "cma_136759",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "请辨认画面边缘由立柱与横档连续连接的一处构件，说明它是什么、位于何处，并依据结构细节判断其对应的传统建筑形制。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1961.261",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1961.261/1961.261_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1961.261"
+  },
+  "catalogue_title": "One Hundred Children at Play"
+}

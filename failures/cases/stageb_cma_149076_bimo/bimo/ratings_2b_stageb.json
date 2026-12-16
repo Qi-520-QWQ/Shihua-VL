@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149076_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测将树丛与动物轮廓一并断言为“用笔较粗、墨色较浓”，与参考相矛盾（水牛外轮廓以较细曲线为主、体内墨色轻淡），属方向性错误的具体事实断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅提到浅淡区域与较浓形象的对比及空间感，遗漏了点簇短笔、牛体内外与头角墨色、岸线弯曲及岸缘细短点划和带状灰墨等事实；将树丛和动物轮廓概括为较粗较浓、岸线较浓，缺乏参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答过于笼统泛化，遗漏了树丛点簇短笔触、水牛细曲线与头角浓墨、岸线弯曲走势与细短点划等绝大部分关键事实。"
+  }
+}

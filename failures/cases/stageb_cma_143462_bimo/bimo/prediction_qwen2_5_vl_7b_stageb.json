@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_143462_bimo",
+  "artwork_id": "cma_143462",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "3b1538f8a47a3b671396df97843d942a104f5737d72df1f4544bced4718b7126",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5040,
+  "max_new_tokens": 768,
+  "seconds": 30.5,
+  "peak_mem_gb": 9.79,
+  "answer": "花瓣、花蕊和叶片的用线与墨色有细微差别。花瓣和叶片主要以淡墨勾勒，线条柔和流畅，表现出轻盈感；花蕊部分则使用浓墨细线描绘，线条更为密集，突出其细腻的部分。疏密安排上，花瓣和叶片分布较为均匀，但整体上显得较为稀疏；而花蕊部分则相对密集。画面中大量留白，形成虚实对比，使得花朵更加突出，同时增加了画面的空灵感。具体来说，花瓣和叶片的线条较为稀疏，而花蕊部分则较为密集。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:48:11"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "stageb_cma_156183_yixiang",
+  "answer": "这幅画可读出湿润丰茂、清幽深远的山林意境，令人联想到中国南方潮润的夏日。层叠向上延伸的山势带来高远感，柔和圆润的笔触与沿坡成簇分布的林木又使山林显得温润、有生气。左侧较开阔的留白与山体形成疏密对照，可引发水气或薄雾的联想，也让空间显得舒缓、悠远。",
+  "required_facts": [
+    "山势层叠向上延伸。",
+    "山体笔触柔和圆润。",
+    "林木沿坡成簇分布。",
+    "画面左侧有较开阔的留白。",
+    "湿润丰茂的气氛可令人联想到中国南方的夏季。",
+    "清幽深远是结合这些画面特征可作出的一种意境解读。"
+  ],
+  "forbidden_claims": [
+    "画面山势平坦，没有层叠升起的山峰。",
+    "林木全部集中在山顶，坡地没有树丛。",
+    "山石林木填满整幅画，画面没有明显留白。",
+    "画中清楚画出了密集雨线和正在落下的暴雨。",
+    "左侧留白只能解释为浓雾，这是唯一正确的意境理解。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1992.1",
+      "page": "CMA 馆方页",
+      "quote": "The wet hills and moist, rich atmosphere evoke the southern Chinese summer, characterized by monsoon rains and lush growth."
+    },
+    {
+      "url": "https://clevelandart.org/art/1992.1",
+      "page": "CMA 馆方页",
+      "quote": "This monumental landscape is drawn in softly rounded strokes with darker lines frequently applied on top of lighter ones."
+    }
+  ],
+  "accepted_variants": [
+    "画面给人潮润而繁茂的南方夏山气息。",
+    "群峰层层抬升，使山势显得高远。",
+    "树丛顺着坡地分布，为山林增添生气。",
+    "左侧留白使密实的山林获得舒展的空间，带来宁静悠远的感受。",
+    "空白处可让人联想到水气氤氲，但不必认定为实际画出的雾。"
+  ]
+}

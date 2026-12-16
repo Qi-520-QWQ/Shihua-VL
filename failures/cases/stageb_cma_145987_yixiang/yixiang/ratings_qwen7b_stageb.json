@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_145987_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言“下方几棵松树”，为具体树种加数目的断言，参考的必须事实只言山峰、云雾、桥与小人物，未言任何树木；“小桥”与参考的桥相合；遗漏云雾环绕山腰、人物体量很小只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 2,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答涉及山势雄伟、云雾缭绕、桥上人物与静谧氛围，接近正确，但未明确命中云雾环绕山腰、山谷云雾遮掩部分山体、人物体量很小等事实，且编造了“下方几棵松树”“小桥流水”等参考答案与事实清单不支持的内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答感受方向合理，但遗漏了画面上部位置、云雾环绕山腰/山谷遮掩山体、左下方具体方位以及人物与巨峰的微小尺度反差等核心细节。"
+  }
+}

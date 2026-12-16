@@ -1,0 +1,31 @@
+{
+  "id": "stageb_met_36002_mingwu",
+  "answer": "这些拱形结构是水边系泊渔船上的船篷（舱篷）。它们集中在扇面左下部、垂柳丛左侧的近岸水面，罩在横向伸展的细长舟身上。篷顶呈弧拱形，篷面以线条分格，外形对应传统篷舟的弧顶分节式篷罩。",
+  "required_facts": [
+    "这些拱形结构是渔船上的船篷。",
+    "渔船系泊在水岸边。",
+    "船篷集中在扇面左下部。",
+    "船篷位于垂柳丛左侧。",
+    "船篷下方可见细长的舟身。",
+    "船篷顶部呈弧拱形。",
+    "船篷表面可见分格线。"
+  ],
+  "forbidden_claims": [
+    "这些拱形结构是跨越河道的石拱桥。",
+    "这些结构是岸上房屋的屋顶。",
+    "这些船篷位于画面右上方的远山间。",
+    "仅凭画面可以确定船篷是竹篾编制的。"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/36002",
+      "page": "Met 馆方页",
+      "quote": "Moored by the water's edge, unseen except by passing birds, these fishing boats represented release from worldly troubles."
+    }
+  ],
+  "accepted_variants": [
+    "这些结构是近岸渔舟的舱篷或篷罩。",
+    "它们位于扇面左下方的水边，在垂柳丛左侧。",
+    "弧形篷顶配以分节线，呈传统有篷渔舟的拱顶舱篷形制。"
+  ]
+}

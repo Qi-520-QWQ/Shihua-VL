@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137208_mingwu",
+  "artwork_id": "cma_137208",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "db970ea3b626ef59ee7a2218ed59deb5a7b4ed87be750b1f25ae409d4d00c366",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 22.1,
+  "peak_mem_gb": 7.08,
+  "answer": "画中的小型建筑似乎是传统的东亚建筑，可能是中国或日本的亭子或小屋。它位于画面的右下角，靠近前景。屋顶呈弯曲的曲线，这是东亚传统建筑的典型特征，旨在排水并提供遮蔽。支撑结构可见，表明建筑可能是用木材建造的，这是东亚传统建筑的常见材料。开口，可能是窗户或门，虽然不太清晰，但似乎与整体结构对称，这是传统建筑设计中常见的特点。建筑的简约和与自然环境的融合表明它可能是一个供人休息或作为景观焦点的结构。",
+  "error": "",
+  "ts_cst": "2026-11-27 05:00:55"
+}

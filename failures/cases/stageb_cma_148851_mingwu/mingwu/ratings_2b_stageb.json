@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_148851_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言“中心位置有大朵粉色的牡丹”，与参考的花色分布相矛盾（浅色花在上部偏右、左上、右上、中部偏左及右下，红花在中部偏右与左下，紫花在下部偏右，中央并无粉色大花），属对位置与颜色的具体错误断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答出牡丹及画面有不同颜色花朵，但位置描述不准确且遗漏形态细节、具体花色分布和年代；关于牡丹象征富贵、皇室贵族的说法不受参考答案支持。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "仅命中了主要花卉为牡丹以及传统题材，但遗漏了木本特征、叶片枝干细节、年代以及具体位置分布等大量必须事实。"
+  }
+}

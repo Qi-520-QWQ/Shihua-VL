@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36095_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：模型称有一棵大树“根部深深扎入地底”、小屋“屋顶覆盖茅草”、山路“从左侧延伸到右侧”，参考只言前景树木密集高大、屋舍在山脚林边、山路沿坡迂回，三处细节均为编造；遗漏馆方怀旧背景与地点未明只扣strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "命中树木高大密集、屋舍在山脚林边及山路曲折并引发探索联想等部分事实，但补写大树根部、屋顶材质、道路具体走向等未获支持的细节，且遗漏馆方追忆怀旧背景与地点未明。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "命中了树木高大密集、山脚屋舍、幽静山居及循径探幽等画面意境解读，但完全遗漏了馆方所述南京画家借景怀旧的历史背景及画中地点尚未明确认定等要点。"
+  }
+}

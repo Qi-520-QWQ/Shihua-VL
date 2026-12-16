@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149658_mingwu",
+  "artwork_id": "cma_149658",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "0d107b0ec103fb1b8667df7e4c581938cdc5e5d392215b25f80f11d29812a331",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 9,
+  "max_new_tokens": 768,
+  "seconds": 31.7,
+  "peak_mem_gb": 11.66,
+  "answer": "这幅画中的小人物身旁有一根细长的物件，位于画面左下角。根据外形，它看起来像是一根钓竿。钓竿通常由一根长杆和线组成，用于钓鱼。在这幅画中，钓竿的细长形态和人物的动作暗示了它可能用于垂钓。",
+  "error": "",
+  "ts_cst": "2026-11-22 16:31:08"
+}

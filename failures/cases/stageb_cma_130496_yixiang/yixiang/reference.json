@@ -1,0 +1,37 @@
+{
+  "id": "stageb_cma_130496_yixiang",
+  "answer": "竹在微风中轻轻弯曲，上部叶簇多向右伸展，疏密相间的枝叶让人感到轻柔的摇曳。岩石偏于右下，左侧及枝叶周围留有较大的空白，可营造疏朗、清静而略带风动的氛围。结合馆方以竹比喻不向世俗诱惑屈服之德的说明，也可把这种轻弯的姿态理解为温和而坚韧的品格。",
+  "required_facts": [
+    "画中竹在微风中轻轻弯曲。",
+    "上部叶簇多向右方伸展。",
+    "竹叶分布疏密相间。",
+    "岩石位于画面右下部。",
+    "画面左侧留有较大的空白。",
+    "枝叶周围留有空白。",
+    "馆方说明竹是不向世俗诱惑屈服之德的比喻。"
+  ],
+  "forbidden_claims": [
+    "画中竹竿已被狂风吹断。",
+    "岩石位于画面左上角。",
+    "画面背景被人物与建筑铺满，没有空白。",
+    "此画以竹、松、梅三者并置表现岁寒三友。",
+    "竹在此画中确定象征向世俗诱惑屈服。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1953.246",
+      "page": "CMA 馆方页",
+      "quote": "Here, he masterfully depicts a bamboo gently bent in a subtle breeze."
+    },
+    {
+      "url": "https://clevelandart.org/art/1953.246",
+      "page": "CMA 馆方页",
+      "quote": "Bamboo is an evergreen plant that does not break under the weight of snow or the force of the wind, and thus became a favorite motif in literati painting and Chan Buddhism as a metaphor for the virtue of not yielding to worldly temptations."
+    }
+  ],
+  "accepted_variants": [
+    "竹干轻弯，上部叶簇向右舒展，可读出微风中的轻柔摇曳。",
+    "右下的石块与枝叶周围的空白相对照，使画面显得疏朗清静、静中微动。",
+    "既可欣赏为微风中的清幽景物，也可依据馆方所述的竹之比喻，联想到不向世俗诱惑屈服的柔韧品格。"
+  ]
+}

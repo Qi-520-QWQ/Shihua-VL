@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_142641_bimo",
+  "artwork_id": "cma_142641",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "dcf34062fe2f118330a63eb15bbdb3cab1a84e0d858bd6a715eea913fe40d29e",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 23.1,
+  "peak_mem_gb": 7.01,
+  "answer": "画面上部的山石用笔较为粗犷，线条厚重，墨色浓重，表现出山石的坚硬和质感。山石的排列较为稀疏，给人一种高远开阔的感觉，增强了画面的纵深感。下部的林木用笔较为细腻，线条轻盈，墨色淡雅，表现出树木的轻盈和生机。林木的安排较为密集，形成了一个相对封闭的空间，与上部的开阔形成了对比，增加了画面的层次感和立体感。这些用笔和墨色的差异，以及疏密安排的不同，使得画面具有明显的空间层次感，上部的山石给人一种高远的感觉，下部的林木则给人一种亲近的感觉，形成了一个富有变化的空间结构。",
+  "error": "",
+  "ts_cst": "2026-11-23 00:24:53"
+}

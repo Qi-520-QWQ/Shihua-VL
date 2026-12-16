@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_136463_mingwu",
+  "artwork_id": "cma_136463",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画中叶片宽大、聚拢成簇的植物是什么，位于画面何处？请结合叶形与生长姿态说明辨认依据，并指出它可联系何种物产描绘传统。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1960.40",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1960.40/1960.40_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1960.40"
+  },
+  "catalogue_title": "Chrysanthemums and Cabbage"
+}

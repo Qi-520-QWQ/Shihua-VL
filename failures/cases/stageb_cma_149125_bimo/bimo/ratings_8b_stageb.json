@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149125_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅笼统提及线条、淡墨与墨色差异，未命中细墨线勾勒、背部较深腹部较淡、弧形鳞纹、鳍尾密线、短细曲折分叉笔迹、淡灰绿色调及具体颜料无法判断等关键事实；'墨色均匀''墨色较浓'与参考答案渐变晕染相悖，且含编造的轮廓模糊等无支持描述。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答流于空泛套话，遗漏了弧形鳞纹、背深腹淡渐变、淡灰绿曲折分叉笔迹等核心事实，未按要求对颜料无法判断处进行说明，且存在‘墨色均匀’的不实描述。"
+  }
+}

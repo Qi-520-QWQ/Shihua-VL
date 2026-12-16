@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137125_yixiang",
+  "artwork_id": "cma_137125",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "82920ae6cdf36afd7da34c10bdb4d240234109bbc48ba42129d5ee097dbb9a81",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5016,
+  "max_new_tokens": 768,
+  "seconds": 24.0,
+  "peak_mem_gb": 11.04,
+  "answer": "这幅画通过层叠的山石和盘曲的树木环绕着人物，营造出一种幽静、深远的意境。人物位于画面中央偏下位置，周围是茂密的树木和起伏的山石，给人一种置身于自然怀抱中的感觉。这种布局不仅突出了人物的存在感，还通过景物的层次感增强了画面的空间感。\n\n从画面中可以看出，人物的位置相对居中，而周围的景物则逐渐向四周延伸，形成了一个由近及远的视觉效果。这种安排使得画面既有深度感，又不失和谐统一。同时，人物与景物的互动也增加了画面的生动性和趣味性。\n\n然而，由于画面中没有明确的人物身份和具体情节描述，因此无法确定具体的故事情节或人物关系。但总体来说，这幅画通过巧妙的空间安排和景物的布置，成功地营造了一种宁静、悠远的意境。",
+  "error": "",
+  "ts_cst": "2026-12-01 22:06:01"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_163132_yixiang",
+  "artwork_id": "cma_163132",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "086c5d8cf0ef35c7374fa201df7f9030df28405a36e0a30ce0c8c224956d03a7",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 20.5,
+  "peak_mem_gb": 7.13,
+  "answer": "这幅画可能象征着权力、权威和秩序。上部端坐的人物，可能是皇帝或高级官员，象征着权威和统治。侍立的人物可能是官员或侍从，表明对上层人物的尊敬和服从。下方的人物，包括武士和可能的妖怪，可能象征着保护、忠诚和民间传说中的力量。空间安排，上部人物居中且高高在上，下方人物围绕其展开，可能暗示了等级制度和秩序。这种组合可能旨在传达一个关于统治、保护和民间信仰的叙事，反映了当时社会的结构和信仰。",
+  "error": "",
+  "ts_cst": "2026-11-29 09:25:21"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_129861_mingwu",
+  "artwork_id": "cma_129861",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "be93bbdd71e6c8cb964866147dcb0babb513206ee93f523916b2b18a2da6fd79",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 13,
+  "max_new_tokens": 768,
+  "seconds": 15.0,
+  "peak_mem_gb": 7.17,
+  "answer": "画中人物手边的细长物件看起来像是一个长卷或带柄的卷轴。根据其外形和持用方式，它可能对应的器物形制是长卷或带柄的卷轴，这种物件在中国的文人或官员日常出行中常见，常用于书写、绘画或记录。这种物件体现了行旅传统，象征着文人或官员的文雅与随性，也体现了古代中国书写工具的普及和文人生活方式的日常化。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:26:59"
+}

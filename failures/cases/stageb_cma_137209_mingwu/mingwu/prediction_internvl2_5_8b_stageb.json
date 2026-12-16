@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137209_mingwu",
+  "artwork_id": "cma_137209",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "703cb9ebc89af9c3e5b9d2ee3cb1fa0ade464993feda9201b012c6cac35ae270",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 13.1,
+  "peak_mem_gb": 10.75,
+  "answer": "这幅画中的细长叶片交错成簇的植物是竹子。它位于画面的右侧，靠近下方。竹子的枝叶形态与传统绘画中的“竹林”母题相关，常用于表现清雅、坚韧的品格。",
+  "error": "",
+  "ts_cst": "2026-11-21 14:26:02"
+}

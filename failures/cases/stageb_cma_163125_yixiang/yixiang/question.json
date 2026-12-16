@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_163125_yixiang",
+  "artwork_id": "cma_163125",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "上方端坐的人物、下方姿态各异的形象与其间的卷曲轮廓，共同营造了怎样的氛围或空间意味？请结合人物姿态与布局提出一种或多种合理解读，不必认定唯一寓意。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/2004.1.27",
+    "image_url": "https://openaccess-cdn.clevelandart.org/2004.1.27/2004.1.27_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/2004.1.27"
+  },
+  "catalogue_title": "Album of Daoist and Buddhist Themes: Kings of Hells: Leaf 27"
+}

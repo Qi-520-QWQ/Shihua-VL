@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_36453_mingwu",
+  "artwork_id": "met_36453",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "a1f1a62e893e4e30eb88192e9c8d5eb2fd6116234a4ca31dc941416e71a38ebd",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5060,
+  "max_new_tokens": 768,
+  "seconds": 17.7,
+  "peak_mem_gb": 11.11,
+  "answer": "该构筑物是一处桥梁。它位于画面的下部，连接着两座山峰之间的空隙。从其形态来看，它类似于古代中国的石桥，具有典型的拱形结构和坚固的石质构造。这种桥梁通常用于连接不同地形的区域，方便行人和车辆通行。",
+  "error": "",
+  "ts_cst": "2026-12-01 22:17:35"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_148851_mingwu",
+  "artwork_id": "cma_148851",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "61ee3eee60b0bf654a16ed922fff765484c8e64c9646c6a71840b11b9747f70e",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4860,
+  "max_new_tokens": 768,
+  "seconds": 26.4,
+  "peak_mem_gb": 9.52,
+  "answer": "画中的主要花卉是牡丹。它们分布在画面的左上角、右上角、左下角和右下角。牡丹的花瓣大而圆润，颜色有白色、粉色和红色。牡丹的叶子宽大，呈椭圆形，枝干粗壮。这些特征符合传统牡丹题材的描绘。\n\n结论：这幅画描绘的是牡丹花。\n画面依据：牡丹的花瓣、叶片和枝干的细节清晰可见。\n不确定性说明：没有其他花卉或植物干扰，因此可以确定这是牡丹。",
+  "error": "",
+  "ts_cst": "2026-11-30 22:39:48"
+}

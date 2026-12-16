@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_39557_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到林木繁茂、淡色空隙带来轻盈空灵感，但未说明山峦层叠、幽深沉静、雾气般朦胧，也遗漏桥下行脚者及休憩、内省联想；水流蜿蜒、人物活动及所引诗句意境缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅命中了林木繁茂与淡色空隙等部分表述，遗漏了馆方所述石桥下行脚者、休憩与向内自省等核心事实，并臆造了水流蜿蜒及生活气息等细节。"
+  }
+}

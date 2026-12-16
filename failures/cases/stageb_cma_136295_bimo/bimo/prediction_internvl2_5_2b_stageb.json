@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_136295_bimo",
+  "artwork_id": "cma_136295",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "b5b621e075a9391e890ff8a0cbb09623025fa45a8381ec5dddba35d02a7816f0",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 9,
+  "max_new_tokens": 768,
+  "seconds": 12.9,
+  "peak_mem_gb": 6.33,
+  "answer": "这幅画展示了一匹马的造型，其轮廓线清晰，内部用墨色勾勒出马的形态结构。马的造型流畅，线条流畅自然，表现出马的动态和姿态。马的躯干部分用墨色表现，内部结构明确，线条细腻，表现出立体感和质感。\n\n马的头部用红色设色，与墨色形成对比，突出马的神态和细节。马的腿部用淡墨表现，线条柔和，表现出马的动态。\n\n整体来看，马的造型流畅，线条自然，内部结构明确，色彩对比鲜明，表现出马的动态和神态。细节处理上，马的轮廓线清晰，内部用墨色表现，表现出立体感和质感。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:32:10"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_141200_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未提及芦苇、浅淡细线或“一苇渡江”，反而断言为剑柄并编造其颜色、位置含义及传统象征。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答完全答错，将芦苇茎误判并编造为剑柄及武将象征，未命中必须事实且含有严重幻觉。"
+  }
+}

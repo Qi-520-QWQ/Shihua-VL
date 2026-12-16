@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137203_mingwu",
+  "artwork_id": "cma_137203",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c6bdbedd45b156cb04ee21e93a9e28007405bd7e90e1956655994cc1740fedd1",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 17.2,
+  "peak_mem_gb": 7.08,
+  "answer": "这幅画中的建筑位于画面的左下角，屋顶轮廓为弧形，开口与围合方式显示出它可能是一座传统的中国建筑，可能是亭子或小屋。这种建筑形制在中国古代园林中常见，通常用于供人休憩或观赏风景。建筑的风格和周围的自然景观相结合，体现了中国古典园林艺术的特点。",
+  "error": "",
+  "ts_cst": "2026-11-27 04:57:08"
+}

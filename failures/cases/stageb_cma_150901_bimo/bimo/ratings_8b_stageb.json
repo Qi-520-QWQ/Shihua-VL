@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_150901_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言树石“墨色较重”与参考答案“树干与石块可见较淡的墨面”直接相悖；“线条刚劲有力”亦与“树枝多见细线”不符，属具体事实层面的矛盾断言。遗漏成簇短笔、曲折墨线与部分树石细笔无法判断只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答虽提及衣纹粗细与墨色变化及留白层次，但漏掉树枝细线、成簇短笔、浅淡墨面等关键事实，且编造『线条刚劲有力』『墨色较重』等参考答案不支持或相反的内容，并含糊称细节难辨而未明确无法判断具体用笔。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "命中了人物衣纹粗细与深浅变化、留白形成层次等部分事实，但遗漏了曲折墨线、树枝细线、成簇短笔、树干及石块淡墨面等多个关键事实，回答多为空泛套话。"
+  }
+}

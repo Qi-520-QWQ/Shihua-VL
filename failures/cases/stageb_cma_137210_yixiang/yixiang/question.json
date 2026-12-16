@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_137210_yixiang",
+  "artwork_id": "cma_137210",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "大片留白与层叠山岸营造了怎样的氛围或意境？请结合具体物象或空间关系提出有画面依据的解读，可有多种合理答案。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1962.157.7",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1962.157.7/1962.157.7_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1962.157.7"
+  },
+  "catalogue_title": "Landscapes in Various Styles after Old Masters"
+}

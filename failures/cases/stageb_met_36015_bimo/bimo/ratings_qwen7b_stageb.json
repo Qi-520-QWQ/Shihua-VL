@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36015_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到鸟羽线条细、花朵淡粉白及整体设色偏淡，但未命中多项具体事实，并无依据地称鸟羽有淡黄色、花枝墨色淡。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "命中了花瓣粉白、整体设色清淡等部分事实，但遗漏了鸟喙眼深墨色、花心红点、叶片淡灰绿等关键特征，且编造了鸟羽用淡黄色等不实信息。"
+  }
+}

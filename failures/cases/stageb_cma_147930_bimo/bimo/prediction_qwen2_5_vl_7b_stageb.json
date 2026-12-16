@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_147930_bimo",
+  "artwork_id": "cma_147930",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "1ef9cdfd96a3f541531f8a8f60ad0d0e7980901404f8f5f71dc87912c6cf36db",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4960,
+  "max_new_tokens": 768,
+  "seconds": 29.4,
+  "peak_mem_gb": 9.67,
+  "answer": "树干使用了深色墨线勾勒，线条粗细适中，墨色浓淡均匀。垂下的细枝则使用较细的淡墨线描绘，线条轻盈，墨色较为浅淡。鸟羽部分使用了丰富的色彩，尤其是孔雀羽毛的部分，采用了多种颜色渐变，从绿色到蓝色再到黑色，层次分明。而其他鸟类的羽毛则使用了较为单一的颜色，如白色或灰色，以突出其轮廓。整体来看，树干、垂下的细枝与鸟羽在用线、墨色浓淡和设色上都有明显的区别，体现了不同的绘画技法和表现意图。",
+  "error": "",
+  "ts_cst": "2026-11-30 22:38:43"
+}

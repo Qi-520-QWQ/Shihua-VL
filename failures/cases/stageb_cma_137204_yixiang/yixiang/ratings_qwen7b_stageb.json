@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137204_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称树木“稀疏分布”，与参考“成片树木的深色叶丛”直接相悖，属具体的分布错断；“仙境、隐藏未知故事”为通用印象词不计；遗漏树丛墨色更深及深浅对照只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到高耸山峰、浅淡区域如云雾及宁静悠远意境，但称树木稀疏分布，与树木成片分布相悖，且未说明树丛墨色更深及深浅对照所营造的空远感；“仙境”“隐藏未知故事”等为参考答案不支持的额外解读。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答提到了高耸山峰、浅淡区域和悠远意境，但遗漏了墨色深浅对比，且误将成片树木写成稀疏分布。"
+  }
+}

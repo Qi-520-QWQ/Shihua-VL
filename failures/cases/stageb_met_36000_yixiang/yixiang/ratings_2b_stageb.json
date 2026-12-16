@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36000_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测将“水面的倒影”作为画面细节，参考的水面为大片少着墨区域，未载倒影，属无据的具体内容断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到远山层次、树木疏密和宁静悠远感，但遗漏水面留白、临水小阁及淡远山等关键细节，并无依据地描述建筑及时间空间寓意。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答未明确提及水面留白、墨色浓淡对比及临水小阁休憩等具体事实，仅泛泛描述了树木、建筑与远山，命中事实较少。"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "stageb_cma_145010_yixiang",
+  "answer": "释迦独自站立，面容清瘦、目光低垂，衣袍宽大垂曳；周围大片留白与稀疏的地面笔迹，可让人感到清冷、空寂。馆方指出题款中淡然一瞥晨星的描写暗示不执著，因此这种收敛的神情也可读作内在的沉静与无执。馆方还提出此像可解释为已成道、重返人间弘法的释迦，因而也可读出超然出世与重新走向人间之间的张力。",
+  "required_facts": [
+    "释迦在画中独自站立。",
+    "人物面容清瘦。",
+    "人物目光低垂。",
+    "人物周围有大片留白。",
+    "空旷的空间可营造清冷、空寂的氛围。",
+    "馆方认为题款中淡然一瞥晨星的描写暗示不执著。",
+    "此像也可解释为已经成道的释迦。",
+    "此像也可解释为重返人间弘法的释迦。"
+  ],
+  "forbidden_claims": [
+    "人物昂首大笑，姿态欢跃，表现热烈欢庆的情绪。",
+    "画中多名弟子围坐，正在聆听释迦说法。",
+    "密集的群峰和繁茂树木填满了人物周围的空间。",
+    "画面中清晰画出一颗晨星，释迦正伸手指向它。",
+    "馆方已确定此像表现释迦成道后重返人间弘法，这是唯一可接受的解释。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1970.2",
+      "page": "CMA 馆方页",
+      "quote": "Chijue Daoching's inscription mentions his indifferent glance at the morning star, suggesting nonattachment:"
+    },
+    {
+      "url": "https://clevelandart.org/art/1970.2",
+      "page": "CMA 馆方页",
+      "quote": "However, this figure of Shakyamuni can be interpreted as having already achieved enlightenment and reentered the earthly world to spread the dharma (Buddhist law)."
+    }
+  ],
+  "accepted_variants": [
+    "释迦孤身而立。",
+    "人物面貌显得瘦削。",
+    "人物眼神下敛。",
+    "人物四周留白广阔。",
+    "疏旷的空间可给人孤清、静寂之感。",
+    "馆方将题款中淡然望见晨星的描写解读为对无执的暗示。",
+    "据馆方，此像亦可被理解为已悟道的释迦。",
+    "据馆方，此像亦可被理解为释迦再入尘世传播佛法。"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149076_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答笼统笼统地提到墨色浓淡与浅淡区域的空间效果，但未命中树丛密集点簇短笔触、水牛细曲线轮廓、头角浓墨、岸线绵长弯曲与细短点划、带状灰墨等关键事实，且称岸线线条平直与参考答案的弯曲走势不符，属编造/错误。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "回答泛泛而谈套话较多，仅命中了浅淡区域对比与开阔空间感等部分事实，遗漏了点簇短笔、头角浓墨、带状灰墨等笔墨细节，且将弯曲岸线误写为平直。"
+  }
+}

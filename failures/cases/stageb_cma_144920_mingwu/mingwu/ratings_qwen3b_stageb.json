@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_144920_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅提到两人位于下部左侧及穿袍，未准确描述头部、位置高低、披裹衣褶或僧道对应关系；将其说成文人和平民缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅命中了左侧穿长袍、右侧无冠帽等少许外貌特征，遗漏了松干位置关系、剃发形貌与披裹状，且将僧道身份编造为文人与平民。"
+  }
+}

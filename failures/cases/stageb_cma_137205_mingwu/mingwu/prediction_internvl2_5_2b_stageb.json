@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_137205_mingwu",
+  "artwork_id": "cma_137205",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "cb469b28c2f23237477131b9c064c23de3f09ed4cc2db2cbc46b6072bffe17a9",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 7.9,
+  "peak_mem_gb": 5.95,
+  "answer": "画面中带顶盖和成排立柱的长条状建筑是凉亭。它位于画面下方偏左的位置，由屋顶、支撑柱和连接结构组成。它可能对应传统建筑中的亭子，具有典型的顶盖和支撑结构。",
+  "error": "",
+  "ts_cst": "2026-11-19 08:24:47"
+}

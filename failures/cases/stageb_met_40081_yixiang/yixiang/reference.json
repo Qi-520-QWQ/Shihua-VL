@@ -1,0 +1,43 @@
+{
+  "id": "stageb_met_40081_yixiang",
+  "answer": "主要人物在临水亭内侧身朝向右侧水中的鹅，姿态显得安闲；亭左的大树和亭后下垂的枝叶构成围合，右侧水面的大片留白使人物与鹅之间显得空疏，可形成幽静、闲适的氛围。结合馆方所述王羲之据说从鹅颈的优雅动作等自然形态中获得灵感的故事，这种观望关系也可解读为在静观自然中寻求艺术启发。若联系馆方关于梦幻般古意与非写实空间的说明，这种空间疏离还可理解为宋室倾覆后画家断裂心境的一种表达，而不必当作现实场景的如实再现。",
+  "required_facts": [
+    "主要人物位于临水亭内。",
+    "主要人物侧身面向右侧水中的鹅。",
+    "亭子的左侧有大树。",
+    "亭后有下垂的枝叶。",
+    "亭子右侧的水面有大片留白。",
+    "树木围合与水面留白可营造幽静、闲适的氛围。",
+    "据说王羲之从鹅颈的优雅动作等自然形态中获得灵感。",
+    "人物观鹅可解读为静观自然以寻求艺术启发。",
+    "馆方描述此画营造梦幻般的古意。",
+    "馆方指出画家有意阻止对画中空间的写实解读。",
+    "馆方将这种空间处理联系于宋室倾覆后画家的断裂感。"
+  ],
+  "forbidden_claims": [
+    "主要人物背对水面，正在伏案书写。",
+    "鹅都位于亭子左侧的陆地上。",
+    "亭子左侧和后方都没有树木。",
+    "亭右水面布满舟船，没有明显留白。",
+    "王羲之从鹅颈动作中获得灵感是确定无疑的史实。",
+    "馆方认为此画的空间是对真实场景的严格写实再现。"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/40081",
+      "page": "Met 馆方页",
+      "quote": "Painted in his deliberately primitive \"blue-and-green\" style, this handscroll illustrates the story of Wang Xizhi ( 303 – 361), the calligraphy master of legendary fame and a practitioner of Daoist alchemy, who was said to derive inspiration from natural forms such as the graceful neck movements of geese."
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/40081",
+      "page": "Met 馆方页",
+      "quote": "In creating a dreamlike evocation of antiquity, the artist prevented a realistic reading of his picture space as a way of asserting the disjuncture he felt after the fall of the Song royal house."
+    }
+  ],
+  "accepted_variants": [
+    "人物在水边亭内面向鹅，姿态可读为安闲。",
+    "亭左树木与亭后下垂枝叶形成围护感，水面留白使画境显得疏朗、清静。",
+    "据说王羲之由鹅颈的优雅动作等自然形态获得灵感，因此观鹅场景可理解为从自然中寻求艺术启发。",
+    "梦幻般的古意与非写实的空间安排，也可联系到宋室覆亡后画家的断裂感。"
+  ]
+}

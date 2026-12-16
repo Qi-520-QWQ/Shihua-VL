@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_135964_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测将留白确定解释为“广阔的天空”，与参考“留白可读作开阔的水面或远景”直接相悖，属具体所指错认，非宽泛印象词；遗漏斜向布局、树丛成簇只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 2,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "命中山峦起伏、树丛成簇、留白形成疏密对照及宁静深远的意境，但未提整体斜向布局，且将留白确定解释为天空、加入壮丽宏伟等参考答案不支持的细节。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "命中了山峦起伏、留白、疏密对比及宁静深远意境等部分事实，但遗漏了整体山水构图斜向展开，且未将留白解读为水面或远景。"
+  }
+}

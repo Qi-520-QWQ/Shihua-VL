@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_152555_yixiang",
+  "artwork_id": "cma_152555",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "6bd460a60e23d8495d872337de3127abc8c7263270a687241bdc4ec3a34d0e49",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 20.2,
+  "peak_mem_gb": 7.01,
+  "answer": "这幅中国古画通过水面、远山与岸边景物的结合，营造出了一种宁静、悠远的意境。首先，水面的平静与倒影使得画面显得宁静而安详，仿佛时间在这一刻停滞。其次，远山的朦胧与岸边的树木、岩石的清晰对比，增强了画面的层次感和深远感，仿佛在暗示着一种对自然的敬畏和对未知的探索。不同的景物细节共同作用，使得观者在欣赏这幅画时，能够感受到一种宁静致远的氛围，仿佛置身于一个远离尘嚣的世外桃源。",
+  "error": "",
+  "ts_cst": "2026-11-29 09:18:40"
+}

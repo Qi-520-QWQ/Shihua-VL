@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_152556_bimo",
+  "artwork_id": "cma_152556",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "枝干、花瓣与禽鸟羽毛的用线、墨色和设色有哪些可见差异？请结合具体局部说明其视觉作用，无法辨明的部分可答“无法判断”。",
+  "split": "test",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1985.371",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1985.371/1985.371_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1985.371"
+  },
+  "catalogue_title": "Bird on a Flowering Branch"
+}

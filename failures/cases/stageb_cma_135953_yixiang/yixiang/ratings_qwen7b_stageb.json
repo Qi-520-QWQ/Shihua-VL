@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_135953_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 2.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 2,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "命中了高耸山石、开阔水面及岸边小屋等事实，也表达了宁静与生活气息，但未提及馆方所述迎春节庆；“波光粼粼”“倒映景色”、小屋错落有致及现代生活气息等细节无参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 2,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "命中了高耸山石、开阔水面与岸边小屋，但遗漏了馆方关于迎春节庆活动的事实，且臆造了古画中具有“现代生活的气息”等细节。"
+  }
+}

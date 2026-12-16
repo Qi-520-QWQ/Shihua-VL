@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_147930_mingwu",
+  "artwork_id": "cma_147930",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "1ef9cdfd96a3f541531f8a8f60ad0d0e7980901404f8f5f71dc87912c6cf36db",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 13,
+  "max_new_tokens": 768,
+  "seconds": 23.6,
+  "peak_mem_gb": 13.98,
+  "answer": "画面下半部带孔洞、轮廓曲折的块状物是一块太湖石。它位于画面中央偏下的位置，周围有花草和鸟禽。\n\n太湖石是中国传统园林中常见的造景元素，因其自然形成的孔洞和曲折轮廓，常被用于假山、盆景等景观设计中，以增加自然美感和层次感。",
+  "error": "",
+  "ts_cst": "2026-11-21 08:13:18"
+}

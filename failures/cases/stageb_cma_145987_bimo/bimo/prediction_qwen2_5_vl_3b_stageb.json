@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_145987_bimo",
+  "artwork_id": "cma_145987",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "154d4933eee3fe884affd1ad6471431e4c7047014bef16111f998095bff3c977",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4968,
+  "max_new_tokens": 768,
+  "seconds": 22.1,
+  "peak_mem_gb": 10.97,
+  "answer": "根据图片描述，近处的树石与远处的山体在笔触和墨色上存在明显的差异。近处的树石线条较为粗犷，墨色较为浓重，显示出强烈的质感和立体感。而远处的山体则显得较为柔和，线条细腻，墨色较为淡薄，给人一种朦胧的感觉。\n\n这种笔触和墨色的差异不仅增强了画面的空间层次感，还使得远处的景物显得更加深远和虚幻。淡薄的墨色区域通过营造出一种轻盈的效果，进一步突显了空间的深度和距离感。\n\n总结来说，近处的浓墨重彩与远处的淡墨轻描之间的对比，成功地塑造了一个富有层次感和深度的山水画面。",
+  "error": "",
+  "ts_cst": "2026-12-01 21:38:03"
+}

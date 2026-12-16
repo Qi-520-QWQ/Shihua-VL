@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_151540_yixiang",
+  "artwork_id": "cma_151540",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "70dc9620f21acdc6397e657910bc82dc66bbf7f3af03645e1b7ddb9be4f4ba3f",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5040,
+  "max_new_tokens": 768,
+  "seconds": 32.8,
+  "peak_mem_gb": 9.79,
+  "answer": "这幅画给人一种宁静、和谐的氛围。画面中，三位人物的姿态和位置显示出一种悠闲自得的生活状态。左侧的老者端坐于树下下，似乎在思考或休息，中间的人物则坐在地上，可能是在与老者交谈或交流，而右侧的小孩则站立着，手中拿着东西，似乎在等待指示或帮助。这种场景让人联想到古代文人雅士的生活方式，他们常常在自然环境中修身养性，享受清静。画面中的松树、竹子等自然元素也增添了画面的宁静感，仿佛整个世界都静止了，只有这三个人在享受这份宁静。这种画面细节传达出一种悠闲、淡泊名利的生活态度。",
+  "error": "",
+  "ts_cst": "2026-12-01 13:42:58"
+}

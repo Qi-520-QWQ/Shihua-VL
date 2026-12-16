@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149682_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到枝叶疏密与大片留白带来的宁静，但未说明两只松鼠各自啃栗、趋近落栗，也未体现枝叶局部成簇及疏朗间隙；“静卧或静立”等姿态和生命短暂与永恒的寓意缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答未识别出具体动物为松鼠及其啃栗、趋近落栗的具体姿态，且捏造了静卧或静立的细节，仅泛泛提及枝叶疏密与大片空白。"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_147906_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称梅树位于“中央偏左”，而参考明言梅干从画面右下方伸入、在中部盘曲上升，位置与参考不符；“开满白色小花”亦与参考“细枝上可见小花”及墨梅题材不合（未言开满、未言白色）；遗漏月轮、夜间情境、墨梅题材只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "答出梅花，但树木位置、枝干走势、月轮与夜间情境及墨梅题材均未命中；“中央偏左”“开满白色小花”及象征、季节说法缺乏参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答仅指出了开花树木为梅树和细枝小花，未能准确指出树干的具体位置与走势，且遗漏了月轮、夜间情境及“墨梅”题材等关键事实。"
+  }
+}

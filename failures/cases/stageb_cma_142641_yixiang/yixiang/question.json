@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_142641_yixiang",
+  "artwork_id": "cma_142641",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "画中山体、林木与细小点景的尺度和位置关系，带来怎样的氛围或意境感受？请结合至少两处画面细节说明，可提出不同但有依据的解读。",
+  "split": "test",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1966.366",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1966.366/1966.366_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1966.366"
+  },
+  "catalogue_title": "The Mountain of Five Cataracts"
+}

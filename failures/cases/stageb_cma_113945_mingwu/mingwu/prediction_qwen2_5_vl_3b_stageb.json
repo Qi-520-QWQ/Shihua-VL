@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_113945_mingwu",
+  "artwork_id": "cma_113945",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "7b19896e7cbea12187cf1f37293e20363364a6937ded514fb92066eb1f74adeb",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5040,
+  "max_new_tokens": 768,
+  "seconds": 12.6,
+  "peak_mem_gb": 11.08,
+  "answer": "画面中水域中的细小深色物象是船只的轮廓。它位于画面右下角，靠近画面边缘的位置。根据可见轮廓，它指向传统的帆船形制。",
+  "error": "",
+  "ts_cst": "2026-12-02 11:19:57"
+}

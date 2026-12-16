@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_146713_bimo",
+  "artwork_id": "cma_146713",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "cc220691df3a1b70462ef9bca180e394aec4853d78db3f38826bb30154253da7",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4928,
+  "max_new_tokens": 768,
+  "seconds": 19.9,
+  "peak_mem_gb": 9.62,
+  "answer": "人物衣纹线条细密，墨色淡雅；周围枝叶线条粗犷，墨色浓重；岩石线条简洁，墨色深沉。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:55:46"
+}

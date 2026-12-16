@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_163132_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言下方“有的站立”，与参考“下方可见跪地人物”不符；又将人物指认为“皇帝或高官”，与参考“十王惩罚亡者的宗教情境”不符，属具体身份误认。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "命中端坐、侍立、下方跪拜及上下分层与权威敬畏的部分要点，但未提右侧人物俯身或十王惩罚亡者的背景；将下方人物说成有的站立、并推断君主制及皇帝或高官，缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答命中了跪地、上下高低分层以及权威敬畏关系的解读，但遗漏了高背座椅、主位右侧一人俯身朝向端坐者、馆方关于十王惩罚亡者题材的说明等关键事实。"
+  }
+}

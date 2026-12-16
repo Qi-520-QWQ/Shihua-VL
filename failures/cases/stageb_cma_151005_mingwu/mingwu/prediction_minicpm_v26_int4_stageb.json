@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_151005_mingwu",
+  "artwork_id": "cma_151005",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "a0e91787dce1c79bd8c552432d5668e234a650eaad085e3426fd44c58039a754",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 18.4,
+  "peak_mem_gb": 7.04,
+  "answer": "这幅画中的物象是一只鸟，具体来说是一只画眉鸟。画眉鸟的特征是长尾和身上有浅色斑块。画眉鸟在传统中国画中常被用来象征文人雅士的高洁品格，因为它们的鸣叫声优美，且在古代诗词中常被用来比喻文人的才华和风雅。这幅画通过简洁的笔触和留白，表现出一种宁静和高雅的氛围，符合中国文人画的风格。",
+  "error": "",
+  "ts_cst": "2026-11-29 09:15:37"
+}

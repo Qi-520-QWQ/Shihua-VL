@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_142641_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到幽深氛围及山体、林木和细小点景，但未命中山体位于中上部、人物在下部且尺度远小、近景粗树干与交错枝条等关键关系，并无依据地加入建筑物及其位置描述。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答多为泛泛套话，遗漏了层叠山体在画面中上部、人物在下部、近景粗大树干与交错枝条等关键事实，且编造了参考答案中未提及的建筑物点景。"
+  }
+}

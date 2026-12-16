@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_163106_yixiang",
+  "artwork_id": "cma_163106",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "中央坐者、周围人物与建筑空间的安排带来怎样的氛围或意境？请结合至少两处画面细节支持你的解读，也可提出其他合理解释。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/2004.1.1",
+    "image_url": "https://openaccess-cdn.clevelandart.org/2004.1.1/2004.1.1_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/2004.1.1"
+  },
+  "catalogue_title": "Album of Daoist and Buddhist Themes: Procession of Daoist Deities: Leaf 1"
+}

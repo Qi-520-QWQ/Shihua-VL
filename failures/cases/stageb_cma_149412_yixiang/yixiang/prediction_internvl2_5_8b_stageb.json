@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149412_yixiang",
+  "artwork_id": "cma_149412",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "41269ff8e27a9709ed5ed7f884ecda9f2cbe98d52caf6b160a4cba89e4ea1f7b",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 42.6,
+  "peak_mem_gb": 10.78,
+  "answer": "这幅画通过疏密有致的物象和周围留白，营造出一种宁静、淡雅的氛围。\n\n1. **疏密对比**：树干和枝叶的疏密对比，使得画面具有层次感。树干较为密集，而枝叶则较为稀疏，形成视觉上的节奏感。\n\n2. **留白运用**：周围大量的留白，使得画面显得空灵、开阔，给人一种无限延展的空间感。\n\n3. **墨色变化**：墨色的浓淡变化，使得画面具有立体感和深度。树干和岩石的墨色较浓，而枝叶和背景的墨色较淡，增强了画面的层次感。\n\n4. **意境营造**：整体氛围宁静、淡雅，仿佛置身于一个远离尘嚣的自然世界，让人感受到一种平和与宁静。\n\n这种疏密与留白的结合，不仅增强了画面的美感，还传达出一种自然、和谐的意境。",
+  "error": "",
+  "ts_cst": "2026-11-20 22:30:09"
+}

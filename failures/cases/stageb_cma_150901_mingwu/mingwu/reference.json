@@ -1,0 +1,38 @@
+{
+  "id": "stageb_cma_150901_mingwu",
+  "answer": "这件长形物是铁拐，也可称铁杖。它位于左幅人物身体的画面左侧，上部由人物握持，细长、近直的杖身沿腿侧向下延至足旁。结合馆方对人物和铁拐的说明，这一持拐形象可联系到道教仙人李铁拐的传统人物图像。",
+  "required_facts": [
+    "长形物件是铁拐（铁杖）。",
+    "铁拐位于左幅人物的画面左侧。",
+    "铁拐上部由人物握持。",
+    "杖身细长。",
+    "杖身近直。",
+    "杖身向下延伸至足旁。",
+    "这一持拐形象可关联道教仙人李铁拐的传统人物图像。"
+  ],
+  "forbidden_claims": [
+    "该长形物件是一柄长剑。",
+    "该物件是刘海蟾戏蟾所用的钱串。",
+    "铁拐位于左幅人物的画面右侧。",
+    "杖身横向伸展在人物胸前。",
+    "左幅持拐人物是刘海蟾。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1982.29",
+      "page": "CMA 馆方页",
+      "quote": "This pair of hanging scrolls show the Daoist immortals Li Tieguai and Liu Haichan."
+    },
+    {
+      "url": "https://clevelandart.org/art/1982.29",
+      "page": "CMA 馆方页",
+      "quote": "Li Tieguai walks with an iron crutch, while Liu Haichan is depicted with a three-legged frog."
+    }
+  ],
+  "accepted_variants": [
+    "该物是铁杖，亦即铁拐。",
+    "在左幅人物左侧（以观看画面的方向为准），从手边沿腿侧下伸至脚旁。",
+    "杖身呈细长、近直的杆状。",
+    "可联系道教仙人李铁拐持铁拐的传统形象。"
+  ]
+}

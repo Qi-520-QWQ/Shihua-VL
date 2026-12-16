@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_135595_mingwu",
+  "artwork_id": "cma_135595",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画中人物衣饰或随身物件有哪些可辨认的形制细节？请选一处，说明它是什么、位于画面何处，并据其形制指出可能关联的服饰或器物传统。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1959.138",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1959.138/1959.138_web.jpg",
+    "accessed_at": "2026-11-16",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1959.138"
+  },
+  "catalogue_title": "Nine Songs"
+}

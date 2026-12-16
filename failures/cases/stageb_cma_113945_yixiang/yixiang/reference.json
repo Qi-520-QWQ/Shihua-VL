@@ -1,0 +1,34 @@
+{
+  "id": "stageb_cma_113945_yixiang",
+  "answer": "山体、水面及其间的疏淡区域可读出一种空濛、清幽而安宁的江景。山峦层叠，浓淡墨色和积叠的湿墨点使山景显得朦胧，近处树丛的墨色则较浓。宽阔而少着墨的水面、山间淡处与较浓的山林形成虚实对照；这些淡处可让人联想到弥漫的云雾，使景物若隐若现，空间显得悠远。",
+  "required_facts": [
+    "山体以浓淡不一的墨色层叠展开。",
+    "湿墨点的积叠形成朦胧的山景。",
+    "近处可见墨色较浓的树丛。",
+    "水面与山间有较大面积的疏淡区域。",
+    "这些虚实层次可被解读为迷蒙、清幽安宁而悠远的意境。"
+  ],
+  "forbidden_claims": [
+    "水面上有翻涌的巨浪，画面表现暴风雨中的险恶江景。",
+    "山体与水面之间没有疏淡区域，所有间隙都由浓墨填满。",
+    "所有山峦都清晰锐利，画面毫无朦胧感。",
+    "山间淡处必然象征战乱，画面只有悲愤这一种含义。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1933.220",
+      "page": "CMA 馆方页",
+      "quote": "*Cloudy Mountains* captures the view of a lush and misty riverscape, an impression of Mi Youren's new environment, painted in a moment of peace."
+    },
+    {
+      "url": "https://clevelandart.org/art/1933.220",
+      "page": "CMA 馆方页",
+      "quote": "Mi Youren was the oldest son of the art critic Mi Fu (1051– 1107); both developed a distinct style of mountain scenery by accumulating wet ink dots that create a hazy atmosphere."
+    }
+  ],
+  "accepted_variants": [
+    "浓淡相间的山峦、较浓的树丛与疏淡水面相互映衬，可让人感到清幽与安宁。",
+    "积叠的湿墨点形成朦胧山景，山间淡处似云雾，使江景显得空濛悠远。",
+    "大片疏淡空间与较浓的山林形成虚实对照，可理解为雾气弥漫的宁静江山。"
+  ]
+}

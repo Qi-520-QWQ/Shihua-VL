@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137217_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测编造“头饰”作为装饰细节，参考的装饰只是象身覆有的红绿相间装饰织物，未提头饰；且未说明鼻部下垂弯曲等关键细节。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答出象位于画面下方及其可能作为佛教坐骑，但遗漏莲座下方、朝向、浅色、鼻部细节、红绿装饰和普贤传统，并编造了耳朵及头饰细节。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "仅答出坐骑是象且位于下方，缺失莲座下方、朝向、浅色、象鼻形态、红绿装饰织物等细节，且未指明普贤乘象及法华经相关传统。"
+  }
+}

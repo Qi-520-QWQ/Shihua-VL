@@ -1,0 +1,32 @@
+{
+  "id": "stageb_met_35984_mingwu",
+  "answer": "可辨认的是画面中部偏上的茅屋，位于高大松树下的幽静园居中，楼上有两人交谈。依据茅草覆顶和上层空间，可将其理解为传统园居中的茅草楼屋（楼居），但不能仅据此确定更具体的屋顶形制。",
+  "required_facts": [
+    "所辨建筑是一座茅屋。",
+    "茅屋位于画面中部偏上。",
+    "茅屋位于高大的松树下。",
+    "茅屋处在幽静的园居中。",
+    "茅屋以茅草覆顶。",
+    "两人在茅屋的楼上交谈。",
+    "草顶与上层空间可指向园居式茅草楼居。"
+  ],
+  "forbidden_claims": [
+    "所辨茅屋位于画面最右端的山顶上。",
+    "所辨建筑是没有上层的单层敞亭。",
+    "该茅屋以琉璃瓦覆顶。",
+    "该建筑可以确定为重檐歇山顶的寺庙大殿。",
+    "茅屋楼上只有一人。"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/35984",
+      "page": "Met 馆方页",
+      "quote": "In this charming fan, Song created a view into a secluded garden retreat beneath a towering pine, where two men converse on the upper floor of a thatched cottage."
+    }
+  ],
+  "accepted_variants": [
+    "画面中部偏上的楼居茅屋，坐落在高松下的幽静园中。",
+    "茅草楼屋的上层有二人交谈。",
+    "草顶与楼层结构提示它可能是园居式茅草楼屋，具体屋顶样式不宜细定。"
+  ]
+}

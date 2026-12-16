@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_137125_mingwu",
+  "artwork_id": "cma_137125",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "82920ae6cdf36afd7da34c10bdb4d240234109bbc48ba42129d5ee097dbb9a81",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 11,
+  "max_new_tokens": 768,
+  "seconds": 10.9,
+  "peak_mem_gb": 6.73,
+  "answer": "画面中部人物衣冠中，可以辨认出帽子的形状，位于人物头部上方。根据其外形，它可能对应于古代的官帽或礼帽，通常在正式场合穿着。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:05:45"
+}

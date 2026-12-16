@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_144920_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到右侧高崖、左侧留白及宁静悠远的意境，但把两人说成一坐一立，未说明其位于下部松干左侧岩台并相向而坐，也遗漏人物极小、淡墨远山及友情与退入往昔的馆方解读；另编造高崖象征坚韧、孤傲等含义。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答错误地将人物描述为'一坐一立'（实际为相向而坐），未提及人物极小、淡墨远山以及馆方关于友谊和退入往昔的背景说明，且编造了岩石植被与象征意义等幻觉内容。"
+  }
+}

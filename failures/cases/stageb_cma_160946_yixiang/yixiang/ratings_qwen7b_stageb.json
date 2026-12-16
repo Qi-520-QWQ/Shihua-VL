@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_160946_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到枝干盘曲、大片疏空和宁静意境，但误称牛悠闲吃草、抬头望天、相互依偎，未说出左幅相斗与右幅涉溪，并加入无依据的象征和人与自然和谐共处描述。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅命中了树木曲折伸展与大片疏空，未识别出左幅两牛相斗与右幅涉溪的真实内容，且虚构了牛吃草、望天等姿态。"
+  }
+}

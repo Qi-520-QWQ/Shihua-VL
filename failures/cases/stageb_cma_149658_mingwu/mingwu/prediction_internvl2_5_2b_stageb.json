@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_149658_mingwu",
+  "artwork_id": "cma_149658",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "0d107b0ec103fb1b8667df7e4c581938cdc5e5d392215b25f80f11d29812a331",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 9,
+  "max_new_tokens": 768,
+  "seconds": 9.8,
+  "peak_mem_gb": 6.33,
+  "answer": "画中小人物身旁的细长物件是“钓竿”。它位于画面左下方，靠近小人物的一侧，呈现出细长弯曲的形态。钓竿属于传统中国用具的形制，通常用于钓鱼，具有典型的竹竿和弯曲的线轴，用于悬挂和钓鱼。",
+  "error": "",
+  "ts_cst": "2026-11-19 10:16:35"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_132015_mingwu",
+  "artwork_id": "cma_132015",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "7d780e3978b43dfd39a88713092e6734b5b4b9025a3d76d56974cb0e8f093b09",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 20.7,
+  "peak_mem_gb": 7.01,
+  "answer": "画中人物所持的细长物件是一根手杖。它位于画面的右下角，人物右手持杖，姿态自然。手杖在中国传统文化中常与隐士、文人雅士相关联，象征着他们的隐居生活和对自然的亲近。此外，手杖也可能用于行走时支撑身体，尤其是在山林间行走时。结合人物的服饰和背景，这幅画可能描绘的是一个隐居在山林中的文人，手杖是其身份和生活方式的象征。",
+  "error": "",
+  "ts_cst": "2026-11-27 04:45:20"
+}

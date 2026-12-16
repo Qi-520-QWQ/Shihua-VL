@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_149956_yixiang",
+  "artwork_id": "cma_149956",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "画中人物活动、屋舍与树木的组合营造了怎样的生活氛围或意境？请结合人物动作与景物关系作答，允许多种有画面依据的解读。",
+  "split": "test",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1980.187",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1980.187/1980.187_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1980.187"
+  },
+  "catalogue_title": "\"Seventh Month\" from the Odes of Bin"
+}

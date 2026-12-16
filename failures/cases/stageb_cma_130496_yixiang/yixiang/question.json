@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_130496_yixiang",
+  "artwork_id": "cma_130496",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "枝叶的姿态、物象的分布与周围空白营造了怎样的氛围或意境？请以画面细节支持你的理解，可提出不同的合理解读。",
+  "split": "test",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1953.246",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1953.246/1953.246_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1953.246"
+  },
+  "catalogue_title": "Bamboo in the Wind"
+}

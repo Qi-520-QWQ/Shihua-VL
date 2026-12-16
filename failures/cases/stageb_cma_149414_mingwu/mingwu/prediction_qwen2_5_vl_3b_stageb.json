@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149414_mingwu",
+  "artwork_id": "cma_149414",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "cd14ac000bbf115a6b50354dda37c7e5d090f8162cea51f14cad1e8664354e21",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 1452,
+  "max_new_tokens": 768,
+  "seconds": 12.8,
+  "peak_mem_gb": 7.47,
+  "answer": "画面中有一处可辨认的建筑，位于画面右侧。该建筑为一座四合院式建筑，具有典型的中国传统建筑特征。从画面中的屋顶来看，这座建筑采用了典型的歇山顶设计，屋顶上覆盖着青瓦，屋檐下悬挂着红色的灯笼，显示出浓厚的传统文化氛围。\n\n根据画面中的支撑结构和围合方式，可以推测这座建筑可能是一个庭院或花园的一部分。四合院是中国传统建筑的一种典型形式，通常由四个方向的房屋围绕一个中央庭院或花园布局，形成封闭的空间格局。这种布局不仅美观，还具有良好的风水观念，象征着家庭的团圆和和谐。\n\n综上所述，画面中可辨认的建筑是一处四合院式建筑，位于画面右侧，具有典型的歇山顶设计和青瓦覆盖，可能属于中国传统园林或庭院的一部分。",
+  "error": "",
+  "ts_cst": "2026-12-01 21:40:57"
+}

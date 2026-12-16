@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_129859_mingwu",
+  "artwork_id": "cma_129859",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c44596d63a94ff04e42949579cabe8270d802b42089c06051b62a6a04674543a",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 10,
+  "max_new_tokens": 768,
+  "seconds": 10.7,
+  "peak_mem_gb": 6.53,
+  "answer": "根据图像，这座被树木掩映的建筑位于画面的中偏左位置，被高耸的山峰和茂密的树木环绕。其屋顶有翘角，檐下可见斗拱结构，这表明它属于中国古代的楼阁式建筑。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:26:07"
+}

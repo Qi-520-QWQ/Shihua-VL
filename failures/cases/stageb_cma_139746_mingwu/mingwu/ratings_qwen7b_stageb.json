@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_139746_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "正确辨认竹及其尖长叶、与岩石相邻，但未说明右端小幅画心、竹与兰草相配及相关德性寓意；“竹石芭蕉图”和“典型竹林景象”等说法无依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "认出是竹及叶形狭长，但遗漏兰草、小幅画心定位、竹石幽兰题材及馆方赋予的士大夫德性与正直忠诚等象征，并臆测了竹石芭蕉图。"
+  }
+}

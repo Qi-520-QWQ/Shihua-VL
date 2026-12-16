@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_145010_mingwu",
+  "artwork_id": "cma_145010",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "21897a7d2eb8450a07cee831d113cf4112324f9e30c65b4513ceeeaea3f3efd7",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 11,
+  "max_new_tokens": 768,
+  "seconds": 17.9,
+  "peak_mem_gb": 12.75,
+  "answer": "这幅画中的角色披着一件长袍，位于画面的中央偏左位置。衣缘宽大，衣褶自然垂落，披裹方式较为宽松。这种服饰可能指向古代的袍服，如汉服或佛教造像中的袈裟。",
+  "error": "",
+  "ts_cst": "2026-11-21 08:10:09"
+}

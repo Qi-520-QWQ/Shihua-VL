@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149615_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测将下方石块一概说成“浓重的墨色描绘”，与参考“淡墨色面为主、局部浓黑点块”的墨色分布不符，属具体事实误断；其余花瓣叶片淡雅、右侧留白对比与参考大致相合，遗漏花瓣细线、叶脉深色、石块弧形墨痕只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "回答仅笼统提到设色与墨色对比及右侧留白，未命中花瓣细线、叶脉深色、石块弧形墨痕与浓黑点块等关键事实，且'浓重墨色描绘下方大块物象'与参考答案的淡墨层次不完全一致，属部分正确但有缺失。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答过于笼统概括，遗漏了花瓣细线勾勒、叶片深浅变化、石块弧形墨痕与浓黑点块等绝大部分具体用线和墨色事实。"
+  }
+}

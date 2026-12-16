@@ -1,0 +1,19 @@
+{
+  "id": "stageb_met_853797_bimo",
+  "artwork_id": "met_853797",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "faa9450633216c7d952ba5da31291fba49e03e8d69f840a976a64a0c6ca004b5",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 13,
+  "max_new_tokens": 768,
+  "seconds": 16.8,
+  "peak_mem_gb": 7.18,
+  "answer": "树干：树干用笔细腻，墨色浓淡变化丰富，表现出树皮的质感和自然的纹理。\n\n叶丛：叶丛用笔流畅，墨色有深浅变化，色彩清新，表现出叶子的层次感和自然生机。\n\n山石：山石用墨较为淡雅，笔触柔和，墨色浓淡相间，表现出山石的立体感和质感。\n\n设色：整体设色清淡雅致，松针和背景的绿色与树干和山石的墨色形成对比，增强了画面的和谐美感。\n\n整体来看，这幅画在细节处理上表现出了自然景物的真实感和艺术美感。",
+  "error": "",
+  "ts_cst": "2026-11-19 10:39:14"
+}

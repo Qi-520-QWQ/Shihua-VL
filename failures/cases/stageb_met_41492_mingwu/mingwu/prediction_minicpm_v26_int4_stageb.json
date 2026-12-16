@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_41492_mingwu",
+  "artwork_id": "met_41492",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "01a25587fc833762f0b9f29c6b15a1cc0c3f344f29dda984bb17d9b6c4419b04",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 14.8,
+  "peak_mem_gb": 6.97,
+  "answer": "画面右下方轮廓曲折的块状物象可能是石头或山石。它与周围花叶的位置关系是靠近画面底部，与花叶形成对比，可能起到平衡画面构图的作用。根据其形态，这种石头或山石可能关联到中国传统山水画中的自然元素，象征着自然的坚韧和永恒。",
+  "error": "",
+  "ts_cst": "2026-11-29 09:37:25"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149414_yixiang",
+  "artwork_id": "cma_149414",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "cd14ac000bbf115a6b50354dda37c7e5d090f8162cea51f14cad1e8664354e21",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 13,
+  "max_new_tokens": 768,
+  "seconds": 36.5,
+  "peak_mem_gb": 13.96,
+  "answer": "这幅中国古画横向展开的景物营造出一种宁静、悠远的氛围。画面中，远山、树木和建筑错落有致，形成了一种深远的空间感。前景的树木和建筑较为密集，而远景的山脉则显得疏朗，这种疏密对比增强了画面的层次感。整体色调柔和，给人一种平和、静谧的感觉，仿佛置身于一个远离尘嚣的世外桃源。\n\n这种布局和色调的运用，可能意在表现一种对自然和生活的向往，以及对内心宁静的追求。画面中的景物虽然简单，但通过巧妙的安排，传达出一种深邃的意境，让观者感受到一种悠然自得的心境。",
+  "error": "",
+  "ts_cst": "2026-11-20 22:54:31"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "stageb_cma_163106_mingwu",
+  "answer": "画面左下与右下、主尊座台正前下方的两名卫士，各持一件近乎竖直的长柄兵器。器头向柄的一侧伸出，刃片轮廓弯曲、近似月牙，可能对应斧钺形长柄兵器，但馆方仅称其为兵器，未给出具体专名。两名卫士分列两侧的持械配置，可理解为道教神祇场景对人间帝王仪卫的参照。馆方两处说法不同：正文称三清之一，Did You Know 称紫微大帝，应保留这一差异。",
+  "required_facts": [
+    "画面左下方卫士持有长柄兵器。",
+    "画面右下方卫士持有长柄兵器。",
+    "两名持械卫士位于主尊座台的正前下方。",
+    "两件兵器的长柄均近乎竖直。",
+    "器头刃片向长柄的一侧伸出。",
+    "器头刃片的轮廓弯曲、近似月牙。",
+    "这些器物可能对应斧钺形长柄兵器。",
+    "馆方未给出这些兵器的具体专名。",
+    "两侧持械护卫的配置可理解为对人间帝王仪卫的参照。",
+    "馆方正文称主尊为三清之一。",
+    "馆方 Did You Know 称主尊为紫微大帝。"
+  ],
+  "forbidden_claims": [
+    "两名持长柄兵器的卫士位于主尊座台后方。",
+    "左下与右下人物拿的是拂尘，器头为柔软毛束。",
+    "两件长柄器物的顶部都是完整的圆形团扇。",
+    "馆方已明确将这两件兵器命名为方天画戟。",
+    "馆方正文和 Did You Know 一致认定主尊为紫微大帝。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/2004.1.1",
+      "page": "CMA 馆方页",
+      "quote": "Again, as seen in the mundane world, two guards holding weapons stand immediately in front of and below the platform that supports this majestic figure."
+    },
+    {
+      "url": "https://clevelandart.org/art/2004.1.1",
+      "page": "CMA 馆方页",
+      "quote": "Dressed in a garment and hat similar to that of an earthly emperor, this heavenly being holds a tablet in a posture also reminiscent of a mortal ruler."
+    },
+    {
+      "url": "https://clevelandart.org/art/2004.1.1",
+      "page": "CMA 馆方页",
+      "quote": "Leaf 1 portrays one of the three supreme deities in the Daoist religion."
+    },
+    {
+      "url": "https://clevelandart.org/art/2004.1.1",
+      "page": "CMA 馆方页",
+      "quote": "A pot of purple crepe myrtle blossoms (*ziwei* 紫微) is directly before the Ziwei Emperor 紫微大帝."
+    }
+  ],
+  "accepted_variants": [
+    "左下、右下的卫士各持长杆兵器，站在主尊高台前下方。",
+    "器物顶端带侧向伸出的弯刃，轮廓似月牙。",
+    "从外形看可谨慎称为斧钺式长柄兵器，具体名称尚不能确认。",
+    "双卫持械夹侍的安排，可联系道教神祇场景中近似人间帝王的仪卫配置。",
+    "正文说三清之一，Did You Know 则称紫微大帝，馆方两处表述不一致。"
+  ]
+}

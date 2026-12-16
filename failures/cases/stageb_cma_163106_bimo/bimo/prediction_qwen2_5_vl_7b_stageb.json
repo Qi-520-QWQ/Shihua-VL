@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_163106_bimo",
+  "artwork_id": "cma_163106",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "f762bf14cc84682ed9121ef33fb791a2e7faa7732e82d59bc0bb88dd44641c16",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4896,
+  "max_new_tokens": 768,
+  "seconds": 23.0,
+  "peak_mem_gb": 9.57,
+  "answer": "这幅画中的人物衣纹与建筑轮廓均使用细线勾勒，线条流畅且均匀。墨色浓淡并未明显形成层次感，整体色调较为统一，没有明显的深浅变化。建筑轮廓清晰，人物衣纹细致，但未见明显的墨色变化层。",
+  "error": "",
+  "ts_cst": "2026-12-01 13:49:53"
+}

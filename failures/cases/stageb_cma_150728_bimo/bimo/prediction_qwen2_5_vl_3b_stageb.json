@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_150728_bimo",
+  "artwork_id": "cma_150728",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "86b08e3c013b040b5f97e58805abe63ae3bd84739a7a97ac387ac7ca4d5e2f8a",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4872,
+  "max_new_tokens": 768,
+  "seconds": 49.4,
+  "peak_mem_gb": 9.94,
+  "answer": "画中竹子的茎干用笔挺拔有力，墨色浓淡相间，疏密有致。叶丛部分则以墨色渲染，显得生动自然。整体布局上，竹子和石块的排列错落有致，给人一种层次感和空间感。\n\n具体部位：\n- 竹子的茎干：用笔挺拔有力，墨色浓淡相间。\n- 叶丛：墨色渲染，显得生动自然。\n- 石块：墨色渲染，与竹子形成对比。\n\n无法判断的部分：\n无法判断的具体部位。",
+  "error": "",
+  "ts_cst": "2026-12-10 11:26:21"
+}

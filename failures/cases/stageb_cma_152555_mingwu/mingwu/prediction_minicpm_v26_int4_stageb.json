@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_152555_mingwu",
+  "artwork_id": "cma_152555",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "6bd460a60e23d8495d872337de3127abc8c7263270a687241bdc4ec3a34d0e49",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 16.9,
+  "peak_mem_gb": 7.01,
+  "answer": "在画面的右侧，靠近前景处，有一座临水的构筑物。它看起来像是一座小亭子或凉亭，具有传统的中国建筑风格。亭子的轮廓简洁，屋顶呈弯曲状，典型的中国古代建筑风格。这种形制在中国园林中常见，用于供人休息和观赏风景。亭子的结构细节，如屋顶的曲线和支撑结构，显示出它可能是用木材建造的，这是中国古代建筑常用的材料。",
+  "error": "",
+  "ts_cst": "2026-11-29 09:18:03"
+}

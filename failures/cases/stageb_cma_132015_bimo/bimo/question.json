@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_132015_bimo",
+  "artwork_id": "cma_132015",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "树枝、山石与人物衣纹在用线和墨色浓淡上有何不同？请依据可见笔迹作比较，细节不清处可答“无法判断”。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1954.582",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1954.582/1954.582_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1954.582"
+  },
+  "catalogue_title": "The Poet Lin Bu Wandering in the Moonlight"
+}

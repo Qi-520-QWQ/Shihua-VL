@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_139746_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "命中竹、尖长叶、竹石题材及部分象征意义，但位置误作右下角而非长卷右端小幅画心，未提及与兰草相配、枝端成簇展开及馆方关于弯而不折正直坚忍忠诚的解释，并添加了节段状茎干、宁静和谐等参考答案不支持的内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "正确识别出竹子并提及尖长叶及岩石组合，但遗漏了兰草、细枝末端成簇展开、小幅画心以及馆方关于弯而不折象征正直忠诚等大部分事实，且编造了节段状茎干及宁静和谐等内容。"
+  }
+}

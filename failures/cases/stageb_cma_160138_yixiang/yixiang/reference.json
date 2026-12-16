@@ -1,0 +1,43 @@
+{
+  "id": "stageb_cma_160138_yixiang",
+  "answer": "层叠高耸的群山与细小的屋舍、人物形成尺度对照，可给人雄浑深远的感受。山脚荫树中的居所，以及侍者开芦门迎接拄杖学者的情景，又可让人联想到幽静闲适的隐居生活。这种山居意境也可以带有迎客的人情温度，不必只理解为孤寂。",
+  "required_facts": [
+    "画中群山层叠高耸。",
+    "画中的屋舍与人物相对于群山显得细小。",
+    "山脚荫树间有一处山居。",
+    "来访的学者拄着行杖。",
+    "侍者打开芦门迎接来访学者。",
+    "山势与细小景物的尺度对照可给人雄浑深远之感。",
+    "荫树中的山居可让人联想到幽静闲适的隐居生活。",
+    "迎客场景可为山居意境增添人情温度。"
+  ],
+  "forbidden_claims": [
+    "画面是一片平坦原野，没有层叠的高山。",
+    "山居位于最高峰顶，周围没有树木。",
+    "来访学者骑马前来山居。",
+    "侍者关闭芦门拒绝来客。",
+    "山居完全无人来访，因此此画唯一的意境是孤绝悲凉。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1997.96",
+      "page": "CMA 馆方页",
+      "quote": "His innumerable \"hemp-fiber\" texture strokes create a unifying rhythm among the towering mountains with tightly knit masses of rocks."
+    },
+    {
+      "url": "https://clevelandart.org/art/1997.96",
+      "page": "CMA 馆方页",
+      "quote": "Nestled among shady trees at the base of the mountain is a rustic retreat, which a scholar approaches on foot to visit with the hermit."
+    },
+    {
+      "url": "https://clevelandart.org/art/1997.96",
+      "page": "CMA 馆方页",
+      "quote": "An attendant opens a reed gate to welcome the scholar with a walking stick approaching the rustic retreat."
+    }
+  ],
+  "accepted_variants": [
+    "层峦叠嶂与微小的屋舍、人物相衬，可带来高远宏阔之感。",
+    "树荫中的山居小屋，可读为清幽安适的隐居景象。",
+    "侍者开芦扉迎接拄杖来客，可使静谧的山居带上亲切的人情味。"
+  ]
+}

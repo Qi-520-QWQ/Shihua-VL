@@ -1,0 +1,38 @@
+{
+  "id": "stageb_met_36161_mingwu",
+  "answer": "画中最显眼的花卉按馆方题名称为芍药（Peony），位于扇面左半部偏下。其粉红至深红色花瓣层层叠合，花心可见一簇黄色花蕊，绿色叶片较宽长、叶端渐尖。馆方将芍药图像与物质丰裕和好运相联系，因此可作富贵吉祥的花卉题材来理解。",
+  "required_facts": [
+    "主花按馆方题名为芍药（Peony）。",
+    "主花位于扇面左半部偏下。",
+    "花瓣呈粉红至深红色。",
+    "花瓣层层叠合。",
+    "花心可见黄色花蕊。",
+    "叶片为绿色。",
+    "叶片较宽长。",
+    "叶端渐尖。",
+    "馆方将芍药图像与物质丰裕相联系。",
+    "馆方将芍药图像与好运相联系。"
+  ],
+  "forbidden_claims": [
+    "最显眼的花卉是莲花。",
+    "主花位于画面右上角。",
+    "主花的花瓣为纯白色。",
+    "花心没有可见花蕊。",
+    "叶片是圆形盾状的荷叶。",
+    "馆方明确说明此花象征哀悼与丧葬。"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/36161",
+      "page": "Met 馆方页",
+      "quote": "Peony, an image that connotes material prosperity and good fortune, introduces the boldness and simplicity of seal carving and early stone-carved scripts to painting."
+    }
+  ],
+  "accepted_variants": [
+    "依馆方题名，主花称为芍药（Peony）。",
+    "主花在画面左侧偏下。",
+    "红粉色花瓣重叠，花心有一簇黄蕊。",
+    "绿叶较宽长，末端逐渐收尖。",
+    "可解读为富贵吉祥，指向物质丰裕与好运。"
+  ]
+}

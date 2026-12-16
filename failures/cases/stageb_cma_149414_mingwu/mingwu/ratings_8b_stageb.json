@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149414_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答称建筑在画面右侧且定为歇山顶，与参考答案左端敞口亭、屋顶制式无法确认相矛盾，未命中任何必须事实并含编造断言。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "建筑位置误答为右侧，且将无法确认的屋顶制式武断判定为歇山顶，遗漏独乐园背景及多项细节事实。"
+  }
+}

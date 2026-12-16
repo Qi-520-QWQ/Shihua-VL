@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_135964_mingwu",
+  "artwork_id": "cma_135964",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "cf9fb4515ab2f3b20670f9ecf2ce5323dc611f8745345a82074ee54f9580fc91",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 8,
+  "max_new_tokens": 768,
+  "seconds": 8.6,
+  "peak_mem_gb": 6.14,
+  "answer": "画面右下方树丛间，带有斜向顶线的低矮物象是烟囱。具体位置在画面右下角靠中间偏上的部分。根据其轮廓与传统山水画中烟囱的特征，它指向了小型乡村或城堡的形制。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:31:24"
+}

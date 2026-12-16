@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_147934_bimo",
+  "artwork_id": "cma_147934",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "e357cfba3c36867b3f375807bb4ed31f3ad82862fcb86cddf7dde4784bbec1f1",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 9,
+  "max_new_tokens": 768,
+  "seconds": 100.0,
+  "peak_mem_gb": 11.68,
+  "answer": "这幅中国古画的轮廓与衣纹线条具有以下特点：\n\n1. **线条特点**：\n   - 线条流畅，富有韵律感，表现出人物动态的优雅。\n   - 衣纹线条细腻，有明显的转折和起伏，表现出衣物的质感和层次。\n\n2. **设色配合**：\n   - 线条与设色相得益彰，线条的起伏与颜色的深浅变化相呼应，增强了画面的立体感和层次感。\n   - 衣纹的线条与衣物的颜色搭配协调，如红色和金色的搭配，显得华丽而庄重。\n\n3. **局部说明**：\n   - 人物的面部和手部线条细腻，与面部和手部的颜色过渡自然，表现出人物的表情和动作。\n   - 衣物的线条与衣物的颜色相呼应，如红色衣物的线条较为粗重，与红色衣物的颜色相协调。\n\n综上所述，这幅画的线条与设色配合得当，线条的流畅与颜色的深浅变化相得益彰，增强了画面的立体感和层次感。",
+  "error": "",
+  "ts_cst": "2026-11-22 15:51:03"
+}

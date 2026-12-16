@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_147927_mingwu",
+  "artwork_id": "cma_147927",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "ef992c1f4b2085ac50aa1e10074b742051f5f9d96db3cdda4ad2c1f5de6422b8",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 19.3,
+  "peak_mem_gb": 7.08,
+  "answer": "这幅画中的人物手持的长杆状物件可能是一根拐杖或手杖。根据其端部、杆身及握持方式等可见细节，这种物件在传统上可能用于行走辅助，尤其是在古代中国，这样的手杖不仅实用，还可能象征着身份或地位。画面中的人物穿着古代服饰，手持手杖，可能暗示其为一位年长者或有特殊身份的人。手杖的端部可能有装饰性的细节，杆身笔直，握持方式显示出其在使用时的稳定性和舒适性。",
+  "error": "",
+  "ts_cst": "2026-11-29 08:57:08"
+}

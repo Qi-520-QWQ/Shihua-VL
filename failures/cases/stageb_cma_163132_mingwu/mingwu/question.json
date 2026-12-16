@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_163132_mingwu",
+  "artwork_id": "cma_163132",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画中带有横向伸出部分的冠帽是什么？请选择一例指出其位置，并结合外形细节说明它与何种传统冠服形制有关。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/2004.1.33",
+    "image_url": "https://openaccess-cdn.clevelandart.org/2004.1.33/2004.1.33_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/2004.1.33"
+  },
+  "catalogue_title": "Album of Daoist and Buddhist Themes: Kings of Hells: Leaf 33"
+}

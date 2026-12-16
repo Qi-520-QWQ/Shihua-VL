@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_145010_mingwu",
+  "artwork_id": "cma_145010",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "21897a7d2eb8450a07cee831d113cf4112324f9e30c65b4513ceeeaea3f3efd7",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4876,
+  "max_new_tokens": 768,
+  "seconds": 17.7,
+  "peak_mem_gb": 10.83,
+  "answer": "画中人物所披的衣物是长袍，位于画面右侧。根据衣缘、衣褶及披裹方式，可以推测其可能指向唐代的长袍形制。唐代的长袍通常为直裰式样，袖口宽大，衣领高耸，衣缘整齐，衣褶自然下垂，符合画中人物的穿着特点。",
+  "error": "",
+  "ts_cst": "2026-12-01 22:07:27"
+}

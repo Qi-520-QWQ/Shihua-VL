@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_44632_bimo",
+  "artwork_id": "met_44632",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "cb916f519a481bad88a9b4fb901e99981b2d4b9fa481e5cc1e358c446c524cf0",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 19.3,
+  "peak_mem_gb": 7.25,
+  "answer": "这幅中国古画展示了动物轮廓与周围草石的线条在粗细、转折和疏密上的差异。动物轮廓线条较为粗犷，转折处较为圆润，整体线条流畅。草石的线条则较为细密，转折处较为柔和，表现出一定的层次感。墨色层次不明显，主要是通过线条的粗细和疏密来表现深浅和远近。总体来看，这幅画的线条运用较为简洁，但通过线条的变化表现出一定的立体感和空间感。",
+  "error": "",
+  "ts_cst": "2026-11-23 00:38:47"
+}

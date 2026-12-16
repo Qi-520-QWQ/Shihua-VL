@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36161_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：“叶片整体色调较为均匀，没有明显的色彩渐变”与参考答案“中央灰绿叶片较浓、右侧部分较淡”直接相悖，原图目检证实中央深灰绿、右侧浅淡，浓淡对比可见。“细腻/粗犷/柔和”等通用印象词本身不计幻觉；遗漏叶片沿叶身笔触、细线叶脉、收尖、轮廓对比及馆方书法用笔只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅泛泛提到花心较深、边缘渐淡，未命中叶片笔触沿叶身、中央浓/右侧淡、细线叶脉、收尖、轮廓对比及馆方书法用笔等多数事实；且编造花瓣笔触细腻柔和、叶片粗犷硬朗、叶片边缘明显轮廓线等禁止或无据内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "回答泛泛而谈且未结合具体部位，仅命中极少量花心深/边缘无硬边等要点，遗漏了绝大部分考据事实及无法判断技法的说明。"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_140155_bimo",
+  "artwork_id": "cma_140155",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "6579d679fee8982eaa3ccd81c6b01a90287b1120eda111b040454d76e73a0651",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 9.2,
+  "peak_mem_gb": 5.95,
+  "answer": "画中山石线条较粗，墨色浓重，树木线条较细，墨色清淡，山石显得厚重沉稳，树木则轻盈灵动。山石层次分明，树木错落有致。这种笔墨差异营造了空间层次感，山石因浓重的墨色显得坚实厚重，树木则因轻淡的墨色显得轻盈通透，形成视觉上的远近对比。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:44:35"
+}

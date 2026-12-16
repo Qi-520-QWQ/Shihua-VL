@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149617_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言“人物坐在树下”，与参考相矛盾（左下持杖人物处在树旁空地、右下小人物靠近粗树干，均为站立姿态），属对人物姿态的具体错误断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到枝叶遮屋及隐逸宁静，但遗漏人物左右位置、人物相对柳树很小及陶渊明线索；将人物说成坐在树下与画面事实不符，且“与世隔绝”“和谐共处”等解读缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "命中了枝叶遮掩屋舍及清幽隐逸意境，但遗漏了人物的具体位置与相对体量细节，以及馆方指出的陶渊明/五柳先生考据。"
+  }
+}

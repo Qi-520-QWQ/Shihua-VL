@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_151540_mingwu",
+  "artwork_id": "cma_151540",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "70dc9620f21acdc6397e657910bc82dc66bbf7f3af03645e1b7ddb9be4f4ba3f",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 19.0,
+  "peak_mem_gb": 7.14,
+  "answer": "画中与坐者手部动作相关的长条形器物是一张桌子，位于画面左侧。桌子上有书籍和文房四宝，表明这是一张用于书写或阅读的书桌。结合人物的姿态，尤其是右侧站立者似乎在向坐着的人递送或展示某物，这表明这幅画可能描绘的是一个学习或讨论的场景，可能是古代学者或文人之间的交流。这种场景在传统中国艺术中很常见，强调了知识传承和文化修养。",
+  "error": "",
+  "ts_cst": "2026-11-29 09:16:45"
+}

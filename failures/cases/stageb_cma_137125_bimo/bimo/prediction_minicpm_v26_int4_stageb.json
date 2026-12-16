@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137125_bimo",
+  "artwork_id": "cma_137125",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "82920ae6cdf36afd7da34c10bdb4d240234109bbc48ba42129d5ee097dbb9a81",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 28.1,
+  "peak_mem_gb": 7.06,
+  "answer": "这幅中国古画展示了山石、树木与人物在勾线、墨色和设色上的明显差异。山石部分主要采用淡墨勾勒，呈现出层次分明的质感，颜色较为单一，以棕色为主，表现出山石的坚硬和自然纹理。树木部分则使用了较为浓重的墨色，线条较为粗犷，表现出树木的枝干和树叶的繁茂。人物部分的勾线较为细腻，色彩鲜艳，尤其是红色和蓝色的服饰，与背景的淡雅形成鲜明对比，突出了人物的活动和姿态。\n\n具体比较：\n1. 山石：勾线细腻，墨色淡雅，层次分明。\n2. 树木：勾线粗犷，墨色浓重，枝干和树叶繁茂。\n3. 人物：勾线细腻，色彩鲜艳，服饰颜色对比强烈。\n\n这些差异不仅增强了画面的立体感和层次感，也体现了中国传统绘画中对自然与人物的细腻描绘。",
+  "error": "",
+  "ts_cst": "2026-11-23 00:50:47"
+}

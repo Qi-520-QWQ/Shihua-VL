@@ -1,0 +1,48 @@
+{
+  "id": "stageb_cma_150901_yixiang",
+  "answer": "左幅李铁拐敞衣持铁杖，一手扬起，空中又有他吐气吹出的小李铁拐，可使人联想到不拘形貌、带神异色彩的洒脱。右幅刘海蟾衣袍宽松、身体微倾，用系在腰间的钱串戏弄三足蟾，可读作轻松诙谐的游戏情趣。两幅曲折的树干、山石和人物周围的空处，可衬出清幽疏朗的山野气氛，与生动的人物姿态相映而显出仙趣，但不必认定这些景物具有固定、唯一的象征含义。",
+  "required_facts": [
+    "左幅李铁拐衣襟敞开。",
+    "李铁拐手持铁杖。",
+    "李铁拐一手扬起。",
+    "李铁拐吐气吹出一个小李铁拐。",
+    "右幅刘海蟾身着宽松衣袍。",
+    "刘海蟾身体略微倾斜。",
+    "刘海蟾以钱串戏弄三足蟾。",
+    "刘海蟾的钱串系在腰间。",
+    "两幅的树干形态曲折。",
+    "人物周围有山石。",
+    "人物周围留有较多空处。"
+  ],
+  "forbidden_claims": [
+    "李铁拐手持羽扇而非铁杖。",
+    "空中的小李铁拐其实是一只飞鸟。",
+    "刘海蟾端坐案前读书。",
+    "刘海蟾以钱串逗弄的是白鹤。",
+    "两位人物均身穿整肃的朝服。",
+    "两幅以华丽宫殿为人物背景。",
+    "树石在此明确且唯一地象征长寿。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1982.29",
+      "page": "CMA 馆方页",
+      "quote": "Li Tieguai walks with an iron crutch, while Liu Haichan is depicted with a three-legged frog."
+    },
+    {
+      "url": "https://clevelandart.org/art/1982.29",
+      "page": "CMA 馆方页",
+      "quote": "As Li exhales, he blows a small Li Tieguai in the air, showing the immortal's ability to send his spirit on journeys."
+    },
+    {
+      "url": "https://clevelandart.org/art/1982.29",
+      "page": "CMA 馆方页",
+      "quote": "In this scroll, Liu is teasing the three-legged toad with a string of coins tied to his waist"
+    }
+  ],
+  "accepted_variants": [
+    "李铁拐敞衣持拐、吐出小像，可表现洒脱而神异的仙人趣味。",
+    "刘海蟾松衣倾身、用钱串逗蟾，可理解为自在而诙谐的游戏姿态。",
+    "虬曲树木、山石和周围空处，可以烘托幽静疏朗的山野意境，并与人物的活泼动作相衬。"
+  ]
+}

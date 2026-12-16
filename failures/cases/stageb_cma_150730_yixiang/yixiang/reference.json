@@ -1,0 +1,57 @@
+{
+  "id": "stageb_cma_150730_yixiang",
+  "answer": "山石、林木与水岸构成画面主体，左上方的亭子立在岩岗高处，屋舍掩映于林木间，细小人物在山水中作点景，使人的居处与活动融入自然。手卷以连续叙事自右起向左展开，先写陶渊明归家、子女在门边等候，随后写他在自然与茅舍间的生活。这可读为卸下仕宦负担后亲近自然的清幽闲适；门边迎候与林间居处又带来归家团聚的温暖，也可理解为有人情和日常气息的幽居，而不只是一味孤寂。",
+  "required_facts": [
+    "山水园林是画面的主体。",
+    "画中人物尺度极小。",
+    "人物在山水中起点景作用。",
+    "左上方的亭子位于岩岗高处。",
+    "屋舍掩映在林木间。",
+    "手卷采用连续叙事。",
+    "叙事自右侧开始向左展开。",
+    "起始场景表现陶渊明归家。",
+    "子女在门边等候陶渊明。",
+    "后续场景中陶渊明在自然中活动。",
+    "后续场景中陶渊明在茅舍中生活。",
+    "清幽山水可读为脱离仕宦负担后亲近自然的闲适。",
+    "子女迎候的情节可读为归家团聚的温暖。"
+  ],
+  "forbidden_claims": [
+    "手卷的叙事从左侧开始并向右展开。",
+    "画中人物高大，占据画面主体，山水只是次要背景。",
+    "左上方的亭子位于水面中央。",
+    "子女在山顶亭子里等候陶渊明。",
+    "画面表现陶渊明赴任入仕，而不是归家。",
+    "画中没有屋舍和家人迎候，意境只能是荒凉孤绝。",
+    "画面是在赞颂陶渊明追逐官场荣华。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1982.152",
+      "page": "CMA 馆方页",
+      "quote": "This handscroll uses continuous narrative depicting Tao in multiple scenes from the poem."
+    },
+    {
+      "url": "https://clevelandart.org/art/1982.152",
+      "page": "CMA 馆方页",
+      "quote": "Starting on the right, the poet travels to his home."
+    },
+    {
+      "url": "https://clevelandart.org/art/1982.152",
+      "page": "CMA 馆方页",
+      "quote": "His children wait by the gate, while his wife pauses to tidy her hair before welcoming him."
+    },
+    {
+      "url": "https://clevelandart.org/art/1982.152",
+      "page": "CMA 馆方页",
+      "quote": "Then, free from the burdens of official service, Tao spends time in both nature and his cottage, where he can again enjoy wine, music, and books."
+    }
+  ],
+  "accepted_variants": [
+    "山水占据主要篇幅，林木间的居处与小人物使日常生活融入自然。",
+    "从画卷右端开始，归家的情节依次转入自然与茅舍中的生活。",
+    "可理解为摆脱官场负担后的清静自在与亲近自然。",
+    "门边子女等候的情节，使清幽山水带有归家团聚的温情。",
+    "幽居不必只作孤寂来理解，也可读出家园生活的温暖。"
+  ]
+}

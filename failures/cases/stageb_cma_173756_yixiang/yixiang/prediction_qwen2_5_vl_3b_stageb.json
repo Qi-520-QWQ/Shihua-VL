@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_173756_yixiang",
+  "artwork_id": "cma_173756",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "9efe8f87d32982b5ebab622b34f08f8167454386e19af160e548272c7706ef2e",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4968,
+  "max_new_tokens": 768,
+  "seconds": 41.5,
+  "peak_mem_gb": 10.09,
+  "answer": "这两只禽鸟的姿态优雅，一只站在岩石上，另一只栖息在树枝上，它们的羽毛颜色丰富，形态各异，给人一种宁静和谐的感觉。周围的曲折枝干和花叶也增加了画面的层次感和动感，仿佛在诉说着春天的气息。这些细节共同营造出一种生机勃勃、充满活力的自然景象。\n\n结论：通过禽鸟的姿态、曲折枝干和花叶的描绘，画面传达了一种宁静和谐、生机勃勃的自然氛围。",
+  "error": "",
+  "ts_cst": "2026-12-10 12:13:08"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_36453_bimo",
+  "artwork_id": "met_36453",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "a1f1a62e893e4e30eb88192e9c8d5eb2fd6116234a4ca31dc941416e71a38ebd",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 11,
+  "max_new_tokens": 768,
+  "seconds": 47.4,
+  "peak_mem_gb": 12.74,
+  "answer": "这幅中国古画展示了远处山崖与近处树石的线条、墨色及疏密安排的差异。\n\n1. **线条**：\n   - **远处山崖**：线条较为简略，以淡墨勾勒，线条较为纤细，显得较为模糊。\n   - **近处树石**：线条较为密集，以浓墨描绘，线条较为粗壮，显得较为清晰。\n\n2. **墨色**：\n   - **远处山崖**：墨色较淡，以浅墨渲染，显得较为朦胧。\n   - **近处树石**：墨色较浓，以重墨描绘，显得较为鲜明。\n\n3. **疏密安排**：\n   - **远处山崖**：线条和墨色较为稀疏，整体布局较为空旷，给人一种遥远的感觉。\n   - **近处树石**：线条和墨色较为密集，整体布局较为紧凑，给人一种近在眼前的感觉。\n\n通过这些细节，可以看出画家在表现空间深度时，通过线条、墨色和疏密的变化，成功地营造出了远近不同的视觉效果。",
+  "error": "",
+  "ts_cst": "2026-11-21 08:45:16"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149125_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言小形象“分布均匀”，与参考相矛盾（较小的鱼主要散布在大鲤下方）；且称小形象“可能是植物”，与参考的小鱼不符。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到弯曲姿态和大片留白，也提出宁静氛围，但未说明小鱼主要分布在大鲤下方、留白营造开阔幽静水域感及弯曲姿态的跃动感，并遗漏馆方两种解读；称小形象分布均匀、可能是植物等缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "仅泛泛提及主体的弯曲姿态与大片留白，未指出小鱼主要分布在大鱼下方，且完全遗漏了“鲤跃龙门/科举及第”与“引子拜天/亲子相随”两项核心考据解读。"
+  }
+}

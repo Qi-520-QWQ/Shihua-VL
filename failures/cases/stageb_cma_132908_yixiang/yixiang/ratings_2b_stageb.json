@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_132908_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到树木疏密、留白及宁静空间感，但未命中山峦层层上升、繁密多变笔触和具体留白位置；“建筑”“人物”及悠然自得、自然与人类和谐共处等内容缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答空泛且套话严重，未命中必须的具体画面事实（如山势层层升起、坡脊崖边树木成簇、峰间与左下留白等），且编造了人物和建筑等画面元素。"
+  }
+}

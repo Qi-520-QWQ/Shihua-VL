@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_132308_yixiang",
+  "artwork_id": "cma_132308",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "b32aa118f2bbac56b8f4876845a60d47fd050ddcdbda891b5f86458a85f56067",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 13,
+  "max_new_tokens": 768,
+  "seconds": 17.8,
+  "peak_mem_gb": 7.17,
+  "answer": "这幅画展示了一幅书法作品，右侧描绘了一座古桥和周围的树木，营造出宁静的氛围。墨色浓淡变化丰富，增强了画面的层次感。\n\n**画面依据：**\n- 古桥：桥的结构和周围环境显示出历史感。\n- 树木：枝叶的疏密和墨色的变化，表现出自然的生机。\n- 空间布局：整体布局紧凑，有引导视线的元素。\n\n**不确定性说明：**\n- 意境解读可能因人而异，有人可能感受到孤独或宁静，有人可能看到更多故事性。\n\n**不同理解：**\n- 有人可能认为桥是连接过去和未来的象征。\n- 有人可能认为树木象征着生命的循环。\n\n这幅画结合了书法和绘画，通过墨色和构图传达出深远的意境。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:03:52"
+}

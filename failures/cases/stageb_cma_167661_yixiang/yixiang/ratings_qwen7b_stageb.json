@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_167661_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测将下方人物指认为“信徒或护法神”，与参考“寻求觉悟者（求道者）”不符，属具体身份误认。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "答出了主像较大、位置较高及庄严氛围，但未说明云气连贯三幅，也未结合《法华经》说法和求道者；将下方人物称为护法神、并称云气环绕主像而未据参考答案支持，属于编造。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答指出了主像与下方人物的大小与位置对比以及云气营造的庄严氛围，但遗漏了云气将三幅连成一景以及馆方说明《法华经》说法背景等要点。"
+  }
+}

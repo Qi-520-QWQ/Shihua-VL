@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_148852_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答仅泛泛提及端坐与左侧人物恭敬，未命中体量差异、侍者站位、献孔雀、狰狞面容、卷轴、山水立屏等关键事实，且编造了跪拜行礼、君臣师生、花纹装饰等参考答案不支持的内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答仅泛泛提及端坐和庄重氛围，遗漏了体量对比、侍者、狰狞面貌、献孔雀、手持卷轴、山水立屏等绝大部分关键细节，且误判人物动作为跪拜、背景为深色精美花纹、解读为君臣师生，属于严重幻觉编造。"
+  }
+}

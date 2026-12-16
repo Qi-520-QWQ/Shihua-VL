@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137125_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：“人物位于画面下方”与参考答案“许旌阳位于上层人物群”相悖，属具体位置误断；遗漏红衣、上下层分布与搬运鸡犬、赴仙境传说只扣strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到树石环绕及疏密变化，但将人物说成位于画面下方，且未说明许旌阳在上层、仆从在下层搬运鸡犬与用品，也未联系赴仙境传说；“人物位于画面下方”与参考事实相悖。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "待评回答均为泛泛套话，完全未命中红衣许旌阳、上下层人物分布、搬运鸡犬用品及仙境传说等核心考据事实。"
+  }
+}

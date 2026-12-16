@@ -1,0 +1,32 @@
+{
+  "id": "stageb_met_35984_yixiang",
+  "answer": "屋舍掩映在树丛中，左侧高松高出屋顶，右侧山石横向伸展，形成居处隐入自然的空间层次。这种遮掩与围合的关系，可读作幽静、闲适的园居意境。茅屋楼上两人交谈，又可让人感到这里并非孤绝的荒居，而是清静中仍有生活与交游气息的所在。",
+  "required_facts": [
+    "屋舍掩映在树丛中。",
+    "左侧高松高出屋舍。",
+    "山石在画面右侧横向伸展。",
+    "茅屋楼上有两人交谈。",
+    "馆方将此处描述为幽僻的园居。"
+  ],
+  "forbidden_claims": [
+    "屋舍孤立在没有树木围绕的空旷平地上。",
+    "高松的树冠低于屋舍屋顶。",
+    "山石只在画面左侧，右侧没有山石。",
+    "茅屋楼上有三人交谈。",
+    "馆方将楼上两人确认为宋懋晋与董其昌。",
+    "馆方已确定松树象征长寿，这是本画唯一的意境。"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/35984",
+      "page": "Met 馆方页",
+      "quote": "In this charming fan, Song created a view into a secluded garden retreat beneath a towering pine, where two men converse on the upper floor of a thatched cottage."
+    }
+  ],
+  "accepted_variants": [
+    "屋舍藏在林木之间，可给人幽深清静的感觉。",
+    "高松与树丛对居处的遮掩，可营造自然围护的空间感。",
+    "右侧山石的铺展与树丛中的屋舍形成空间层次。",
+    "楼上二人交谈，可使园居显得清幽而不孤绝。"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36015_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称鸟“似乎在飞翔或刚刚降落”，与参考白鹦鹉头朝下倒悬、足部连链条的姿态相悖，触禁断言“鸟与链条没有连接，正在毫无牵系地自由飞翔”。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答只笼统提到飞翔/降落、留白与宁静，未命中倒悬姿态、羽翼展开、链条连足、上方花叶等关键事实，且将鸟说成在飞翔或降落，与链条牵系及倒悬事实不符，构成编造/错误。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "未命中白鹦鹉头朝下倒悬、展开羽翼及足系链条等核心画面细节，仅命中留白营造宁静和自由与束缚对比等部分意象。"
+  }
+}

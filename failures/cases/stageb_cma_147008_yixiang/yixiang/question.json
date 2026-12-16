@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_147008_yixiang",
+  "artwork_id": "cma_147008",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "人物与岩壁、枝木及周围空处的关系带来怎样的氛围或象征联想？请结合画面细节说明，允许提出不同的合理解读。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1972.41",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1972.41/1972.41_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1972.41"
+  },
+  "catalogue_title": "Bodhidharma Meditating Facing a Cliff"
+}

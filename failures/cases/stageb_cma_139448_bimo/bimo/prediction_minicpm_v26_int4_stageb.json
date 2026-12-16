@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_139448_bimo",
+  "artwork_id": "cma_139448",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "78fc5172fb90fc39f3a59fce6a2bbc59dd9811aa017eec9b63bf8c63bbb0675e",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 20.7,
+  "peak_mem_gb": 6.62,
+  "answer": "这幅画展示了树木、坡岸和水面的明显差异。树木用笔细腻，墨色浓淡变化，表现出浓密的森林和疏朗的树丛。坡岸的描绘相对简单，墨色较淡，暗示了坡岸的平缓和开阔。水面的处理则通过留白和墨色的渐变来表现，营造出水的流动感和深度。这些元素的组织疏密有致，树木和坡岸的密集部分与留白的水面形成对比，暗示了前景、中景和远景的层次感。这种构图方法在传统中国山水画中很常见，旨在传达自然的宁静和深远。",
+  "error": "",
+  "ts_cst": "2026-11-27 05:10:02"
+}

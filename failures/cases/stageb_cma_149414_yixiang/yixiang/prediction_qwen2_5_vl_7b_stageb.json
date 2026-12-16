@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149414_yixiang",
+  "artwork_id": "cma_149414",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "cd14ac000bbf115a6b50354dda37c7e5d090f8162cea51f14cad1e8664354e21",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 1452,
+  "max_new_tokens": 768,
+  "seconds": 17.1,
+  "peak_mem_gb": 6.19,
+  "answer": "这幅画通过横向展开的景物营造出一种宁静和谐的氛围。画面中，近处是茂密的竹林，象征着清幽与静谧；远处则是开阔的水面和连绵的山峦，给人一种开阔和深远的感觉。景物的布局上，近处的竹林与远处的山水形成对比，使得画面层次分明，既有近处的细腻描绘，也有远处的宽广视野。这种空间关系不仅丰富了画面的内容，也更传达出一种悠然自得的生活情趣。整体来看，画面给人一种平和、自然的感受，仿佛置身于一个远离尘嚣的理想世界。",
+  "error": "",
+  "ts_cst": "2026-11-30 22:10:22"
+}

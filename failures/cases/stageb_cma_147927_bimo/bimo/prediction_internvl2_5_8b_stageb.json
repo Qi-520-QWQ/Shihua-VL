@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_147927_bimo",
+  "artwork_id": "cma_147927",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "ef992c1f4b2085ac50aa1e10074b742051f5f9d96db3cdda4ad2c1f5de6422b8",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 11,
+  "max_new_tokens": 768,
+  "seconds": 76.1,
+  "peak_mem_gb": 12.75,
+  "answer": "这幅画作中，人物面部、手部与衣袍的用线和墨色处理有明显差异。\n\n1. **面部**：面部线条较为细腻，墨色较淡，显得柔和。这种处理方式使得面部表情更加温和，与整体画风协调。\n\n2. **手部**：手部的线条同样细腻，但墨色稍重，细节处理更为精细。这种处理方式突出了手部的动作和姿态，增加了画面的生动感。\n\n3. **衣袍**：衣袍的线条较为粗犷，墨色较深，显得厚重。这种处理方式强调了衣袍的质感和层次感，与面部和手部的细腻形成对比。\n\n总体来看，这幅画作通过不同部位用线和墨色的处理，突出了人物的不同特征，使得画面更加丰富和有层次感。",
+  "error": "",
+  "ts_cst": "2026-11-22 08:37:38"
+}

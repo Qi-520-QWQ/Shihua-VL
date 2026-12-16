@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_143274_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "命中画面左侧及直立细杆的大致位置与形态，但将其断定为拐杖、称顶端为圆球状并补充用途，均无参考依据；也未说明关键细节及无法确认具体形制。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未能指出侍者手持、无文字及馆方未定名等关键事实，将顶端结节误判为圆球状并武断定性为拐杖。"
+  }
+}

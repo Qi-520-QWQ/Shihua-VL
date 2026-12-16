@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_163125_bimo",
+  "artwork_id": "cma_163125",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "d8e3a77da9efd5550170c7b8e79f130fdece89b94916d8bca0307039bfd2d407",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 10,
+  "max_new_tokens": 768,
+  "seconds": 69.0,
+  "peak_mem_gb": 12.2,
+  "answer": "这幅中国古画展示了人物衣褶和周围卷曲线条的独特特点。\n\n1. **粗细**：\n   - 衣褶线条较为纤细，表现出柔和的质感。\n   - 卷曲线条则相对较粗，显得更为有力。\n\n2. **转折**：\n   - 衣褶线条在转折处较为平滑，没有明显的棱角。\n   - 卷曲线条在转折处较为明显，有明显的曲线变化。\n\n3. **墨色浓淡**：\n   - 衣褶线条墨色较淡，显得轻盈。\n   - 卷曲线条墨色较浓，显得厚重。\n\n这些特点共同营造出一种动态和层次感，使画面更具立体感和生动性。",
+  "error": "",
+  "ts_cst": "2026-11-24 00:04:39"
+}

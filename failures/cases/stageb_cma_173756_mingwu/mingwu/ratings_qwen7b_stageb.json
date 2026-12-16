@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_173756_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "正确指出两鸟为鹰并联系传统鹰图，但位置有误，且喙、爪及羽纹细节未准确命中；“象征勇猛和智慧”缺乏参考答案支持。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "认出禽鸟为鹰并提及传统鹰图，但第二只鹰位置判断错误（误作偏右），漏掉喙钩曲、翼羽层叠浅缘等细节特征及馆方帝后寓意，且自创了斑纹与勇猛智慧等未支持内容。"
+  }
+}

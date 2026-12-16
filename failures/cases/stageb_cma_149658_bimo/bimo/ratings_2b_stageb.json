@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149658_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言山石“线条较为粗重”，与参考相矛盾（山石轮廓和暗部为较密的细线、灰墨较深），属对线条粗细的具体错误断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提及山石墨重、水流较淡及浓淡对照，但未命中细线疏密、水流浅白带、上下山形清晰度及水道串联层次等关键事实；“粗重线条”“从前景到背景逐渐过渡”等细节无参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "待评回答仅泛泛提及山石墨浓有浓淡变化、水流墨淡及二者对比，但遗漏了山石暗部细线较密、水流呈浅白带及疏淡细曲线、下部大石较清楚、上部山形较淡、蜿蜒水道串联前后层次等具体事实。"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_143274_mingwu",
+  "artwork_id": "cma_143274",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "9318a7a3432283e388b3f9fb23a79ad614f711681e6d52aa27a3be97f5241c7d",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4864,
+  "max_new_tokens": 768,
+  "seconds": 15.6,
+  "peak_mem_gb": 10.81,
+  "answer": "画中人物身旁竖起的细长器物是拐杖。它位于画面左侧，顶端为圆球状，杆身为直立的细棍。这种拐杖通常用于帮助行动不便的人行走，具有一定的历史和文化意义。",
+  "error": "",
+  "ts_cst": "2026-12-01 21:36:35"
+}

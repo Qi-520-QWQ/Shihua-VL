@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_145987_yixiang",
+  "artwork_id": "cma_145987",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "画中山势、云雾与人物活动的组合带给你怎样的氛围或意境感受？请结合具体画面细节说明，允许提出不同的合理解读。",
+  "split": "test",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1971.19",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1971.19/1971.19_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1971.19"
+  },
+  "catalogue_title": "Clouds Visiting a Mountain Retreat"
+}

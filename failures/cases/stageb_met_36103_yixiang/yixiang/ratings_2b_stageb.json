@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36103_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测将疏空区域具体说成“小河、田地”，参考只说山间及屋舍前方保留较大疏空，未载小河与田地，属无据的具体内容断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到屋舍散布、疏空带来开阔感及宁静氛围，但未明确说明群峰层叠高起、屋舍相对细小、近景树木成丛，也未提清寂惆怅；将疏空具体说成小河、田地等无依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "待评回答命中了群峰高耸、屋舍散布、疏空显开阔及安宁意境等部分事实，但遗漏了群峰层叠与屋舍细小的对照、近景树木成丛、屋舍前方留白以及清寂惆怅的解读维度。"
+  }
+}

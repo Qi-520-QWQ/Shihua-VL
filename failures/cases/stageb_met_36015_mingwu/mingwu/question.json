@@ -1,0 +1,17 @@
+{
+  "id": "stageb_met_36015_mingwu",
+  "artwork_id": "met_36015",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画中与鸟相连的细长物件及其上方的小器物各是什么，位于何处？请依据形制和连接方式，说明它们可能对应哪类传统器具或使用习俗。",
+  "split": "train",
+  "source": {
+    "institution": "met",
+    "object_url": "https://www.metmuseum.org/art/collection/search/36015",
+    "image_url": "https://images.metmuseum.org/CRDImages/as/original/DP-33899-002.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (Met Open Access: object isPublicDomain=true)",
+    "rights_evidence": "https://www.metmuseum.org/art/collection/search/36015"
+  },
+  "catalogue_title": "Cockatoo"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "stageb_cma_163106_yixiang",
+  "answer": "中央坐者端坐高台，似大臣的人物分列两侧，两名持械卫士立于台前下方，这些细节可使人联想到庄严、有等级秩序的神仙朝会。对称的构图与精美建筑将人物组织为一个整体，强化了整饬有序的氛围。细线勾画的流动衣纹又让场景显得清朗、细腻而有生气，因此也可读作肃穆中不失灵动的礼仪空间。馆方两处说法不同：正文称三清之一，Did You Know 称紫微大帝，不宜只取其中一说作为定论。",
+  "required_facts": [
+    "中央坐者位于高台上。",
+    "似大臣的人物分列中央坐者两侧。",
+    "持械卫士共有两名。",
+    "持械卫士位于高台前下方。",
+    "构图具有对称性。",
+    "构图体现等级关系。",
+    "人物以细线勾勒。",
+    "衣纹具有流动感。",
+    "人物群与精美的建筑环境融为一体。",
+    "整体可理解为庄严有序而仍有生气的神仙朝会。",
+    "馆方正文称主尊为道教三清之一。",
+    "馆方 Did You Know 称主尊为紫微大帝。"
+  ],
+  "forbidden_claims": [
+    "中央坐者与卫士都站在台下，画面没有高台。",
+    "画面中共有四名持械卫士。",
+    "似大臣的人物全部集中在中央坐者的同一侧。",
+    "画面没有建筑空间。",
+    "中央坐者的身份可以无保留地确定为紫微大帝。",
+    "中央坐者的身份可以无保留地确定为三清之一。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/2004.1.1",
+      "page": "CMA 馆方页",
+      "quote": "Leaf 1 portrays one of the three supreme deities in the Daoist religion."
+    },
+    {
+      "url": "https://clevelandart.org/art/2004.1.1",
+      "page": "CMA 馆方页",
+      "quote": "He is shaded by a pair of fans, surrounded by female consorts and their maidens, and attended by ministerlike figures on both sides."
+    },
+    {
+      "url": "https://clevelandart.org/art/2004.1.1",
+      "page": "CMA 馆方页",
+      "quote": "Again, as seen in the mundane world, two guards holding weapons stand immediately in front of and below the platform that supports this majestic figure."
+    },
+    {
+      "url": "https://clevelandart.org/art/2004.1.1",
+      "page": "CMA 馆方页",
+      "quote": "Despite the symmetry and hierarchical composition, the whole scene comes alive in a wonderful sense of clarity and subtlety."
+    },
+    {
+      "url": "https://clevelandart.org/art/2004.1.1",
+      "page": "CMA 馆方页",
+      "quote": "Sketched in fine lines and evincing a wonderful sense of flow, especially in the draperies, the figural group is fully integrated in an architectural setting that is just as exquisite."
+    },
+    {
+      "url": "https://clevelandart.org/art/2004.1.1",
+      "page": "CMA 馆方页",
+      "quote": "A pot of purple crepe myrtle blossoms (*ziwei* 紫微) is directly before the Ziwei Emperor 紫微大帝."
+    }
+  ],
+  "accepted_variants": [
+    "高台上的主尊、两侧似大臣的列侍和台前下方的两名持械卫士，可使人联想到庄重有序的朝会。",
+    "对称布局及人物与建筑的融合，可以理解为礼仪秩序与等级关系的呈现。",
+    "细线与流动衣纹使画面在肃穆之外仍显清朗细腻，整饬而不僵硬。",
+    "馆方正文称主尊为三清之一，Did You Know 则称紫微大帝，两处说法不同，须保留这一差异。"
+  ]
+}

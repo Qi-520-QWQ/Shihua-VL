@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_151540_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅提到左侧人物坐着弹奏及场景宁静，未命中相向而坐、侍童位置、松荫清凉、炉烟和知音意境等关键事实；还编造了人物拿书、站立及学习传承等内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "严重编造了人物手持书籍、站立学习等不实细节，且遗漏了右侧听者相向而坐、香炉烟气及伯牙钟子期知音相契等绝大多数核心事实。"
+  }
+}

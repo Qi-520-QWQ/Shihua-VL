@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149076_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "只提到一头右侧饮水水牛，漏掉左侧池中洗浴水牛、牛角弯曲、两头数量及牧童/禅宗隐喻等核心事实，并编造人物在旁照料引导等画面未支持细节。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "漏答了左侧中下部池中洗浴的第二头水牛，误认为只有一头水牛，且编造了人物站立引导的具体动作，遗漏了禅宗隐喻及原图人物不易辨认的说明。"
+  }
+}

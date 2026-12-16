@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_139448_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答仅提到小型建筑及周围有树木，位置与参考答案不符，并无依据地断言歇山顶、飞檐翘角等具体制式特征，且未说明茅亭及其开敞、无完整实墙围合的特征。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未命中茅亭、坡顶、开敞无实墙等核心事实，且臆造了歇山顶、飞檐翘角等参考答案不支持的细节。"
+  }
+}

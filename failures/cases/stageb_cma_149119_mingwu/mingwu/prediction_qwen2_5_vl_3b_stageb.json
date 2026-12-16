@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149119_mingwu",
+  "artwork_id": "cma_149119",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "24fd74ff628c994ca4fdd018ed1a33b471054383226027bb4949c41b080852dd",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4800,
+  "max_new_tokens": 768,
+  "seconds": 16.4,
+  "peak_mem_gb": 10.72,
+  "answer": "画面中屋舍的屋顶或支撑构件有飞檐翘角的细节。这种形制常见于传统中式建筑，尤其是古代宫殿、庙宇等重要建筑。飞檐翘角不仅美观，还能有效排水，防止雨水积聚在屋顶上。根据可见特征，这种设计通常采用木结构，通过榫卯连接，形成稳固的结构。",
+  "error": "",
+  "ts_cst": "2026-12-01 21:38:41"
+}

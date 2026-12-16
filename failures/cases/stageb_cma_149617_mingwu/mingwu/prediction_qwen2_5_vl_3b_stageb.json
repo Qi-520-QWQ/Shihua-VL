@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149617_mingwu",
+  "artwork_id": "cma_149617",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c063e9b371bb4c41f05b8f726b809ff7d4dd120cb7c94cda2895c387108acd2d",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4900,
+  "max_new_tokens": 768,
+  "seconds": 16.5,
+  "peak_mem_gb": 10.86,
+  "answer": "画中人物手持的细长物件是一把折扇。它位于画面右侧，人物右手持着折扇，左手自然下垂。根据传统用途，折扇常用于遮阳、扇风或作为文人雅士的随身物品。",
+  "error": "",
+  "ts_cst": "2026-12-01 21:43:51"
+}

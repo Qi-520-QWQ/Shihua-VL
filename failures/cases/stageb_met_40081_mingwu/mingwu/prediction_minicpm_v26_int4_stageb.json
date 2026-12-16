@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_40081_mingwu",
+  "artwork_id": "met_40081",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "8ddc64bb31c5b2810facf8b95b74368abca02a54368d24dbb6dc71728aa4b4c4",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 16.9,
+  "peak_mem_gb": 7.22,
+  "answer": "画中人物所处的建筑是一座传统的中国亭子。根据屋顶的形状、檐角的设计以及栏杆的结构，可以判断这是一座具有古典风格的中国亭子。这种建筑通常位于园林或自然景观中，供人们休息和观赏风景。在画面中，这座亭子位于画面的中央偏右位置，周围有树木和水景，营造出一种宁静和谐的氛围。",
+  "error": "",
+  "ts_cst": "2026-11-23 01:05:20"
+}

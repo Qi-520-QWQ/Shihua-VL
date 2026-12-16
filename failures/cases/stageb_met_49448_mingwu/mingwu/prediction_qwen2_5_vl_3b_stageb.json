@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_49448_mingwu",
+  "artwork_id": "met_49448",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "278521e3751cfc8405ccf8ab2a562c33a707e38bc33ebe63e8d0ad9aa778347f",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4968,
+  "max_new_tokens": 768,
+  "seconds": 30.4,
+  "peak_mem_gb": 10.09,
+  "answer": "从画幅外轮廓与纸面线痕看，可以辨认出扇形器物的形制。识别依据是画幅的圆形轮廓和纸面上的扇形线痕。这种传统绘画形式被称为扇面画，通常用于展示花卉、山水等自然景观或人物肖像。",
+  "error": "",
+  "ts_cst": "2026-12-10 12:45:51"
+}

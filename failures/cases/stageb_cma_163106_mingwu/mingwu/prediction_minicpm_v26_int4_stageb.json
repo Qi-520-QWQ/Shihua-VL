@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_163106_mingwu",
+  "artwork_id": "cma_163106",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "f762bf14cc84682ed9121ef33fb791a2e7faa7732e82d59bc0bb88dd44641c16",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 19.3,
+  "peak_mem_gb": 7.14,
+  "answer": "画面下方两侧人物手中的长柄器物看起来像是古代的乐器或仪式用具。左侧人物手中的长柄器物，由于其弯曲的形状和顶部的装饰，可能是一种古代的弦乐器，类似于琵琶或类似的拨弦乐器。右侧人物手中的长柄器物，由于其直立的形状和顶部的装饰，可能是一种古代的打击乐器，类似于古代的鼓或钟。这些乐器在古代中国艺术和文化中经常出现，通常与音乐、仪式和宫廷生活相关联。",
+  "error": "",
+  "ts_cst": "2026-11-29 09:22:31"
+}

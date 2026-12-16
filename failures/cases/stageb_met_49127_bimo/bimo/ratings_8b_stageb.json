@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_49127_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答未命中任何必须事实（如仿弘仁、松干位置盘曲、松针细线聚簇、岩面浅淡等），且编造了枝干墨色浓淡立体感、岩壁松针密集等参考答案不支持的内容，属幻觉。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答多为空泛套话，漏掉了仿弘仁、松石单景、方位特征、留白及不可判断项等绝大多数必须事实，且存在岩壁墨色较重、岩壁上分布松针等与事实不符的编造。"
+  }
+}

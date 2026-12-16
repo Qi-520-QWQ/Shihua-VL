@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_160138_bimo",
+  "artwork_id": "cma_160138",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c2a35771a63f1f876667e7230acf08c79bda662f7052d9465815eb2c0780e154",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 100.0,
+  "peak_mem_gb": 10.78,
+  "answer": "这幅中国古画展示了山石与树木的线条、墨色浓淡和疏密安排的差异，对空间层次有显著作用。\n\n1. **线条**：\n   - 山石的线条较为粗犷，表现出岩石的坚硬质感。\n   - 树木的线条则较为细腻，表现出枝叶的柔软和轻盈。\n\n2. **墨色浓淡**：\n   - 山石部分使用了较浓的墨色，特别是在山体的高处，以突出其雄伟和厚重。\n   - 树木部分则使用了较淡的墨色，特别是在树叶和枝条上，以表现其轻盈和通透。\n\n3. **疏密安排**：\n   - 山石部分较为密集，特别是在山体的中下部，以表现其稳固和坚实。\n   - 树木部分则较为疏朗，特别是在树冠和枝叶上，以表现其自然和生动。\n\n这些差异和安排有效地营造了画面的空间层次，使观者能够感受到山石的雄伟和树木的生机。山石的厚重与树木的轻盈形成对比，增强了画面的立体感和深度感。",
+  "error": "",
+  "ts_cst": "2026-11-23 14:44:48"
+}

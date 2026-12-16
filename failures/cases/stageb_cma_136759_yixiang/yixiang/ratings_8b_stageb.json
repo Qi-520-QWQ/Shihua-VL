@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_136759_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到热闹和谐及人物活动，但未命中儿童分群、模仿成人、配饰动作各异、布局有序连贯及花木饰石等关键事实；另编造乐器、舞蹈、建筑、身份地位和庆典等画面内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未识别出画面主体为儿童及其分群、模仿成人、配饰细节与饰石等关键事实，且编造了建筑、成人不同阶层盛会等不受支持的内容。"
+  }
+}

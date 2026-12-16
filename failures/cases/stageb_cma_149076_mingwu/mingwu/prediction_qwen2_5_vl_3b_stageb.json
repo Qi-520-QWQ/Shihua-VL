@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149076_mingwu",
+  "artwork_id": "cma_149076",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "d65598b62d960078291f6ee2bc1d07cd3857d8bd7848c64a5b77b6cd6e88d6bd",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5076,
+  "max_new_tokens": 768,
+  "seconds": 46.9,
+  "peak_mem_gb": 10.25,
+  "answer": "画中有一只角的动物，可能是鹿或类似的角类动物。它位于画面的右侧，似乎在低头吃草或喝水。\n\n旁边的人物可能是一个牧人或猎人，他站在画面的左侧，手持长矛，可能正在观察或准备捕捉这只动物。他的姿势和装备表明他可能是一位狩猎者。\n\n这种组合通常指向传统的狩猎场景或牧羊人的日常生活。鹿是常见的狩猎对象，而牧人则负责管理牲畜。这个场景可能反映了古代社会中人们的生活方式和职业分工。",
+  "error": "",
+  "ts_cst": "2026-12-10 10:58:40"
+}

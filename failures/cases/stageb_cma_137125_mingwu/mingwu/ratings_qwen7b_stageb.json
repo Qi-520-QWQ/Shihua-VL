@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137125_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答未提及许旌阳及其在画面中部上层人物群中的位置，未描述宽袖轮廓和衣身下垂，且编造了刺绣图案、几何曲线及第三个人物等无支持细节，未对应宽袖长袍形制。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未指出红衣属于许旌阳及宽袖长袍形制，且编造了不存在的刺绣几何图案细节。"
+  }
+}

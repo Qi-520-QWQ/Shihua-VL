@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149956_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答编造了宫廷、书房、狩猎和娱乐等场景，未命中田间与屋前活动、俯身劳作、乡村日常及《豳风·七月》的相关事实。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "待评回答完全跑题并虚构了五代赵崇祚的宫廷生活画卷（书房读书、狩猎、娱乐），未命中任何必须事实，且存在严重幻觉。"
+  }
+}

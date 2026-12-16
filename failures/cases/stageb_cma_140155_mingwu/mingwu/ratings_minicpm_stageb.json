@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_140155_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答将构筑物定位在中下部并编造为亭台楼阁，未命中任何必须事实，且与参考答案的左侧山腰小桥不符。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "位置判断错误，且将带护栏的小桥错误识别为亭台楼阁/园林建筑，必须命中的事实均未命中，存在编造幻觉。"
+  }
+}

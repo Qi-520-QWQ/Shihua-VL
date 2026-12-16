@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_167661_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测“云气线条较为粗犷”“色彩较为单一”是对可见线条与色彩的具体事实断言，与参考答案直接相悖（云气外缘为圆弧相接、团曲层叠的轮廓，淡赭、灰黄两色、色调比红袍柔和），非通用印象词；沿 49448_bimo 先例（线 vs 面技法事实相悖计幻觉）。遗漏红袍、红绿衣饰、圆弧团曲等只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答仅泛泛描述线条色彩，未命中红色袍服、红绿衣饰、淡赭灰黄云气、圆弧团曲等关键事实，且编造云气线条粗犷、色彩单一等无据特征。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "回答完全为空泛套话，未结合具体部位说明，未命中任何关于颜色（红、绿、淡赭、灰黄）及线条形态的具体事实，拒答也过于宽泛未对应具体点。"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149791_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测将亭阁置于“左下角，靠近前景”，与参考左缘中部偏下、紧贴左边界相悖；位置精确度为本题要点（B10 备注）。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "位置说成左下角靠近前景，未命中左缘中部偏下、主山体左侧树丛及遮挡限定；只笼统说亭子或小屋，未给出坡顶轮廓与竖向框架等关键结构，且编造供人休息观赏等功能。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "仅命中了位置在左侧及推测为亭子等部分事实，遗漏了竖向框架、主山体左侧树丛以及因林木遮挡而无法确认具体形制等关键事实。"
+  }
+}

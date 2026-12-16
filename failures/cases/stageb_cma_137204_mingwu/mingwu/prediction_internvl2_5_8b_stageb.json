@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137204_mingwu",
+  "artwork_id": "cma_137204",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "8ccc105471c13cc148b314cd2d864d89648d1464deb77bbe30b4f1837dd064cc",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 18.2,
+  "peak_mem_gb": 10.75,
+  "answer": "这幅画中的建筑物位于画面的左下角，是一个小型的房屋。从屋顶的形状和建筑风格来看，它可能是一个传统的中国乡村小屋。屋顶是典型的歇山顶或单檐坡顶，屋檐下没有明显的斗拱结构，这表明它可能是一个较为简单的民居建筑。\n\n不确定性说明：由于图像的分辨率和细节有限，无法完全确定建筑的具体形制和位置。",
+  "error": "",
+  "ts_cst": "2026-11-21 14:19:57"
+}

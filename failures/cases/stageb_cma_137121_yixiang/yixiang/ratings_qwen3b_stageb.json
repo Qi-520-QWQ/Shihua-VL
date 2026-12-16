@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137121_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到山林环绕、云气缭绕及宁静氛围，但未指出中段屋宇庭院、云气延伸至人物区右侧或宣文君授经，也遗漏经典传承的衬托；将云气解作超凡脱俗，并编造仪式聚会、人物坐在树下等细节。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答未指出中部屋宇庭院位置、宣文君授经题材及经典传承寓意，缺乏山石和云气延伸至右侧等细节，并编造了人物微笑、坐树下等细节。"
+  }
+}

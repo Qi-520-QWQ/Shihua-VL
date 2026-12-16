@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_132308_bimo",
+  "artwork_id": "cma_132308",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "右侧绘画部分的线条、墨色与留白有哪些可见特点？请结合具体位置说明它们对景物层次的作用，细节不清时可答“无法判断”。",
+  "split": "val",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1954.791",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1954.791/1954.791_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1954.791"
+  },
+  "catalogue_title": "Leisure Enough to Spare"
+}

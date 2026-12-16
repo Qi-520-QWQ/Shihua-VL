@@ -1,0 +1,40 @@
+{
+  "id": "stageb_met_36149_yixiang",
+  "answer": "层叠山峦在柔和、湿润的渲染中浓淡相间，山间浅淡的区域使景物若隐若现，营造出烟雨迷蒙、幽静深远的氛围。画幅下部树丛旁隐约可见的屋舍添了一点人居气息，可让人联想到雾中静居、暂离尘嚣的生活。结合馆方指出的米芾笔墨传承，以及画题所称的地点“鹤林”为米芾葬地附近的寺院，也可把此境理解为对米芾笔墨传统的致意，但这不是唯一确定的寓意。",
+  "required_facts": [
+    "画中山峦层叠。",
+    "此画使用柔和湿润的渲染。",
+    "山间浅淡的区域使景物若隐若现。",
+    "画幅下部树丛旁可见隐约的屋舍。",
+    "这一景象可读出烟雨迷蒙、幽静深远的氛围。",
+    "雾中屋舍可引发静居、暂离尘嚣的联想。",
+    "馆方指出此画的渲染显示米芾的笔墨传承。",
+    "画题所称的地点“鹤林”是米芾葬地附近的寺院。",
+    "对米芾笔墨传统的致意是此景的一种可能解读。"
+  ],
+  "forbidden_claims": [
+    "山峦之间毫无遮蔽，所有景物都清晰可辨。",
+    "画中屋舍坐落在画幅上部的最高山顶。",
+    "画面下部的屋舍已被馆方确认为米芾墓。",
+    "馆方确认画中屋舍就是鹤林寺的真实建筑。",
+    "作品唯一确定的寓意是对米芾的悼亡。"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/36149",
+      "page": "Met 馆方页",
+      "quote": "The soft, wet washes in this landscape signal the brushwork lineage of Mi Fu, a famous calligrapher, painter, and connoisseur of the Northern Song dynasty (960–1127)."
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/36149",
+      "page": "Met 馆方页",
+      "quote": "This painting's stated site, Helin, was the temple near which Mi was buried."
+    }
+  ],
+  "accepted_variants": [
+    "层层山势在软润淡墨中隐现，显得迷蒙而幽静。",
+    "下部树丛旁的屋舍使人想到烟雨中的静居生活。",
+    "馆方将画题所称的“鹤林”说明为米芾葬处附近的寺院。",
+    "联系米芾的笔墨传承，可将此境看作向其致意的一种解读，而非唯一寓意。"
+  ]
+}

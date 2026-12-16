@@ -1,0 +1,17 @@
+{
+  "id": "stageb_met_36095_yixiang",
+  "artwork_id": "met_36095",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "树林、建筑与蜿蜒山路之间的关系带来怎样的氛围或意境？请结合具体画面依据提出解读，可有不止一种合理理解。",
+  "split": "train",
+  "source": {
+    "institution": "met",
+    "object_url": "https://www.metmuseum.org/art/collection/search/36095",
+    "image_url": "https://images.metmuseum.org/CRDImages/as/original/DP204356_CRD.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (Met Open Access: object isPublicDomain=true)",
+    "rights_evidence": "https://www.metmuseum.org/art/collection/search/36095"
+  },
+  "catalogue_title": "Landscape of the four seasons"
+}

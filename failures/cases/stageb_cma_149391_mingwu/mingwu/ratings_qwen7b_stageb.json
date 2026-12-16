@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149391_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称头光在“头顶上方”，与参考“环绕头部、中下部、题款之下”的位置不符，属具体位置错述。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "识别了头部外侧的圆形光环及其可能关联佛教造像传统，但未说明其在画幅中下部、题款之下，也未提及馆方称其以金色细绘；“位于人物头顶上方”和“象征佛光或智慧之光”均缺乏参考答案支持。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答指出了光环及佛教造像传统，但遗漏了其在整幅画中位于中下部、题款之下，以及馆方称以金色细绘、人物为白衣观音等关键事实。"
+  }
+}

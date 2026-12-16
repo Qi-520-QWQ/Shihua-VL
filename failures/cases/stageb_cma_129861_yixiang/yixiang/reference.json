@@ -1,0 +1,61 @@
+{
+  "id": "stageb_cma_129861_yixiang",
+  "answer": "具象景物主要聚在右下前景，士人持杖沿水边曲径独行，手杖将视线引向远山上空的飞雁；大片空阔背景衬出疏朗、悠远的空间感。飞雁的动势与士人的漫步相映，可读为宁静闲适的游赏，也可因人物独行而引出孤清、远思的感受，不必将其限定为离别之悲。湿软且点缀植被的沼泽暗示江南春景，与飞雁一起呼应馆方所引“春郊欲回雁, 寒水正沉鱼”，也可体会为春意与清寒相兼的诗境。",
+  "required_facts": [
+    "具象景物主要集中于右下前景。",
+    "士人沿水边曲径独行。",
+    "士人的手杖将观者视线引向飞雁。",
+    "飞雁位于远山上空。",
+    "画面有大片空阔背景。",
+    "沼泽地面湿软。",
+    "沼泽地面点缀着植被。",
+    "沼泽景象暗示江南春天。",
+    "馆方将此景与诗句“春郊欲回雁, 寒水正沉鱼”相联系。"
+  ],
+  "forbidden_claims": [
+    "飞雁都停栖在右下方岸边，没有飞翔。",
+    "岸边士人正在骑马疾驰。",
+    "背景被房屋和人群填满，没有空阔空间。",
+    "画面明确画出了跃出水面的鱼。",
+    "士人正在痛哭送别，因此此画只能解释为悲伤离别。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1952.285",
+      "page": "CMA 馆方页",
+      "quote": "This minimalist landscape places most of the representational elements in the lower right foreground."
+    },
+    {
+      "url": "https://clevelandart.org/art/1952.285",
+      "page": "CMA 馆方页",
+      "quote": "A lone gentleman strolls along a zigzagging path by the water."
+    },
+    {
+      "url": "https://clevelandart.org/art/1952.285",
+      "page": "CMA 馆方页",
+      "quote": "With the gentleman's staff acting as a visual cue, the viewer's gaze is directed to geese flying over distant mountains."
+    },
+    {
+      "url": "https://clevelandart.org/art/1952.285",
+      "page": "CMA 馆方页",
+      "quote": "The scene of a marshland, with its wet and soft ground dotted with vegetation, suggests springtime in Jiangnan."
+    },
+    {
+      "url": "https://clevelandart.org/art/1952.285",
+      "page": "CMA 馆方页",
+      "quote": "Combined with the flying geese, the album evokes the poetic lines:"
+    },
+    {
+      "url": "https://clevelandart.org/art/1952.285",
+      "page": "CMA 馆方页",
+      "quote": "By spring fields, geese are about to return, / Under chilly waters, fish are submerging."
+    }
+  ],
+  "accepted_variants": [
+    "近景偏聚右下，大片空阔背景使山水显得疏朗悠远。",
+    "士人持杖独行于水畔曲折小径，手杖引导目光望向远山上空的雁群。",
+    "人物漫步可理解为闲适游赏，独行也可带来孤清与远思的联想。",
+    "湿软而有植被点缀的沼泽令人联想到江南春景。",
+    "可结合馆方引诗“春郊欲回雁, 寒水正沉鱼”，理解为春意与清寒交织的意境。"
+  ]
+}

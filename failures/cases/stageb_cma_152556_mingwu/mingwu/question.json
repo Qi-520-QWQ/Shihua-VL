@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_152556_mingwu",
+  "artwork_id": "cma_152556",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画中开浅色花的植物是什么，主要分布在何处？请依据花形、花蕾与枝态说明辨认理由，并指出它所关联的传统花木题材或表现形制。",
+  "split": "test",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1985.371",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1985.371/1985.371_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1985.371"
+  },
+  "catalogue_title": "Bird on a Flowering Branch"
+}

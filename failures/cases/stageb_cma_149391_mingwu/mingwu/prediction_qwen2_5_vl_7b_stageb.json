@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149391_mingwu",
+  "artwork_id": "cma_149391",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "7512018ec2b690b43f2b4342b75aa2f042e7098070466f91b98df99a93d39589",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4960,
+  "max_new_tokens": 768,
+  "seconds": 22.2,
+  "peak_mem_gb": 9.67,
+  "answer": "画中人物头部外侧的独立轮廓表现为圆形光环。这一细节位于人物头顶上方，环绕其头部。这种圆形光环通常与佛教造像传统相关联，象征着佛光或智慧之光，常见于佛像或菩萨像中。",
+  "error": "",
+  "ts_cst": "2026-12-01 13:28:02"
+}

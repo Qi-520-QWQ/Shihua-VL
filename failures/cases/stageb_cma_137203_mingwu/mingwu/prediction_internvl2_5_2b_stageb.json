@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_137203_mingwu",
+  "artwork_id": "cma_137203",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c6bdbedd45b156cb04ee21e93a9e28007405bd7e90e1956655994cc1740fedd1",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 7.9,
+  "peak_mem_gb": 5.95,
+  "answer": "画面中内部可见人影的建筑是茅屋。它位于画面下方偏左的位置，通过屋顶的轮廓、开口的形状与围合的方式，可以推测其可能对应的是江南传统建筑形制，如江南水乡常见的白墙黑瓦建筑。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:35:57"
+}

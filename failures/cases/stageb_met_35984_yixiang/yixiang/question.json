@@ -1,0 +1,17 @@
+{
+  "id": "stageb_met_35984_yixiang",
+  "artwork_id": "met_35984",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "画中屋舍、树丛与山石的空间关系带给你怎样的氛围或意境？请结合具体可见细节支持你的理解，也可提出不同的合理解读。",
+  "split": "train",
+  "source": {
+    "institution": "met",
+    "object_url": "https://www.metmuseum.org/art/collection/search/35984",
+    "image_url": "https://images.metmuseum.org/CRDImages/as/original/DP153841.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (Met Open Access: object isPublicDomain=true)",
+    "rights_evidence": "https://www.metmuseum.org/art/collection/search/35984"
+  },
+  "catalogue_title": "Dwelling in landscape"
+}

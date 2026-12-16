@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_129859_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "只说了建筑位于左下方，未说明是村舍、空地旁及被树木部分遮掩；擅自确定为歇山顶并编造宫庙用途、翘角和木雕等细节。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答未识别出村舍民居，错误断言其为歇山顶宫殿庙宇，编造了翘角、复杂木雕等画面不支持的细节，且未能承认具体式样无法确认。"
+  }
+}

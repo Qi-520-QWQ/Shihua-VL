@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137204_mingwu",
+  "artwork_id": "cma_137204",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "8ccc105471c13cc148b314cd2d864d89648d1464deb77bbe30b4f1837dd064cc",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5104,
+  "max_new_tokens": 768,
+  "seconds": 20.0,
+  "peak_mem_gb": 11.18,
+  "answer": "画面中的建筑物象是一栋传统的中式房屋。它位于画面的下方中央位置，屋顶为典型的四坡顶，屋檐下有明显的斗拱结构。根据这些特征，可以判断这栋建筑可能属于中国古代的住宅或寺庙建筑。\n\n具体来说：\n1. 屋顶形状：四坡顶是传统中式建筑中常见的屋顶形式，具有明显的曲线和起伏。\n2. 斗拱结构：在屋檐下可以看到明显的斗拱，这是中国传统建筑中用于支撑屋顶的重要结构元素。\n3. 建筑布局：房屋位于画面的下方，周围有树木环绕，符合古代建筑常有的庭院布局。\n\n综上所述，这栋建筑物很可能是一座传统的中式住宅或寺庙建筑。",
+  "error": "",
+  "ts_cst": "2026-12-02 11:36:34"
+}

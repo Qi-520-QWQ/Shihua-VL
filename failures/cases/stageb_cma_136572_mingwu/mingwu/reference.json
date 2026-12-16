@@ -1,0 +1,48 @@
+{
+  "id": "stageb_cma_136572_mingwu",
+  "answer": "这些轮廓是佛教造像的光背：画面中央阿弥陀佛头后有圆形头光，其外套着带条纹、向上收尖的杏仁形光背，环绕佛身。左右胁侍菩萨头后也各有圆光，中央相套的两层可理解为头光与身光组合的形制。此画曾被定为朝鲜早期李朝佛画；馆方认为包括条纹杏仁形光背在内的特征可能指向明初中国佛教绘画，并非确定归属。",
+  "required_facts": [
+    "中央阿弥陀佛头后有圆形头光。",
+    "中央圆形头光外套有杏仁形光背。",
+    "外层杏仁形光背环绕中央佛身。",
+    "外层杏仁形光背向上收尖。",
+    "外层杏仁形光背带有条纹。",
+    "画面左侧胁侍菩萨头后有圆光。",
+    "画面右侧胁侍菩萨头后有圆光。",
+    "相套轮廓可理解为头光与身光组合的佛教光背形制。",
+    "此画曾被定为朝鲜早期李朝佛画。",
+    "馆方认为包括条纹杏仁形光背在内的特征可能指向明初中国佛教绘画。"
+  ],
+  "forbidden_claims": [
+    "相套的圆形与尖顶轮廓是建筑拱门或佛龛外框。",
+    "条纹杏仁形光背位于左侧胁侍身后，而不在中央佛身后。",
+    "三位人物共用同一轮圆形头光。",
+    "画面中央人物是释迦牟尼佛。",
+    "此画已被确定为明初中国佛画。",
+    "馆方现已确定此画为朝鲜早期李朝佛画。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1961.135",
+      "page": "CMA 馆方页",
+      "quote": "This hanging scroll illustrates an apparition of Buddha Amitābha (阿彌陀 in Chinese) and two attendant bodhisattvas, in the midst of colorful light and swirling clouds."
+    },
+    {
+      "url": "https://clevelandart.org/art/1961.135",
+      "page": "CMA 馆方页",
+      "quote": "Previously, this work was identified as a rare example of a Korean Buddhist painting from the early Joseon period."
+    },
+    {
+      "url": "https://clevelandart.org/art/1961.135",
+      "page": "CMA 馆方页",
+      "quote": "However, other elements such as the striped almond-shaped halo that encircles the main Buddha, firm red lines that define each deity's facial features, and the flowing garments may identify it as an early Ming period Chinese Buddhist painting."
+    }
+  ],
+  "accepted_variants": [
+    "中央佛头后的圆光可称为圆形头光或头部光晕。",
+    "中央佛身后的尖顶轮廓可称为杏仁形光背或杏仁形身光。",
+    "中央圆形头光嵌在带条纹、上端收尖的杏仁形背光内。",
+    "这种组合可理解为佛教造像中头光与身光相套的形制。",
+    "此画旧时曾被认作朝鲜李朝早期佛画，馆方现认为其相关特征可能提示明初中国佛画的归属。"
+  ]
+}

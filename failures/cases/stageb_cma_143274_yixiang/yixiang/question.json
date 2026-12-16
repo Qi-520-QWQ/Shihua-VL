@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_143274_yixiang",
+  "artwork_id": "cma_143274",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "人物的姿态、彼此距离与周围留白可能营造怎样的氛围或意境？请结合画面细节说明，可提出多种合理解读。",
+  "split": "test",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1967.211",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1967.211/1967.211_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1967.211"
+  },
+  "catalogue_title": "The Second Coming of the Fifth Patriarch"
+}

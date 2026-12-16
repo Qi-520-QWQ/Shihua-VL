@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_139746_yixiang",
+  "artwork_id": "cma_139746",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "541d6e203ca5758eb549a8cb921e57320743a8b034910b9130e0498334f42c3e",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 3872,
+  "max_new_tokens": 768,
+  "seconds": 29.8,
+  "peak_mem_gb": 8.19,
+  "answer": "这幅古画右侧的物象包括几株竹子、几块石头以及一些草本植物。这些物象之间通过自然生长的方式紧密相连，形成了一种和谐共生的关系。竹子象征着坚韧不拔的精神，石头则象征着稳固与力量，而周围的草本植物则增添了生机与活力。\n\n画面中的空白部分给人一种宁静、开阔的感觉。这种空白不仅为画面增添了空间感，还象征着一种超脱世俗的意境，仿佛将观者带入了一个远离尘嚣的世界。同时，这种空白也暗示了自然界的广阔无垠，以及人与自然之间的和谐共处。\n\n从整体上看，画面右侧的物象及其周围空白共同营造出一种静谧、自然、超脱的氛围，象征着一种回归自然、追求心灵自由的生活态度。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:41:01"
+}

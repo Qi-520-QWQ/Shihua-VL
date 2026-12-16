@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137210_mingwu",
+  "artwork_id": "cma_137210",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "342b5151a628cf21ee04359cf076c1c93f248600d4290ff56fe542e96d2b0674",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 31.9,
+  "peak_mem_gb": 10.75,
+  "answer": "这幅画中的水面上有一个带竖向构件的细小物象，位于画面的中下部偏右位置。结合其底部轮廓和上部结构，这个物象对应的传统器物形制可能是“渔船”。\n\n**结论：**\n水面上带竖向构件的细小物象是渔船，位于画面中下部偏右位置。\n\n**画面依据：**\n1. **底部轮廓**：物象底部有明显的船体轮廓，显示出船的形状。\n2. **上部结构**：上部有竖向构件，可能是桅杆或船帆的一部分。\n3. **位置**：位于水面上，符合渔船在水中的位置特征。\n\n**不确定性说明：**\n虽然依据较为明显，但由于画作风格和细节的限制，具体形状和功能仍可能存在一定解释空间。",
+  "error": "",
+  "ts_cst": "2026-11-21 14:28:13"
+}

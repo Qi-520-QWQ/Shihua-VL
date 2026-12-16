@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36000_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅笼统提到传统亭子，未命中位置、临水及柱架等关键事实；“尖顶”“两根粗壮木柱及弯曲”等细节无参考依据，且未说明具体顶式无法确认。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "建筑位置指认错误（答成右侧），编造了两根木柱上部明显弯曲等画面不支持的细节，且遗漏了时代、水阁/水榭、临水及无法确定具体顶式等绝大部分必须事实。"
+  }
+}

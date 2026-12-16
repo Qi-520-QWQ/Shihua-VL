@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_135595_yixiang",
+  "artwork_id": "cma_135595",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "各段人物的姿态、周围景物与留白带给你怎样的氛围或意境？请以画面细节支持解读，可以提出多种合理解释。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1959.138",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1959.138/1959.138_web.jpg",
+    "accessed_at": "2026-11-16",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1959.138"
+  },
+  "catalogue_title": "Nine Songs"
+}

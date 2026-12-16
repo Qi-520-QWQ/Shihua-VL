@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137205_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "位置错误（应为画面下部山石旁，答成中部偏右），未提折转延伸及曲廊/廊桥形制与跨水不确定性，且编造曲线屋顶与连续梁架等细节。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "位置判断不准确（答为中部偏右而非下部山石旁），遗漏了折转走向、曲廊/廊桥形制推测及不能确认是否跨水等关键事实，且编造了连续梁架连接方式。"
+  }
+}

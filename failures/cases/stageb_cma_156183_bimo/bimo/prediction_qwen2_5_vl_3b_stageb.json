@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_156183_bimo",
+  "artwork_id": "cma_156183",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "ca98d98d3581b1574472b513d3a3653ae3d1e985602d8afa95efb31f3cda6d25",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4968,
+  "max_new_tokens": 768,
+  "seconds": 19.0,
+  "peak_mem_gb": 10.97,
+  "answer": "山体轮廓清晰，左侧山体轮廓较为明显，右侧山体轮廓则较为模糊。坡面笔触细腻，左侧坡面笔触较为密集，右侧坡面笔触较为稀疏。墨色浓淡方面，左侧墨色较浓，右侧墨色较淡。\n\n左右两侧的疏密安排通过树木的疏密来组织空间。左侧树木较为密集，右侧树木较为稀疏。这种疏密安排使得画面左侧显得更为紧凑，右侧则显得更为开阔。",
+  "error": "",
+  "ts_cst": "2026-12-01 22:13:39"
+}

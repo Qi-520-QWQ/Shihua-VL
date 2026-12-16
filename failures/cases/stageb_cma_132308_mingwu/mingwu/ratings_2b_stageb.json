@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_132308_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：“左右边缘红色印章”与“中间行距”为无据的具体细节断言；手卷形制定性正确但引首/画心/拖尾位置结构全漏，strict=0。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "只泛称卷轴或长卷并提到山水、书法，未说明画心位于右部、引首与左侧竖行题跋拖尾等关键事实；关于红色印章及其用途、书法行距等细节缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "回答流于空泛，未能指出引首、画心、拖尾的具体位置与结构，未命中大部分必须事实。"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "stageb_cma_130361_yixiang",
+  "answer": "高低起伏的山峦在长卷中横向接续，让人感到景物绵延、气势雄阔。山岸旁较开阔而疏淡的水面与密集的山体相衬，又可带来静谧、舒缓的感受。顺着横向铺陈观看，还可以联想到一段穿行山水的游历；这是一种可能的解读，并非唯一结论。",
+  "required_facts": [
+    "画面沿横向展开。",
+    "山峦高低起伏。",
+    "山岸旁可见较开阔的水面。",
+    "水面的笔墨较山体疏淡。"
+  ],
+  "forbidden_claims": [
+    "画面以单座山峰作纵向铺陈。",
+    "画面没有水岸或水面。",
+    "水面布满翻涌的巨浪。",
+    "静谧是此画唯一确定的意境。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1953.126",
+      "page": "CMA 馆方页",
+      "quote": "It represents a journey through a landscape, making it a fitting metaphor for Lee's journey of discovery and achievement over a lifetime."
+    }
+  ],
+  "accepted_variants": [
+    "起伏峰峦横向接续，给人绵延而雄阔的印象。",
+    "疏淡的水面与密集山体形成对照，可读出静谧、舒缓的意味。",
+    "横向观看犹如逐段游历山水，但这不是唯一的解释。"
+  ]
+}

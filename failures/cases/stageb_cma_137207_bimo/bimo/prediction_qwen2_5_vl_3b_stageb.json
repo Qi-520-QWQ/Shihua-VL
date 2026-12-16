@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137207_bimo",
+  "artwork_id": "cma_137207",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "14c998afd3aae42f054d390c599c1c31d6d15beef11035cdf1473ad84bd0299f",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5104,
+  "max_new_tokens": 768,
+  "seconds": 21.2,
+  "peak_mem_gb": 11.18,
+  "answer": "根据图片中的描述，枝叶部分的用笔较为细致，墨色浓淡相间，显示出层次感。主干部分则更为粗犷，用笔有力，墨色较重，突出了其挺拔的姿态。下方的物象如石头或地面等，用笔较为简练，墨色较为均匀。\n\n留白在构图中起到了重要的作用。留白使得画面更加开阔，增加了空间感和深度，同时也使观者可以想象更多的内容。在本幅画中，留白主要集中在背景和下方的物象上，使得主体的松树更加突出，吸引了观者的注意力。",
+  "error": "",
+  "ts_cst": "2026-12-01 22:06:40"
+}

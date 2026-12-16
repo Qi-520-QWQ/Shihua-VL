@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_135430_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答把主体误作狮子并编造线条、墨色、边缘细节，未命中任何必须事实，且多处与事实相悖。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答将龙虎误认为狮子，未命中任何必须事实，且通篇编造不存在的画面细节。"
+  }
+}

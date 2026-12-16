@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_49127_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称岩壁“墨色较为均匀”，与参考“大片岩面墨色浅淡，崖缘及裂隙局部较深，形成浓淡对照”直接相悖；又无端称无法判断构图对称，属不当拒答。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅提到岩壁线条有转折及疏朗等部分特点；未指出关键部位、松干走势、细线聚簇、偏干效果及浓淡分布，并编造枝干分叉处墨浓、岩墨较均匀及光影效果等判断，且对可确认内容无端称无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "待评回答仅泛泛提及岩壁线条有转折、岩面较疏等极少数特征，遗漏了仿弘仁、松石题材、松干盘曲横伸、松针细线聚簇、偏干效果、岩壁纵向细线及无法确认细微运笔与皴法等绝大部分必须事实，且拒答理由与考据要点不符。"
+  }
+}

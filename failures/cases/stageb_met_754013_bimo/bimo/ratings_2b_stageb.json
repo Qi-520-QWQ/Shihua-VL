@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_754013_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言叶脉“清晰而有力”，与参考相矛盾（叶脉多以较浅的细线显出，呈放射、分叉走势），属对线条特征的具体错误断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提及花瓣红色由深至浅及花叶颜色过渡，但遗漏花瓣边缘红色线状轮廓、叶脉浅细线的放射与分叉、荷叶灰绿色深浅变化及敷色遍数无法判断，并无依据地称叶脉清晰有力、颜色体现光影等。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "命中了花瓣边缘颜色深向内渐变淡及过渡柔和等部分事实，但遗漏了叶脉浅细线、放射分叉走势、荷叶灰绿深浅变化，且未指出具体敷色遍数无法判断。"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_135953_bimo",
+  "artwork_id": "cma_135953",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "山石的轮廓线与内部纹理在用笔、墨色上有哪些可见特点，大片水面又怎样影响构图的疏密？请据图说明，难辨之处可答“无法判断”。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1959.45",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1959.45/1959.45_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1959.45"
+  },
+  "catalogue_title": "Greeting the Spring"
+}

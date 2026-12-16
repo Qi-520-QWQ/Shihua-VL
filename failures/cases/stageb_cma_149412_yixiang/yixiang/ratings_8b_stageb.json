@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149412_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "回答只泛泛谈疏密与留白，未命中树竹石位于左侧下部、右侧中段大片空白、竹叶浓于石面、竹丛上伸等具体事实，且将树干岩石说成墨色较浓、枝叶较淡，与参考答案相反，属编造/错误。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答多为泛化的套话，未结合左侧下部集中、右侧中段留白等具体位置与竹石形态举证，且编造了岩石浓墨、枝叶淡墨的错误事实。"
+  }
+}

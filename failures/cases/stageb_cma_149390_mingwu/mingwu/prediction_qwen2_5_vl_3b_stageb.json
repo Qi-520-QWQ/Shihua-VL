@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149390_mingwu",
+  "artwork_id": "cma_149390",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "6afe2a205f3673654d9bfba76a32625039839b6a48fd8f9231f8dfa76fca5944",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4840,
+  "max_new_tokens": 768,
+  "seconds": 32.9,
+  "peak_mem_gb": 9.9,
+  "answer": "人物头部周围的圆形轮廓可辨作光环或光晕。它位于画面中央，环绕着人物头部。这种光环通常与佛教造像有关，象征着神圣性、纯洁性和超凡脱俗。在中国古代绘画中，这种光环常用于表现佛像或其他神圣人物，以突出其神圣地位和超凡脱俗的形象。",
+  "error": "",
+  "ts_cst": "2026-12-10 11:05:31"
+}

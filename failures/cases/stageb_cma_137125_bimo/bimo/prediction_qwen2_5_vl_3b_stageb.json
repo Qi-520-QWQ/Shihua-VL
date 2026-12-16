@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137125_bimo",
+  "artwork_id": "cma_137125",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "82920ae6cdf36afd7da34c10bdb4d240234109bbc48ba42129d5ee097dbb9a81",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5016,
+  "max_new_tokens": 768,
+  "seconds": 22.5,
+  "peak_mem_gb": 11.04,
+  "answer": "画中的山石、树木与人物在勾线、墨色和设色上存在以下差异：\n\n1. 山石：\n   - 左侧的山石线条较为粗犷，颜色较深，显示出较强的质感。\n   - 右侧的山石线条较为细腻，颜色较浅，显得更加柔和。\n\n2. 树木：\n   - 左侧的树木线条较为简洁，颜色较淡，给人一种疏朗的感觉。\n   - 右侧的树木线条较为复杂，颜色较重，显得更加茂密。\n\n3. 人物：\n   - 左侧的人物线条较为流畅，颜色较浅，显得轻盈。\n   - 右侧的人物线条较为精细，颜色较重，显得庄重。\n\n这些差异使得画面在视觉上形成了对比和层次感。",
+  "error": "",
+  "ts_cst": "2026-12-01 22:05:37"
+}

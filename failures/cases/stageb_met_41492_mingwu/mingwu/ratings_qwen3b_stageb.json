@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_41492_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：模型称石块“可能与传统园林中的假山相似，具有观赏价值和装饰作用”，参考只言可与湖石类形制相联系、不能确认石种产地，假山定性与观赏装饰用途均无依据；遗漏与花朵、左侧叶片及上方枝叶的位置关系只扣strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "识别为石块并描述了不规则轮廓和凹凸感，但未说明其与花朵、左侧叶片及上方枝叶的位置关系，也未提及不能确认具体石种或产地；将其联系到假山及观赏、装饰用途缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "识别出物象为石块且形状不规则、有凹凸感，但遗漏了与周围花叶的具体相对位置关系，未关联到湖石形制，也未指出无法确认具体石种与产地。"
+  }
+}

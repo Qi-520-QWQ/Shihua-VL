@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_135595_mingwu",
+  "artwork_id": "cma_135595",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "0ad247c6661b819e67c9c070dfc5f00a7db418a9ec12100410ef8c5cee0aed12",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 2420,
+  "max_new_tokens": 768,
+  "seconds": 13.0,
+  "peak_mem_gb": 6.78,
+  "answer": "画中人物的衣饰和随身物件包括长袍、腰带、扇子等。以第一幅图为例，画面左侧的第一位人物手持一把折扇，这把折扇可能是随身携带的物品，象征着文人雅士的身份。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:13:27"
+}

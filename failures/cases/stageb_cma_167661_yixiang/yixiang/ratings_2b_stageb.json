@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_167661_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测将下方人物说成“侍立”向主像致敬，与参考相矛盾（下方人物是寻求觉悟的求道者，场景为释迦讲说《法华经》），属对人物角色的具体错误断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到主像突出、云气环绕及庄严静穆感，但未说明主像高于且体量大于下方人物、云气贯通三幅，也未指出下方人物是寻求觉悟者及《法华经》说法场景；将下方人物说成侍从并称故事背景不确定，均缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "回答仅泛泛提及主像在上、下方人物侍立及云气氛围，遗漏了体量对比、三幅连贯性、求道者身份以及《法华经》背景等绝大部分必须事实。"
+  }
+}

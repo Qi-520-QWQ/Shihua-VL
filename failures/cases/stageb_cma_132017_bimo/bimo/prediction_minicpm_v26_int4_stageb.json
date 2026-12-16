@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_132017_bimo",
+  "artwork_id": "cma_132017",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "b7ee3c373452598b48d0d911d2d1f931fc06ecbaae1bd957b906d02da594dc81",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 19.4,
+  "peak_mem_gb": 7.04,
+  "answer": "这幅中国古画展示了山石与树木在用线、墨色浓淡上的明显差异。山石部分主要采用浓墨重彩，线条粗犷有力，表现出山石的坚硬和质感。树木则以淡墨轻描，线条柔和，表现出树木的轻盈和生机。这些处理手法在空间层次上产生了明显的对比，浓墨重彩的山石显得高大稳固，而淡墨轻描的树木则显得轻盈飘逸，形成了深浅对比，增强了画面的立体感和空间感。",
+  "error": "",
+  "ts_cst": "2026-11-23 00:46:08"
+}

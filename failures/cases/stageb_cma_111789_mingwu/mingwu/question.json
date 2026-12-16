@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_111789_mingwu",
+  "artwork_id": "cma_111789",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画中由长杆支撑、位于人马队伍上方的器物是什么？请指出其具体位置与外形特征，并说明它可能关联哪种出行传统或仪仗形制。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1930.314",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1930.314/1930.314_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1930.314"
+  },
+  "catalogue_title": "The Autumn Hunt"
+}

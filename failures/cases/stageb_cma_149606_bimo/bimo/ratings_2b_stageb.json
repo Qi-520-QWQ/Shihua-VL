@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149606_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测无据编造“中景和远景以模糊的线条和墨色层次表现”，与参考相矛盾（画面空间由上部、枝条间及两岸水面留白组织，并无中远景模糊线条），属无据的具体构图断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "仅笼统提到树木墨色层次和景物空间感，未命中多项具体线墨与留白事实；“细腻而密集”“中景和远景以模糊线条表现”等缺乏参考依据，属于编造描述。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答通篇为套话，未命中树干曲折细线、浓墨点、岩石棱角转折、墨色浓淡对比以及水面与上部具体留白等任何核心事实。"
+  }
+}

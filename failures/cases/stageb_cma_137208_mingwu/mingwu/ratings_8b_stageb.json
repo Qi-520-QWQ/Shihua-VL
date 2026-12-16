@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137208_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "识别为亭子且提到柱撑和开口，但位置说成右下角而非下部中央、松树群右侧，并臆断四角翘起的歇山顶及四周无围墙。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "命中亭子、柱支撑和开口等细节，但位置误答为右下角，遗漏松树群参照及屋顶中部高起/外展细节，并编造了歇山顶。"
+  }
+}

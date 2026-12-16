@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149682_bimo",
+  "artwork_id": "cma_149682",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "3e532d266a6247c86de751032b4087b47529f3033873ea67e3d897cc37ca3544",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 21.0,
+  "peak_mem_gb": 6.99,
+  "answer": "这幅画中的小动物，可能是松鼠，身体和尾部的笔触和墨色层次有明显差异。身体部分的笔触较为细腻，墨色层次丰富，表现出毛发的质感和体积感。尾部的笔触则更为粗犷，墨色较为浓重，表现出尾部蓬松的质感。树干的笔触较为厚重，墨色深沉，表现出树干的粗壮和质感。叶片的笔触较为轻盈，墨色淡雅，表现出叶片的轻盈和层次感。这些笔触和墨色层次的差异，使得画面具有立体感和生动感。",
+  "error": "",
+  "ts_cst": "2026-11-29 09:09:03"
+}

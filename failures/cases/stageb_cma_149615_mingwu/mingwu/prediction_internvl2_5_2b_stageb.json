@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_149615_mingwu",
+  "artwork_id": "cma_149615",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "af8347a747749344958d04debb48146159a0c6851ab946eb140f10862c193b08",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 10,
+  "max_new_tokens": 768,
+  "seconds": 11.6,
+  "peak_mem_gb": 6.53,
+  "answer": "画中细长花瓣层层展开的花卉是菊花。主要分布在画面的中上部。花瓣细长且密集，排列紧密，花瓣层叠，呈现出一种庄重和冷峻的风格。与下方的石景搭配，指向传统的花卉题材，如文人画中的“高节远致”主题，表现了文人对菊花高洁的品性及傲霜斗雪的精神的赞美。",
+  "error": "",
+  "ts_cst": "2026-11-19 08:30:55"
+}

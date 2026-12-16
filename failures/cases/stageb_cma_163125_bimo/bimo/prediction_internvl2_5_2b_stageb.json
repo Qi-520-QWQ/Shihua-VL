@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_163125_bimo",
+  "artwork_id": "cma_163125",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "d8e3a77da9efd5550170c7b8e79f130fdece89b94916d8bca0307039bfd2d407",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 10,
+  "max_new_tokens": 768,
+  "seconds": 13.1,
+  "peak_mem_gb": 6.53,
+  "answer": "这幅画中，人物衣褶的粗细和转折通过线条的粗细和浓淡表现出来，而周围卷曲的线条则通过墨色深浅和粗细变化来体现。衣褶部分，线条较为流畅且细腻，表现出衣物的褶皱和流动感；而周围卷曲的线条则较为随意和松散，增加了画面的动态效果。墨色的浓淡也起到了区分不同部分的作用，比如人物面部和衣物的阴影部分，线条较为密集，而背景和衣物的线条则较为柔和。不确定之处可能是某些模糊线条的含义，可以解释为云雾或其他抽象元素。",
+  "error": "",
+  "ts_cst": "2026-11-19 10:27:19"
+}

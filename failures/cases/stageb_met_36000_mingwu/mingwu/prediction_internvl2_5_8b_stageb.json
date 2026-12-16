@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_36000_mingwu",
+  "artwork_id": "met_36000",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "6d9c1bc4f2c2d07d7ad481efc60ac4d43b2e426f05996909e9a9c04086d5573e",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 9,
+  "max_new_tokens": 768,
+  "seconds": 66.3,
+  "peak_mem_gb": 11.67,
+  "answer": "这幅画中的小型建筑位于画面中央偏右的位置。它是一个具有传统中国建筑风格的亭子。\n\n1. **建筑类型**：亭子。\n2. **位置**：位于画面中央偏右，周围有树木和山石环绕。\n3. **建筑形制**：\n   - **屋顶**：亭子的屋顶为四角翘起的歇山顶，这种屋顶形式常见于中国传统建筑中的亭子、楼阁等。\n   - **柱架**：虽然细节不太清晰，但可以看出亭子由几根柱子支撑，符合亭子的结构特点。\n\n综上所述，这幅画中的小型建筑是一个亭子，位于画面中央偏右，具有典型的歇山顶和柱架结构。",
+  "error": "",
+  "ts_cst": "2026-11-24 00:24:48"
+}

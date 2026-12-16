@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_156183_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "命中宁静深远、坡地有树丛及留白开阔等部分依据，但未说明南方夏季湿润丰茂气息、山势层叠向上和笔触柔和圆润；“左侧山峰高耸入云”等细节缺乏依据，属于编造。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答误将左侧留白描述为‘左侧的山峰高耸入云’，存在明显事实编造，且遗漏了笔触柔和圆润、南方夏季联想等多项核心事实。"
+  }
+}

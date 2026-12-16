@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_113945_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到近景墨色较浓、远景模糊及空间层次，但未命中树丛点状笔触、远山峰头深墨、烟霭山脚、柔和边缘和湿墨点等关键事实，并臆称近远景笔触粗细及远景整体较淡。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答多为套话，未命中点状笔触、部分远山深墨、馆方湿墨点及云水空隙等具体事实，编造了笔触粗细对比，且未按提示指出无法判断的技法细节。"
+  }
+}

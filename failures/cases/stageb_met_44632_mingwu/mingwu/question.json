@@ -1,0 +1,17 @@
+{
+  "id": "stageb_met_44632_mingwu",
+  "artwork_id": "met_44632",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画面下半部可辨认出什么动物，分别位于何处？请结合体貌、姿态及有无骑乘用具的细节，说明其形象可联系何种传统绘画题材。",
+  "split": "test",
+  "source": {
+    "institution": "met",
+    "object_url": "https://www.metmuseum.org/art/collection/search/44632",
+    "image_url": "https://images.metmuseum.org/CRDImages/as/original/DP355646.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (Met Open Access: object isPublicDomain=true)",
+    "rights_evidence": "https://www.metmuseum.org/art/collection/search/44632"
+  },
+  "catalogue_title": "One Hundred Horses"
+}

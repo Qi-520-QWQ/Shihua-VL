@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36047_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：将竹子归为“传统的山水画中的竹子形象”，与参考的“传统花鸟画中的竹石题材”直接相悖；遗漏左下石旁竹叶、竹节、叶片尖削成簇与竹石搭配只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "识别出竹子及其位于右侧，但遗漏枝叶分布、左下石旁竹叶、竹节、叶片尖削成簇及竹石题材；“排列紧密”“山水画题材”缺乏参考答案支持。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "识别出主要植物为竹且分布在右侧、枝干细长，但遗漏了左下角分布、竹节特征、与湖石的搭配以及花鸟画竹石题材，且误归为山水画。"
+  }
+}

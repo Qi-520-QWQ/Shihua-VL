@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_148851_bimo",
+  "artwork_id": "cma_148851",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "花瓣与枝叶的用线、设色有哪些可见特点，花朵的疏密分布如何组织画面？请结合具体部位作答，难以辨清的笔墨处理可答“无法判断”。",
+  "split": "val",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1976.90",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1976.90/1976.90_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1976.90"
+  },
+  "catalogue_title": "Peonies"
+}

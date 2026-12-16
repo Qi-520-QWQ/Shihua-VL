@@ -1,0 +1,41 @@
+{
+  "id": "stageb_cma_135595_bimo",
+  "answer": "卷中段的人物轮廓与衣纹以白描式细线表现，笔意带有书法性；所给小图不足以判断局部墨色的浓淡层次和线条的提按、起收细节。空间上，中段人物旁可见独立的竖行文字区，图与文沿横卷分区相间，周围留有空白。馆方说明全卷分为十一节，每节插图之后接相应诗句的抄写。",
+  "required_facts": [
+    "人物轮廓采用白描细线勾勒。",
+    "人物衣纹以细线勾勒。",
+    "线描笔意具有书法性。",
+    "现有小图不足以判断局部墨色浓淡层次。",
+    "现有小图不足以判断线条提按与起收细节。",
+    "卷中段的人物图与竖行文字分区相间。",
+    "图文周围可见留白。",
+    "全卷分为十一节。",
+    "每节插图后接相应诗句的抄写。"
+  ],
+  "forbidden_claims": [
+    "人物轮廓和衣纹主要用大片重墨涂块表现。",
+    "人物衣袍使用大面积浓艳设色。",
+    "竖行诗文直接叠写在人物面部和衣纹上。",
+    "全卷仅分九节。",
+    "每节均为先抄诗句、后置插图。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1959.138",
+      "page": "CMA 馆方页",
+      "quote": "Painted in the *baimiao*, or fine-line drawing style, this ancient work demonstrates the literati's use of abstract calligraphic brushwork for self-expression."
+    },
+    {
+      "url": "https://clevelandart.org/art/1959.138",
+      "page": "CMA 馆方页",
+      "quote": "Divided into eleven sections, the scroll contains illustrations by painter Zhang Wu followed by a transcription of the relevant verse by calligrapher Chu Huan."
+    }
+  ],
+  "accepted_variants": [
+    "人物外轮廓与衣褶以细线勾出，属于白描一路。",
+    "线条具有书法性的笔意。",
+    "图像尺寸过小，局部墨色和运笔细节无法判断。",
+    "人物图和竖排诗文各占区域，图文周围留白。",
+    "手卷分十一段，各段插图后接相关诗句。"
+  ]
+}

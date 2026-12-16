@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_147008_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "只笼统说主要人物在中央偏下、穿宽松僧袍，未命中达摩偏右、慧可左下方等关键位置，且编造了衣领袖口细致装饰与旁边小人物。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未指认出达摩与慧可的具体身份及准确方位，编造了‘衣领和袖口有细致的装饰’等细节，且遗漏了大部分必须事实。"
+  }
+}

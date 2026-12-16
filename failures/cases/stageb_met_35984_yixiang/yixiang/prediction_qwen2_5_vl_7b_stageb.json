@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_35984_yixiang",
+  "artwork_id": "met_35984",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "9bbf23ab1cda8dd004f3b5a52a9aa45f27bb3b592b4b0183aed7a8339005bc25",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4896,
+  "max_new_tokens": 768,
+  "seconds": 30.4,
+  "peak_mem_gb": 9.57,
+  "answer": "这幅画给人一种宁静和谐的氛围。画面中的屋舍、树丛与山石布局紧凑而有序，营造出一种静谧的乡村景象。屋舍依山而建，与自然环境融为一体，显示出人与自然的和谐共处。树木郁郁葱葱，山石稳重坚实，象征着生命的坚韧与自然的壮丽。整体画面色调柔和，给人一种平和舒适的感觉。\n\n然而，这种宁静可能也带有几分孤独感，因为画面中没有出现人物活动的迹象，只有静止的自然景观。这种静谧可能暗示着一种远离尘嚣、追求内心平静的生活方式。",
+  "error": "",
+  "ts_cst": "2026-12-01 13:58:01"
+}

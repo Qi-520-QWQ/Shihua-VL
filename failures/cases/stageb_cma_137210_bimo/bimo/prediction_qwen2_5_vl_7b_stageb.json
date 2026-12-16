@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137210_bimo",
+  "artwork_id": "cma_137210",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "342b5151a628cf21ee04359cf076c1c93f248600d4290ff56fe542e96d2b0674",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4988,
+  "max_new_tokens": 768,
+  "seconds": 26.4,
+  "peak_mem_gb": 9.71,
+  "answer": "近处山体的笔线密集，墨色较浓，设色偏深。远处山体的笔线稀疏，墨色较淡，设色偏浅。这些差异通过笔线的疏密和墨色的浓淡形成了画面的空间层次感。近处的山体显得更加立体和突出，而远处的山体则给人一种朦胧的感觉，从而营造出深度感。无法判断具体的设色变化式。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:32:27"
+}

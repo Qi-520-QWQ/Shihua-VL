@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_129861_yixiang",
+  "artwork_id": "cma_129861",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "be93bbdd71e6c8cb964866147dcb0babb513206ee93f523916b2b18a2da6fd79",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 23.3,
+  "peak_mem_gb": 7.07,
+  "answer": "飞鸟、岸边人物与空阔背景共同营造出一种宁静、悠远的意境。飞鸟在空中飞翔，象征自由与无拘无束，与下方岸边人物的静止形成对比，突出自然与人类的和谐共处。岸边人物的姿态悠闲，似乎在享受自然的美景，传达出一种悠闲自在的生活态度。空阔的背景则增强了画面的开阔感，使观者感受到一种无边无际的辽阔，仿佛置身于大自然的怀抱中。这种构图和意境让人联想到中国古代文人雅士追求的“天人合一”的理想境界。",
+  "error": "",
+  "ts_cst": "2026-11-27 04:43:44"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_136759_yixiang",
+  "artwork_id": "cma_136759",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "人物的聚散、互动与周围景物的安排，带给你怎样的氛围或意境感受？请结合至少两处画面细节说明，可提出不同的合理解读。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1961.261",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1961.261/1961.261_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1961.261"
+  },
+  "catalogue_title": "One Hundred Children at Play"
+}

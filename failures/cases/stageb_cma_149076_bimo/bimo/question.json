@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_149076_bimo",
+  "artwork_id": "cma_149076",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "树丛、动物轮廓与岸线的用笔和墨色有何差异，大片浅淡区域如何影响构图与空间感？请根据可见痕迹作答，难以辨明处可答“无法判断”。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1977.200",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1977.200/1977.200_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1977.200"
+  },
+  "catalogue_title": "Water Buffalo and Herdboys"
+}

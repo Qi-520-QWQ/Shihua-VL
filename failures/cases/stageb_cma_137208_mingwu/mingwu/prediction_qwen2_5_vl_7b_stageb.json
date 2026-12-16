@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137208_mingwu",
+  "artwork_id": "cma_137208",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "db970ea3b626ef59ee7a2218ed59deb5a7b4ed87be750b1f25ae409d4d00c366",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4988,
+  "max_new_tokens": 768,
+  "seconds": 24.0,
+  "peak_mem_gb": 9.71,
+  "answer": "画中可辨认的小型建筑位于画面右下角。它有典型的中国传统建筑特征，包括斜坡式屋顶、支撑结构和带有装饰的门或窗。屋顶呈飞檐翘起，支撑部分隐约可见，门或窗处有开口。这种建筑风格通常用于寺庙、祠堂或小型住宅。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:28:54"
+}

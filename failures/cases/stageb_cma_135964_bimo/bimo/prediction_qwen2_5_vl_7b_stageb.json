@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_135964_bimo",
+  "artwork_id": "cma_135964",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "cf9fb4515ab2f3b20670f9ecf2ce5323dc611f8745345a82074ee54f9580fc91",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4940,
+  "max_new_tokens": 768,
+  "seconds": 33.7,
+  "peak_mem_gb": 9.64,
+  "answer": "山体轮廓与坡面墨痕在粗细上呈现出渐变的特点，从山脚到山顶逐渐变细。浓淡上，山体的阴影部分墨色较深，而阳光照射的部分则较为浅淡。疏密上，山体的线条分布较为密集，尤其是山脚和山腰的部分，而山顶和山脊处则相对稀疏。\n\n留白在画面中起到了重要的作用，通过留白的运用，使得画面的远近层次得以清晰地表现出来。例如，远处的山峰和天空之间使用了较多的留白，使得观众能够感受到空间的深度。此外，近处的山体和树木之间也存在一定的留白，这种留白使得画面不至于过于拥挤，同时也能增强画面的空间感。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:16:57"
+}

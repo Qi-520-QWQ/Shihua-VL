@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137210_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：“近处山体设色较深”与参考答案“山体整体设色浅淡、近山以墨线表现为主”相悖，属具体设色误断；遗漏淡青蓝、叠置与山间水面只扣strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "命中近密远疏、近浓远淡等差异，但将近山设色说成较深、远山设色较淡，参考答案不支持该判断；也未提及浅淡整体设色、顶部淡青蓝色及叠置水面关系。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "命中了笔线疏密与墨色浓淡的对比及层次作用，但遗漏了最上方远山淡青蓝色调、近山以墨线为主、山体前后叠置及山间大片浅色水面等多个事实，且未对设色颜料做恰当的存疑/不确定说明。"
+  }
+}

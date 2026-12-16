@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149615_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 2.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言叶片“椭圆形，边缘有锯齿状”，与参考“叶片较宽圆，边缘略有起伏”相矛盾，属对叶形的具体错误断言；“下方岩石”为湖石的通用说法，不另计；遗漏向左展开、左下小花只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 2,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "答出菊花、细长花瓣层层展开、菊石题材，但未提左侧展开及左下小花，且将叶形说成椭圆形带锯齿、下方说成岩石，与参考答案的宽圆叶片和湖石不符。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 2,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "正确识别出菊花和菊石图题材及部分形态特征，但遗漏了左下石旁有较小花朵的事实，且分布未提及向左侧展开。"
+  }
+}

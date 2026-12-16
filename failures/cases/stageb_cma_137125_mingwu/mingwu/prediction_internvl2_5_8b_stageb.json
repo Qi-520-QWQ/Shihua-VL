@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137125_mingwu",
+  "artwork_id": "cma_137125",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "82920ae6cdf36afd7da34c10bdb4d240234109bbc48ba42129d5ee097dbb9a81",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 11,
+  "max_new_tokens": 768,
+  "seconds": 20.1,
+  "peak_mem_gb": 12.76,
+  "answer": "画面中部的人物中，有一位穿着红色衣冠的人物，其衣冠上有一个明显的圆形饰物。这个饰物位于人物的胸前，外形类似于“方心曲领”，即古代官员常穿的“补子”。这种饰物通常用于表示官阶和身份，常见于明朝官员的服饰中。",
+  "error": "",
+  "ts_cst": "2026-11-21 08:06:38"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_167661_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "左右动物名称答对，但未说明可辨特征及普贤、文殊坐骑配对，还将其称为护法神相关形象，属于参考答案不支持的说法。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅正确识别了左右动物为象和狮，但未答出具体身体特征，且遗漏普贤与文殊的配对，错误地将菩萨坐骑传统归为护法神形象。"
+  }
+}

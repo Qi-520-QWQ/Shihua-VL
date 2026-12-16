@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_130361_bimo",
+  "artwork_id": "cma_130361",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "b14e1b2ecb8210a3c870d6c65c6bba4ffaec7d6d077898078d07b574a6e0fcc1",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5096,
+  "max_new_tokens": 768,
+  "seconds": 24.2,
+  "peak_mem_gb": 11.17,
+  "answer": "画中近处与远处的山石、林木在笔触、墨色和轮廓上有明显的差异，这些差异显著影响了空间层次。\n\n1. **笔触**：\n   - 近处的山石和林木通常使用较细的笔触，线条更加清晰，显得更为细腻。\n   - 远处的山石和林木则使用较粗的笔触，线条较为模糊，给人一种距离感。\n\n2. **墨色**：\n   - 近处的山石和林木多用浓墨，颜色深沉，显得厚重。\n   - 远处的山石和林木则使用淡墨，颜色浅淡，显得轻盈。\n\n3. **轮廓**：\n   - 近处的山石和林木轮廓分明，边缘清晰。\n   - 远处的山石和林木轮廓模糊，边界不明显，增加了深度感。\n\n这些差异通过笔触、墨色和轮廓的变化，使得画面中的空间层次更加丰富和立体。近处的山石和林木显得更加突出，而远处的山石和林木则显得更加柔和，从而营造出一种深远的空间效果。",
+  "error": "",
+  "ts_cst": "2026-12-01 21:29:03"
+}

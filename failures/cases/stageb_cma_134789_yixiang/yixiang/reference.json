@@ -1,0 +1,70 @@
+{
+  "id": "stageb_cma_134789_yixiang",
+  "answer": "佛陀端坐莲座，与右侧朝向他的朝拜人群形成静与动的对照；佛座一组与奉香者之间可见间隔，可理解为保持礼敬距离，营造庄严、恭敬而有秩序的气氛。领头者戴双雉羽冠，朝佛陀伸出香炉，身后有15名随从，即领头者加15人，共16名朝拜者。朝拜者的体貌、地方服饰与宗教归属各异，可提示佛教的普遍感召；结合馆方所说的外国使节朝贡这一题材来源，也可联想到当时把外来者来朝视为对中国政治、文化力量承认的观念。",
+  "required_facts": [
+    "佛陀端坐在莲座上。",
+    "右侧朝拜人群朝向佛陀。",
+    "佛座一组与奉香者之间可见间隔。",
+    "领头者戴双雉羽头饰。",
+    "领头者向佛陀伸出香炉。",
+    "领头者身后跟随15人。",
+    "朝拜者共16人，由领头者与15名随从组成。",
+    "端坐与奉香的姿态对照可支持庄严、恭敬的礼拜解读。",
+    "双方的间隔可被理解为礼敬距离。",
+    "朝拜者的体貌各异。",
+    "朝拜者的地方服饰各异。",
+    "朝拜者的宗教归属各异。",
+    "馆方认为朝拜者的这些差异提示佛教的普遍感召。",
+    "题材受到外国使节赴中国朝廷向皇帝进贡的启发。",
+    "当时外来者来朝被视为对中国政治与文化力量的承认。"
+  ],
+  "forbidden_claims": [
+    "朝拜群总共只有15人，15人已经包括领头者。",
+    "领头者身后有16名随从，连同领头者共17人。",
+    "端坐者是接受贡物的中国皇帝，而不是佛陀。",
+    "戴双雉羽冠的领头者背向佛陀。",
+    "领头者向佛陀递出一把刀，而不是香炉。",
+    "奉香者紧贴佛座，双方之间没有间隔。",
+    "所有朝拜者的体貌、地方服饰和宗教归属完全相同。",
+    "画面只有政治归降的含义，与礼佛及佛教的感召无关。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1957.358",
+      "page": "CMA 馆方页",
+      "quote": "This painting begins on the right with 15 people following a dignified figure wearing headgear with twin pheasant feathers."
+    },
+    {
+      "url": "https://clevelandart.org/art/1957.358",
+      "page": "CMA 馆方页",
+      "quote": "He extends an incense burner toward the Buddha, who is seated on his lotus throne and flanked by two haloed disciples and two Heavenly Kings."
+    },
+    {
+      "url": "https://clevelandart.org/art/1957.358",
+      "page": "CMA 馆方页",
+      "quote": "Sixteen \"barbarians\" pay homage to the Buddha, who is seated on a lotus throne with two disciples and two guardians."
+    },
+    {
+      "url": "https://clevelandart.org/art/1957.358",
+      "page": "CMA 馆方页",
+      "quote": "The worshipers' diverse physical features, regional finery, and religious affiliations suggest the universal appeal of Buddhism."
+    },
+    {
+      "url": "https://clevelandart.org/art/1957.358",
+      "page": "CMA 馆方页",
+      "quote": "The imagery was inspired by the foreign envoys who frequently came to the Chinese court to give tribute to the emperor."
+    },
+    {
+      "url": "https://clevelandart.org/art/1957.358",
+      "page": "CMA 馆方页",
+      "quote": "At the time, all outsiders were considered \"barbarians,\" so their presence was seen as acknowledgment of China's political and cultural power."
+    }
+  ],
+  "accepted_variants": [
+    "佛陀静坐，右侧人物面向他奉香，相对而有间隔的布局可读出肃穆、尊崇的礼拜气氛。",
+    "戴双雉羽头饰的领头者向佛陀奉上香炉，明确了人群的礼敬方向。",
+    "朝拜队伍由一名领头者和其后的15人组成，合计16人。",
+    "朝拜者在体貌、地域服饰和宗教归属上的差异，可被解读为暗示佛教的普遍感召力。",
+    "结合外国使节朝贡的题材来源，也可作政治文化层面的联想：外来者来朝在当时被视为对中国政治与文化力量的认可。"
+  ]
+}

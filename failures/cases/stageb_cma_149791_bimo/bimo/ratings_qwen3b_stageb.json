@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149791_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：模型称山石线条多为“长线条”，与参考“轮廓线曲折回转、内部可见短线”相悖；又称树木有“树叶轮廓”，参考只言右下树丛细线干枝与山腰浓墨林木，叶轮廓无依据。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅泛泛提及墨色浓淡、留白与空间感，未命中多项具体部位和结构特点；称树木有树叶轮廓等内容无参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "回答通篇为套话，完全未结合具体部位作答，未命中关于中部山石、右下树丛、左下留白及馆方观点等核心事实。"
+  }
+}

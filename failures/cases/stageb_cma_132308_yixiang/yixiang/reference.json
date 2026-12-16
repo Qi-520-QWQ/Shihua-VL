@@ -1,0 +1,29 @@
+{
+  "id": "stageb_cma_132308_yixiang",
+  "answer": "右侧的山水与亭集中在较小的画心内，与占据长卷大部分的题字、跋文并置，可给人幽静、安闲的感受。结合馆方所说的文人“隐逸与闲适”理想，可把这处小景理解为远离喧嚣、安闲自处的山水空间；也可以偏重感受它的清寂，而不必给亭赋予唯一的象征意义。",
+  "required_facts": [
+    "画卷右端有山水小景。",
+    "右端山水小景中有亭。",
+    "画心在长卷中占比较小。",
+    "画心之外的大部分画幅为题字与跋文。",
+    "馆方认为此作表达了文人隐逸与闲适的理想。"
+  ],
+  "forbidden_claims": [
+    "右端山水小景中没有亭。",
+    "山水画心占据长卷的大部分，题字与跋文只占很小一部分。",
+    "右侧表现的是人群车马聚集的繁华街市。",
+    "画中的亭必然象征元末军事起义的胜利。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1954.791",
+      "page": "CMA 馆方页",
+      "quote": "Seclusion and leisure—the ideals of the literati, or scholar-gentlemen—are expressed in this mature work by Yao Tingmei."
+    }
+  ],
+  "accepted_variants": [
+    "右端的小幅山水中有亭，可读出清幽闲适的意味。",
+    "小幅画心与大段题字、跋文并置，形成景与文的空间对照。",
+    "这处小景可理解为文人隐逸、安闲自处理想的表达。"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_72769_mingwu",
+  "artwork_id": "met_72769",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "09f9aebf995a46a5b8648beb3f0d8356c831e6a68d282bbeb04f30a05b1a910b",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 17.7,
+  "peak_mem_gb": 7.17,
+  "answer": "这幅画中，位于画面中央的装置是一个古代的灌溉工具，通常被称为“水车”或“翻水车”。它由多人共同操作，通过人力转动来带动水流，用于农田灌溉。画面中可以看到几个人在操作这个装置，通过转动杠杆来控制水流的方向和速度。这种器具在古代中国农业社会中非常常见，用于解决农田缺水的问题，确保农作物的生长。",
+  "error": "",
+  "ts_cst": "2026-11-23 01:06:31"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "stageb_cma_163106_bimo",
+  "answer": "人物衣纹与建筑轮廓均以细线勾勒；人物袍袖和下摆的线条弯曲连贯，显出流动感。屏风边框、栏杆及台阶的轮廓则以较平直、规整的线为主。图中墨色整体偏淡，发髻及局部密集线纹显得较深，形成轻微的深浅层次；更细微的浓淡渲染在此图中无法判断。",
+  "required_facts": [
+    "人物衣纹以细线勾勒。",
+    "人物袍袖和下摆的线条弯转流畅。",
+    "建筑轮廓也以细线勾勒。",
+    "屏风边框、栏杆及台阶的轮廓线较平直规整。",
+    "图中墨色整体偏淡。",
+    "发髻及局部密集线纹在视觉上较深。",
+    "画面可见轻微的深浅层次。",
+    "更细微的浓淡渲染在此图中无法判断。"
+  ],
+  "forbidden_claims": [
+    "人物衣纹主要由粗重僵直的线条构成，没有流动的曲线。",
+    "屏风边框、栏杆和台阶的轮廓主要用松散的波浪线画出。",
+    "衣面和地面铺满大块浓墨，形成强烈的明暗反差。",
+    "全画墨色完全一致，没有任何可见的深浅差别。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/2004.1.1",
+      "page": "CMA 馆方页",
+      "quote": "Sketched in fine lines and evincing a wonderful sense of flow, especially in the draperies, the figural group is fully integrated in an architectural setting that is just as exquisite."
+    }
+  ],
+  "accepted_variants": [
+    "两者都用纤细线条造型，衣褶曲线较流畅，建筑框架线较直整。",
+    "人物衣纹的弯转表现出流动感，栏杆、屏风边框和台阶的用线更规整。",
+    "整体墨色浅淡，发髻和密集线纹处略深，深浅对比较轻；细微渲染难以辨清。"
+  ]
+}

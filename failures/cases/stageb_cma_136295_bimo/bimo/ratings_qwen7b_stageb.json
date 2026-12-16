@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_136295_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到四肢与鬃毛用深色处理，但遗漏颈背腹缘细深色勾线、左右中三马的具体色面及鬃尾与躯干的深浅对照；将躯干说成淡墨渲染并称表现毛发质感，缺乏参考支持，且未说明细节无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未命中三匹马的具体设色与成片色面等关键事实，且编造了人物淡彩、躯干内部淡墨渲染等参考答案未支持的内容。"
+  }
+}

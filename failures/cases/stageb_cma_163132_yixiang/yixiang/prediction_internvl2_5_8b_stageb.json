@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_163132_yixiang",
+  "artwork_id": "cma_163132",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "086c5d8cf0ef35c7374fa201df7f9030df28405a36e0a30ce0c8c224956d03a7",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 10,
+  "max_new_tokens": 768,
+  "seconds": 102.7,
+  "peak_mem_gb": 12.2,
+  "answer": "这幅画的上部端坐和侍立的人物与下方人物的组合，可能营造出一种庄重、威严的氛围，象征着权力和地位。\n\n1. **姿态和空间安排**：\n   - 上部人物端坐于高处，姿态庄重，显示出权威和尊贵。\n   - 侍立人物恭敬地站立，表现出对上位者的尊敬和服从。\n   - 下方人物则处于较低的位置，姿态较为放松，可能象征着臣民或下属。\n\n2. **象征意味**：\n   - 这种安排可能象征着等级制度，强调上位者的权威和下位者的服从。\n   - 也可能表现一种神圣或超然的氛围，上位者可能被视为神灵或具有特殊地位的人物。\n\n3. **不确定性**：\n   - 具体情节和人物身份需要结合历史和文化背景进一步解读。\n   - 画作可能还有更多细节未被完全展示，影响对整体氛围的判断。\n\n综上所述，这幅画通过姿态和空间安排，营造出一种庄重、威严的氛围，象征着权力和地位。",
+  "error": "",
+  "ts_cst": "2026-11-24 00:10:39"
+}

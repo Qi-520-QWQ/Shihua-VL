@@ -1,0 +1,19 @@
+{
+  "id": "stageb_met_35994_mingwu",
+  "artwork_id": "met_35994",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "7e63fe3185051e8a6cbf3e43e4ffb45babc310b4b9a39c26c55b6472be4a690e",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 9,
+  "max_new_tokens": 768,
+  "seconds": 10.9,
+  "peak_mem_gb": 6.33,
+  "answer": "这幅画描绘了一幅折扇上的山水画，画面中水域中的细长物象是一艘小舟。小舟位于画面的右下角，其轮廓细长，与传统的生活用具如船相似。这种设计反映了古代人们的生活传统，特别是在水路交通频繁的地区，船是重要的交通工具。小舟的细长形态也与扇面绘画的构图方式相呼应，体现了传统绘画中的空间处理技巧。",
+  "error": "",
+  "ts_cst": "2026-11-19 10:31:26"
+}

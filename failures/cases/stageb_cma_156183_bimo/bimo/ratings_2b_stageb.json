@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_156183_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到轮廓柔和及墨色浓淡变化，但未说明坡面深浅线叠加、干浓黑墨、渲染和远近关系；将左右疏密说成均衡且称左侧树木密集、右侧开阔，与参考答案相反，并加入缺乏依据的细节。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅命中山体线条柔和及墨色浓淡层次，漏掉深浅叠加、干墨等细节，且将右密左疏、左侧开阔的空间安排完全说反。"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149617_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称“前景岩石墨色较淡”，与参考答案“前景岩石内部成片灰黑浓墨与浅墨交错、比垂叶更有厚重块面感、色调偏灰黑灰褐”直接不符；遗漏短碎笔痕、垂叶灰绿轻薄、岩石轮廓起伏等细节。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到树干曲折且浓淡有变化、垂叶线条细长而淡，但称前景岩石墨色较淡，违背岩石有浓淡交错的较厚重块面这一事实；也遗漏多项具体线条与色调特征。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答过于笼统，仅答出线条曲折/细长与浓淡对比，遗漏了设色细节、短碎笔痕、岩石浓淡墨交错等大部分必须事实，且对岩石墨色描述前后矛盾。"
+  }
+}

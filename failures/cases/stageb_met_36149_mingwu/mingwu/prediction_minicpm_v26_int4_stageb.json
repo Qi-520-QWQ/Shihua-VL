@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_36149_mingwu",
+  "artwork_id": "met_36149",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c4a67a668c8454e73b1837ab86fb402eb66d13f27d57a0006656375852dded1e",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 16.2,
+  "peak_mem_gb": 6.98,
+  "answer": "这幅中国古画中，树丛旁由细线勾出的成组物象是传统的中国建筑，位于画面的下部。这些建筑的轮廓和构件，如屋顶的曲线和屋檐的翘角，指向了中国古代的宫殿或庙宇建筑风格。这种风格在古代中国绘画中常用来表现宁静的山水场景，象征着与自然和谐共处的理想生活。",
+  "error": "",
+  "ts_cst": "2026-11-29 09:35:12"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_146713_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测编造具体姿态细节“盘腿而坐，双手自然放在膝上”与性别“女性”，参考只说人物安坐、姿态舒缓，未载这些具体细节，属无据的具体事实断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 2,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "命中坐于岩石、安宁感、水纹与静坐形成对比及头光的神圣意味，但未说明竹枝透过头光及馆方的佛理解释；盘腿、双手放膝等细节无参考依据，属编造。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "命中了人物安坐、水纹动静对比及神圣宁静感等细节，但完全遗漏了竹枝透过头光显现以及馆方解释的事实。"
+  }
+}

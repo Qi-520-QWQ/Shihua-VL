@@ -1,0 +1,33 @@
+{
+  "id": "stageb_cma_142641_yixiang",
+  "answer": "中上部层叠山体占据大幅画面，下部人物却只是细小点景，这种尺度反差可使山势显得雄奇有力，也衬出人的渺小。中下部林木密集，近景粗大树干与交错枝条围合空间，可读作幽深、静寂的山林，也可能让人感到被山林包围的压迫感。",
+  "required_facts": [
+    "层叠山体占据画面中上部较大面积。",
+    "人物仅在画面下部作点景。",
+    "点景人物的尺度远小于山体。",
+    "画面中下部林木密集。",
+    "近景可见粗大的树干。",
+    "近景树枝相互交错。",
+    "山体与人物的尺度反差可衬出山势的雄伟。",
+    "密集林木可带来幽深感。"
+  ],
+  "forbidden_claims": [
+    "人物位于画面上部的山巅。",
+    "人物与山体尺度相当，并成为画面主体。",
+    "画面中下部林木稀疏，主要是大片开阔空地。",
+    "近景只有低矮灌木，没有粗大的树干。",
+    "画中的细小人物可以确定为陈洪绶本人。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1966.366",
+      "page": "CMA 馆方页",
+      "quote": "Chen acquired the tradition stemming from Dong Yuan of the Five Dynasties, with which he sought an artistic individuality that lends his work an idiosyncratic vision and extraordinary power."
+    }
+  ],
+  "accepted_variants": [
+    "山大人小的对比，可使人感到山林雄浑而人十分渺小。",
+    "林木密布、枝干交错，可以读成幽深静寂的山林境界。",
+    "庞大山体与密林对细小人物形成包围感，也可令人感到山林的强大力量或压迫感。"
+  ]
+}

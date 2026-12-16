@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_136572_mingwu",
+  "artwork_id": "cma_136572",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "2db0a6fc4aaefab99619e82e4550332c00ce0ceda05d29def72ff27c46c877f3",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 9,
+  "max_new_tokens": 768,
+  "seconds": 10.7,
+  "peak_mem_gb": 6.33,
+  "answer": "画中人物身后相套的圆形与尖顶形轮廓是光环。左侧人物位于右侧人物后方，这种组合常见于佛教造像，特别是菩萨或佛的描绘，用以象征其神圣或超凡的地位。光环传统上指向佛或菩萨的圣洁与神性，常用于表示其开悟或解脱。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:34:15"
+}

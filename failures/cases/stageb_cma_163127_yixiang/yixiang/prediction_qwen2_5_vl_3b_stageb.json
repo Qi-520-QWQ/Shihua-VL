@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_163127_yixiang",
+  "artwork_id": "cma_163127",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "f4539f497252886881882448a9795c830ab64d6b1e95e216cc62a78f96c832d0",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4884,
+  "max_new_tokens": 768,
+  "seconds": 23.7,
+  "peak_mem_gb": 10.84,
+  "answer": "这幅画描绘了一位端坐的人物，周围有其他人物和台阶栏杆。这种布局营造出一种庄重、肃穆的氛围。\n\n首先，端坐的人物居于高处，显得威严、尊贵，可能象征着权力和地位。他的位置在画面的中心偏上位置，给人一种居高临下的感觉，强调了他的重要性。\n\n其次，周围的其他人物姿态各异，有的站立，有的跪拜，显示出对主人的恭敬和尊重。这种排列方式不仅突出了主仆之间的等级关系，也传达出一种秩序感和规范性。\n\n再者，台阶栏杆的设计复杂精美，显示出建筑的精致和考究。栏杆上的雕刻图案和装饰元素增加了画面的艺术性和文化内涵，进一步强化了庄重和肃穆的氛围。\n\n综上所述，这幅画通过人物的布局和环境的布置，营造出一种庄重、肃穆的氛围，象征着权力、地位和秩序。",
+  "error": "",
+  "ts_cst": "2026-12-01 21:48:05"
+}

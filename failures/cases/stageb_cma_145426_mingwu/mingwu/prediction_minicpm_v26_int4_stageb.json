@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_145426_mingwu",
+  "artwork_id": "cma_145426",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "e248f6756ffbc9f98e2194372606832fd4603317f8db1f95df4888803af76477",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 18.6,
+  "peak_mem_gb": 7.07,
+  "answer": "这幅画中，右下临水屋舍的屋顶或支撑部分展示了典型的中国传统建筑形制。屋顶的边缘有翘起的檐角，这是中国古典建筑中常见的设计，旨在防雨和排水。屋顶的结构看起来是悬山顶，这种屋顶形式在古代中国建筑中很常见，尤其是在南方地区，因为它能够有效地排水。支撑部分的梁柱结构也显示出传统的中国建筑风格，梁柱之间的连接方式和屋檐的支撑方式都体现了古代中国建筑的特色。",
+  "error": "",
+  "ts_cst": "2026-11-23 00:53:17"
+}

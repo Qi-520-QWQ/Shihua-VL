@@ -1,0 +1,34 @@
+{
+  "id": "stageb_met_36095_mingwu",
+  "answer": "树丛掩映的是一座茅屋式的小屋，位于画面中下部偏右。它为单层，屋顶呈坡面，正面可见分隔的开间，中部较为敞开，整体近于传统山居草堂的形制。馆方说明卷中地点尚未得到确证，不能据此把这座小屋落实为某处具名建筑。",
+  "required_facts": [
+    "树丛掩映的建筑是一座茅屋式小屋。",
+    "建筑位于画面中下部偏右。",
+    "建筑为单层。",
+    "建筑的屋顶呈坡面。",
+    "建筑正面可见分隔的开间。",
+    "建筑正面中部较为敞开。",
+    "建筑的可见形制近于传统山居草堂。",
+    "卷中所绘地点尚未得到确证。"
+  ],
+  "forbidden_claims": [
+    "这座建筑位于画面左上角。",
+    "树丛中的建筑是一座多层佛塔。",
+    "建筑采用没有坡面的平屋顶。",
+    "建筑正面完全封闭，没有敞开处。",
+    "馆方已确认这座建筑的具体名称和所在地点。"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/36095",
+      "page": "Met 馆方页",
+      "quote": "Sections of this scroll seem to resemble known locations, but as the artist did not identify them with inscriptions, the places have not been definitively identified."
+    }
+  ],
+  "accepted_variants": [
+    "画面中下方偏右的树丛间有一处茅屋。",
+    "这处小屋只有一层，采用坡屋顶。",
+    "正面分间，中间较敞，可视作草堂式的山居屋舍。",
+    "不能确认这座建筑的具体名称或实际地点。"
+  ]
+}

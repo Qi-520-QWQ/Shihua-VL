@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137207_bimo",
+  "artwork_id": "cma_137207",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "14c998afd3aae42f054d390c599c1c31d6d15beef11035cdf1473ad84bd0299f",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5104,
+  "max_new_tokens": 768,
+  "seconds": 23.9,
+  "peak_mem_gb": 9.89,
+  "answer": "枝叶细长，用笔细腻，墨色清淡；主干粗壮，用笔刚劲，墨色浓重；下方物象为几株小树，用笔简略，墨色较淡。画面左侧的留白使得画面更加开阔，右侧的山石则通过留白形成虚实对比，增加了画面的空间感。",
+  "error": "",
+  "ts_cst": "2026-11-30 22:34:44"
+}

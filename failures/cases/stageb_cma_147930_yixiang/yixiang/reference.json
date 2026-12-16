@@ -1,0 +1,47 @@
+{
+  "id": "stageb_cma_147930_yixiang",
+  "answer": "飞行的禽鸟与枝头停驻的禽鸟形成动静对照，盛开的牡丹与下垂的柳枝相映，可读出繁盛而舒缓的春日氛围。雌孔雀俯身啄蒲公英的细节增添日常生趣，与群鸟聚集的景象一起，可引出生命活力、和谐共处的联想。有学者争论此画是否表现“百鸟朝凤”；若采用这种读法，群鸟聚集可被理解为皇权下理想化社会等级的隐喻。但另有学者认为孔雀是非中国原生的外来鸟，不会被用来代表皇帝，因此该主题不能视为定论。",
+  "required_facts": [
+    "画中有飞行的禽鸟。",
+    "画中有停驻枝头的禽鸟。",
+    "画中可见下垂的柳枝。",
+    "画中牡丹盛开。",
+    "雌孔雀俯身啄蒲公英。",
+    "繁花与群鸟可引出春日生命活力的联想。",
+    "群鸟共处可引出和谐的联想。",
+    "有学者争论此画是否表现“百鸟朝凤”主题。",
+    "若作“百鸟朝凤”解读，该主题可隐喻皇权下理想化的社会等级。",
+    "另有学者认为孔雀是非中国原生的外来鸟。",
+    "另有学者认为孔雀不会被用来代表皇帝。"
+  ],
+  "forbidden_claims": [
+    "此画确定表现“百鸟朝凤”，孔雀明确代表皇帝。",
+    "所有学者都同意本画具有皇权等级寓意。",
+    "雌孔雀正在啄食牡丹，而不是蒲公英。",
+    "画中的禽鸟全部停驻枝头，没有飞行的鸟。",
+    "牡丹必定象征富贵，垂柳必定象征离别，这是本画唯一的寓意。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1974.31",
+      "page": "CMA 馆方页",
+      "quote": "This scroll depicts a spring scene with all kinds of birds, including one peacock with a hen among peonies."
+    },
+    {
+      "url": "https://clevelandart.org/art/1974.31",
+      "page": "CMA 馆方页",
+      "quote": "The peahen is plucking a dandelion."
+    },
+    {
+      "url": "https://clevelandart.org/art/1974.31",
+      "page": "CMA 馆方页",
+      "quote": "Some scholars debate whether this work depicts the theme \"One Hundred Birds admiring the Phoenix,\" a metaphor for human society presenting an idealized hierarchy under imperial rule; other scholars argue that peafowls, as exotic birds not native to China, would not be depicted to represent the emperor."
+    }
+  ],
+  "accepted_variants": [
+    "飞鸟与栖鸟动静相映，繁花垂柳烘托出富有生机而又舒缓的春景。",
+    "雌孔雀低头啄取蒲公英，为画面增添日常生趣。",
+    "这些细节可以使人联想到生命繁盛与群鸟和谐共处，不必认定为唯一的象征意义。",
+    "“百鸟朝凤”及其皇权等级寓意是一种有争议的读法；另有学者以孔雀并非中国原生鸟类为由，认为它不会被用来代表皇帝。"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "stageb_cma_130497_mingwu",
+  "answer": "较小的横向物象是一尾鱼，位于画面中部偏下、左侧浓墨石块与中央勾勒大石之间的留白处。鱼头向右、尾向左，简略的鱼身轮廓、头部眼点和尾鳍是辨认依据。它与岩石相配，属于花鸟画中的鱼石题材，本件呈横向手卷形制。",
+  "required_facts": [
+    "较小的横向物象是一尾鱼。",
+    "鱼位于画面中部偏下的留白处。",
+    "鱼位于左侧浓墨石块与中央勾勒大石之间。",
+    "鱼头朝右。",
+    "鱼尾朝左。",
+    "鱼身以少量轮廓线描出。",
+    "鱼头有眼点。",
+    "鱼形可见尾鳍。",
+    "本件属于花鸟画中的鱼石题材。",
+    "本件呈横向手卷形制。"
+  ],
+  "forbidden_claims": [
+    "较小的横向物象是一只飞鸟。",
+    "较小的横向物象是一艘小舟。",
+    "小鱼位于中央大石的右侧。",
+    "鱼头朝左，鱼尾朝右。",
+    "本件采用竖向立轴形制。",
+    "这尾鱼的种类已可确定为鲤鱼。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1953.247",
+      "page": "CMA 馆方页",
+      "quote": "Bada Shanren, also called Zhu Da, a 17th-century painter who rejected conventions in favor of an individual, personal expression, is known for his unorthodox compositions of fish, flowers, birds, and rocks."
+    }
+  ],
+  "accepted_variants": [
+    "这一小型横向形象是一条鱼。",
+    "小鱼在画面中段偏下，处于左边墨石与中央较大轮廓石之间的空白中。",
+    "鱼的头部在右端，尾部在左端，可凭鱼身轮廓、眼点及尾鳍辨认。",
+    "鱼与石相配，可归入花鸟画的鱼石题材。",
+    "画幅以横向手卷展开。"
+  ]
+}

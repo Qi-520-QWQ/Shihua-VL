@@ -1,0 +1,28 @@
+{
+  "id": "stageb_cma_149119_mingwu",
+  "answer": "画面左侧那组敞屋的前沿檐下，可见竖向立柱及其上方的横向构件，柱间呈开敞状态。这一柱梁组合可能表现传统建筑以梁柱承托屋顶的构架做法；仅凭可见轮廓，还不能确认具体的梁架或节点形式。",
+  "required_facts": [
+    "画面左侧敞屋前沿的檐下可见竖向立柱。",
+    "该处立柱上方可见横向构件。",
+    "该处柱间呈开敞状态。",
+    "这一柱梁组合可能对应传统建筑以梁柱承托屋顶的构架做法。"
+  ],
+  "forbidden_claims": [
+    "该屋舍前沿由连续实墙完全封闭。",
+    "屋顶靠砖石拱券承托，檐下没有立柱。",
+    "画面清楚显示了立柱顶部的具体榫卯接合形式。",
+    "这些构件可以确定为多层斗拱。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1977.5",
+      "page": "CMA 馆方页",
+      "quote": "However, in the Cleveland painting the artist groups several scenes of sericulture together under the roof of an open structure."
+    }
+  ],
+  "accepted_variants": [
+    "左侧敞屋檐下可辨认出竖直支柱。",
+    "支柱上方有横向构件，柱间保持开敞。",
+    "这些构件似表现了传统柱梁构架支撑屋盖的做法，具体连接形式尚不能确认。"
+  ]
+}

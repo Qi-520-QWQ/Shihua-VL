@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149791_mingwu",
+  "artwork_id": "cma_149791",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "87418623b7c532b2f9099336fb772565f78b9dd493448409824d9d2b71b39f20",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 15.9,
+  "peak_mem_gb": 7.07,
+  "answer": "这幅画中林木间露出的小型构筑物位于画面的左下角，靠近前景的位置。从可见的轮廓和结构来看，这个小建筑可能属于中国传统园林中的亭子或小屋。这类建筑通常建在山水画中，作为点缀，供人休息或观赏风景之用。亭子的轮廓简洁，屋顶呈弯曲状，符合中国传统建筑的风格。",
+  "error": "",
+  "ts_cst": "2026-11-29 09:09:48"
+}

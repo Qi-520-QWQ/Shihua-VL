@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_135964_mingwu",
+  "artwork_id": "cma_135964",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "cf9fb4515ab2f3b20670f9ecf2ce5323dc611f8745345a82074ee54f9580fc91",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 8,
+  "max_new_tokens": 768,
+  "seconds": 12.6,
+  "peak_mem_gb": 11.19,
+  "answer": "画面右下方树丛间，带有斜向顶线的低矮物象是亭子。具体位置在右下角树丛之间，可以看到其屋顶的轮廓，呈现出典型的歇山顶形制。",
+  "error": "",
+  "ts_cst": "2026-11-21 09:31:57"
+}

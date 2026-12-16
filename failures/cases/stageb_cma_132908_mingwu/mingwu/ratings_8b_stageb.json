@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_132908_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未提及左上山头亭屋状构筑物及左下树丛旁小屋的关键轮廓，且擅自断言其为寺庙或道观、歇山顶，参考答案不支持这些判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未命中任何必须事实，构筑物位置错误，且凭空编造了寺庙道观及歇山顶等形制细节。"
+  }
+}

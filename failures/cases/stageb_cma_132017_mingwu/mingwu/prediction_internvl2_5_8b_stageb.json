@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_132017_mingwu",
+  "artwork_id": "cma_132017",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "b7ee3c373452598b48d0d911d2d1f931fc06ecbaae1bd957b906d02da594dc81",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 5,
+  "max_new_tokens": 768,
+  "seconds": 43.7,
+  "peak_mem_gb": 10.11,
+  "answer": "画面中下部林木间可辨认出以下人工构筑物：\n\n1. **建筑**：\n   - 位于画面中部偏右，可以看到一座具有传统中国建筑风格的建筑。其屋顶为歇山顶，屋檐翘起，建筑结构较为复杂，可能为寺庙或宫殿。\n\n2. **桥梁**：\n   - 位于画面中部偏左，有一座横跨河流的桥梁。桥梁结构简单，可能为石桥或木桥，与传统中国桥梁形制相符。\n\n3. **道路**：\n   - 画面中部和下部有多条蜿蜒的道路，连接着不同的建筑和自然景观。这些道路可能为山路或石板路，与传统中国园林道路设计相符。\n\n4. **水车**：\n   - 位于画面中部偏右，靠近桥梁的地方，可以看到一个水车。水车是传统的水力机械，用于灌溉或磨面，与古代中国农业生产相关。\n\n这些构筑物体现了中国传统建筑和设施的形制，如歇山顶建筑、石桥、蜿蜒道路和水车，反映了古代中国自然与人文景观的和谐结合。",
+  "error": "",
+  "ts_cst": "2026-11-21 07:59:31"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_148671_bimo",
+  "artwork_id": "cma_148671",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "7ac028fdac3a49dd91533a3742b4dda60b69c6aad474d6814fc4f505c7d88fd8",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 29.7,
+  "peak_mem_gb": 7.03,
+  "answer": "人物衣纹与周围水纹在用线、墨色和设色上有以下可见特点：\n\n1. 用线：人物的衣纹和水纹都采用了细线勾勒，线条流畅且富有韵律感。衣纹线条较为柔和，表现出布料的轻盈感，而水纹线条则较为刚劲有力，表现出水的流动感。\n\n2. 墨色：人物的衣纹主要采用了淡墨勾勒，呈现出一种朦胧的质感，而水纹则采用了较深的墨色，形成了鲜明的对比。这种墨色的运用使得人物和背景在视觉上形成了层次感。\n\n3. 设色：人物的衣纹和水纹在设色上较为单一，主要以墨色为主，没有过多的色彩点缀。这种设色方式使得画面显得简洁而富有意境。\n\n结合具体部位，人物的衣纹在胸部和腹部较为宽松，线条流畅，表现出一种飘逸的感觉。水纹在人物脚下和周围形成了波浪状的图案，增强了画面的动感和层次感。",
+  "error": "",
+  "ts_cst": "2026-11-29 09:00:18"
+}

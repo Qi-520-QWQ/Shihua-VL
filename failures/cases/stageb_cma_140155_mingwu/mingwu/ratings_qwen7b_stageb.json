@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_140155_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言桥梁位于“左下方”且为“石桥”，与参考“左侧中部山腰林木间似带护栏的山间小桥”“具体用材无法确认”直接相悖（位置与材质均为具体错断）；回答中途截断亦属未完成；遗漏桥梁横跨山间小溪、护栏、人物只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答出是桥状构筑物，但位置误称左下方，且擅自推断为石桥，未说明栏杆状横线与间隔短竖线。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "回答未完成被截断，仅识别出是桥梁，位置描述不够准确，且完全遗漏了窄长轮廓、栏杆横线与短竖线等细节特征。"
+  }
+}

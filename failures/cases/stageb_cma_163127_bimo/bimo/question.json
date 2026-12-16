@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_163127_bimo",
+  "artwork_id": "cma_163127",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "人物衣纹与台阶、栏杆的线条在曲直、疏密和墨色深浅上有何异同？请依据画面细节作答，辨认不清之处可写“无法判断”。",
+  "split": "test",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/2004.1.29",
+    "image_url": "https://openaccess-cdn.clevelandart.org/2004.1.29/2004.1.29_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/2004.1.29"
+  },
+  "catalogue_title": "Album of Daoist and Buddhist Themes: Kings of Hells: Leaf 29"
+}

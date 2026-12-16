@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149682_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅笼统提及尾部蓬松、叶片脉络等，未命中多数关键笔触与墨色差异；并将身体说成笔触粗犷、树干说成细密淡雅，且称尾部墨色浓重，均与参考信息不符。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "待评回答将笔触与墨色完全说反（如称动物身体笔触粗犷、尾部浓重、树干笔触细密淡雅等），未命中任何必须事实，且未在细节不清处承认无法判断，存在大量编造事实。"
+  }
+}

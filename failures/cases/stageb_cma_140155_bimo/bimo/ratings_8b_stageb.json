@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_140155_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅泛泛提及山石与树木的浓淡对比和空间感，未命中指定纹理、枝叶短碎笔迹、峰间空隙等关键事实；并编造了树叶淡、山石整体浓及具体部位浓淡分布等不受参考答案支持的描述。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答未结合具体部位进行有效考据，全为泛泛套话，未能命中事实清单中的细节，且部分描述（如称树叶墨色较浅、山石线条粗犷）与事实相悖。"
+  }
+}

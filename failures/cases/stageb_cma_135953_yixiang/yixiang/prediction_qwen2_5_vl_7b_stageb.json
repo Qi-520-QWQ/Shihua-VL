@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_135953_yixiang",
+  "artwork_id": "cma_135953",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "f1b9a11e2368b0449da08a1bd68cf9fd4690e365a8cd18d603b9e92f9dee0df1",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4896,
+  "max_new_tokens": 768,
+  "seconds": 33.4,
+  "peak_mem_gb": 9.57,
+  "answer": "这幅画给人一种宁静和谐的氛围。画面中高耸的山石象征着稳固与力量，而开阔的水面则传达出一种宽广和平静的感觉。岸边的小屋则增添了一丝生活气息，仿佛是人们在此休憩的避风港。具体来说，左上角的山石险峻，但也有几处平缓处，显示出自然界的壮丽与和谐共存。右下角的山石虽然陡峭，但也有几处平缓处，显示出自然界的壮丽与和谐共存。水面波光粼粼，倒映着周围的景色，给人一种宁静的感觉。岸边的小屋错落有致，既有传统建筑的韵味，又有现代生活的气息。整体画面给人一种静谧、悠然自得的感觉。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:16:00"
+}

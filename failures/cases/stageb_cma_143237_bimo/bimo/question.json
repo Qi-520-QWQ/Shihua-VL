@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_143237_bimo",
+  "artwork_id": "cma_143237",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "花瓣与叶片在轮廓、墨色和色彩层次上有何可见特点？请结合具体细节说明其用笔或设色方式，图像不足以辨别的部分可答“无法判断”。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1967.192",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1967.192/1967.192_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1967.192"
+  },
+  "catalogue_title": "Herbaceous Peony"
+}

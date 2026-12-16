@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_40080_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测凭空区分“枝”与“细枝”并断言细枝“墨色介于干和枝之间”，参考只有粗干与细枝两类，无此中间层级与墨色排序，属无据的具体结构断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答到了粗干较重、枝条较细较淡及花朵浅淡细腻，但未指出粗干的浅色间隙和具体部位，也未提及馆方所述技法；将枝与细枝作出墨色层级比较属于参考答案不支持的断言，且未说明花心细节无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "仅答出了干重、枝细、花淡等概括性用笔墨色，未按题目要求指出具体画面部位，且遗漏了粗干浅色间隙、馆方说明及无法判断的细节。"
+  }
+}

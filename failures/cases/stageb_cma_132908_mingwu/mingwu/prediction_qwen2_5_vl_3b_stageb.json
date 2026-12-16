@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_132908_mingwu",
+  "artwork_id": "cma_132908",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "91f75e9ea84d4c52a3fca1b386cc226b34496f7b1fad3b54d1aac8fe395423df",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4968,
+  "max_new_tokens": 768,
+  "seconds": 18.9,
+  "peak_mem_gb": 10.97,
+  "answer": "画面中可辨认出两处人工构筑物：\n\n1. 山坡上的石阶：位于画面的左下角，由多级台阶组成，呈斜向分布。根据其形状和排列方式，可以推测这是通往山顶或山洞的石阶。\n\n2. 山顶的建筑物：位于画面的右上角，是一座小型的方形建筑，屋顶为平顶。根据其形状和位置，可以推测这可能是山顶的观景台或小亭子。\n\n这些人工构筑物的出现，增加了画面的层次感和趣味性，同时也展示了古代人们在自然景观中的智慧和创造力。",
+  "error": "",
+  "ts_cst": "2026-12-02 11:25:07"
+}

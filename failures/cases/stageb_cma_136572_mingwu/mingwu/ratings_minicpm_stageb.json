@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_136572_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答出中央人物身后相套轮廓属于佛教光环，但遗漏头光与杏仁形身光的具体形态、条纹及左右胁侍圆光，也未提及归属判断；关于圆环象征意义及尖顶象征智慧觉悟的说法缺乏参考答案支持。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "遗漏了阿弥陀佛、胁侍菩萨圆光、条纹杏仁形光背、李朝与明初画风考据等绝大部分关键事实，且编造了参考答案不支持的象征意义解读。"
+  }
+}

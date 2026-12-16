@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149617_bimo",
+  "artwork_id": "cma_149617",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c063e9b371bb4c41f05b8f726b809ff7d4dd120cb7c94cda2895c387108acd2d",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 22.4,
+  "peak_mem_gb": 7.22,
+  "answer": "树干、垂叶与前景岩石在用线、墨色浓淡和设色上有明显差异。树干和岩石的用线较为粗犷，墨色浓重，表现出质感和厚重感。树干的线条较为曲折，墨色浓淡变化丰富，表现出树皮的质感。垂叶的线条较为细长，墨色淡雅，表现出轻盈感。前景的岩石用线较为简练，墨色较淡，表现出石头的坚硬和自然的质感。这些差异通过线条的粗细、墨色的浓淡和设色的深浅来表现，增强了画面的层次感和立体感。",
+  "error": "",
+  "ts_cst": "2026-11-23 00:33:15"
+}

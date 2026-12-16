@@ -1,0 +1,40 @@
+{
+  "id": "stageb_cma_167661_yixiang",
+  "answer": "中幅释迦与两侧菩萨位于各幅上部，连同光背、座台或坐骑占据较大的空间，下方人物则较小、位置较低，这种对比可带来仰望主像的庄严感。神众上方与周围的云气把三幅连成一景，可使画面显得缥缈而静穆。结合馆方所述的《法华经》说法场景，也可将上下人物的呼应理解为求道者与佛、菩萨相聚的求法意境。",
+  "required_facts": [
+    "主像位于各幅下方人物的上方。",
+    "主像连同光背、座台或坐骑的视觉体量大于下方人物。",
+    "云气分布在神众上方及周围。",
+    "云气将三幅连成一个场景。",
+    "下方人物是寻求觉悟者。",
+    "馆方说明此景表现释迦讲说《法华经》。"
+  ],
+  "forbidden_claims": [
+    "下方人物位于主像上方。",
+    "下方人物的视觉体量大于连同光背、座台或坐骑的主像。",
+    "神众周围没有云气，云气只位于下方人物脚边。",
+    "三幅是互不关联的场景，云气没有将神众组织成同一场景。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/2009.342",
+      "page": "CMA 馆方页",
+      "quote": "It depicts the historic Buddha Shakyamuni flanked by two attending bodhisattvas, Manjushri (the bodhisattva of wisdom, riding a lion) and Samantabhadra (the bodhisattva of universal virtue, riding an elephant)."
+    },
+    {
+      "url": "https://clevelandart.org/art/2009.342",
+      "page": "CMA 馆方页",
+      "quote": "Below them are others seeking enlightenment: two disciples of the Buddha (Ananada and Kasyapa), two non-Chinese people, a boy with topknots, and a female worshiper."
+    },
+    {
+      "url": "https://clevelandart.org/art/2009.342",
+      "page": "CMA 馆方页",
+      "quote": "The clouds above and around the divine beings form one scene that illustrates Shakyamuni's sermon from the *Lotus Sutra*."
+    }
+  ],
+  "accepted_variants": [
+    "主像在上，下方人物在下，视觉体量的差别可使人产生仰望感，并感到庄严。",
+    "环绕神众的云气使三幅贯通，可营造缥缈、静穆的意境。",
+    "结合《法华经》说法情境，上下人物的呼应可理解为求道者与神众相聚。"
+  ]
+}

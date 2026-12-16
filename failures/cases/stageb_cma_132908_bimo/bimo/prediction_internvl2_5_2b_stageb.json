@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_132908_bimo",
+  "artwork_id": "cma_132908",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "91f75e9ea84d4c52a3fca1b386cc226b34496f7b1fad3b54d1aac8fe395423df",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 11,
+  "max_new_tokens": 768,
+  "seconds": 13.1,
+  "peak_mem_gb": 6.73,
+  "answer": "近处山石的线条较为粗重，笔触明显，墨色浓重，以表现山石的坚硬和厚重感。而远处山峰的线条较为轻盈，笔触细腻，墨色淡雅，表现出山峰的柔和与飘逸。留白部分较多，通过空白与墨色的对比，增强了空间的纵深感，使画面更具层次。\n\n画面依据可见笔迹，近处山石线条粗重，留白较多，远处山峰线条轻盈，留白较少。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:29:32"
+}

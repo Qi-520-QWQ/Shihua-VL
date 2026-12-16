@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137205_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：目检原图：画面为层叠山石、浓密树丛与下方横向建筑，无可辨人物；预测确定断言“人物活动较少，主要集中在建筑附近”，为无据的具体事实编造；宁静隐逸、建筑与自然相融与参考方向一致；遗漏层叠高起、浓密树丛、横向延展、局部遮掩、尺度对照只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "回答提到宁静隐逸氛围且建筑与自然相融，但未明确命中层叠高起山石、浓密树丛、建筑横向延展、局部被树石遮掩等关键事实；还编造了人物活动较少等参考答案不支持的内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答命中了宁静意境与树木繁茂、建筑位于下方等部分内容，但遗漏了建筑横向延展、局部被树石遮掩、山石高大与建筑尺度的雄峻对照等关键事实。"
+  }
+}

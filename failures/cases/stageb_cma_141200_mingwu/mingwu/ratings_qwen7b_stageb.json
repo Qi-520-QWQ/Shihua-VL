@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_141200_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未指出芦苇及“一苇渡江”关联，反而把物象断言为拐杖并编造其位于右脚前方、横跨地面及象征人物身体状况等内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答将足下物象误判为拐杖/手杖，完全未命中芦苇及达摩“一苇渡江”等核心事实，存在严重编造。"
+  }
+}

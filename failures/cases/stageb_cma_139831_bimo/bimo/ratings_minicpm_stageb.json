@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_139831_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "回答泛泛而谈，未命中任何具体必须事实（如近景树干细线、叶丛深密点笔、山石随坡弯转细线、后方小峰简略淡墨、留白间隔等），且编造山石粗重皴法、山石墨色较浓而树木墨色较淡等参考答案不支持的内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答多为套话泛论，且断言‘山石墨色较浓、树木墨色较淡’与参考事实中近景树木深密、后方小峰及周围坡面较淡的特征相反，未命中事实清单的核心考据点。"
+  }
+}

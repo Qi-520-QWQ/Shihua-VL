@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_138688_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "将书写桌案误认作香炉，并编造焚香祭拜或静修用途；未命中桌案及其书写用品等关键事实。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "将书案误判为香炉，未命中绝大多数事实清单内容，且存在编造事实。"
+  }
+}

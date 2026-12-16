@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137205_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到建筑延展在山石和树丛之间及隐逸宁静，但未明确指出山石层叠高起、树丛浓密、建筑在画面下方横向延展且被遮掩，也未提及尺度对照；关于水流及其象征意义缺乏参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "回答仅命中了宁静隐逸意境和建筑延展在树石间等少部分内容，遗漏了山石高起、树石遮掩、尺度对比雄峻等关键画面细节，并虚构了画面中水流的自然流动。"
+  }
+}

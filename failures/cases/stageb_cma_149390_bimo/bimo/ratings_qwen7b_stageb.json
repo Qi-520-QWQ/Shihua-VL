@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149390_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "只提到题字与人物间有留白，但漏掉上下位置、留白的疏朗与上下呼应，也未说明线条粗细差异、具体转折特征及面部细小转折无法判断；称衣褶与面部线条粗细基本一致，与参考答案相悖，并补充了留白突出人物、避免背景分散注意力等无依据效果。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "误称衣褶与面部线条粗细基本一致，遗漏笔速、粗细对比、墨色深浅差异及上下呼应等关键事实，且未按要求对无法辨明部分声明无法判断。"
+  }
+}

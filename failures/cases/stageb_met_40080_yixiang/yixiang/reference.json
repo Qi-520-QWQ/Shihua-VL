@@ -1,0 +1,40 @@
+{
+  "id": "stageb_met_40080_yixiang",
+  "answer": "粗枝从画面上部曲折向下延伸，细枝向两侧舒展，花朵沿细枝疏密相间、局部成簇。枝间与右侧保留较大片空白，可以使人感到清疏、静寂，却又因花朵的绽放而含有生机。柔细的花朵与粗糙有力的枝干相衬，也可联想到逆境中的纯洁与坚忍；这一解读与馆方对梅花意象的说明相合，但并非唯一解释。",
+  "required_facts": [
+    "主要枝干由画面上部曲折向下延伸。",
+    "细枝向两侧伸展。",
+    "花朵沿细枝疏密相间。",
+    "部分花朵聚成小簇。",
+    "枝条之间留有空白。",
+    "画面右侧有较大片空白。",
+    "柔细的花朵与粗糙的枝干形成对照。",
+    "馆方将枯冬景中绽放的梅花意象与逆境中的纯洁联系起来。",
+    "馆方将枯冬景中绽放的梅花意象与逆境中的坚忍联系起来。"
+  ],
+  "forbidden_claims": [
+    "主枝笔直横贯画面，没有曲折向下的走势。",
+    "花朵密集铺满全幅，花枝周围没有空白。",
+    "画面空白处画出了断桥桥身和桥上的积雪。",
+    "馆方将梅花解释为逆境中怯弱与屈服的象征。",
+    "枝条与空白只能表达死亡和绝望，不容许其他合理解读。"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/40080",
+      "page": "Met 馆方页",
+      "quote": "In this painting, Wang Main brought into balance the expressive and representational elements of his subject, for in depicting silken blossoms and rough branches, he employed both the delicately descriptive techniques of his academic predecessors and the bold calligraphic brushwork of his literati contemporaries."
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/40080",
+      "page": "Met 馆方页",
+      "quote": "By Wang Mian's time, under the impact of the barbarian Mongol rule, the image of the flowering plum blossoming in the withered winter landscape, had become a powerful symbol of purity and endurance in adversity."
+    }
+  ],
+  "accepted_variants": [
+    "粗枝蜿蜒下伸，细梢向左右展开。",
+    "花朵并非均匀铺排，而是沿细枝疏密错落，间有小簇。",
+    "枝间和右侧的留白可使画面显得疏朗安静，开放的花朵又带来生机。",
+    "细柔梅花与粗糙枝干相映，可结合馆方说明理解为逆境中的纯洁与坚忍，但不必限定为这一种寓意。"
+  ]
+}

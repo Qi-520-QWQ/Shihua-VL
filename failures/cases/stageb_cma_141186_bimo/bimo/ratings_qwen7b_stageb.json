@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_141186_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测将枝干一概说成“墨色较浓”、叶簇一概“墨色较淡”，与参考“枝干淡灰墨面间深纹理、叶簇密处色深疏处轻透”的浓淡分布方向相反，属具体事实误断；另“占据画面中心”为无据的位置断言；遗漏曲折、针状放射、留白疏密与开合升降只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "只笼统提到枝干粗、叶簇细和墨色对比，未命中枝干曲折、深纹理与淡墨面相间、针状放射排列、留白疏密及横卷开合升降等关键事实；还编造了‘占据画面中心’‘次要层次’等参考答案不支持的内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "仅命中了枝干较粗、叶簇较细的线条粗细对比，遗漏了枝干曲折、淡灰墨面、针状放射排列、叶簇密集处色深、留白及开合升降节奏等大部分核心事实。"
+  }
+}

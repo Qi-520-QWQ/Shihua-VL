@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_142641_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测将细小点景说成“小径、石块”，与参考“下部人物细小点景”直接相悖，点景物象身份错误；其余山体大幅、林木密集、宁静幽深与参考相合，遗漏人物尺度反差、近景粗大树干与交错枝条只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答提到山体占大部分、林木密集、点景细小并谈雄伟与幽深，但未明确命中'人物仅在画面下部作点景''人物尺度远小于山体''近景粗大树干与枝条交错'等关键事实，且将细小点景说成小径、石块，偏离参考答案中的人物点景，含编造内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答未识别出画面下部的细小点景实为人物，漏掉了人物与山体的尺度反差，且缺乏近景粗大树干和交错枝条等具体细节。"
+  }
+}

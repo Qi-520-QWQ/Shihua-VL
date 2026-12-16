@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149125_mingwu",
+  "artwork_id": "cma_149125",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "5e9892102c6cf19e441ffbfce09d9c031e79b248ec679965a76321ab07652472",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 9,
+  "max_new_tokens": 768,
+  "seconds": 61.2,
+  "peak_mem_gb": 11.68,
+  "answer": "这幅画中体量最大的动物是鱼，位于画面中央偏左的位置。鱼的形态细节包括：\n\n1. 鱼体呈流线型，鳞片清晰可见。\n2. 鱼鳍展开，尾鳍呈扇形。\n3. 鱼的眼睛较大，有光泽。\n\n周围物象包括：\n\n1. 左上角有几片叶子。\n2. 右上角有一堆石块。\n3. 画面下方有几条较小的鱼和植物。\n\n这种组合可能联系到“鱼藻图”这一传统绘画题材，通常表现鱼在水中游动，周围有水草、石块等元素，象征吉祥和丰收。",
+  "error": "",
+  "ts_cst": "2026-11-22 16:16:37"
+}

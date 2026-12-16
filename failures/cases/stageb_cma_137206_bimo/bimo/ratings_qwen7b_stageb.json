@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137206_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言“画面右下角的红色印章”，为参考全然未言明的具体物象与位置断言，属无据的具体归属；“笔触细腻、松散”为宽泛印象词不计；遗漏纵向线条、短横笔触、细斜线、峰顶深短笔、偏右远峰淡青灰、留白云雾过渡只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "概括提到近处墨色浓、远山淡及留白形成层次，但遗漏多项具体笔触、青灰色和留白过渡信息；“笔触细腻、松散”“右下角红色印章”均无参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "仅概括提到了近崖墨重、远山墨淡及留白拉开层次，缺失纵向线条、短横笔触、细斜线、峰顶深短笔、偏右远峰青灰色等大量关键事实细节。"
+  }
+}

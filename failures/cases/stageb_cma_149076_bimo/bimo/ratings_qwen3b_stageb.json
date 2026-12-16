@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149076_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提及树丛浓墨、动物轮廓较淡及浅淡区域增强开阔感，但遗漏点簇短笔、牛体与头角墨色差异及岸线弯曲、点划和带状灰墨；关于树干枝叶细节、岸线光影以及分割引导视线等说法缺乏参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "遗漏了树丛点簇短笔触、水牛头角浓墨、岸线弯曲细短点划及带状灰墨铺染等多项核心事实，且臆测了“人物”、“淡彩”与“光影效果”。"
+  }
+}

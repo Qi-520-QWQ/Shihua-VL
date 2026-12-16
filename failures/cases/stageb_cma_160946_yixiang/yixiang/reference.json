@@ -1,0 +1,48 @@
+{
+  "id": "stageb_cma_160946_yixiang",
+  "answer": "树干曲折、枝条向空处伸展，配合大片疏空，可让人感到景物开阔而清寂，形成悠缓的田园气息。左幅两牛低头相斗，厚重的身体使静景中透出强劲动势；右幅水牛共同涉溪，则可读出较为舒缓的前行节奏。也可以着重看两幅中动与静的对照，将其理解为宁静环境中蕴含自然力量，而不只是纯然安闲。",
+  "required_facts": [
+    "画中树干曲折。",
+    "树枝向空处伸展。",
+    "画面有大片疏空。",
+    "左幅两牛低头相斗。",
+    "右幅水牛共同涉溪。",
+    "馆方描述强调牛体庞大。",
+    "馆方描述强调水牛的强大力量。",
+    "馆方描述将牧牛环境称为田园景观。"
+  ],
+  "forbidden_claims": [
+    "左幅牛群在涉水，右幅两牛正在相斗。",
+    "两幅的牛都静卧休息，没有运动姿态。",
+    "浓密的树叶填满两幅背景，画面没有大片疏空。",
+    "疏空与树枝必然象征死亡，画面只能读出绝望。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1999.216",
+      "page": "CMA 馆方页",
+      "quote": "Herdboys tend their buffalo in a bucolic landscape by a winding stream."
+    },
+    {
+      "url": "https://clevelandart.org/art/1999.216",
+      "page": "CMA 馆方页",
+      "quote": "Guo Min emphasizes the massive forms and mighty power of the animals, transforming them into forces of nature."
+    },
+    {
+      "url": "https://clevelandart.org/art/1999.216",
+      "page": "CMA 馆方页",
+      "quote": "The bulls are engaging in fighting, Cautiously, each seeks to overcome the other."
+    },
+    {
+      "url": "https://clevelandart.org/art/1999.216",
+      "page": "CMA 馆方页",
+      "quote": "Together, they wade through the middle of the stream, Mindless of perils in the journey."
+    }
+  ],
+  "accepted_variants": [
+    "伸展的枝条与大片疏空相衬，可读出疏朗、清静的田园气息。",
+    "左幅相斗水牛的厚重体形，使清寂的景物中显出力量与动势。",
+    "右幅牛群共涉溪流，可感到较为舒缓的行进节奏。",
+    "既可体会田园的宁静，也可将两幅理解为自然力量与静景相互映衬的“静中有动”。"
+  ]
+}

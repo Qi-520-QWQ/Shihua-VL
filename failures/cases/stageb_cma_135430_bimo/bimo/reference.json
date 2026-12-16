@@ -1,0 +1,56 @@
+{
+  "id": "stageb_cma_135430_bimo",
+  "answer": "左幅虎的额部和前景卷尾可见较深的条纹线，体面相对浅淡，躯干部分外缘与暗背景相融；虎周围背景的具体用线较难辨清。右幅龙首相对明亮，从较深的墨色中显出，蜿蜒躯体的部分边缘隐入云雾。龙幅下部波涛可见弧形线条，云雾则呈大片深浅墨色，边缘较虚。绢色已随时间变暗，更细微的笔触与墨色层次凭此图无法判断。",
+  "required_facts": [
+    "虎额部可见深色条纹。",
+    "虎前景卷尾可见深色条纹。",
+    "虎的体面比条纹浅淡。",
+    "虎躯干的部分外缘与暗背景相融。",
+    "龙首比周围暗部明亮。",
+    "龙躯体的部分边缘隐入云雾。",
+    "龙幅下部波涛可见弧形线条。",
+    "龙幅云雾有墨色深浅变化。",
+    "龙幅云雾的部分边缘较模糊。",
+    "绢色已随时间变暗。"
+  ],
+  "forbidden_claims": [
+    "虎的条纹比身体底色更浅。",
+    "虎身的外轮廓处处清晰坚实，与背景完全分开。",
+    "龙首比周围暗部更黑。",
+    "龙幅下部的波涛完全以笔直线条描绘。",
+    "龙幅云雾的边缘处处清晰锐利。",
+    "绢地从未变暗，现状完整保持了原来的明亮色调。",
+    "虎的鼻和舌原本没有红色。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1958.427",
+      "page": "CMA 馆方页",
+      "quote": "The tiger bends its head to lick its paw while its tail curls in the foreground."
+    },
+    {
+      "url": "https://clevelandart.org/art/1958.427",
+      "page": "CMA 馆方页",
+      "quote": "The dragon occupies a tiered background of waves and mist."
+    },
+    {
+      "url": "https://clevelandart.org/art/1958.427",
+      "page": "CMA 馆方页",
+      "quote": "Its luminous head emerges from the darker passages, and its narrow twisting body is serpent-like."
+    },
+    {
+      "url": "https://clevelandart.org/art/1958.427",
+      "page": "CMA 馆方页",
+      "quote": "The silk has darkened over the centuries, and the slight reddish shading in the tiger's tongue and nose has faded."
+    }
+  ],
+  "accepted_variants": [
+    "虎额部和卷尾的条纹较深，身体底色相对较淡。",
+    "虎身的一些外轮廓与背景混融，边线不鲜明。",
+    "虎周围背景的细部用线看不清。",
+    "龙头较亮，与周围较深的墨色形成明暗对照。",
+    "龙身部分轮廓在云雾中若隐若现。",
+    "龙幅下方水波以曲线表现，云雾墨色有深浅变化而边界较虚。",
+    "绢地已经变暗，现图不足以辨明更细微的笔墨。"
+  ]
+}

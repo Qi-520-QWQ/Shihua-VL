@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137208_mingwu",
+  "artwork_id": "cma_137208",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "db970ea3b626ef59ee7a2218ed59deb5a7b4ed87be750b1f25ae409d4d00c366",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4988,
+  "max_new_tokens": 768,
+  "seconds": 14.9,
+  "peak_mem_gb": 11.0,
+  "answer": "画中的小型建筑是亭子，位于画面的右下角。从屋顶来看，它有四个斜坡，这是典型的四面坡屋顶。支撑结构由两根粗壮的柱子组成，顶部有一个小平台，可能是供人休息或观景的地方。这种建筑形式常见于中国古代园林和寺庙中，具有传统建筑的特征。",
+  "error": "",
+  "ts_cst": "2026-12-02 11:38:17"
+}

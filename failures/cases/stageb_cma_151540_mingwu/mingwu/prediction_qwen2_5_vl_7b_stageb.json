@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_151540_mingwu",
+  "artwork_id": "cma_151540",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "70dc9620f21acdc6397e657910bc82dc66bbf7f3af03645e1b7ddb9be4f4ba3f",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5040,
+  "max_new_tokens": 768,
+  "seconds": 22.4,
+  "peak_mem_gb": 9.79,
+  "answer": "画中与坐者手部动作相关的长条形器物是琴，位于画面左侧。根据其形制和人物的姿态，可以推测这是琴的琴桌，通常用于放置琴以供弹奏。",
+  "error": "",
+  "ts_cst": "2026-12-01 13:42:03"
+}

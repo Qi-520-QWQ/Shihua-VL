@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_149612_mingwu",
+  "artwork_id": "cma_149612",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "12e3230b7c500da04633c7177477be6d16bdd39971fd7fc4c746944700bd2d4d",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 10,
+  "max_new_tokens": 768,
+  "seconds": 11.9,
+  "peak_mem_gb": 6.53,
+  "answer": "画中体量最大、轮廓凹凸且表面有纵向沟槽的物象是位于画面中央的岩石。\n\n根据其外形，岩石可联系到中国传统观赏或造景中的“石景”或“山水画中的岩石”。这类造型常用于营造自然景观，与诗画传统中的“诗意山水”相呼应，表现自然景观的雄伟壮丽或深邃意境。",
+  "error": "",
+  "ts_cst": "2026-11-19 10:15:53"
+}

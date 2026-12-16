@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149390_bimo",
+  "artwork_id": "cma_149390",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "6afe2a205f3673654d9bfba76a32625039839b6a48fd8f9231f8dfa76fca5944",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 11,
+  "max_new_tokens": 768,
+  "seconds": 48.4,
+  "peak_mem_gb": 12.76,
+  "answer": "这幅中国古画中的衣褶线条较为纤细，转折柔和，墨色均匀，表现出一种轻盈流畅的感觉。面部线条则相对粗重，转折明显，墨色较浓，突显出面部的立体感和神态。\n\n题字与人物之间的留白较大，使得画面显得更加空灵和简洁，增强了视觉上的对比和层次感。这种留白处理不仅突出了人物形象，还为整体构图增添了一种宁静和深远的氛围。",
+  "error": "",
+  "ts_cst": "2026-11-22 16:22:00"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_173756_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "命中羽毛细腻、树干山石线条较粗犷及大致棕色调等部分信息，但未指出叠列弧形羽缘、尾羽顺羽向细线、翼与羽缘及胸腹的明暗关系，也未说明颜料和皴法无法确认；“墨色相对单一、主要以深墨为主”“设色丰富”等说法无参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答多为泛泛而谈的模板套话，未结合下方鹰羽缘、尾羽、右侧树干等具体部位作答，遗漏了绝大部分必须事实，且未能恰当指出颜料与皴法无法判断，存在编造色彩描述。"
+  }
+}

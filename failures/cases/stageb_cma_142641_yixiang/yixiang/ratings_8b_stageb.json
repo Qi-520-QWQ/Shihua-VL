@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_142641_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：目检原图：画面仅有层叠山体、密林与下部细小点景人物，无任何建筑；预测确定断言点景含“建筑”，为无据的具体事实编造；“前景密、背景疏”与参考中下部林木密集大体相合，不另计；遗漏人物下部位置、尺度反差、近景粗大树干与交错枝条只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答只笼统提到山体占大部分空间和点景渺小，未明确命中人物位于下部、尺度远小于山体、林木密集于中下部、近景粗大树干与枝条交错等关键事实，且编造了前景树木密集、背景树木稀疏及建筑点景等参考答案不支持的内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答多为宽泛套话，仅提及层叠山体占大部分、点景人物渺小等部分要素，缺失人物位于画面下部、近景粗大树干与交错枝条等关键位置与细节描述。"
+  }
+}

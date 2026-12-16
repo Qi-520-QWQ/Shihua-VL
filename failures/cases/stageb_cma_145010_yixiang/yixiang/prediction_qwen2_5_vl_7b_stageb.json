@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_145010_yixiang",
+  "artwork_id": "cma_145010",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "21897a7d2eb8450a07cee831d113cf4112324f9e30c65b4513ceeeaea3f3efd7",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4876,
+  "max_new_tokens": 768,
+  "seconds": 29.8,
+  "peak_mem_gb": 9.55,
+  "answer": "这幅画中的人物神情严肃，目光直视前方，似乎在思考或等待着什么。他的姿态是站立的，身体微微前倾，给人一种沉思的感觉。周围的空间较为简约，背景是淡雅的灰色，没有过多的装饰，使得整个画面显得宁静而空灵。\n\n这种氛围营造了一种静谧、深邃的感觉，仿佛人物置身于一个远离尘嚣的世界，与外界隔绝开来。画面中的文字“入山太枯瘦”、“云上带霜寒”等诗句进一步强化了这种孤寂、清冷的意境。整体来看，这幅画可能意在表现一种超脱世俗、追求精神境界的主题。",
+  "error": "",
+  "ts_cst": "2026-11-30 22:36:27"
+}

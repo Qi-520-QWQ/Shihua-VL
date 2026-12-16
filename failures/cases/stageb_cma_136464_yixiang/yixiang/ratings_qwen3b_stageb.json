@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_136464_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答只提到安宁氛围和留白等部分内容，却编造人物手持鸟、右侧有猪及天空地面留白，且遗漏关键位置、牛犊朝向、旋毛和水牛寓意等事实。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答将牛犊严重误认为猪，并编造了手中拿鸟等情节，遗漏了水牛旋毛、隐喻考据等绝大部分核心事实。"
+  }
+}

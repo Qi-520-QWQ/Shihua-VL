@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_149414_mingwu",
+  "artwork_id": "cma_149414",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "请选出画面中一处可辨认的建筑，说明它是什么、位于何处，并根据屋顶、支撑或围合等可见细节，指出其可能对应的建筑形制或造园传统。",
+  "split": "test",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1978.67",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_web.jpg",
+    "accessed_at": "2026-11-16",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1978.67"
+  },
+  "catalogue_title": "Garden for Solitary Enjoyment"
+}

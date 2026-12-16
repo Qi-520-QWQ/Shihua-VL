@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_148852_mingwu",
+  "artwork_id": "cma_148852",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "6baa940af8a52c8d46bf1468079b8bbb796339678362d560c4c9c9629b9cc92c",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4928,
+  "max_new_tokens": 768,
+  "seconds": 33.2,
+  "peak_mem_gb": 10.03,
+  "answer": "画中与人物相联系的圆形轮廓是光环，位于画面中央上方。它可能指向佛教图像的传统，因为佛教徒通常会佩戴光环以示神圣性。这个圆形轮廓在画面中的位置居中，且与人物紧密相连，进一步强化了这种关联。此外，光环的形状和大小也符合佛教艺术中常见的表现方式。",
+  "error": "",
+  "ts_cst": "2026-12-10 10:54:16"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_147927_mingwu",
+  "artwork_id": "cma_147927",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "人物手持的长杆状物件是什么，位于画面何处？请结合其端部、杆身及握持方式等可见细节，说明它指向何种传统或器物形制。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1974.29",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1974.29/1974.29_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1974.29"
+  },
+  "catalogue_title": "Portrait of Priest Dazhi (1048–1116), Master of Law"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_36015_yixiang",
+  "artwork_id": "met_36015",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "365296b2fc4fd3b5e4372e0765eee4fff82448b44529ca060366027aeee6f3fd",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 17.3,
+  "peak_mem_gb": 6.96,
+  "answer": "这幅画中的鸟姿态优雅，似乎在飞翔或刚刚降落，与周围的留白形成鲜明对比。鸟与树枝相连的物件可能象征着自由与束缚的对比，或者自然与人类干预的互动。周围的留白营造出宁静和空灵的氛围，可能暗示着对自然美的欣赏或对自由的渴望。这种解读是合理的，因为中国画常常通过留白来传达情感和哲学思想，强调自然的宁静与和谐。",
+  "error": "",
+  "ts_cst": "2026-11-29 09:34:55"
+}

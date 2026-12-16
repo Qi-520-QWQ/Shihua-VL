@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_36453_bimo",
+  "artwork_id": "met_36453",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "a1f1a62e893e4e30eb88192e9c8d5eb2fd6116234a4ca31dc941416e71a38ebd",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5060,
+  "max_new_tokens": 768,
+  "seconds": 22.4,
+  "peak_mem_gb": 11.11,
+  "answer": "远处山崖与近处树石的线条、墨色及疏密安排有以下差异：\n\n1. 远处山崖的线条较为粗犷，墨色较深，显得厚重而坚实。而近处树石的线条则更为细腻，墨色较浅，显得轻盈而柔和。\n2. 远处山崖的墨色分布较为均匀，给人一种稳定的感觉。而近处树石的墨色分布则较为集中，给人一种动感和活力。\n3. 远处山崖的线条和墨色在画面中占据较大的面积，给人一种深远的感觉。而近处树石的线条和墨色在画面中占据较小的面积，给人一种紧凑的感觉。\n\n这些差异使得画面具有层次感和立体感，增强了画面的表现力和感染力。",
+  "error": "",
+  "ts_cst": "2026-12-01 22:17:58"
+}

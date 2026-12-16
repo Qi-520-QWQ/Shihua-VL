@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_136572_mingwu",
+  "artwork_id": "cma_136572",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "2db0a6fc4aaefab99619e82e4550332c00ce0ceda05d29def72ff27c46c877f3",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 21.1,
+  "peak_mem_gb": 7.04,
+  "answer": "这幅画中，人物身后相套的圆形与尖顶形轮廓位于画面中央人物的上方，形成了一个光环。这种光环在佛教造像中非常常见，通常用来表示神圣或超凡的气质。圆形的光环象征着光明和无边无际，而尖顶形的轮廓则可能象征着佛教中的智慧和觉悟。这种组合在佛教艺术中具有重要的象征意义，指向了佛教造像的传统和形制，尤其是在东亚地区，如中国的佛教艺术中，这种表现手法被广泛使用。",
+  "error": "",
+  "ts_cst": "2026-11-27 04:54:38"
+}

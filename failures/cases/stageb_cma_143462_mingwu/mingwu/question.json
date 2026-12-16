@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_143462_mingwu",
+  "artwork_id": "cma_143462",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画面中花瓣外卷、花蕊细长的花卉可能是什么？请指出其位置与辨认依据，并说明枝叶的呈现方式与何种传统花卉画形制相近。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1967.36",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1967.36/1967.36_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1967.36"
+  },
+  "catalogue_title": "Ink Flowers"
+}

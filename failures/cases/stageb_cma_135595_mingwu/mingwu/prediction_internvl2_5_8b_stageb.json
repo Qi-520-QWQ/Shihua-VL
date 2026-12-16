@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_135595_mingwu",
+  "artwork_id": "cma_135595",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "0ad247c6661b819e67c9c070dfc5f00a7db418a9ec12100410ef8c5cee0aed12",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 13,
+  "max_new_tokens": 768,
+  "seconds": 36.9,
+  "peak_mem_gb": 13.98,
+  "answer": "这幅画中的衣饰细节包括人物所穿的宽袖长袍，这种服饰常见于中国古代的文人或官员。衣袖宽大，衣摆较长，显示出一种典雅和庄重的风格。这种服饰传统上与唐代或宋代的官服相似，通常用于表现身份和地位。\n\n位于画面左侧的一位人物，穿着这种宽袖长袍，衣袖宽大，衣摆较长，显示出一种典雅和庄重的风格。这种服饰传统上与唐代或宋代的官服相似，通常用于表现身份和地位。\n\n不确定性说明：由于图像的分辨率和清晰度有限，无法完全确定所有细节，但通过衣袖和衣摆的宽大特征，可以推测其与古代官服的关联。",
+  "error": "",
+  "ts_cst": "2026-11-21 09:28:02"
+}

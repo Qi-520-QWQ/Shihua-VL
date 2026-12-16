@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137204_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅提到斜坡屋顶和开口，未说明画面下部偏左、松树旁及临水位置，也漏掉檐口外伸、格状窗线和形制不确定性；“山间溪流”“竹林”“江南乡村风格”等均无参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "遗漏了画面方位、水阁/水榭定性及无法确证屋顶制式等核心事实，并将松树编造为竹林。"
+  }
+}

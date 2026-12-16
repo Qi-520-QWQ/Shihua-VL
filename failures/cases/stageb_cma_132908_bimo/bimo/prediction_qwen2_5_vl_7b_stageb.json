@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_132908_bimo",
+  "artwork_id": "cma_132908",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "91f75e9ea84d4c52a3fca1b386cc226b34496f7b1fad3b54d1aac8fe395423df",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4968,
+  "max_new_tokens": 768,
+  "seconds": 25.4,
+  "peak_mem_gb": 9.68,
+  "answer": "近处山石的线条更为粗重，墨色较浓，表现出厚重感。远处山峰的线条较为细长，墨色较淡，显得轻盈。留白在画面中起到了分隔不同层次的作用，使得近处的山石更加突出，而远处的山峰则显得更加虚幻。这种留白处理使得画面的空间层次更加分明。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:12:35"
+}

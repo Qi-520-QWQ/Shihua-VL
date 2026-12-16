@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_49448_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称画幅外轮廓“呈半圆形”，与参考“上缘外凸大弧、下缘内凹小弧”的折扇轮廓不符，属具体形制错述。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "指出扇面画形式，但遗漏册页装裱、上下缘弧形及朝扇心汇聚的放射状折痕；“半圆形”不受参考答案支持。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "仅泛指扇形画幅和扇面画，遗漏了折扇扇面特异性、装裱为册页、上下缘弧度形态以及放射状折痕等大部分核心考据事实。"
+  }
+}

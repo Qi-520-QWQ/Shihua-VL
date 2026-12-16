@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_148852_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称头光位于右下方，与参考“画心中部偏右、罗汉头部后方”不符，属具体位置错述。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "指出圆形轮廓可能是光环，但错置为画面右下方、坐着的老者头部上方，未说明细线近圆形及罗汉头光传统；“通常用于表示神圣或神性”等概括缺乏参考答案支持。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "仅辨识出可能是光环及人物头部附近，但位置描述不准（右下方/头部上方而非中部偏右/后方），且未提及细线勾勒、罗汉身份与佛教罗汉图像传统，推诿未能明确传统。"
+  }
+}

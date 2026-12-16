@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_163132_mingwu",
+  "artwork_id": "cma_163132",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "086c5d8cf0ef35c7374fa201df7f9030df28405a36e0a30ce0c8c224956d03a7",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 10,
+  "max_new_tokens": 768,
+  "seconds": 38.7,
+  "peak_mem_gb": 12.18,
+  "answer": "这幅画中的横向伸出部分的冠帽位于画面右侧，靠近中央人物的位置。这种冠帽外形宽大，有明显的横向延伸部分，与古代的“方山冠”形制相似。方山冠是古代中国的一种冠服，通常用于皇帝或高官，其特点是顶部平坦，四周有明显的檐角，象征着权威和尊贵。",
+  "error": "",
+  "ts_cst": "2026-11-24 00:07:05"
+}

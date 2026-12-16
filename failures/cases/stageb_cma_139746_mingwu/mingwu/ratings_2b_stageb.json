@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_139746_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "正确辨认出竹子及其位于画面右侧，但位置依据误称右侧有竖幅题字，且未说明竹与石、兰相配及相关题材和寓意。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅识别出是竹子及大体位于右侧，遗漏了绝大部分必须事实（形态依据、兰草配置、馆方德性象征等），且虚构了以“右侧竖幅题字”作为辨认依据。"
+  }
+}

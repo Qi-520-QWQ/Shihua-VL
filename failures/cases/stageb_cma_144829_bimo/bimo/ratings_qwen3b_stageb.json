@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_144829_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提及山石墨色深浅、立体感及远近浓淡差异，但将山石说成粗犷笔触，并编造淡黄色点缀、树木繁茂及树木颜色等细节，且遗漏细线勾勒、点状树冠笔触和远树较小概括等关键事实。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "命中部分关于墨色浓淡与远淡近浓层次的事实，但误将山石笔触描述为粗犷，遗漏树冠点状笔触、枝干赭褐色等细节，并编造了淡黄色等未提及的色彩。"
+  }
+}

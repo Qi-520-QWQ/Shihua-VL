@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_147934_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答仅笼统提及红色和绿色设色，未命中面部/手部细线、成组弧曲褶线等具体事实，且编造了'写意风格''背景深褐色''色彩鲜艳对比'等参考答案不支持的内容，也未承认细部笔墨无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅命中了红绿设色，完全遗漏面部、手部细线及中央人物具体衣褶形态等必须事实，且编造了深褐色背景及笔墨粗细变化，未对无法辨认的细节恰当拒答。"
+  }
+}

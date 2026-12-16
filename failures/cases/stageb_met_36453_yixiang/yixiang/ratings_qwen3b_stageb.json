@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36453_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到层叠山石、留白及宁静意境，但未说明棱角、虬曲松树、蜿蜒溪流与云雾联想；题诗引文和“松柏不青”“象征坚韧”等内容不受参考答案支持，且题诗实际表达对门前松石宁静的欣悦。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "命中了山石层叠与山石间留白等部分事实，但遗漏了棱角分明、虬曲松树沿曲溪布列等细节，且编造了不存在的题诗内容与意涵。"
+  }
+}

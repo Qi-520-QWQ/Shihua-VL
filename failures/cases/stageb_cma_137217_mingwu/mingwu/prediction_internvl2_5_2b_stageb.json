@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_137217_mingwu",
+  "artwork_id": "cma_137217",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "dfd7889adca1c5616a191af690ad9af0a70cab0d7a2921b689a1164033bd6c7f",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 9,
+  "max_new_tokens": 768,
+  "seconds": 9.8,
+  "peak_mem_gb": 6.34,
+  "answer": "画中承载主像的动物是象，位于画面下方。象的形貌细节包括其独特的鼻子和耳朵，装饰细节包括其装饰华丽的身体和头饰。它可能指向佛教图像传统中的坐骑，因为象在佛教艺术中经常作为神灵的坐骑。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:40:35"
+}

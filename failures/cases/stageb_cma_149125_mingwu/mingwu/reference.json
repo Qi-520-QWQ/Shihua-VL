@@ -1,0 +1,57 @@
+{
+  "id": "stageb_cma_149125_mingwu",
+  "answer": "画中体量最大的是一条鲤鱼，位于画面中上部并延向右侧，头朝左，身体向右下弯曲。它有圆眼、张开的口、重叠的鳞纹，以及展开的鱼鳍和宽大的尾鳍。大鲤与周围小鱼、水草及几何状叶丛的组合，可联系花鸟画中的鱼藻（藻鱼）题材，其中叶丛据馆方判断可能是菱角。结合大鲤的弯身姿态与群鱼，可联想到“鲤跃龙门”、寓意科举登第的解读；馆方也提出另一说，认为大鲤并非跃起，而是在引导幼鱼拜天。",
+  "required_facts": [
+    "画中体量最大的动物是鲤鱼。",
+    "大鲤鱼位于画面中上部并延向右侧。",
+    "大鲤鱼的头朝左。",
+    "大鲤鱼的身体向右下弯曲。",
+    "大鲤鱼有圆形的眼。",
+    "大鲤鱼的口呈张开状。",
+    "大鲤鱼身上可见重叠的鳞纹。",
+    "大鲤鱼的鱼鳍展开。",
+    "大鲤鱼的尾鳍宽大。",
+    "大鲤鱼周围有多条较小的鱼。",
+    "画面中可见水草。",
+    "馆方认为几何状叶丛可能是菱角。",
+    "大鲤、群鱼与水生植物的组合可联系花鸟画中的鱼藻题材。",
+    "馆方提出此鲤可联系“鲤跃龙门”的解读。",
+    "“鲤跃龙门”的解读可寓意科举登第。",
+    "馆方另一解读认为大鲤并非跃起。",
+    "馆方另一解读认为大鲤正在引导幼鱼拜天。"
+  ],
+  "forbidden_claims": [
+    "画中体量最大的动物是鲶鱼。",
+    "最大的鲤鱼位于画面左下角。",
+    "大鲤鱼的头朝右。",
+    "大鲤鱼体表没有鳞纹。",
+    "画中只有一条鱼，周围没有小鱼或水草。",
+    "馆方已确定几何状叶丛就是菱角。",
+    "此画只能解释为鲤跃龙门，不存在大鲤引导幼鱼拜天的解读。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1977.55",
+      "page": "CMA 馆方页",
+      "quote": "The clusters of geometric leaves painted with mineral pigments are likely water caltrap."
+    },
+    {
+      "url": "https://clevelandart.org/art/1977.55",
+      "page": "CMA 馆方页",
+      "quote": "Here, the leaping carp can be associated with 'a carp jumping the dragon gate,' which according to mythology transforms into a dragon, emblematic of a scholar's success in passing the civil service examinations."
+    },
+    {
+      "url": "https://clevelandart.org/art/1977.55",
+      "page": "CMA 馆方页",
+      "quote": "Another reading suggests that this carp is not leaping but guiding his offspring in worshipping heaven."
+    }
+  ],
+  "accepted_variants": [
+    "最大的是一尾大鲤鱼，横占画面中部偏上至右侧，鱼头向左，身躯向右下弯转。",
+    "可见圆眼、张口、层叠鳞片、展开的鱼鳍和宽尾。",
+    "大鱼、群鱼和水草组成鱼藻图或藻鱼图题材，属于花鸟画中的鱼类表现。",
+    "几何形叶丛据馆方判断可能为菱角，并非确定认定。",
+    "一种读法将此鲤联系到“鲤跃龙门”，以喻科举登第。",
+    "另一种读法认为大鲤不是在跃起，而是在领幼鱼拜天。"
+  ]
+}

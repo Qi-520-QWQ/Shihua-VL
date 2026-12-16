@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_148852_yixiang",
+  "artwork_id": "cma_148852",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "6baa940af8a52c8d46bf1468079b8bbb796339678362d560c4c9c9629b9cc92c",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4928,
+  "max_new_tokens": 768,
+  "seconds": 37.8,
+  "peak_mem_gb": 9.62,
+  "answer": "这幅画中，端坐者与左侧人物的姿态显示出一种庄重而肃穆的氛围。端坐者的姿态显得稳重且威严，似乎在进行某种仪式或教导。左侧的人物则显得恭敬，可能是在聆听或接受指示。两人之间的距离和姿态暗示了一种师徒或尊卑的关系。\n\n画面中的空间布局也传达出一种静谧而神圣的感觉。背景中的建筑装饰华丽，色彩鲜艳，但整体色调偏暗，给人一种庄重的感觉。画面下方的卷轴装饰图案复杂而精致，进一步增强了了画面的庄重感。\n\n从不同的角度解读，这幅画可能描绘的是一个宗教仪式场景，端坐者可能是神灵或高僧，而左侧的人物则是信徒或弟子。画面中的细节如服饰、姿态和表情都体现了这一主题。同时，画面的整体构图和色彩运用也营造出一种静谧而神圣的氛围，让人感受到一种超脱尘世的精神境界。",
+  "error": "",
+  "ts_cst": "2026-12-01 13:23:04"
+}

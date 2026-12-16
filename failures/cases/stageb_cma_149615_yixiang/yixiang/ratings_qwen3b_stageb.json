@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149615_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：称叶片“细长”，与参考的“叶片较宽圆、边缘略有起伏”直接相悖；“菊花被放置在岩石上”亦与花在石上的空间关系不符；高洁长寿智慧为通用象征解读不另计；遗漏花瓣外展、枝叶错落、湖石体量与右侧留白、陶渊明只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到了菊花、岩石及宁静氛围，但遗漏花瓣外展、枝叶高低错落、湖石位于下方且体量较大、右侧留白和陶渊明相关信息；关于菊花象征长寿和智慧、叶片细长颜色柔和等说法无参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "仅识别出菊花及与石头的组合氛围，遗漏了花瓣舒展、枝叶错落、右侧留白以及馆方关于陶渊明隐逸考据等大部分事实。"
+  }
+}

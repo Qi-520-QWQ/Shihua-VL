@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137211_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "命中近处较浓、远处较淡及空间层次的部分信息，但将远岸说成“粗犷”且称远景“虚幻朦胧”缺乏依据，并遗漏多项具体笔迹与水面特征。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "遗漏了水面留白、近处墨点及远岸细短线小点等多个关键事实，且将远景笔墨误述为“线条粗犷”，存在幻觉。"
+  }
+}

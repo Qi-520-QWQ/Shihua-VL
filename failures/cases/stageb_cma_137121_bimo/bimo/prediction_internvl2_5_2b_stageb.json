@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_137121_bimo",
+  "artwork_id": "cma_137121",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "f96b96fab7977b7fcfa5d6f207413b0bd2481ac9c58e9aff78b99e1610bef650",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 13,
+  "max_new_tokens": 768,
+  "seconds": 13.8,
+  "peak_mem_gb": 7.18,
+  "answer": "这幅画作中，人物衣纹运用了细腻的线条和淡雅的墨色，同时以淡彩设色，使得线条显得流畅自然。树石则使用了粗细不同的线条勾勒，墨色浓淡变化丰富，同时以淡绿、淡黄等色彩表现石质和树皮的质感，营造出自然的氛围。",
+  "error": "",
+  "ts_cst": "2026-11-19 08:24:21"
+}

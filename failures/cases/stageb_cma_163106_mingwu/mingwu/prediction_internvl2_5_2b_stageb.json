@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_163106_mingwu",
+  "artwork_id": "cma_163106",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "f762bf14cc84682ed9121ef33fb791a2e7faa7732e82d59bc0bb88dd44641c16",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 10,
+  "max_new_tokens": 768,
+  "seconds": 14.2,
+  "peak_mem_gb": 6.53,
+  "answer": "画面下方两侧人物手中的长柄器物是戟。\n\n具体位置：\n- 左侧人物位于画面下方靠左，持戟低头，姿态庄重。\n- 右侧人物位于画面下方靠右，持戟站立，姿态威严。\n\n它们可能对应的器物形制或文化传统：\n- 戟在中国古代文化中常用于军事或礼仪场合，象征权威和力量。\n- 左侧人物持戟低头，可能象征敬重或祭祀，与古代礼仪相关。\n- 右侧人物持戟站立，可能象征威严或守卫职责，与军事礼仪相关。\n\n不确定性说明：\n- 具体器物的实际用途和形状可能因时代和地区有所不同，需要结合更多文献考证。",
+  "error": "",
+  "ts_cst": "2026-11-19 10:26:14"
+}

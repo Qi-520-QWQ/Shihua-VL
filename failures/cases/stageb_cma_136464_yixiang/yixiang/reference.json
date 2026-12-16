@@ -1,0 +1,58 @@
+{
+  "id": "stageb_cma_136464_yixiang",
+  "answer": "牧童安坐在画面右侧树下，身旁有八哥相伴；左下的大水牛低首，中右的牛犊朝向大牛，这种相伴关系可读作安闲、亲切的田园意境。树冠下的大片留白让空间显得疏朗，牛臀上圆形旋毛的细致刻画又增添了日常生活的真实感。若结合馆方关于水牛助耕、被视为任劳而自身无获的说明，还可联想到勤勉奉献；水牛常被解释为官员的隐喻，但这不是唯一读法。",
+  "required_facts": [
+    "牧童坐在树下。",
+    "牧童位于画面右侧。",
+    "牧童身旁有八哥。",
+    "大水牛位于画面左下方。",
+    "大水牛低首。",
+    "牛犊位于画面中右部。",
+    "牛犊朝向大水牛。",
+    "树冠下有大片留白。",
+    "牛臀部描绘了圆形旋毛。",
+    "画面可读作田园场景。",
+    "水牛曾用于助耕。",
+    "水牛被视为承受劳作而自身无获的动物。",
+    "水牛常被解释为官员的隐喻。"
+  ],
+  "forbidden_claims": [
+    "牧童骑在水牛背上。",
+    "画面中有三只八哥。",
+    "牛犊位于大水牛的左侧。",
+    "画面没有留白，树木与人牛挤满全幅。",
+    "牛臀部没有旋毛细节。",
+    "画中水牛正在拉犁耕田。",
+    "水牛必然且唯一地象征官员，不能作田园景解读。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1960.41",
+      "page": "CMA 馆方页",
+      "quote": "Here, a herdboy tending a cow with a calf is sitting beneath a tree with his pet myna bird."
+    },
+    {
+      "url": "https://clevelandart.org/art/1960.41",
+      "page": "CMA 馆方页",
+      "quote": "The painting can be read as a pastoral scene."
+    },
+    {
+      "url": "https://clevelandart.org/art/1960.41",
+      "page": "CMA 馆方页",
+      "quote": "As the water buffalo helped plow the fields, it was perceived as an animal that endures hard work without gain for itself, often interpreted as a metaphor for the official."
+    },
+    {
+      "url": "https://clevelandart.org/art/1960.41",
+      "page": "CMA 馆方页",
+      "quote": "Li You included such tiny details as circular patterns of hair on the buffalo's hindquarters."
+    }
+  ],
+  "accepted_variants": [
+    "牧童坐在右侧树下，有八哥相伴，可让人感到安闲亲切。",
+    "左下的大牛低着头，中右部的小牛面朝大牛，形成相伴的田园景象。",
+    "枝叶下的开阔空处使画面显得疏朗从容。",
+    "牛臀部的环状毛纹增添了日常生活的真实感。",
+    "这幅画可以理解为宁静的田园场景。",
+    "水牛被视为任劳而自身无获的动物，常被解读为官员的隐喻，也可引出勤勉奉献的联想，但并非唯一解释。"
+  ]
+}

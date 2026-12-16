@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_853797_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言“背景的绿色”，参考的绿色只在叶丛（青绿）与树干暖褐的对照中，背景并无绿色，属无据的具体设色断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅笼统提到墨色浓淡与山石淡雅，未命中多项具体笔墨、设色特征，也未说明具体皴法及单笔干湿无法判断；“背景的绿色”等描述缺乏参考答案依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "回答多为空泛套话，未能命中树干勾线与赭褐设色、叶丛放射状细线、山石面状淡染等具体事实，且未按要求说明无法判断皴法与干湿细节。"
+  }
+}

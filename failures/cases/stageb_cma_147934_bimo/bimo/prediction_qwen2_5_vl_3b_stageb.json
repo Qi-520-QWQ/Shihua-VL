@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_147934_bimo",
+  "artwork_id": "cma_147934",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "e357cfba3c36867b3f375807bb4ed31f3ad82862fcb86cddf7dde4784bbec1f1",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5076,
+  "max_new_tokens": 768,
+  "seconds": 21.3,
+  "peak_mem_gb": 11.13,
+  "answer": "人物轮廓与衣纹的线条在画面中清晰可见，线条流畅而有力。这些线条与设色形成了鲜明的对比，使得人物形象更加突出。例如，佛像的红色长袍与周围的环境形成鲜明对比，突出了佛像的庄严与神圣。同时，佛像两侧的菩萨形象也通过细腻的线条和丰富的色彩表现出来，增加了画面的层次感和立体感。\n\n具体来说，佛像的红色长袍上装饰有金色的花纹，显得非常华丽。菩萨的形象则通过细腻的线条和丰富的色彩表现出来，增加了画面的层次感和立体感。例如，菩萨的绿色头饰和红色长袍上的金色花纹都通过细腻的线条和丰富的色彩表现出来，增加了画面的层次感和立体感。\n\n总的来说，人物轮廓与衣纹的线条与设色配合得非常出色，使得画面更加生动和立体。",
+  "error": "",
+  "ts_cst": "2026-12-02 12:01:23"
+}

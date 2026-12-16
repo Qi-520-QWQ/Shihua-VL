@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_149658_mingwu",
+  "artwork_id": "cma_149658",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画中小人物身旁的细长物件是什么？请指出它在全幅中的位置，并结合外形说明它属于何种传统用具形制。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1979.50",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1979.50/1979.50_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1979.50"
+  },
+  "catalogue_title": "Nine Dragon Pool"
+}

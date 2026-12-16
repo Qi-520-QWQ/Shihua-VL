@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36095_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答仅部分命中了左侧树冠密集、墨色较深及右侧山坡较疏、较淡、轮廓模糊的少数事实，但遗漏了右侧顺坡斜向长线、坡缘由线条显出、两处疏密与墨色均有局部变化等关键事实，并将左侧树冠轮廓描述为清晰分明线条（与参考答案'非连续粗线围出'相悖），同时把右侧山坡轮廓说成边界无明确线条，属于编造/错误断言。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "仅命中了树冠密深、山坡疏淡的大体对比，遗漏了点簇起伏、顺坡斜长线及局部浓淡变化等细节，且在轮廓处理上错误声称山坡无明确线条。"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "stageb_cma_137125_yixiang",
+  "answer": "红衣许旌阳所在的上层人物群集中于较疏朗的山间空隙，下层则有搬运鸡犬与用品的仆从。层叠山石向上铺展，盘曲树木在人物前后交错，密集景物与人物周围的相对开阔形成对照，可营造幽深曲折、与外界相隔的感觉。结合馆方所述举家赴仙境的传说，这种被山林围拢的空间可读作带有仙境意味的幽秘氛围。也可从下层的搬运活动读出迁家途中的生活气息，使幽静不等于冷寂。",
+  "required_facts": [
+    "许旌阳着红衣。",
+    "许旌阳位于上层人物群中。",
+    "仆从位于下层。",
+    "仆从搬运鸡犬与用品。",
+    "上层人物群所在的山间空隙相对疏朗。",
+    "层叠山石在人物上方展开。",
+    "盘曲树木分布在人物前后。",
+    "树石围合与疏密对照可营造幽深的氛围。",
+    "馆方所述举家前往仙境的情节属于传说。",
+    "结合这一传说，山林空间可被解读为幽秘的仙境氛围。",
+    "仆从的搬运活动可让画面带有生活气息。"
+  ],
+  "forbidden_claims": [
+    "红衣许旌阳位于最下层的搬运队伍中。",
+    "搬运鸡犬与用品的仆从位于许旌阳上方。",
+    "人物所在处与周围树石一样密集，完全没有较疏朗的空隙。",
+    "人物四周是没有山石和树木的空旷平原。",
+    "许旌阳举家赴仙境是馆方确认的历史事件，而不是传说。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1961.90",
+      "page": "CMA 馆方页",
+      "quote": "Xu Jingyang, wearing red, is in the upper register of figures, while below his servants transport a rooster, dog, and other supplies."
+    },
+    {
+      "url": "https://clevelandart.org/art/1961.90",
+      "page": "CMA 馆方页",
+      "quote": "This scroll depicts the legend that when he attained immortality, he took his entire household, including chickens and dogs, to paradise."
+    }
+  ],
+  "accepted_variants": [
+    "红衣许旌阳处于较开阔的上层人物空间，下方仆从正在搬运物品。",
+    "繁密的树石围拢人物，疏密相间使山林显得幽深，并给人远离外界的感觉。",
+    "联系举家赴仙境的传说，可以读出幽秘的仙境意味。",
+    "下层搬运的生活情节，也让幽静的山林带有迁家的生气。"
+  ]
+}

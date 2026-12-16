@@ -1,0 +1,17 @@
+{
+  "id": "stageb_met_36161_mingwu",
+  "artwork_id": "met_36161",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画中最显眼的花卉是什么，位于画面何处？请结合花瓣、花蕊与叶形等可见细节辨认，并说明它与哪类传统花卉题材或文化寓意相关。",
+  "split": "train",
+  "source": {
+    "institution": "met",
+    "object_url": "https://www.metmuseum.org/art/collection/search/36161",
+    "image_url": "https://images.metmuseum.org/CRDImages/as/original/DP161401.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (Met Open Access: object isPublicDomain=true)",
+    "rights_evidence": "https://www.metmuseum.org/art/collection/search/36161"
+  },
+  "catalogue_title": "Peony"
+}

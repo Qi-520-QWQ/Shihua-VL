@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_139448_mingwu",
+  "artwork_id": "cma_139448",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "78fc5172fb90fc39f3a59fce6a2bbc59dd9811aa017eec9b63bf8c63bbb0675e",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 3872,
+  "max_new_tokens": 768,
+  "seconds": 14.3,
+  "peak_mem_gb": 9.48,
+  "answer": "画中的小型建筑有两处可辨认的屋顶或围合细节。一处是画面左侧的亭子，其屋顶为典型的四角攒尖顶，这种形式常见于中国古代园林建筑中，用于提供遮阳避雨的功能。另一处是画面右侧的石碑，虽然没有明显的屋顶，但其顶部通常会有一个方形的碑帽，这是古代碑刻常见的装饰元素。\n\n根据这些特征，可以判断出这两处建筑均属于中国传统园林建筑的一部分，体现了古代建筑师对空间布局和功能需求的巧妙设计。",
+  "error": "",
+  "ts_cst": "2026-12-02 11:45:48"
+}

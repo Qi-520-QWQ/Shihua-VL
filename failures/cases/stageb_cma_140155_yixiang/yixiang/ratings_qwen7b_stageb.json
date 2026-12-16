@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_140155_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到山体层叠、林木点缀及宁静深邃的氛围，但未明确命中右侧瀑布、瀑布从山石间垂落、下部水面平缓及坡上和近景成簇林木等细节；还编造了山间小路和左上角文字内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅命中山体层叠等极少事实，遗漏了右侧瀑布、下部平缓水面及近景林木等具体细节，并虚构了山间小路及左上角题字等内容。"
+  }
+}

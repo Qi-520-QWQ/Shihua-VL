@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_160946_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅笼统提到坡岸起伏及动物墨色较重，未命中树干曲折深墨、淡坡面与深岸缘、水牛侧腹浓淡及无法判断细笔痕等事实；将树木墨色说成较淡、坡岸墨色说成较深，均与参考答案不符。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答内容泛泛且颠倒了树木与坡岸的墨色浓淡关系（将树木说成墨淡、坡岸说成墨深），未命中具体事实，且遗漏了无法判断运笔方式的说明。"
+  }
+}

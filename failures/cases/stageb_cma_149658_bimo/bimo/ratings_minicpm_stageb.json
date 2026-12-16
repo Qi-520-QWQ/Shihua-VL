@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149658_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称“浓墨重彩、线条粗犷”，与参考密细线条、灰墨直接相悖。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "回答笼统提到山石浓墨粗线与水流淡墨细线，但未命中多数必需细节（如暗部细线较密、浅白蜿蜒水带、下部大石清楚、上部山形较淡等），且'浓墨重彩、线条粗犷'与参考答案的较密细线不符，属编造性表述。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答多为山水画泛化套话，未命中下部大石清楚、上部山形较淡、蜿蜒浅白水带串联空间等多数关键事实。"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_147930_mingwu",
+  "artwork_id": "cma_147930",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "1ef9cdfd96a3f541531f8a8f60ad0d0e7980901404f8f5f71dc87912c6cf36db",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 13,
+  "max_new_tokens": 768,
+  "seconds": 13.3,
+  "peak_mem_gb": 7.18,
+  "answer": "画面下半部带孔洞、轮廓曲折的块状物是石头。具体位于画面的右下角。它的外形细节呈现出典型的中国园林中的假山布局，指向中国传统的赏玩和造景形制——假山。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:08:16"
+}

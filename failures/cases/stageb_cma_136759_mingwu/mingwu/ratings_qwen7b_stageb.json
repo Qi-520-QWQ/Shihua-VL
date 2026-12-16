@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_136759_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "正确识别为栏杆且提到立柱与横档，但遗漏上方背景、转角折接及下部矩形栏格，并无依据地将其形制称为“回廊”。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅命中了构件为栏杆及位于画面下方等部分事实，遗漏了上方背景、转角折向和长方形分格等细节，并错误断言其连接上方建筑结构及对应回廊。"
+  }
+}

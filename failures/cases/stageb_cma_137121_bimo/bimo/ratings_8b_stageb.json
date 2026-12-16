@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137121_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答仅泛泛描述线条流畅、设色淡雅，未命中铁线描、赭红青绿、点簇、灰赭敷染等关键事实，且编造了墨色浓淡层次、淡蓝设色等未支持内容，也未承认树石皴法无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答多为套话，未命中铁线描、明丽矿物颜料、赭红与灰赭设色等核心事实，且未指出树石皴法无法判断。"
+  }
+}

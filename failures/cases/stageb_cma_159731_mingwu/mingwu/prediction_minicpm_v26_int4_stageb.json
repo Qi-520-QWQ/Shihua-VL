@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_159731_mingwu",
+  "artwork_id": "cma_159731",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "cbc002b6f5abe759bf55c905c283adb9ad843dd6a8320d3fb6f33fe6ff8dcfed",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 13.4,
+  "peak_mem_gb": 6.61,
+  "answer": "在林木掩映处，可以辨认出一个具有传统中国建筑风格的建筑。它位于画面的右侧，靠近树木和山丘。建筑的顶部轮廓显示出典型的中国传统建筑特征，如翘起的屋檐和对称的布局。这种建筑形制通常与古代中国园林或寺庙相关，表明这幅画可能描绘了一个宁静的自然环境中的文化或宗教场所。",
+  "error": "",
+  "ts_cst": "2026-11-23 00:58:57"
+}

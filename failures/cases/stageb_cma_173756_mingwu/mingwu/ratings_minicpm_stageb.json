@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_173756_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答将禽鸟辨为鹰或隼、位置左右错误且称站在树枝，未命中'均为鹰、左上与中部偏左、栖于岩石高处'等核心事实，并编造斑点条纹与鹰击长空等寓意，含幻觉。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "虽识别出鹰类，但将栖于岩石误判为站在树枝上、将另一只鹰误判在画面右侧，且缺失羽纹细节与馆方寓意，存在明显事实编造。"
+  }
+}

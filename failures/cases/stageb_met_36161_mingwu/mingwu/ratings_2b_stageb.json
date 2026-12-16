@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36161_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测将馆方题名芍药改称为牡丹，牡丹（木本）与芍药（草本）为不同花卉，属对花卉名称的具体错误断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "虽提到花卉位于左侧并联系富贵繁荣，但将馆方题名芍药改为牡丹，位置不符，且未描述花色、花瓣层叠、黄蕊及叶形；高雅尊贵等寓意不受参考答案支持。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "未能按馆方题名识别为芍药，遗漏了花色、黄色花蕊细节及叶片全部形态描述，仅命中部分位置与寓意。"
+  }
+}

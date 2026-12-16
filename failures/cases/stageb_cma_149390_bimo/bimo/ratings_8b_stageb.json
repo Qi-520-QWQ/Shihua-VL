@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149390_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答提到衣褶纤细、转折柔和、留白疏朗等部分正确，但断言面部线条比衣褶粗重浓墨，与参考答案相反，属禁止断言；且遗漏用笔迅速、衣角尖折、面部细小转折无法判断等必须事实。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "命中了衣褶偏细与留白的部分特点，但违背了禁止断言（错误断言面部线条相对粗重、墨色较浓），且未按要求承认面部转折无法判断。"
+  }
+}

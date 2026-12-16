@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_160946_mingwu",
+  "artwork_id": "cma_160946",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "1eeaad9a654c06bd8e28f57a38f927c27ffe1cd9bf107d005e08a4c9d28cdf64",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 13,
+  "max_new_tokens": 768,
+  "seconds": 28.6,
+  "peak_mem_gb": 13.98,
+  "answer": "两幅画中成组出现的动物是牛。它们位于画面的下方，可以看到牛角和牛的身体轮廓。这些牛指向传统农耕题材，因为牛在中国古代常被用于农业劳动，象征着勤劳和丰收。",
+  "error": "",
+  "ts_cst": "2026-11-23 23:57:07"
+}

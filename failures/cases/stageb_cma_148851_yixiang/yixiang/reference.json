@@ -1,0 +1,49 @@
+{
+  "id": "stageb_cma_148851_yixiang",
+  "answer": "这幅十三世纪晚期（宋末元初之交）的牡丹画中，白、淡粉、红、紫等花朵与层叠绿叶相衬，盛花与尚未完全展开的花蕾并见，枝叶向上伸展、错落穿插，既可读出繁盛华美，也可感到浅色花朵带来的柔和静雅。馆方说明牡丹在中国被视为“花中之王”、代表晚春，因此花朵开合相间也可引出晚春生机旺盛的联想。馆方推测此画可能曾悬于接待厅、传达财富与繁荣的祝愿，满丛繁花因而也可联想到富贵兴盛，但不必把这种解读视为唯一寓意。",
+  "required_facts": [
+    "作品标示年代为十三世纪晚期（宋末元初之交）。",
+    "画面牡丹花色包括白、淡粉、红、紫。",
+    "画中可见盛开的牡丹。",
+    "画中可见尚未完全展开的花蕾。",
+    "画中绿叶层叠分布。",
+    "画中枝条向上伸展。",
+    "画中枝叶错落穿插。",
+    "牡丹在中国被视为“花中之王”。",
+    "馆方说明牡丹代表晚春。",
+    "此画可能曾悬挂在接待厅。",
+    "此画可能传达财富与繁荣的祝愿。"
+  ],
+  "forbidden_claims": [
+    "画中牡丹只有红色，没有白、淡粉或紫色。",
+    "画面只有含苞花朵，没有盛开的牡丹。",
+    "画中所有花朵都已完全展开，没有花蕾。",
+    "枝叶整齐排列成一条水平直线。",
+    "馆方说明牡丹代表严冬而非晚春。",
+    "馆方已经确认此画曾悬挂在接待厅。",
+    "富贵兴盛是此画唯一且确定的寓意。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1976.90",
+      "page": "CMA 馆方页",
+      "quote": "In China, the peony is considered the Queen of Flowers, representing the late spring season."
+    },
+    {
+      "url": "https://clevelandart.org/art/1976.90",
+      "page": "CMA 馆方页",
+      "quote": "The shrubs of this tree peony are in full bloom, blossoming in various colors."
+    },
+    {
+      "url": "https://clevelandart.org/art/1976.90",
+      "page": "CMA 馆方页",
+      "quote": "The large scale of this decorative scroll suggests that it may have been hung in a reception hall, conveying good wishes for wealth and prosperity."
+    }
+  ],
+  "accepted_variants": [
+    "多色牡丹与层叠绿叶相映，枝叶错落，可显得繁盛华美，也可读出柔和清雅。",
+    "盛花与尚未完全展开的花蕾并见，可唤起旺盛生机的联想。",
+    "馆方说明牡丹被视为花中之王，并与晚春相联系，画面可理解为晚春繁花的意境。",
+    "馆方推测画作可能曾用于接待厅装饰、寄托财富与繁荣的祝愿，因此可联想到富贵兴盛，但寓意不必只有这一种。"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137209_yixiang",
+  "artwork_id": "cma_137209",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "703cb9ebc89af9c3e5b9d2ee3cb1fa0ade464993feda9201b012c6cac35ae270",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5104,
+  "max_new_tokens": 768,
+  "seconds": 38.1,
+  "peak_mem_gb": 9.89,
+  "answer": "这幅画通过曲折的物象轮廓与大片空白营造出一种宁静、悠远的意境。画面中，几根枝条弯曲盘旋，仿佛在诉说着自然的坚韧与不屈。这些枝条的线条流畅而富有变化，给人一种轻盈飘逸的感觉。同时，画面中的大片空白占据了大部分空间，这种留白手法不仅使得画面更加简洁明快，还赋予了画面更多的想象空间，仿佛让人置身于一个静谧的世界，可以自由地遐想和思考。\n\n此外，画面左上角的书法文字“秋风吹萧瑟，秋思竟”也进一步强化了画面所传达的意境。这句话描绘了秋天的景象，以及由此引发的思乡之情，使得画面更添一份深沉的情感色彩。整体来看，这幅画通过巧妙的构图和留白技巧，成功地营造出了一种宁静、悠远且略带忧郁的意境。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:31:37"
+}

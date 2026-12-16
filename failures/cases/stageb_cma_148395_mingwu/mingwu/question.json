@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_148395_mingwu",
+  "artwork_id": "cma_148395",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画中人物头部的深色造型可辨认为何种发式或头饰？请指出对应人物的位置，并依据可见轮廓说明其关联的传统装束形制。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1976.1",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1976.1/1976.1_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1976.1"
+  },
+  "catalogue_title": "In the Palace"
+}

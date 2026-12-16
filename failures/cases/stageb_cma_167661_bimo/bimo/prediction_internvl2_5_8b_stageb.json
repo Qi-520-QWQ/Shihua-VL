@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_167661_bimo",
+  "artwork_id": "cma_167661",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "a36ba73ef0deeda4eb49ac25484e5e8f7b07a2ec535f4a7f924599b6f9d0ab81",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 8,
+  "n_tiles": 5,
+  "max_new_tokens": 768,
+  "seconds": 99.9,
+  "peak_mem_gb": 10.1,
+  "answer": "这幅中国古画展示了人物衣纹与周围云气的线条和色彩处理。\n\n1. **人物衣纹**：\n   - 衣纹线条：人物衣纹的线条较为细腻，流畅，表现出衣物的质感和动态。\n   - 色彩处理：衣纹的色彩较为柔和，与人物皮肤和背景形成对比，突出人物形象。\n\n2. **周围云气**：\n   - 线条：云气的线条较为粗犷，线条流畅，表现出云气的流动感。\n   - 色彩处理：云气的色彩较为单一，通常以淡色为主，与背景融合，突出云气的轻盈感。\n\n**结论**：\n- 人物衣纹的线条和色彩处理较为细腻和柔和，突显人物形象。\n- 云气的线条和色彩处理较为粗犷和单一，突出云气的流动感和轻盈感。\n\n**不确定性说明**：\n- 由于图像细节有限，无法对所有细节进行详细判断。",
+  "error": "",
+  "ts_cst": "2026-11-26 04:08:40"
+}

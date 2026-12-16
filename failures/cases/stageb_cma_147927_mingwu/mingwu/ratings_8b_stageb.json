@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_147927_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅提到细长杆身和右手握持，但将其误认作如意、位置说成中央偏右，并编造其装饰或象征用途及端部形状，未提杖头环状轮廓、延至衣摆和左手持钵。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "器物识别错误（误作如意），画面位置判断错误，且编造端部呈云状或灵芝状等幻觉内容，绝大部分事实未命中。"
+  }
+}

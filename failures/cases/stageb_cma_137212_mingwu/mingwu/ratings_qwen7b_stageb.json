@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137212_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言结构“由多根木梁组成”“通过石墩或木桩支撑”，与参考“下方可见多道竖向的柱状支撑线条”“具体材质不能仅凭此图确认”直接相悖（木梁与石墩/木桩均为具体材质与构造断言），属无据的具体归属；遗漏栈道横向贯通画面只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 2,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "答出桥梁及大致位置和梁式形制，但未提及桥身细长、桥面平直及多道竖向支撑，也未说明材质无法确认；将支撑具体说成石墩或木桩并断言由多根木梁组成，超出图像可确认的信息。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "答出了是下部偏左的梁式桥，但遗漏了桥面平直、可见竖向支撑线条等画面细节描述，且未指出具体材质无法仅凭图确认。"
+  }
+}

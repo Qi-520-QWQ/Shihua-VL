@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149658_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言“两个人物坐在山石上”，属无据的具体姿态与位置断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "回答提到两个人与水流山石，氛围解读合理，但未命中白衣、左下位置、人物体量对比及九条白龙等关键事实，并编造了人物坐山石、思考哲理、等待时刻等画面不支持的内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "仅命中了画中有两位人物，遗漏了人物位于左下、身着白衣、与山石尺度对比及馆方“九条白龙”等多个必须事实。"
+  }
+}

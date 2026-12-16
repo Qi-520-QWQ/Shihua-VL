@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_137203_yixiang",
+  "artwork_id": "cma_137203",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "山势、疏树与大片空白共同营造了怎样的氛围或意境？请结合至少两处画面细节作答，可提出不同的合理解读。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1962.157.1",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1962.157.1/1962.157.1_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1962.157.1"
+  },
+  "catalogue_title": "Landscapes in Various Styles after Old Masters"
+}

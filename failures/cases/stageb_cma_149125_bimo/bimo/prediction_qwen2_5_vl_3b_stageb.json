@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149125_bimo",
+  "artwork_id": "cma_149125",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "5e9892102c6cf19e441ffbfce09d9c031e79b248ec679965a76321ab07652472",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4888,
+  "max_new_tokens": 768,
+  "seconds": 49.0,
+  "peak_mem_gb": 9.97,
+  "answer": "主体的轮廓在用笔上较为细腻，内部纹理则显得更为丰富。主体鱼的背部和腹部颜色较深，而头部和尾部则略浅一些。下部细枝状物象的颜色较为淡雅，与主体鱼形成对比。\n\n画面依据：\n1. 主体鱼的背部和腹部颜色较深，而头部和尾部则略浅一些。\n2. 下部细枝状物象的颜色较为淡雅，与主体鱼形成对比。\n\n不确定性说明：\n无法判断主体鱼的具体种类，以及下部细枝状物象的名称。",
+  "error": "",
+  "ts_cst": "2026-12-10 11:03:16"
+}

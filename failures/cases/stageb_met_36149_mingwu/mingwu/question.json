@@ -1,0 +1,17 @@
+{
+  "id": "stageb_met_36149_mingwu",
+  "artwork_id": "met_36149",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画面中树丛旁由细线勾出的成组物象是什么，位于画面的何处？请依据轮廓、构件或组合关系，判断它们指向何种传统形制。",
+  "split": "train",
+  "source": {
+    "institution": "met",
+    "object_url": "https://www.metmuseum.org/art/collection/search/36149",
+    "image_url": "https://images.metmuseum.org/CRDImages/as/original/DP-30132-002.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (Met Open Access: object isPublicDomain=true)",
+    "rights_evidence": "https://www.metmuseum.org/art/collection/search/36149"
+  },
+  "catalogue_title": "Mist and Rain in Helin"
+}

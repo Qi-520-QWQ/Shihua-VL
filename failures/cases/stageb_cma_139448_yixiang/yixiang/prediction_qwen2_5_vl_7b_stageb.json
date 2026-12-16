@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_139448_yixiang",
+  "artwork_id": "cma_139448",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "78fc5172fb90fc39f3a59fce6a2bbc59dd9811aa017eec9b63bf8c63bbb0675e",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 3872,
+  "max_new_tokens": 768,
+  "seconds": 26.7,
+  "peak_mem_gb": 8.19,
+  "answer": "这段山水画营造了一种宁静、悠然的生活氛围。画面中，茂密的树林与稀疏的建筑相映成趣，给人一种远离尘嚣的感觉。远处的山峦隐约可见，云雾缭绕，仿佛置身于仙境之中。近处的小径蜿蜒曲折，几棵柳树随风摇曳，增添了画面的生动感。\n\n这种景象让人联想到隐居生活的悠闲与自在。画中的建筑简朴，没有过多的装饰，体现了作者追求自然、简朴的生活态度。此外，画面中的人物活动也显得非常轻松随意，似乎在享受大自然的美好时光，这进一步强化了宁静和谐的生活意趣。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:39:42"
+}

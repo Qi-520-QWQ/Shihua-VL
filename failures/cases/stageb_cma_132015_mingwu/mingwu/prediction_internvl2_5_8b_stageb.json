@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_132015_mingwu",
+  "artwork_id": "cma_132015",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "7d780e3978b43dfd39a88713092e6734b5b4b9025a3d76d56974cb0e8f093b09",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 9,
+  "max_new_tokens": 768,
+  "seconds": 40.7,
+  "peak_mem_gb": 11.67,
+  "answer": "这幅画中的细长物件可能是钓竿。\n\n1. **位置与形制特征**：\n   - 位置：人物站在画面中央，左手持竿，竿身细长，竿尖朝向画面右侧。\n   - 形制特征：钓竿细长，竿身笔直，竿尖尖锐，竿身中部有明显的弯曲。\n\n2. **持用姿态**：\n   - 人物左手持竿，右手自然下垂，姿态悠闲，似乎在等待鱼上钩。\n\n3. **可能关联的传统活动或人物图式**：\n   - 钓鱼：钓竿是钓鱼的主要工具，人物悠闲的姿态和钓竿的特征都指向钓鱼这一活动。\n   - 隐士图式：钓鱼常与隐士、文人雅士联系在一起，象征着一种悠闲、超脱世俗的生活方式。\n\n综上所述，这幅画中的人物所持的细长物件可能是钓竿，与钓鱼这一传统活动和隐士图式相关。",
+  "error": "",
+  "ts_cst": "2026-11-21 09:23:26"
+}

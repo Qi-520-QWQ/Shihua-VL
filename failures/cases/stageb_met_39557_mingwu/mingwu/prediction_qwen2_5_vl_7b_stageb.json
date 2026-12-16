@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_39557_mingwu",
+  "artwork_id": "met_39557",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "6f3e12c0373c81fc9e5aeb271ab2403e9baedce56ac58ac62bcced20cf1122bb",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4860,
+  "max_new_tokens": 768,
+  "seconds": 22.4,
+  "peak_mem_gb": 9.52,
+  "answer": "画中林木间可辨认的人工构筑物位于画面右下侧山腰处。从外形与结构来看，它呈现典型的中国传统建筑风格，具有飞檐翘角的设计，可能为亭台楼阁类建筑。具体类型难以确定，但整体设计符合古代文人画中常见的园林建筑风格。",
+  "error": "",
+  "ts_cst": "2026-11-30 22:50:15"
+}

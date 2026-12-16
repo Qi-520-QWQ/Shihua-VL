@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_39545_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答仅笼统提到人物与山林，未命中多数必须事实（伸臂示意、携筐篮、淡墨山石、疏空背景、赵苍云、刘阮传说及馆方解读），并编造手持长杖、手持长笛等参考答案不支持的事实。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "严重偏离参考答案，编造了人物手持长杖、手持长笛等画面细节，且完全未命中赵苍云、刘晨阮肇误入仙境及宋亡精英隐喻等核心事实。"
+  }
+}

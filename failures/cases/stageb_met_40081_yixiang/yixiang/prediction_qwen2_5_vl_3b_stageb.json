@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_40081_yixiang",
+  "artwork_id": "met_40081",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "8ddc64bb31c5b2810facf8b95b74368abca02a54368d24dbb6dc71728aa4b4c4",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4920,
+  "max_new_tokens": 768,
+  "seconds": 21.0,
+  "peak_mem_gb": 10.89,
+  "answer": "画中人物坐在亭子里，面向水面，似乎在欣赏或等待什么。这种姿态给人一种宁静、沉思或期待的感觉。树木分布在人物周围，尤其是右侧的柳树，为画面增添了自然的美感和生机。水面留白部分，虽然没有直接描绘人物，但通过水面的平静和对岸的景致，可以感受到一种静谧的氛围。\n\n从这些元素来看，画中的氛围可能是宁静、沉思或期待。人物的姿态和周围的自然环境共同营造出一种平和、安静的氛围，象征着内心的平静和对未来的期待。然而，由于画面中缺乏明确的情感表达，具体的氛围和象征意味可能会因观者的不同而有所差异。",
+  "error": "",
+  "ts_cst": "2026-12-01 22:21:55"
+}

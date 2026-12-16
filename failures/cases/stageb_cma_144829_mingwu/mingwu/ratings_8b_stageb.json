@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_144829_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "将器物误判为卷轴，并编造书画创作或阅读情景，未命中古琴及抚琴活动等关键事实。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "将古琴完全误判为卷轴并虚构书画创作/阅读活动，核心事实未命中且存在幻觉。"
+  }
+}

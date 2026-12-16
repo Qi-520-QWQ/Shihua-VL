@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_149414_yixiang",
+  "artwork_id": "cma_149414",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "画面横向展开的景物带来怎样的氛围或意境？请结合景物位置、疏密或空间关系说明你的理解，允许不同的合理解读。",
+  "split": "test",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1978.67",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1978.67/1978.67_web.jpg",
+    "accessed_at": "2026-11-16",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1978.67"
+  },
+  "catalogue_title": "Garden for Solitary Enjoyment"
+}

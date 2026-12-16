@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_137125_yixiang",
+  "artwork_id": "cma_137125",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "82920ae6cdf36afd7da34c10bdb4d240234109bbc48ba42129d5ee097dbb9a81",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 11,
+  "max_new_tokens": 768,
+  "seconds": 14.8,
+  "peak_mem_gb": 6.73,
+  "answer": "层叠山石与盘曲树木环绕着人物，这样的空间安排营造了自然和谐的氛围。\n\n画面中，人物被自然景观环绕，山石层叠起伏，树木盘曲错落，营造出一种人与自然和谐共处的意境。人物位于画面下方，周围是茂密的树木和山石，仿佛融入自然之中，表现出人与自然的紧密联系。\n\n景物疏密的变化也增强了画面的意境。树木和山石的密集程度与人物的位置和姿态相呼应，使得画面既有动态的节奏感，又有静态的平衡美。\n\n这种布局不仅展现了自然景观的美丽，还表达了人与自然的和谐统一，给人一种宁静、舒适的感觉。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:06:18"
+}

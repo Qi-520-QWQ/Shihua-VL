@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_135964_mingwu",
+  "artwork_id": "cma_135964",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画面右下方树丛间，带有斜向顶线的低矮物象是什么？请指出其具体位置，并根据轮廓细节说明它指向何种传统建筑形制。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1959.46",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1959.46/1959.46_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1959.46"
+  },
+  "catalogue_title": "River and Mountains on a Clear Autumn Day"
+}

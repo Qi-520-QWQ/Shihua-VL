@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_853797_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "参考答案认为依据不足、无法确认；回答却擅自鉴定植物、位置及题材，并断言“岁寒三友”。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "参考答案为依据不足无法确认，待评回答未恰当拒答，编造了具体的植物名称、位置及题材关联。"
+  }
+}

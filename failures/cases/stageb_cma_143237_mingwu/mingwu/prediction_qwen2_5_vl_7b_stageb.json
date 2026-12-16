@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_143237_mingwu",
+  "artwork_id": "cma_143237",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "d60a1e499c442694840b2917ae23128288e01769a99a0bdbc10227c5af274d98",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5040,
+  "max_new_tokens": 768,
+  "seconds": 29.1,
+  "peak_mem_gb": 9.79,
+  "answer": "画面中的主要花卉是牡丹。它们位于画面的左上角和右下角。牡丹的花瓣大而圆润，颜色从白色渐变到粉红色，花瓣边缘有细小的锯齿状，叶片宽大且呈椭圆形，叶脉清晰可见。茎枝细长，分枝生长，枝叶分布自然。这些特征符合传统牡丹画法的典型特征。\n\n这种画作指向了中国传统工笔画中常见的“写生”或“写意”风格，注重细节描绘与自然形态的真实再现。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:46:09"
+}

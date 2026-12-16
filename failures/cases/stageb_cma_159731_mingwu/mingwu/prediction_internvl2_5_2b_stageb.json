@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_159731_mingwu",
+  "artwork_id": "cma_159731",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "cbc002b6f5abe759bf55c905c283adb9ad843dd6a8320d3fb6f33fe6ff8dcfed",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 13,
+  "max_new_tokens": 768,
+  "seconds": 13.0,
+  "peak_mem_gb": 7.17,
+  "answer": "这幅画中，林木掩映处可辨认的人工构筑物看起来像亭子。它位于画面下方偏右的位置，与传统建筑中的亭子形制相符，通常为开放式结构，带有屋顶。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:11:16"
+}

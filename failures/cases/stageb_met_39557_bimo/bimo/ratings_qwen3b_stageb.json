@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_39557_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未说明规定的具体部位特征及峰峦遮叠等关系，且编造近大远小透视、光影及树木枝干等细节；虽提及浓淡、疏密与空间层次，但不足以命中关键事实。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答通篇为套话泛论，完全未结合下部树石、中上部主峰、左后远峰等具体部位作答，未命中必须事实，且编造了阳光照射等光影幻觉。"
+  }
+}

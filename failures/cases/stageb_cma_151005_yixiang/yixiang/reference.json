@@ -1,0 +1,40 @@
+{
+  "id": "stageb_cma_151005_yixiang",
+  "answer": "一只喜鹊敛翼栖在斜柳枝上，长尾向左下垂落，姿态显得收敛而安静。左上枝叶较密，向下伸展的枝叶较疏，右侧与下方的大片空白衬出单鸟和细枝。结合馆方所述的雨雾视觉效果，这样的疏密与留白可使人感到朦胧、清寂的氛围；单鸟独栖也可引出些许孤清之感，但不宜据此断定鸟的情绪。",
+  "required_facts": [
+    "画面中只有一只喜鹊。",
+    "喜鹊栖于斜柳枝上。",
+    "喜鹊双翼收拢。",
+    "喜鹊的长尾向左下垂落。",
+    "画面左上方的柳枝叶较密。",
+    "向下伸展的柳枝叶较疏。",
+    "画面右侧有大片空白。",
+    "画面下方有大片空白。",
+    "馆方描述指出水墨技法营造了雨雾的视觉效果。",
+    "雨雾效果与留白可支持朦胧清寂的意境解读。",
+    "单鸟独栖可引出孤清之感。"
+  ],
+  "forbidden_claims": [
+    "画面中有两只喜鹊。",
+    "喜鹊正张开双翼飞翔。",
+    "喜鹊的长尾朝右上方伸出。",
+    "柳枝叶密密铺满右侧和下方，画面没有大片留白。",
+    "大片留白明确表现晴朗无雾的天空。",
+    "馆方明确将此画解释为喜鹊报喜的吉祥场景。",
+    "单鸟的姿态足以证明它正在悲伤。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1982.53",
+      "page": "CMA 馆方页",
+      "quote": "The *Willow and Magpie* is the product of a mindset that combines knowledgeable observation of birds in general and magpies in particular with an image-making process using a sophisticated ink technique to suggest the nature of the bird, the general characteristics of willow, and the visual effect of rain and mist."
+    }
+  ],
+  "accepted_variants": [
+    "喜鹊收拢翅膀，停栖在倾斜的柳枝上。",
+    "鸟的长尾斜垂向左下方。",
+    "左上枝叶聚集，下方疏落，右侧与底部留白宽阔。",
+    "雨雾效果与大片留白可以令人感到朦胧、幽静。",
+    "独栖的单鸟可令人联想到孤清，但这只是合理的画面感受，不是对鸟的真实心境作判断。"
+  ]
+}

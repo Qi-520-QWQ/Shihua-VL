@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_147930_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：称孔雀“在树上栖息”，与参考的“雌孔雀俯身啄蒲公英”（地面俯身）直接相悖；牡丹富贵等通用象征解读本身不计幻觉；遗漏“百鸟朝凤”争议只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提及繁花、垂柳、生命活力与鸟类共处，但遗漏飞鸟与枝头停驻鸟的具体动静对照、雌孔雀俯身啄蒲公英及“百鸟朝凤”的争议；并将孔雀、牡丹赋予确定象征，超出参考答案支持。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "命中了牡丹盛开、垂柳、群鸟和谐与生命活力等部分事实，但完全遗漏了雌孔雀啄蒲公英细节以及围绕“百鸟朝凤”与皇权象征的学术争论。"
+  }
+}

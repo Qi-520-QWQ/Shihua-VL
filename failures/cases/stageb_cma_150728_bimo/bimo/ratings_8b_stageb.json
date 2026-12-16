@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_150728_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答仅泛泛描述茎干叶丛，未命中任何必须事实（如竹节短横痕、叶尖长斜笔、倾动势态、疏密对比），且将茎干误说为墨色较浓、排列紧密，与参考答案的竹干有淡段、主干间有大空隙相矛盾，属编造。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答多为套话，完全未命中参考事实清单中的核心特征（如竹节短横、尖长斜笔、倾动势态、具体疏密部位及馆方说明），且对墨色与疏密关系的描述与事实不符，无法判断之处亦属编造。"
+  }
+}

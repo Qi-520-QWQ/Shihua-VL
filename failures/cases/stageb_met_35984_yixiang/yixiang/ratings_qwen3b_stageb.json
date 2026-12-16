@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_35984_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到屋舍被树木环绕、右侧有山石及宁静氛围，但未命中左侧高松高出屋舍、楼上两人交谈和馆方所述幽僻园居；并无依据地补充山石高耸、树丛分布两侧及多处色彩和细节描述。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答多为空泛套话，仅模糊提及树木环绕屋舍，遗漏了高松高出屋舍、山石横向伸展、楼上两人交谈等核心事实，并编造了绿色植物等色彩细节。"
+  }
+}

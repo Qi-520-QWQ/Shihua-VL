@@ -1,0 +1,53 @@
+{
+  "id": "stageb_cma_159731_yixiang",
+  "answer": "层叠山峦、林木与宅院的组合，可理解为清幽安宁、远离喧扰却仍有人居气息的山林意境。卷首宁静的河岸与低丘形成舒缓的开端，中部庄园周围高松耸立，有些甚至伸出画框，让人感到居所被山林环抱。励杜纳在画中两次出现：右侧与两名仆从走近庄门，左侧在内室读书，这些生活细节又可使静景带上闲适的人居气息。结合画作原本意在让他想象栖居于山松间幽美别业的说明，也可将它读作理想中的退居生活图景。",
+  "required_facts": [
+    "卷首有宁静的河岸。",
+    "卷首有低丘。",
+    "中部庄园周围的松树高耸。",
+    "有些松树伸出画框。",
+    "励杜纳在画中出现两次。",
+    "右侧的励杜纳正接近庄园入口。",
+    "右侧的励杜纳有两名仆从相伴。",
+    "左侧的励杜纳在内室读书。",
+    "此画原本意在让励杜纳想象栖居于山松间的幽美别业。"
+  ],
+  "forbidden_claims": [
+    "画面没有任何人居痕迹，是完全无人烟的荒山。",
+    "中部庄园周围的松树都很矮小。",
+    "没有松树伸出画框。",
+    "励杜纳在画中只出现一次。",
+    "右侧的励杜纳在内室读书，左侧的励杜纳走近庄门。",
+    "右侧接近庄门的励杜纳身边只有一名仆从。",
+    "此画记录的是励杜纳已经获准退休并实际住入别业后的生活。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1997.106",
+      "page": "CMA 馆方页",
+      "quote": "The landscape begins with peaceful riverbanks and low hills."
+    },
+    {
+      "url": "https://clevelandart.org/art/1997.106",
+      "page": "CMA 馆方页",
+      "quote": "The pines around the estate in the middle of the handscroll are truly lofty, some stretching even beyond the frame of the painting."
+    },
+    {
+      "url": "https://clevelandart.org/art/1997.106",
+      "page": "CMA 馆方页",
+      "quote": "Li Duna, the estate's owner, is shown twice in his serene mountain retreat: first approaching the entrance to the compound with two servants at the right, and then later in the scroll, to the left, reading in the comfort of an inner room."
+    },
+    {
+      "url": "https://clevelandart.org/art/1997.106",
+      "page": "CMA 馆方页",
+      "quote": "Wang Hui's painting was supposed to allow Li to imagine living in a beautiful, secluded compound among the hills and pines."
+    }
+  ],
+  "accepted_variants": [
+    "山林与宅院可读作清幽安宁而仍具生活气息的山居景象。",
+    "宁静的河岸和低丘带来舒缓的观感，高松环绕的别业则增添幽居意趣。",
+    "中部宅院周围松树十分高大，部分延伸到画框之外。",
+    "同一位励杜纳两度入画：右侧同两名仆人走近宅院入口，左侧在内室读书。",
+    "画作原本意在供励杜纳想象住在山峦与松树间的幽美宅院，可理解为理想的退居图景。"
+  ]
+}

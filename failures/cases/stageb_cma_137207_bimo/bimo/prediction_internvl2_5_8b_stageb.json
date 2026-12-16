@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137207_bimo",
+  "artwork_id": "cma_137207",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "14c998afd3aae42f054d390c599c1c31d6d15beef11035cdf1473ad84bd0299f",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 38.8,
+  "peak_mem_gb": 10.78,
+  "answer": "这幅画中的枝叶、主干及下方物象在用笔与墨色上存在明显差异。\n\n1. **枝叶**：\n   - 用笔：细腻、轻盈，线条较为纤细。\n   - 墨色：较淡，显得通透。\n\n2. **主干**：\n   - 用笔：粗壮有力，线条较为厚重。\n   - 墨色：较浓，显得沉稳。\n\n3. **下方物象**：\n   - 用笔：较为粗犷，线条较为主干更粗。\n   - 墨色：较浓，显得厚重。\n\n**留白**：\n- 留白部分较多，使得画面显得空灵、透气，增强了画面的层次感和空间感。\n- 留白与墨色的对比，使得画面中的物象更加突出，增强了视觉冲击力。\n\n这些差异和留白共同构成了画面的整体美感，使得画面既有力量感，又不失灵动。",
+  "error": "",
+  "ts_cst": "2026-11-21 08:09:15"
+}

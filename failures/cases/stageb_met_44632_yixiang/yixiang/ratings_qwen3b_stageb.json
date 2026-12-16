@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_44632_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：称“三匹马在草地上吃草”，参考仅言左侧马匹低头贴近草丛、右侧一匹较独立地站着（从容安静），将右侧立马亦断言为吃草与参考相悖；个体象征为通用解读不另计；遗漏白描稿非设色成品只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 2,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "命中马匹遮叠、右侧独立站立及草木留空带来的宁静感，但未说明这是白描稿而非设色成品，也遗漏左侧低头贴近草丛；“三匹马在草地上吃草”及象征个体独立等说法缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "命中了左侧马匹遮叠、右侧独立站立及留空草木等画面细节，但遗漏了该作为白描稿而非设色成品的关键事实。"
+  }
+}

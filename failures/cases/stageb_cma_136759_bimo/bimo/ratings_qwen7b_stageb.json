@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_136759_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "命中人物衣纹较细、人物衣服有红绿设色及树石墨色深浅变化等部分特点，但无依据地称衣着有黄色、花纹装饰，并把树石概括为粗犷用线；未说明树干与衣纹的具体对比、花木浅色花点及石面皴法无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅泛泛提及衣纹细线、红绿设色及树石墨色粗细，未结合具体部位比较，编造了黄色衣饰与花纹装饰，且未对皴法进行恰当的无法判断。"
+  }
+}

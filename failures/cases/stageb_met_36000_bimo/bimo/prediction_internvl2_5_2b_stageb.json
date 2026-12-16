@@ -1,0 +1,19 @@
+{
+  "id": "stageb_met_36000_bimo",
+  "artwork_id": "met_36000",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "6d9c1bc4f2c2d07d7ad481efc60ac4d43b2e426f05996909e9a9c04086d5573e",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 9,
+  "max_new_tokens": 768,
+  "seconds": 10.8,
+  "peak_mem_gb": 6.34,
+  "answer": "近处树石以较为密集的笔触和浓重的墨色表现，轮廓清晰，以点染和线条勾勒为主。远处山峦则以较为淡雅的墨色呈现，轮廓较为模糊，笔触较为柔和，层次分明。近处树木的枝叶和山石的纹理都较为清晰，而远处山峦的轮廓较为柔和，整体空间层次通过前景、中景和背景的对比得以组织。",
+  "error": "",
+  "ts_cst": "2026-11-19 10:32:19"
+}

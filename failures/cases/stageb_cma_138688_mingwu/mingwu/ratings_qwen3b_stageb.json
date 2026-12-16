@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_138688_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "将器物误认作扇子，未命中桌案及其位置、案面与文房物件等事实，并编造了扇子的用途和象征意义。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "完全答非所问，将树下人物身前的桌案误判为扇子，未命中任何必须事实且存在编造。"
+  }
+}

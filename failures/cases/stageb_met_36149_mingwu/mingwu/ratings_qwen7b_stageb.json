@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36149_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "正确指出树丛旁的屋舍位于画面下方偏右，但将其具体判断为四合院形制缺乏依据，且遗漏斜坡屋顶、檐线与竖线等轮廓依据及寺院解读。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答出了物象是房屋和位于下方偏右，但无依据地断定为四合院形制，且遗漏了坡顶特征分析与寺院背景等多数事实。"
+  }
+}

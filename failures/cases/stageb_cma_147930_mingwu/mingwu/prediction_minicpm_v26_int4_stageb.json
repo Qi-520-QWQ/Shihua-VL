@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_147930_mingwu",
+  "artwork_id": "cma_147930",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "1ef9cdfd96a3f541531f8a8f60ad0d0e7980901404f8f5f71dc87912c6cf36db",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 18.4,
+  "peak_mem_gb": 7.15,
+  "answer": "画面下半部带孔洞、轮廓曲折的块状物可能是传统中国园林中常见的假山或石景。这些石景通常被用来营造自然景观，模仿自然界中的山峦和岩石，为园林增添层次感和趣味性。它们常常被雕刻成各种形状，包括孔洞和曲折的轮廓，以增加视觉上的趣味和复杂性。这种石景在中国园林艺术中有着悠久的历史，象征着自然的壮丽和园林设计的精巧。",
+  "error": "",
+  "ts_cst": "2026-11-23 00:54:32"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_130497_bimo",
+  "artwork_id": "cma_130497",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "画中浓墨聚集处与线条勾勒处，在用笔和墨色上有哪些可见差异？请结合具体部位及留白分析构图作用，细节不清处可答“无法判断”。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1953.247",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1953.247/1953.247_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1953.247"
+  },
+  "catalogue_title": "Fish and Rocks"
+}

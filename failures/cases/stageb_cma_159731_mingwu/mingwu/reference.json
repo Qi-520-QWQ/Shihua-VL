@@ -1,0 +1,40 @@
+{
+  "id": "stageb_cma_159731_mingwu",
+  "answer": "林木间可辨的是别业院落中的一处小型亭状建筑，位于画心中段偏左的下部、几株高松之间。其顶部中央较高、两侧斜落，檐缘外伸，下方似有柱架，因而可能对应传统亭阁一类的形制，但不能仅凭此图确定具体屋顶制式。馆方所述庄园位于手卷中部，右侧入口附近画励杜纳携两名仆人趋近，左侧内室又画励杜纳读书。",
+  "required_facts": [
+    "可见的亭状建筑位于画心中段偏左下部的松林中。",
+    "这处建筑属于手卷中部的别业院落。",
+    "其顶部呈中央较高、两侧斜落的轮廓。",
+    "其檐缘向外伸出。",
+    "其下方似有柱架。",
+    "这些可见形态可能对应传统亭阁一类的建筑。",
+    "具体屋顶制式不能据此确定。",
+    "励杜纳在庄园右侧入口附近与两名仆人一起出现。",
+    "励杜纳又在庄园左侧内室读书。"
+  ],
+  "forbidden_claims": [
+    "该构筑物位于画面最右端的开阔水面中央。",
+    "林木间的构筑物是一座多层佛塔。",
+    "该建筑的屋顶可以确定为重檐歇山顶。",
+    "励杜纳只在画面中出现一次。",
+    "励杜纳在右侧内室读书，在左侧携两名仆人接近庄门。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1997.106",
+      "page": "CMA 馆方页",
+      "quote": "The pines around the estate in the middle of the handscroll are truly lofty, some stretching even beyond the frame of the painting."
+    },
+    {
+      "url": "https://clevelandart.org/art/1997.106",
+      "page": "CMA 馆方页",
+      "quote": "Li Duna, the estate's owner, is shown twice in his serene mountain retreat: first approaching the entrance to the compound with two servants at the right, and then later in the scroll, to the left, reading in the comfort of an inner room."
+    }
+  ],
+  "accepted_variants": [
+    "画心中段偏左下方、高松掩映处可见一座小亭状建筑，属于山林别业的院落。",
+    "顶部中间高、两边坡下并有出檐，下部疑似柱架，因此可谨慎理解为传统亭式建筑。",
+    "它呈亭阁形态，但原图不足以确认某一种具体屋顶类型。",
+    "庄园右边入口附近有励杜纳和两仆，左边内室又见励杜纳读书。"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149413_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称“一艘小船”，与参考答案“画面中有两条载人小舟”直接不符（漏计第二条且断言单数）；遗漏两舟相对位置、舟身狭长与舟端上翘。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "只提到一艘位于左下角的小船，遗漏两舟的数量、相对位置及舟身狭长和舟端上翘；“用于捕鱼或悠闲航行”及象征宁静生活均无参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "仅识别出一艘小船及其大致在左下方，遗漏了画面中共有两条小舟、各自具体相对位置以及舟端上翘等外形细节。"
+  }
+}

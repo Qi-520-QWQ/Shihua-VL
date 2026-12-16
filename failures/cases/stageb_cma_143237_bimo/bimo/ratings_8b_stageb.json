@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_143237_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言叶片“线条粗壮有力”，与参考“叶脉以细而较暗的线条表现”不符；并称花瓣“从白色到粉色渐变、色彩过渡自然”，而参考明言各花色分处不同花朵（左近白、右上淡粉、右侧灰褐），无渐变过渡；遗漏右侧灰褐花、叠瓣细痕、叶脉与卷曲叶缘、墨色性质与落笔先后无法判断只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提及花瓣由白到粉、叶色由绿到深绿及花瓣线条较轻，但漏掉右侧灰褐花、叠瓣细痕、叶脉与卷曲叶缘，并无依据地称叶片线条粗壮有力、花瓣颜色渐变及色彩过渡自然；也未承认墨色性质和落笔先后无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "回答多为泛泛套话，仅笼统命中叶片有绿色浓淡层次，遗漏了具体花色分布、叠瓣细线、叶脉、卷叶等细节，且未对画法先后及是否为纯墨作无法判断的说明。"
+  }
+}

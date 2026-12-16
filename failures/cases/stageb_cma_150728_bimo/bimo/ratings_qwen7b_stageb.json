@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_150728_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅提到叶片细长及茎干大致垂直，未命中多数具体事实；“分布均匀”“叶丛围绕茎干生长”等无依据，且把可判断的墨色浓淡和叶形说成无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答未命中核心考据事实，对墨色浓淡与布局的描述与参考答案相悖，且将本可从图像观察的叶形与浓淡变化作为无法判断处理，存在无端拒答和事实编造。"
+  }
+}

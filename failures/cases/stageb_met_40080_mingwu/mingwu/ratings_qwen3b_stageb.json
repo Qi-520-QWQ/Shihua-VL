@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_40080_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：模型称花木“位于左上角，树枝向右下方伸展”、枝干“细长”、花朵为“小花蕾”，与参考“主枝由上方伸入、中部偏左曲折下垂、枝干粗糙墨色、花朵细小花瓣细柔”三处相悖；遗漏左右及下部延伸与墨梅题材只扣strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答出梅花及小花，但将位置描述为左上角向右下伸展，未涵盖枝干曲折下垂、左右及下部延伸和中下部花朵，并无依据地称枝干细长、花朵为花蕾。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "仅答出花木为梅及指向梅题材等基础信息，遗漏了枝干粗糙墨色质感、花朵花瓣形态细节以及墨梅题材的准确定位。"
+  }
+}

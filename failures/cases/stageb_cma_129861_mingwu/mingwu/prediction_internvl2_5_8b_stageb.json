@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_129861_mingwu",
+  "artwork_id": "cma_129861",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "be93bbdd71e6c8cb964866147dcb0babb513206ee93f523916b2b18a2da6fd79",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 13,
+  "max_new_tokens": 768,
+  "seconds": 34.2,
+  "peak_mem_gb": 13.96,
+  "answer": "这幅画中的细长物件位于画面右下角，靠近人物的手边。根据其外形和持用方式，它可能是一根手杖或行旅时使用的拐杖。\n\n1. **外形和持用方式**：细长且末端较细，人物握持的方式也符合手杖或拐杖的特征。\n2. **行旅传统**：在古代中国，手杖或拐杖不仅是行旅时的辅助工具，还象征着身份和地位。旅行者或官员常携带手杖以示身份，或用于行走时的支撑。\n\n因此，这个细长物件很可能是一根手杖或拐杖，反映了古代行旅中的传统。",
+  "error": "",
+  "ts_cst": "2026-11-21 09:18:51"
+}

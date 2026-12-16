@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_141186_bimo",
+  "artwork_id": "cma_141186",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "fe77da61b44375b8501cfbd899d113b56bbc754722e8ccc078616ea08042cb2d",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4992,
+  "max_new_tokens": 768,
+  "seconds": 32.6,
+  "peak_mem_gb": 9.72,
+  "answer": "画面中的松树枝干与叶簇线条粗细不一，墨色深浅有别。枝干部分线条较为粗壮，墨色较浓，表现出树干的质感和力量感；而叶簇部分则以细线勾勒，墨色相对较淡，形成对比，使得画面层次分明。\n\n这些线条和墨色的变化不仅丰富了画面的视觉效果，还通过不同粗细和深浅的对比，组织成了画面的层次感和空间感。枝干部分占据画面的中心位置，形成主要的视觉焦点；而叶簇部分则散布在枝干周围，形成了画面的次要层次，增加了画面的立体感和空间感。整体上，画面通过这种组织方式，使得画面既有主次之分，又有虚实相生的效果。",
+  "error": "",
+  "ts_cst": "2026-11-30 22:02:11"
+}

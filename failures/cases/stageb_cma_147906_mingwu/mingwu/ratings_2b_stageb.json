@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_147906_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测将梅树位置说成“画面右下角”，与参考相矛盾（粗干从右下方伸入、在中部盘曲上升、带花细枝向上方及两侧展开），属对物象位置的具体错误断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "答出梅这一花木，但误将位置说成右下角、以花瓣作辨认依据，未说明枝干走势、月下夜景或墨梅题材，并将其泛称为梅兰竹菊。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "答出了梅树及起于右下方的特征，但遗漏了枝干盘曲展开的具体分布、左上部月轮、夜景特征及“墨梅”题材。"
+  }
+}

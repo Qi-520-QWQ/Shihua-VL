@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149125_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称轮廓“较为浓重”“浓墨重彩”，与参考细墨线加淡染晕染直接相悖，近禁断言“粗黑重线”。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答未命中鳞纹弧形细线、鳍尾细线、下部枝状物短细曲折分叉及具体颜料无法判断等关键事实，且编造'浓墨重彩''线条粗细变化'等未支持描述。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "回答多为泛泛而谈的套话，漏掉了背深腹浅、弧形鳞纹、鳍尾线纹、曲折分叉笔迹、淡灰绿色调及颜料无法判断等关键事实。"
+  }
+}

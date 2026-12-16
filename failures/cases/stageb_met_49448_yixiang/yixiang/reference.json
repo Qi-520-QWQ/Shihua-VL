@@ -1,0 +1,35 @@
+{
+  "id": "stageb_met_49448_yixiang",
+  "answer": "在这件折扇裱为册页的作品中，杏枝由右下部斜向左上伸展，另有侧枝向右伸出，带出曲折而舒展的动势。中上部和左侧的花朵成簇，右侧小枝上的花朵相对疏散，周围大片留白可使人感到清疏、宁静，与馆方所说的冷峻、简洁相呼应。也可从开放的花簇和舒展的枝势读出含蓄的生机；这是一种依据画面细节的联想，而非唯一的象征意义。",
+  "required_facts": [
+    "本件为折扇裱为册页。",
+    "杏枝由画面右下部斜向左上伸展。",
+    "杏枝另有向右伸出的侧枝。",
+    "中上部和左侧可见成簇的花朵。",
+    "右侧小枝上的花朵相对疏散。",
+    "花枝周围有大片留白。",
+    "馆方形容杏枝具有冷峻、简洁的气质。",
+    "花朵的疏密对比与留白可解读为清疏、宁静的氛围。"
+  ],
+  "forbidden_claims": [
+    "本件是圆形团扇。",
+    "主枝从左下角斜向右上角伸展。",
+    "花朵只分布在右侧，左侧没有花朵。",
+    "整个扇面被花朵填满，周围没有留白。",
+    "留白明确表示积雪，作品描绘的是严冬雪景。",
+    "杏花在本件中唯一且确定地象征孤独哀伤。"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/49448",
+      "page": "Met 馆方页",
+      "quote": "The cool, declarative simplicity of this apricot branch, painted as a gift, is complemented by Wu's inscription: 'I once saw a handscroll by Chen Laolien [Chen Hongshou, 1599–1652], which the painter said was done in the style of a Yuan master, and I have imitated it.'"
+    }
+  ],
+  "accepted_variants": [
+    "作品由折扇装裱成册页。",
+    "杏枝斜向左上延伸，右方另有侧枝舒展。",
+    "疏密有致的花簇与周围空白形成简净、安静的气息。",
+    "开放的花朵与伸展的枝条，也可让人感到一种不张扬的生机。"
+  ]
+}

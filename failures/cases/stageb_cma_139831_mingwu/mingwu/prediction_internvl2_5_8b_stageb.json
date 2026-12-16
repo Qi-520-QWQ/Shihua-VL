@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_139831_mingwu",
+  "artwork_id": "cma_139831",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "e69181a9a8ef9401190656e550c3fe9e57ac0a6e476ce7e51ffb8bc76789faf2",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 13,
+  "max_new_tokens": 768,
+  "seconds": 23.6,
+  "peak_mem_gb": 13.96,
+  "answer": "这幅画作边缘的朱红色标记是一个印章。印章位于画面的左下角，靠近边缘。根据其轮廓和内部布局，这个印章可能指向传统的中国书画印章。印章通常用于艺术家的签名或作品鉴定，表明作品的作者或收藏者。这种印章在中国书画中是一种常见的传统形式，用于增加作品的艺术价值和真实性。",
+  "error": "",
+  "ts_cst": "2026-11-21 23:34:00"
+}

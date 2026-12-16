@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_146713_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "只提到器物在人物右侧且为瓶，未说明竹枝、岩石台面及净瓶形制细节；关于插花用途、象征女性静谧之美等均无参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅答出器物是瓶且位于右侧，遗漏了竹枝、器形细节、白衣观音身份及馆方关于净水甘露的说明，并编造了插花花瓶与象征女性静谧之美等内容。"
+  }
+}

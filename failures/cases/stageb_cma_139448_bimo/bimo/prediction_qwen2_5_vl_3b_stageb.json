@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_139448_bimo",
+  "artwork_id": "cma_139448",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "78fc5172fb90fc39f3a59fce6a2bbc59dd9811aa017eec9b63bf8c63bbb0675e",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 3872,
+  "max_new_tokens": 768,
+  "seconds": 15.2,
+  "peak_mem_gb": 9.48,
+  "answer": "树木的用笔较为细致，墨色浓淡变化明显，有浓重的墨块和淡雅的线条。坡岸的用笔较为粗犷，墨色较淡，留白较多。水面则以淡墨描绘，显得平静而宁静。\n\n这些元素通过用笔的轻重、墨色的深浅以及留白的多少来组织疏密与远近关系。树木密集且高大，位于画面中央偏左的位置，给人一种深远的感觉。坡岸和水面则相对稀疏，位于画面的右侧，与树木形成对比，增加了画面的空间感和层次感。",
+  "error": "",
+  "ts_cst": "2026-12-02 11:46:03"
+}

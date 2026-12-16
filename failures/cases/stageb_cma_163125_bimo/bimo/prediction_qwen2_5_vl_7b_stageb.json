@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_163125_bimo",
+  "artwork_id": "cma_163125",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "d8e3a77da9efd5550170c7b8e79f130fdece89b94916d8bca0307039bfd2d407",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4884,
+  "max_new_tokens": 768,
+  "seconds": 34.4,
+  "peak_mem_gb": 9.56,
+  "answer": "人物衣褶与周围卷曲线条在粗细、转折和墨色浓淡上有以下特点：\n\n1. **粗细**：衣褶的线条有粗细变化明显。主要的衣褶线条较粗，边缘线条较细。\n2. **转折**：衣褶线条多为柔和的曲线，转折处较为圆润，没有明显的顿挫感。\n3. **墨色浓淡**：墨色较为均匀，没有明显的浓淡变化。整体墨色偏淡，线条清晰。\n\n4. **卷曲线条**：卷曲线条同样以柔和的曲线为主，线条流畅自然，没有明显的僵硬感。\n\n5. **不确定之处****：具体到墨色浓淡的变化细节，由于画面的整体色调较为一致，难以分辨出细微的浓淡变化差异。",
+  "error": "",
+  "ts_cst": "2026-12-01 13:51:19"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_147008_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答笼统提到线条与墨色变化，但遗漏人物位置、衣纹弧线及衣袍较浅、岩石转折与块面、枝干曲折分叉和疏密具体布局，并无依据地称画面较疏朗、背景简单且人物岩石位置独立。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "待评回答未具体指出达摩与慧可的人物位置与衣纹特征，反而称人物衣纹细腻（与粗犷的书法性笔法相悖，产生幻觉），遗漏了枝干分叉曲折、右密左疏等大部分必须事实。"
+  }
+}

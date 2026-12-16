@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149612_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称“石块墨色浓重”，与参考“主体灰淡”直接相悖。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答出石块较粗较浓、莲花线条细且设色柔和等部分信息，但未提花瓣淡粉、荷叶叶脉及荷梗对比；称石块墨色浓重不符合其主体灰淡墨色，且对可判断的其他物象无端表示无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "仅笼统提及莲花线条细与设色淡，漏掉了荷叶、荷梗与湖石的大部分关键特征，且对明显可见的荷叶等物象作了无端拒答。"
+  }
+}

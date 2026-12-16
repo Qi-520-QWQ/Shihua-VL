@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_49448_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言花瓣墨色“从浓墨到淡墨的变化丰富”，与参考相矛盾（花瓣多呈圆润的淡墨面、比深色枝线浅淡，花心才有较深细线与墨点），属对花瓣墨色的具体错误断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到枝干浓淡变化及花瓣较轻淡，但未说明主干比细枝宽、枝条转折、花瓣圆润面状及花心深色细线和墨点；“从浓墨到淡墨过渡”“花瓣浓淡变化丰富”等具体判断缺乏参考答案支持。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "回答流于空泛，未结合右下主干、两侧细枝、花心等具体部位说明，遗漏了形制及绝大部分事实清单内容，且无端将可辨部位归为不确定。"
+  }
+}

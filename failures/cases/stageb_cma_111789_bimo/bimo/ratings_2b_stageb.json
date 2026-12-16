@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_111789_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅笼统提及人物、马匹和地形，未命中衣纹细线、衣袍浅色、马身颜色及坡地等关键事实；关于左右两侧的浓淡、静动态和地形差异缺乏参考答案支持，且未具体说明面部细笔与皴法无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答未命中任何必须事实，全篇以左右对比套模板编造用线、墨色和设色特征，且未具体指出面部细笔和地形皴法无法辨认。"
+  }
+}

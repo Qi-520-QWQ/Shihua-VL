@@ -1,0 +1,38 @@
+{
+  "id": "stageb_cma_138688_mingwu",
+  "answer": "树下执笔人物身前的是一张书写用的桌案，位于手卷右部的林间人物场景中。案面横向展开，人物面前铺着纸，案上有砚、墨条和小水滴。结合案面外形与执笔、铺纸的使用情境，可将它理解为传统的文房书案或案几一类。",
+  "required_facts": [
+    "器物是一张桌案。",
+    "桌案位于手卷右部的人物绘画段。",
+    "桌案置于树下执笔人物身前。",
+    "桌案具有横向展开的案面。",
+    "人物面前铺着纸。",
+    "案上有砚台。",
+    "案上有墨条。",
+    "案上有小水滴。",
+    "结合书写情境，该桌案可理解为传统书案一类。"
+  ],
+  "forbidden_claims": [
+    "人物身前的器物是一张古琴。",
+    "人物身前的器物是围棋棋盘。",
+    "桌案位于手卷左侧的书法段。",
+    "案上只有茶具，没有砚、墨条和小水滴。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1963.102",
+      "page": "CMA 馆方页",
+      "quote": "Here, Zhao Mengfu holds a brush and has a piece of paper laid out before him."
+    },
+    {
+      "url": "https://clevelandart.org/art/1963.102",
+      "page": "CMA 馆方页",
+      "quote": "On the table is an ink stone, an ink stick, and a small water dropper."
+    }
+  ],
+  "accepted_variants": [
+    "树下执笔者面前摆的是书写用的案几。",
+    "桌案位于手卷右侧的林间人物场景中。",
+    "从横向展开的案面和书写用途看，可称为文房书案。"
+  ]
+}

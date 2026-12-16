@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137125_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：“人物中央偏下”与参考的上层人物群位置相悖；“无法确定人物身份和具体情节”与参考所给举家赴仙境传说相悖；其余幽静深远为泛泛氛围解读不另计。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到树石环绕及幽静深远，但未命中许旌阳红衣、上下层人物与仆从、疏朗空隙及传说等关键事实；“人物中央偏下”“无法确定人物身份和具体情节”与参考答案不符，且景物布局等说法缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "未命中红衣许旌阳、仆从搬运鸡犬、仙境传说及生活气息等核心事实，通篇套话且无端声称无法确定人物身份与情节。"
+  }
+}

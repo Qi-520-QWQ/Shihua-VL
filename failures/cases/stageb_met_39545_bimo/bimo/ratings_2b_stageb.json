@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_39545_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测将人物衣纹与树干一并断言为“细腻的线条”，与参考相矛盾（左侧树干墨痕较衣纹粗重、深浅不匀），属对树干线条的具体错误断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到远山用墨清淡及层次空间感，但未命中赵苍云身份、衣纹细线与衣缘深墨、树干粗重且深浅不匀、远山边缘柔和及皴法无法判断；“人物衣纹和树干上使用细腻的线条”与树干笔痕较衣纹粗重不符，且“立体感和质感”缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "遗漏了作者宗室身份、树干墨痕较粗重、衣缘局部深墨及远山皴法无法判断等事实，且未按要求对难以辨清之处作不确定说明。"
+  }
+}

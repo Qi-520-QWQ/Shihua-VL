@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_149391_bimo",
+  "artwork_id": "cma_149391",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "7512018ec2b690b43f2b4342b75aa2f042e7098070466f91b98df99a93d39589",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4960,
+  "max_new_tokens": 768,
+  "seconds": 74.4,
+  "peak_mem_gb": 10.08,
+  "answer": "人物面部与衣纹的线条在粗细、转折和浓淡上存在以下异同：\n\n1. **粗细**：\n   - 人物面部的线条相对较细，尤其是眼睛、鼻子和嘴巴等细节部分。\n   - 衣纹的线条则相对较粗，特别是在衣服的褶皱和边缘处。\n\n2. **转折**：\n   - 面部的线条转折较为柔和，没有明显的尖锐转折。\n   - 衣纹的线条转折较为明显，尤其是在衣服的褶皱和边缘处，显示出衣物的质感和层次感。\n\n3. **浓淡**：\n   - 面部的线条整体较为均匀，没有明显的浓淡变化。\n   - 衣纹的线条在某些地方略显浓重，特别是在衣服的褶皱和边缘处，显示出衣物的质感和层次感。\n\n总结：人物面部的线条较细且柔和，而衣纹的线条较粗且转折明显，表现出衣物的质感和层次感。",
+  "error": "",
+  "ts_cst": "2026-12-10 11:09:55"
+}

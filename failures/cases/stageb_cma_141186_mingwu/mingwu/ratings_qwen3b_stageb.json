@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_141186_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：将“树根盘曲”列为本画辨认细节，参考言盘曲者为树干、未言树根，属无据的具体细节；且未提缠藤、方位与龙形图式、题诗。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "答出松树及针叶、枝干弯曲，但未说明藤蔓、位置和龙形喻松及题诗依据，并无依据地称树根盘曲且概括为一般松树图式。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答仅认出松树及针叶特征，完全缺失具体画面方位、藤蔓缠绕、龙形喻松图式及题诗考据等关键事实。"
+  }
+}

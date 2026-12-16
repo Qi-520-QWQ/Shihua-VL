@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_35994_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称船在“画面右下方”，与参考“中部偏右、岸边树丛右侧”不符，属具体位置错述。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "只答出是船，未命中中部偏右、岸边树丛右侧及舟身和渔翁细节，也未说明离群修身的绘画主题；“右下方”与“可能用于运输”缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "仅指认出物象为船并提及右方水域，严重遗漏具体位置细节、舟身轮廓特征、渔翁形态及孤舟静坐修身的经典母题文化内涵。"
+  }
+}

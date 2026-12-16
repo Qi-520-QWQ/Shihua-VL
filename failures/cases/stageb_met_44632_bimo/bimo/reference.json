@@ -1,0 +1,46 @@
+{
+  "id": "stageb_met_44632_bimo",
+  "answer": "此为白描稿，非设色成品。马身轮廓多用较细的线，转折连贯圆缓，躯体内部用线疏，鬃尾则以细长线密排。草叶线条多尖细斜出，局部交错成束；石坡局部线条比马身轮廓粗重，转折较不规则，并夹有密集短线。就这张局部图看，墨色深浅主要体现在线条轻重与疏密上，未见明显的大面积浓淡渲染。",
+  "required_facts": [
+    "此图为白描稿。",
+    "此图不是设色成品。",
+    "马身轮廓以细线为主。",
+    "马身轮廓的转折较圆缓。",
+    "马身内部用线较疏。",
+    "鬃尾的细长线排列较密。",
+    "草叶线条多呈尖细斜出的形态。",
+    "草叶线条局部交错成束。",
+    "石坡局部线条比马身轮廓粗重。",
+    "石坡线条的转折较不规则。",
+    "石坡局部有密集短线。",
+    "可见墨色深浅主要体现在线条轻重与疏密上。",
+    "此局部图未见明显的大面积浓淡墨渲染。"
+  ],
+  "forbidden_claims": [
+    "此图是已经完成设色的彩色成品。",
+    "马身轮廓主要由粗重且尖锐折转的线条组成。",
+    "鬃尾以大片墨块涂成，不见细长线。",
+    "石坡线条比马身轮廓更细匀，转折也更圆滑。",
+    "草叶线条全都彼此分离，没有交错成束的部分。",
+    "马身有大面积浓淡墨叠染，呈现强烈的墨色明暗层次。"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/44632",
+      "page": "Met 馆方页",
+      "quote": "This monumental scroll, a unique example of a Castiglione preparatory drawing, is the model for one of Castiglione's most famous paintings, the One Hundred Horses scroll preserved in the National Palace Museum, Taipei."
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/44632",
+      "page": "Met 馆方页",
+      "quote": "Landscape is represented using Western-style perspective, figures are often shown in dramatically foreshortened views, and vegetation is depicted with spontaneous arabesques and cross-hatching."
+    }
+  ],
+  "accepted_variants": [
+    "这是白描准备稿，并非设色完成的作品。",
+    "马体外廓线较细，转折圆顺，躯干内部用线较少。",
+    "鬃毛和马尾由较密的细长线描出。",
+    "草线尖细、局部交错，石坡用线较重，折转不规则。",
+    "墨色层次不突出，轻重主要见于线条及其疏密，而非大片浓淡晕染。"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "stageb_met_35984_mingwu",
+  "artwork_id": "met_35984",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "请辨认画面中的一处建筑，写出它是什么、位于何处，并依据屋顶、开口或围合细节判断其可能指向何种传统建筑形制。",
+  "split": "train",
+  "source": {
+    "institution": "met",
+    "object_url": "https://www.metmuseum.org/art/collection/search/35984",
+    "image_url": "https://images.metmuseum.org/CRDImages/as/original/DP153841.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (Met Open Access: object isPublicDomain=true)",
+    "rights_evidence": "https://www.metmuseum.org/art/collection/search/35984"
+  },
+  "catalogue_title": "Dwelling in landscape"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_173756_mingwu",
+  "artwork_id": "cma_173756",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画中的两只禽鸟是什么、各位于何处？请依据喙、爪与羽纹等可见细节进行辨认，并指出其形象可联系哪类传统禽鸟图像或题材。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1915.710",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1915.710/1915.710_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1915.710"
+  },
+  "catalogue_title": "Eagles"
+}

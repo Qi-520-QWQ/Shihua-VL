@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137204_yixiang",
+  "artwork_id": "cma_137204",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "8ccc105471c13cc148b314cd2d864d89648d1464deb77bbe30b4f1837dd064cc",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5104,
+  "max_new_tokens": 768,
+  "seconds": 28.2,
+  "peak_mem_gb": 9.89,
+  "answer": "这幅画中山峰高耸入云，树木稀疏分布，大片浅淡区域则可能是云雾缭绕或是远山朦胧。这种组合营造出一种宁静、悠远的意境，仿佛置身于仙境之中。画面中的云雾不仅增添了画面的层次感，还赋予了画面一种神秘感，仿佛山中隐藏着未知的故事。此外，山峰的挺拔与树木的静谧相得益彰，传达出一种自然界的和谐与宁静之美。",
+  "error": "",
+  "ts_cst": "2026-12-01 07:26:51"
+}

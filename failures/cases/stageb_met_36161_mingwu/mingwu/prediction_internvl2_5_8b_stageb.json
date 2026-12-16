@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_36161_mingwu",
+  "artwork_id": "met_36161",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "3fa8aeb4bb0b4d0715f54e0274077aab65de523c528a8c8d9cdd8c15f75f5ffe",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 9,
+  "max_new_tokens": 768,
+  "seconds": 77.0,
+  "peak_mem_gb": 11.68,
+  "answer": "这幅画中最显眼的花卉是牡丹，位于画面的中央偏左位置。\n\n### 结论\n画中最显眼的花卉是牡丹。\n\n### 画面依据\n1. **花瓣**：牡丹的花瓣较大，呈粉红色，层层叠叠，非常饱满。\n2. **花蕊**：花蕊呈黄色，位于花瓣的中心，清晰可见。\n3. **叶形**：牡丹的叶子呈椭圆形，边缘有锯齿，叶脉清晰。\n\n### 文化寓意\n牡丹在中国传统文化中象征富贵、繁荣和幸福。它常用于表达对美好生活的向往和祝福。\n\n### 不确定性说明\n虽然通过花瓣、花蕊和叶形可以较为确定地辨认出这是牡丹，但不同艺术家的表现手法可能有所不同，因此存在一定的辨识难度。",
+  "error": "",
+  "ts_cst": "2026-11-24 22:52:20"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_143776_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到树木较浓、水面较淡及线条有波动等部分要点，但山石墨色描述与参考不符，未指出关键部位和具体线痕；另编造倒影、干笔淡墨等画面信息，且未说明具体皴法无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "待评回答仅命中树木墨浓、水面墨淡等少量粗略特征，遗漏具体部位对应、线形特征和相对对比，且编造了水面有倒影等细节，未就皴法名称作出合理存疑。"
+  }
+}

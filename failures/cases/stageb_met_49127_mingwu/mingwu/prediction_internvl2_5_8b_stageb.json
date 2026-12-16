@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_49127_mingwu",
+  "artwork_id": "met_49127",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "6948c2d30a87543a5395122e0738d1192f5fc1be7a9635ef9faaee24fddcec90",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 9,
+  "max_new_tokens": 768,
+  "seconds": 32.8,
+  "peak_mem_gb": 11.68,
+  "answer": "这幅画中的植物是松树，位于画面的中央偏上位置。松树的枝干盘曲，枝端细叶成簇，体现了传统树木造型中的“虬枝盘曲”和“松叶如针”的特点。这种造型常见于中国山水画中，象征着坚韧和长寿。",
+  "error": "",
+  "ts_cst": "2026-11-24 23:02:19"
+}

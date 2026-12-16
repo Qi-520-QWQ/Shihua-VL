@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_132015_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言树枝墨色较淡、山石线条粗重且墨色较浓，构成具体的墨色分工判断；参考明言树枝用墨有浓淡变化、山石深色笔迹与淡墨相间，该分工无依据（同 8B test/val 132308_bimo 裁决先例）；遗漏粗细变化、点笔短笔宽墨面等只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "命中树枝转折较明显、人物衣纹较细且墨色较淡，但漏掉多项关键细节，并无依据地称树枝墨色较淡、山石线条粗重且墨色较浓。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "仅命中了树枝转折明显、衣纹较细且流畅淡墨等少数事实，大量遗漏了树石的粗细/浓淡变化、点笔、短笔、宽墨面及点笔对比等关键事实。"
+  }
+}

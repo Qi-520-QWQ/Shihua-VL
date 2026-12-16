@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137217_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "答对大象及其位于画面下方，但未说明莲座下方、朝向、鼻部细节或普贤乘象传统，并编造金色装饰、耳饰、项圈、脚踏莲花及象征含义。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "辨认出象及画面下方，但遗漏了象头朝左、长鼻下垂弯曲、普贤乘象及法华经记载等核心事实，并编造了金色装饰、耳饰项圈及脚踏莲花等细节。"
+  }
+}

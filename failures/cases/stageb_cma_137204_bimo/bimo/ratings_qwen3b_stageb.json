@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137204_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答对了近浓远淡、近树突出且形成空间层次，但未提及近树枝叶密集短线和远峰轮廓局部断续，并将远峰用笔称为粗犷、轮廓模糊且未说明具体运锋无法判断，含有参考答案不支持的判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "命中了墨色浓淡对比与空间层次，但遗漏了短线笔触、轮廓轻细断续等特征，将远山用笔臆断为粗犷且未声明运锋方式无法判断。"
+  }
+}

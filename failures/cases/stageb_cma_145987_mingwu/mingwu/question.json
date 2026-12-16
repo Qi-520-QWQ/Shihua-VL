@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_145987_mingwu",
+  "artwork_id": "cma_145987",
+  "dimension": "mingwu",
+  "dimension_zh": "名物考据",
+  "question": "画中人物脚下、跨越水面的构筑物是什么，位于画面何处？请依据其支撑与边缘结构的可见细节，说明它指向何种传统形制。",
+  "split": "test",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1971.19",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1971.19/1971.19_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1971.19"
+  },
+  "catalogue_title": "Clouds Visiting a Mountain Retreat"
+}

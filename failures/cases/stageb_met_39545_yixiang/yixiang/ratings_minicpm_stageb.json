@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_39545_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到山林、树木和山石营造宁静感，但未命中伸臂示意、人物相向、筐篮、疏空背景及传说与宋亡寓意等事实；关于人物轻松漫步、手持工具、农夫或隐士及返璞归真的说法缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答未命中具体人物动作（伸臂示意、身后携筐等）、背景疏淡墨山石等画面事实，亦完全遗漏作者赵苍云、刘阮入仙境及宋亡遗民隐喻等背景考据，且编造了人物手持工具为农夫等幻觉内容。"
+  }
+}

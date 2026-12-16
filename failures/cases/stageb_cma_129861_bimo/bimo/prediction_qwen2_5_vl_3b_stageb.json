@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_129861_bimo",
+  "artwork_id": "cma_129861",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "be93bbdd71e6c8cb964866147dcb0babb513206ee93f523916b2b18a2da6fd79",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4992,
+  "max_new_tokens": 768,
+  "seconds": 23.8,
+  "peak_mem_gb": 11.0,
+  "answer": "1. 近岸与远山在用笔、墨色和布局上的差异：\n   - 用笔：近岸的线条较为粗细不均，显得生动活泼；远山的线条则较为平直，显得简洁明快。\n   - 墨色：近岸的墨色较为浓重，表现出强烈的对比效果；远山的墨色较为淡雅，给人一种宁静的感觉。\n   - 布局：近岸的布局较为紧凑，人物和景物紧密相连；远山的布局较为疏朗，人物和景物之间有一定的距离。\n\n2. 周围留空如何参与空间组织：\n   - 留空在画面中起到了分割和引导视线的作用。通过留空，画家能够突出主体，使画面更加和谐统一。例如，近岸的人物和景物之间的留空使得人物更加突出，而远山的留空则使得画面更加开阔，给人一种深远的感觉。\n\n3. 无法辨清之处：\n   - 无法判断近岸与远山的具体位置关系，因为画面中的信息不够明确。",
+  "error": "",
+  "ts_cst": "2026-12-02 11:22:18"
+}

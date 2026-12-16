@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_141186_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称“浓墨勾勒主干、淡墨描绘细枝”并以墨色浓淡表现远近，与参考答案“枝干以淡灰墨面展开、局部轮廓纹理较深”不符，墨色分布与功能说反；遗漏枝势曲折、针状线向外放射、横卷开合升降节奏。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到枝干浓淡变化及叶簇较密、画面疏密对比，但未说明枝势曲折、针状线向外放射及横卷开合升降节奏；将浓墨用于主干脉络、淡墨用于细枝次要脉络，以及“远近”“焦点”等说法缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答多为套话，遗漏了针状线、向外放射排列、枝干曲折、灰墨面相间、留白及横卷开合升降节奏等关键事实。"
+  }
+}

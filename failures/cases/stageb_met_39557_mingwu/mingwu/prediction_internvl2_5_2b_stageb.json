@@ -1,0 +1,19 @@
+{
+  "id": "stageb_met_39557_mingwu",
+  "artwork_id": "met_39557",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "6f3e12c0373c81fc9e5aeb271ab2403e9baedce56ac58ac62bcced20cf1122bb",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 7.6,
+  "peak_mem_gb": 5.95,
+  "answer": "画中林木间可辨认的人工构筑物是塔。它位于画面中景偏右的位置，明显是一座具有多层檐的宝塔，体现了中国古代塔的建筑形制，通常用于佛教寺庙或宗教庆典。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:15:07"
+}

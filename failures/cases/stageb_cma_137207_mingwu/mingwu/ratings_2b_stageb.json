@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137207_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：“具有典型的岁寒三友特征”为具体题材误断——画中仅松石组合、未见竹梅三友；位置、针叶与下方山石亦全漏。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "识别出松树及枝条横展、主干曲折，但未交代位置、针状叶和下方山石，且将题材说成文人画中的山水画而非松石题材，并添加参考答案不支持的象征意义与“岁寒三友”判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "识别出松树和主干曲折，但遗漏了具体位置分布、针状叶形态、下方山石以及松石题材等大部分必须事实。"
+  }
+}

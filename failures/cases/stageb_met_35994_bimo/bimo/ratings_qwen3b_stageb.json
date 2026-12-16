@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_35994_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 2,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "命中疏密、树石墨色较重、水面轻淡及空间开阔等主要对比，但未说明树石浓淡相间和局部深墨点画，也未明确水面横向笔痕与露底色；关于深绿色、黑色及水面的浅蓝色等描述无参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "命中笔触疏密对比与水面开阔等部分事实，但遗漏了横向笔痕、露底色及深墨点画，且臆造了深绿、浅蓝等色彩细节。"
+  }
+}

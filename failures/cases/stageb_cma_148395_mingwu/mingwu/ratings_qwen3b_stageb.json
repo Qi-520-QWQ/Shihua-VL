@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_148395_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答出高髻，但人物位置未按中部及右部案几附近描述，且加入长裙、腰带及其常见性等参考答案不支持的信息，也未说明隆起成团的轮廓与唐代风尚关联。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "仅辨认出高髻，遗漏了右部案几女子、馆方对繁复发式与流动长袍的描述以及唐代风尚等核心事实，并编造了系腰带等细节。"
+  }
+}

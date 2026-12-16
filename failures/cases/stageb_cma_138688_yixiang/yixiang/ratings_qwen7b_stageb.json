@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_138688_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言人物“有的交谈，有的休息”，为参考未言明的具体行为断言（参考仅言三位文人聚散、铺纸执笔、神情专注从容），属无据的具体归属；“树木茂密、枝叶繁盛”亦为参考未言明的具体特征（参考仅言树林与较开阔空地相衬）；遗漏山水背景、铺纸执笔、雅集场景只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到人物聚散、空地开阔及柔和色调，但未说明围案与林间人物、赵孟頫执笔铺纸；“树木茂密、枝叶繁盛”及人物交谈休息缺乏依据，且未点明安静而不孤寂的林下清雅解读。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答提到了空地开阔、设色柔和淡雅及宁静意境，但遗漏了桌案相聚、散置林间以及赵孟頫执笔铺纸等关键细节。"
+  }
+}

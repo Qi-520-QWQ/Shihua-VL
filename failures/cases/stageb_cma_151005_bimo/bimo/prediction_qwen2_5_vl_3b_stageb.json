@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_151005_bimo",
+  "artwork_id": "cma_151005",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "a0e91787dce1c79bd8c552432d5668e234a650eaad085e3426fd44c58039a754",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5000,
+  "max_new_tokens": 768,
+  "seconds": 52.5,
+  "peak_mem_gb": 10.14,
+  "answer": "主体物象为一只鸟，其羽毛以浓墨描绘，显得非常突出。而枝叶则以较淡的墨色表现，线条较为柔和。画面中，鸟占据了画面的主要部分，而枝叶则作为背景，通过线条和墨色的变化来衬托出鸟的形态。\n\n在构图上，画面的空白部分主要集中在背景和下方区域。这些空白部分通过墨色的渐变和线条的疏密变化，形成了画面的空间感和层次感。整体来看，画面的空白部分并没有直接参与构图，而是通过与其他元素的对比和衬托，共同构成了一幅完整的画面。",
+  "error": "",
+  "ts_cst": "2026-12-10 11:38:48"
+}

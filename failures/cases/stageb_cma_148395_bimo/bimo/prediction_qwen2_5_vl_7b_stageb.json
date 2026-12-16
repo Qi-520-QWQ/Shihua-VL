@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_148395_bimo",
+  "artwork_id": "cma_148395",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "00548a55b544c216fd8ea8c55c88d8eb50872783bacd0a6c814c879a33195ee2",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5060,
+  "max_new_tokens": 768,
+  "seconds": 27.4,
+  "peak_mem_gb": 9.82,
+  "answer": "这幅古画中的人物轮廓与衣纹线条简洁流畅，主要以淡墨勾勒，线条细密而均匀。墨色方面，整体偏淡，部分人物的衣纹处有稍加浓重，以突出衣褶的层次感。构图上，人物分布较为密集，但通过不同人物的姿态和动作，使得画面不至于显得过于拥挤。具体到画面的左中部，可以看到一些人物在活动，而右中部则相对静止，这种布局使得画面具有一定的节奏感。总体来说，画面线条细腻，构图紧凑且富有变化。",
+  "error": "",
+  "ts_cst": "2026-12-01 13:19:46"
+}

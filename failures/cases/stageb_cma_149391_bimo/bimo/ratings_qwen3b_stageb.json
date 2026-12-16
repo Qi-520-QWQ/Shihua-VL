@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149391_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "只提到面部线条较细，遗漏面部浅淡、衣纹长曲线及褶叠回转、五官线较短、细部难辨和面部金绘；并无依据地断言衣纹较粗、面部转折柔和且浓淡均匀。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未命中面部以金精细描绘及难以辨清等事实，且未按提示对无法辨清的面部转折和细微起伏进行拒答，而是主观编造了面部转折柔和等内容。"
+  }
+}

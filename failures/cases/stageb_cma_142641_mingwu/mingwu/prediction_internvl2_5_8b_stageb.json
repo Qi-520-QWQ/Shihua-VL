@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_142641_mingwu",
+  "artwork_id": "cma_142641",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "dcf34062fe2f118330a63eb15bbdb3cab1a84e0d858bd6a715eea913fe40d29e",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 9,
+  "max_new_tokens": 768,
+  "seconds": 38.5,
+  "peak_mem_gb": 11.67,
+  "answer": "这幅中国古画的画面下部粗大树干左侧，有一个小亭子。具体位置在画面左下方，靠近树干的底部。亭子结构简单，有明显的屋顶和柱子，周围有一些树木和植被。\n\n这个细节可能指向的点景传统或形制包括：\n\n1. **山水画中的点景亭**：亭子常作为山水画中的点景，起到点缀画面、增加人文气息的作用。\n2. **文人画中的雅集场景**：亭子可能象征文人雅集、隐逸生活，常见于文人画中以表现诗意和闲适。\n3. **园林景观的象征**：亭子可能象征园林中的景观设计，体现人与自然的和谐。\n\n这些细节通过亭子的存在，增强了画面的层次感和人文气息。",
+  "error": "",
+  "ts_cst": "2026-11-20 22:19:21"
+}

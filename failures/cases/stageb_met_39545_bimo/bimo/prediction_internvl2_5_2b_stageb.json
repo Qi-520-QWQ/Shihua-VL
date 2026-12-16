@@ -1,0 +1,19 @@
+{
+  "id": "stageb_met_39545_bimo",
+  "artwork_id": "met_39545",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "266dcbc561d4e1da23c0365e3fb5a28883aa9b4d73068b00af07cb33ec9b453d",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 9,
+  "max_new_tokens": 768,
+  "seconds": 9.8,
+  "peak_mem_gb": 6.33,
+  "answer": "这幅画在人物衣纹和树干上使用了细腻的线条和浓淡变化，以表现立体感和质感。远处山形的笔触较为简略，用墨清淡，以体现空间感。这些处理组织了画面的层次，使前景和背景分明，增加了深度。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:14:42"
+}

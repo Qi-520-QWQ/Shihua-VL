@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137210_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 2,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "答出留白的空阔感及山岸层叠带来的深远感，但未明确说明留白位于山岸之间、可视为宽阔水面，也未提及近岸与远山的疏密对照；“云雾缭绕”和人物活动属于无依据补充。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "回答命中了留白的空阔感与山峦层叠退远的意境，但遗漏了留白作为水面、山岸之间的位置关系及近岸与远山的笔墨疏密对照，且凭空编造了画面中的人物活动。"
+  }
+}

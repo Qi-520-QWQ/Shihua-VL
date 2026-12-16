@@ -14,7 +14,8 @@
 - torch：环境自带的 GPU 版（参考运行：2.14.1+cu130）
 - sentencepiece 0.2.x（参考运行：0.2.2；0.1.99 在 Python 3.13 上无法从源码构建，勿用）
 - accelerate 1.15.0、bitsandbytes 0.50.2（参考运行实测版本；不钉版亦可）
-- protobuf、timm、einops、pillow（随 notebook 安装）
+- `protobuf>=7.37.0`（两份 2B notebook 均要求此下限，升级后须重启运行时）
+- timm、einops、pillow（随 notebook 安装）
 
 权重来源：HuggingFace OpenGVLab 官方仓库 `OpenGVLab/InternVL2_5-2B`（bf16），遵循其原始许可。
 

@@ -1,0 +1,28 @@
+{
+  "id": "stageb_cma_111789_yixiang",
+  "answer": "画面可理解为疏阔而富有生气的狩猎景象，动与静相互映衬。右下人马聚集成组，左侧骑者则较为分散；其中左上坐骑呈奔跑姿态，给画面添出追猎的动感。人马之间及画面上方有大片空疏空间，背景以淡淡起伏的坡线为主，使活跃的人马又得到开阔、相对安静的环境衬托。",
+  "required_facts": [
+    "右下方人马聚集成组。",
+    "左侧骑者与右下群体分开。",
+    "左上坐骑呈奔跑姿态。",
+    "人马之间存在大片空疏空间。",
+    "背景可见淡淡起伏的坡线。"
+  ],
+  "forbidden_claims": [
+    "密集的人马群位于画面左上方。",
+    "所有骑者都聚在右下方，没有分散的骑者。",
+    "左上坐骑四足着地，呈静立姿态。",
+    "背景被密林和建筑填满，没有大片空疏空间。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1930.314",
+      "page": "CMA 馆方页",
+      "quote": "Equestrian pursuits and hunting were particularly popular among the Khitan (also spelled \"Qidan\") and Jurchen, ethnic groups who lived along China's northeastern border."
+    }
+  ],
+  "accepted_variants": [
+    "右下成群、左侧疏散的人马与开阔空间相对，可读出疏朗而有活力的氛围。",
+    "左上奔马增添追猎动感，大片空疏背景衬出相对宁静，可理解为动静相映。"
+  ]
+}

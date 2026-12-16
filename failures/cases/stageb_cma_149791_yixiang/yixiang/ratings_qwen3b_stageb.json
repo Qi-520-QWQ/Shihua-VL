@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149791_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：模型称山石“由近及远变模糊”、近处树木密集而远处稀疏，参考只言林木疏密不同、未作近远分布，且无山石由近及远变模糊的说法；空白经线条墨色处理成韵律亦为编造。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 2,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "命中山石层叠、林木疏密及大片留白营造空阔意境等要点，但未明确指出上部峰峦间与左下部的具体留白，也未提及左缘树林下的小构筑物；关于远近树木分布、山石由近及远变模糊及空白区域经线条墨色处理等细节缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答仅命中了林木疏密变化及留白带来呼吸感等泛化表述，缺失了具体的留白位置（上部峰峦间、左下部）以及小构筑物等关键画面细节。"
+  }
+}

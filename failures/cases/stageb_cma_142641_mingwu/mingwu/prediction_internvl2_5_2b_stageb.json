@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_142641_mingwu",
+  "artwork_id": "cma_142641",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "dcf34062fe2f118330a63eb15bbdb3cab1a84e0d858bd6a715eea913fe40d29e",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 9,
+  "max_new_tokens": 768,
+  "seconds": 11.2,
+  "peak_mem_gb": 6.33,
+  "answer": "画面下部粗大树干左侧的细小形象是树干上附着的鸟巢或鸟巢。具体位置在画面下部偏左，靠近树干的正中位置。细节包括鸟巢的多个入口和内部结构，以及鸟巢周围的树枝。这些细节指向了中国传统山水画中常见的点景传统，即通过描绘自然景观中的小细节来增加画面的深度和丰富性。这种技法也体现了对自然界细微生命的关注和尊重。",
+  "error": "",
+  "ts_cst": "2026-11-19 08:25:54"
+}

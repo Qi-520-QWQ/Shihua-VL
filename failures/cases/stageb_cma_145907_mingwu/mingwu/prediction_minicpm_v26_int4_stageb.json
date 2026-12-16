@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_145907_mingwu",
+  "artwork_id": "cma_145907",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "460cd3b4fa68264810b404a5eca5cfd46d08b63f7d9bf10928de56c9a6da70a5",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 19.4,
+  "peak_mem_gb": 7.01,
+  "answer": "画面中轮廓凹凸、体量较大的物象是一块巨大的石头。它位于画面的下部，形态圆润，表面有明显的凹凸不平的纹理。这块石头在画面中占据了较大的空间，形态自然，与周围的植物和飞鸟形成了对比。这种石头在中国传统造景中常被称为“假山石”，常用于园林和庭院的装饰，象征着自然的壮美和宁静。假山石的形态和质感不仅增加了画面的层次感，还体现了中国园林造景中对自然美的追求和对空间的巧妙利用。",
+  "error": "",
+  "ts_cst": "2026-11-29 08:53:01"
+}

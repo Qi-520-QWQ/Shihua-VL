@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_145907_bimo",
+  "artwork_id": "cma_145907",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "细长茎叶与下部大体量物象在用线、墨色浓淡及层次组织上有何可见差异？请依据画面痕迹作答，辨不清之处可答“无法判断”。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1971.132",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1971.132/1971.132_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1971.132"
+  },
+  "catalogue_title": "Lily and Butterflies"
+}

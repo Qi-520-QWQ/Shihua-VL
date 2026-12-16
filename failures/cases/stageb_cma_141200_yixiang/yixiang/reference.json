@@ -1,0 +1,46 @@
+{
+  "id": "stageb_cma_141200_yixiang",
+  "answer": "画中达摩赤足在一茎细芦上保持平衡，形体以寥寥淡笔勾出，周围大片留白，这种简淡空阔可传达清寂、超然的感受。馆方把空地上淡而迅疾的线条与“万物皆幻”的禅意相联系。若结合题诗中的芦花风起、波浪高涨，孤身立于细芦的姿态也可读作面对风浪时的沉着与坚持。",
+  "required_facts": [
+    "画中达摩赤足。",
+    "达摩在一茎细芦上保持平衡。",
+    "画中只见一名人物。",
+    "达摩以寥寥淡笔勾画。",
+    "人物周围有大片留白。",
+    "馆方称空地上淡而迅疾的线条强调“万物皆幻”的禅意。",
+    "题诗写到芦花间风起。",
+    "题诗写到波浪高涨。"
+  ],
+  "forbidden_claims": [
+    "达摩穿着鞋渡江。",
+    "达摩站在一条船上，而不是细芦上。",
+    "画面中有数名僧人结伴渡江。",
+    "人物被浓墨密绘的山石和树林包围，周围没有留白。",
+    "画面直接描绘了满幅狂风巨浪。",
+    "馆方认为淡线与空地象征万物坚实永恒。",
+    "人物的姿态唯一明确地表示惊恐逃命。"
+  ],
+  "evidence": [
+    {
+      "url": "https://clevelandart.org/art/1964.44",
+      "page": "CMA 馆方页",
+      "quote": "Barefooted Bodhidharma sails across the Yangzi River balanced on a thin stalk of reed."
+    },
+    {
+      "url": "https://clevelandart.org/art/1964.44",
+      "page": "CMA 馆方页",
+      "quote": "Here, Bodhidharma is sketched in few pale brushstrokes. The diluted and swift lines on an empty ground emphasize the Chan idea that all things are illusionary."
+    },
+    {
+      "url": "https://clevelandart.org/art/1964.44",
+      "page": "CMA 馆方页",
+      "quote": "Wind rises from the reed flowers, the waves are high;"
+    }
+  ],
+  "accepted_variants": [
+    "大片留白配合少量淡线，可给人空寂、超然之感。",
+    "空地上淡而快捷的线条，强调禅宗所说的万物皆幻。",
+    "达摩赤足在纤细的芦苇茎上维持平衡。",
+    "联系题诗的风起浪高，也可以把这一姿态理解为风浪中的镇定与坚韧。"
+  ]
+}

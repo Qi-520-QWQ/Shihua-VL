@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_135964_bimo",
+  "artwork_id": "cma_135964",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "山体轮廓与坡面墨痕在粗细、浓淡和疏密上有哪些可见特点，留白如何参与远近层次的组织？分辨不清的细节可答“无法判断”。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1959.46",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1959.46/1959.46_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1959.46"
+  },
+  "catalogue_title": "River and Mountains on a Clear Autumn Day"
+}

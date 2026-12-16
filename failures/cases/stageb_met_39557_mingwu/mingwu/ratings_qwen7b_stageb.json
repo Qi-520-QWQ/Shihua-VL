@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_39557_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "位置错为右下侧山腰，未确认中下部偏左，未提坡顶出檐檐下支撑；加入飞檐翘角与园林风格等参考答案不支持的编造细节。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "构筑物位置判定错误（答为右下侧山腰处，实为中下部偏左），且遗漏了坡顶、外伸檐口、竖直支撑等关键结构特征。"
+  }
+}

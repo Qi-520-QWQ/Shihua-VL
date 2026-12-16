@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149658_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "命中物件位于左下方附近，但将其断定为钓竿，未说明形状细节及无法确认类别，属于参考答案不支持的断言。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答仅命中了位置在左下角，错误地将无法定名的直杆直接断言为钓竿，且遗漏了人物细节、形态特征及馆方未载等大部分事实。"
+  }
+}

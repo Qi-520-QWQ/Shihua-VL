@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_149119_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未指出左侧敞屋檐下的立柱、横向构件及柱间开敞状态，反而编造飞檐翘角、榫卯连接及其功能。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答未涉及参考答案中左侧敞屋的立柱与横向构件等必须事实，而是脱离画面空泛编造了飞檐翘角等内容。"
+  }
+}

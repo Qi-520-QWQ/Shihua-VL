@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_145907_bimo",
+  "artwork_id": "cma_145907",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "460cd3b4fa68264810b404a5eca5cfd46d08b63f7d9bf10928de56c9a6da70a5",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 19.0,
+  "peak_mem_gb": 7.01,
+  "answer": "这幅画中，细长茎叶与下部大体量物象在用线、墨色浓淡及层次组织上有明显差异。细长茎叶的线条较为纤细，墨色较淡，层次感不强，给人一种轻盈、飘逸的感觉。而下部大体量物象的线条较为粗重，墨色较浓，层次分明，给人一种厚重、结实的感觉。这种用线、墨色浓淡及层次组织上的差异，使得画面具有强烈的对比效果，增强了画面的立体感和空间感。",
+  "error": "",
+  "ts_cst": "2026-11-29 08:53:20"
+}

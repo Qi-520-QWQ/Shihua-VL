@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_132017_yixiang",
+  "artwork_id": "cma_132017",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "b7ee3c373452598b48d0d911d2d1f931fc06ecbaae1bd957b906d02da594dc81",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 5,
+  "max_new_tokens": 768,
+  "seconds": 42.2,
+  "peak_mem_gb": 10.11,
+  "answer": "这幅中国古画展现了一种宁静而悠远的氛围。画面中，山峰高耸入云，林木茂密，水面平静如镜，三者相互映衬，营造出一种和谐与静谧的感觉。\n\n1. **山峰与林木的结合**：山峰巍峨，林木葱郁，两者相互依存，表现出自然的壮丽与生机。山峰的雄伟与林木的繁茂形成对比，突显了自然的力量与生命的活力。\n\n2. **水面与山峰的呼应**：水面如镜，倒映着山峰与林木，增强了画面的深度与层次感。水面的平静与山峰的雄伟形成对比，营造出一种宁静与和谐的氛围。\n\n3. **细节与意境的结合**：画面中的细节，如远处的建筑与小桥，增添了人文气息，使整个画面更具生活气息。这些细节与自然景观的结合，使画面更具诗意与意境。\n\n综上所述，这幅画通过山峰、林木与水面的相互关系，营造出一种宁静、悠远、和谐的氛围，展现了自然与人文的完美结合。",
+  "error": "",
+  "ts_cst": "2026-11-21 08:01:26"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_49448_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：模型称枝干墨色深“尤其是靠近根部的部分”、花瓣“靠近花心较浅”，参考只言右下主干墨痕较宽有深浅变化、花心另有较深细线与点状墨迹，“靠近根部”无依据、“花心较浅”与花心较深直接相悖；遗漏折扇裱册页形制、细枝转折与花瓣圆润面状只扣strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "答出枝干较深、花瓣较浅的概括，但未说明具体部位、粗细转折、花瓣圆润面状及花心细线墨点；“靠近根部”和“靠近花心较浅”缺乏参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "仅笼统答出枝干深粗、花瓣浅淡，完全遗漏了形制、右下主干具体墨色变化、细枝转折、花瓣呈淡墨面状以及花心深细线与墨点等关键具体部位事实。"
+  }
+}

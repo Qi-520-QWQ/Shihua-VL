@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_163132_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答提到上部端坐、侍立及上下分层，但未命中右侧俯身、下方跪地、十王惩罚亡者等关键事实，且编造了皇帝/官员、武士妖怪等参考答案不支持的内容。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "命中部分高低分层与权威秩序的解读，但遗漏了高背座椅、俯身动作、跪地人物及馆方十王题材说明，且臆测下方人物包含武士和妖怪。"
+  }
+}

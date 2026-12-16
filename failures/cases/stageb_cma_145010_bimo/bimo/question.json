@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_145010_bimo",
+  "artwork_id": "cma_145010",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "人物面部与衣纹在笔线粗细、墨色浓淡上有何可见差异？请依据画面痕迹作答，难以辨明之处可答“无法判断”。",
+  "split": "val",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1970.2",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1970.2/1970.2_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1970.2"
+  },
+  "catalogue_title": "Shakyamuni Emerging from the Mountains"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_136464_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称人物在“右上角”并“喂食或照顾小牛”，与参考“牧童坐在画面右侧树下看护”直接相悖（位置与行为均为具体错断）；另称小牛“无角”，与参考“牛犊的角不如母水牛显著”相悖；遗漏母水牛角形、旋毛、八哥只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "命中两只动物大小及小牛靠近树根、田园农耕场景等部分信息，但未指出母水牛及其角、体态和旋毛等特征，且称人物在右上角并推测喂食，缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "命中了小牛、位置关系及牧童照看家畜等事实，但遗漏了母水牛具体特征（角形上挑、臀部旋毛）、牧童身边的八哥等关键细节，且误称小牛无角。"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137206_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到空白带来开阔感、山崖陡峭及人物悠然，但未明确人物聚在右侧崖顶、人物相对山体细小，也未说明尺度对比营造辽阔感或空白增添疏朗幽远；树木、建筑及人与自然和谐等细节与判断缺乏依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答泛泛而谈，未点明人物聚在右侧崖顶、人物细小及其与山崖的尺度对比等关键事实细节，且编造了画面中的建筑。"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_132908_mingwu",
+  "artwork_id": "cma_132908",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "91f75e9ea84d4c52a3fca1b386cc226b34496f7b1fad3b54d1aac8fe395423df",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 11,
+  "max_new_tokens": 768,
+  "seconds": 11.4,
+  "peak_mem_gb": 6.72,
+  "answer": "在这幅画中，山间可以辨认出一些人工构筑物，例如位于画面中上部的一座小庙。它位于山脊处，庙宇的轮廓呈现出较为典型的中国古代建筑风格，屋顶线条较陡，庙宇周围有明显的墙体和入口。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:29:19"
+}

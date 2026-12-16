@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_152555_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言远山“轮廓模糊”，与参考相矛盾（远山轮廓总体圆缓、个别山脊仍有较深墨色，轮廓在场且有明确形态），属对轮廓特征的具体错误断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答出近处线条清晰、墨色较重及远山墨色较淡，但称远山轮廓模糊、近处细节丰富和空间深远，缺少多项必要事实，并将圆缓轮廓误说成模糊；未说明皴法与干湿无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "命中了近景线条轮廓和墨色浓淡对比等部分事实，但遗漏了个别山脊墨色较深，且未按要求说明皴法与干湿无法判断。"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_138688_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测确定断言人物“有的在交谈，有的在休息”，为参考答案未言明的具体活动事实（参考仅言人物相聚桌案附近、散置林间，赵孟頫执笔铺纸专注从容）；“色调以绿色和棕色为主”为参考未言明的具体色彩断言；遗漏围案人物、林间散置人物、赵孟頫执笔铺纸只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "答出人物聚散、树林与空地、柔和色调所营造的宁静悠闲感，但编造了人物交谈、休息及绿色和棕色为主等细节，也未提及围案人物、林间散置人物和赵孟頫执笔铺纸。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答提到了色调柔和与树林空地的开阔感，但遗漏了桌案聚散分布、赵孟頫执笔铺纸等核心事实。"
+  }
+}

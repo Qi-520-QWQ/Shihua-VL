@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_72769_yixiang",
+  "artwork_id": "met_72769",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "09f9aebf995a46a5b8648beb3f0d8356c831e6a68d282bbeb04f30a05b1a910b",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4992,
+  "max_new_tokens": 768,
+  "seconds": 34.2,
+  "peak_mem_gb": 9.72,
+  "answer": "这幅画通过描绘田间劳作的场景，营造出一种宁静而和谐的氛围。画面中，几位农民在田间劳作，动作协调有序，显示出他们对农活的熟练和勤劳。其中，有人在梯子上攀爬，有人在田间行走，还有人在田埂上休息，这些动作都表现了他们相互协作的关系。\n\n画面中的环境是一个典型的乡村田野，背景是广阔的稻田和稀疏的树木，给人一种开阔的感觉。梯子和田埂的设计也增加了画面的层次感，使得画面更加生动。此外，画面上方的文字描述了农忙时节的繁忙景象，进一步强化了画面所传达的辛勤劳动的主题。\n\n整体而言，这幅画通过细腻的笔触和生动的画面，展现了农耕生活的艰辛与美好，同时也传递出一种朴素而温馨的生活气息。",
+  "error": "",
+  "ts_cst": "2026-11-30 22:54:44"
+}

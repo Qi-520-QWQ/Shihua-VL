@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_136463_yixiang",
+  "artwork_id": "cma_136463",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "植物的姿态、彼此间的疏密与周围留白营造了怎样的氛围或意境？请结合具体画面依据提出解读，不必认定唯一的象征含义。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1960.40",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1960.40/1960.40_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1960.40"
+  },
+  "catalogue_title": "Chrysanthemums and Cabbage"
+}

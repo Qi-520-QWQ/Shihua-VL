@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_159731_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言“左侧山峦、右侧建筑”的左右布局，与参考“卷首（右端）河岸低丘、中部庄园高松”的布局不符，属无据的具体位置断言；其余宁静悠远、远离尘嚣与参考的清幽安宁方向相合；遗漏卷首河岸低丘、高松伸出画框、励杜纳两次出现只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答仅泛泛描述意境，未命中任何必须事实（如卷首河岸低丘、高松伸出画框、励杜纳两次出现及具体位置等），且称'左侧山峦、右侧建筑'等与参考答案的细节布局不符，属于编造性描述。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "待评回答完全为泛泛而谈的套话，未命中事实清单中的任何一处具体画面细节与考据事实。"
+  }
+}

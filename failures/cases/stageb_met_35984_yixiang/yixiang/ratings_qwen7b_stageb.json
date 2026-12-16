@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_35984_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到屋舍、树丛与山石营造静谧氛围，但漏掉高松高出屋舍、右侧山石横向伸展及楼上两人交谈，并错误称画面没有人物活动迹象；也未提及馆方所说的幽僻园居。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "回答多为空泛套话，未能命中必须事实细节，且错误声称画面中没有人物活动。"
+  }
+}

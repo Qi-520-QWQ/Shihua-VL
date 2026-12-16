@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_138688_yixiang",
+  "artwork_id": "cma_138688",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "b2a3dbc5b39b1b336f0deea0b57613b8f7cc226c0f841f50d9d1fc1ac9cbbbe3",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 21.4,
+  "peak_mem_gb": 7.08,
+  "answer": "这幅中国古画通过人物的聚散、树林与空地的结合，营造出了一种宁静、和谐的氛围。画面中，人物的姿态各异，有的在树林中静坐，有的在空地上交谈，表现出一种悠闲自得的生活状态。树林与空地的搭配，使得画面既有遮挡又有开放，给人一种自然、舒适的视觉体验。色调上，采用了柔和的色彩，使得整个画面显得宁静而和谐。这种氛围和意境，反映了古人对自然的热爱和对宁静生活的向往。",
+  "error": "",
+  "ts_cst": "2026-11-27 05:09:26"
+}

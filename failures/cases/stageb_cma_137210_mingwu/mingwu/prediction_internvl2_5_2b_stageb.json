@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_137210_mingwu",
+  "artwork_id": "cma_137210",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "342b5151a628cf21ee04359cf076c1c93f248600d4290ff56fe542e96d2b0674",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 7.5,
+  "peak_mem_gb": 5.95,
+  "answer": "这幅画中，水面上带竖向构件的细小物象是船。它位于画面的中部偏右，靠近山体之间。船的形制对应的是传统的水上交通工具，如古代的舟船。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:38:48"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_149956_mingwu",
+  "artwork_id": "cma_149956",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "c2c403e8ef4c9065a181caaba33458e255470431053767d892bad4af88123150",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 8.2,
+  "peak_mem_gb": 5.95,
+  "answer": "画面左端建筑上部的几何格状构件是斗拱。它位于建筑的上部，由多块木制构件相互叠加、榫卯连接而成，具有明显的汉族传统建筑特征。斗拱不仅具有结构功能，还兼具装饰效果，是古代木结构建筑的精华。",
+  "error": "",
+  "ts_cst": "2026-11-19 08:32:14"
+}

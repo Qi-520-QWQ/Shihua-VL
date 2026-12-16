@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_49127_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言笔线“干湿结合”，与参考相矛盾（线描呈偏干的视觉效果）；且“枝干位于左上角和中部偏右”与参考左侧松干向中上盘曲横伸不符。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未提及仿弘仁、松石单景及题材口径，也缺少多数具体笔线、墨色和疏密事实；“干湿结合”“枝干和岩壁错落有致”等缺乏参考依据，且枝干位置描述不符。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "待评回答仅泛泛提及枝干曲折、墨色浓淡等极少数宽泛点，遗漏了仿弘仁、松石题材、松干左盘向中上横伸、松针细线聚簇、岩壁转折与纵向细线、疏密对比以及无法确认运笔过程和皴法名称等绝大多数必须事实。"
+  }
+}

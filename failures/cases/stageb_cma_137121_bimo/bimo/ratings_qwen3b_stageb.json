@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_137121_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：将树石概括为线条粗犷、墨色浓重、设色深沉，与参考的“石面敷染较淡”及馆方“明丽设色”直接相悖；衣纹亦未命中细匀铁线描与具体色块。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "只笼统比较线条、墨色和设色，未命中细匀衣纹、铁线描、具体色块及树石细节；将树石概括为粗犷、浓重、深沉，缺乏参考答案支持，且未说明皴法无法判断。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "回答过于笼统泛化，未能命中铁线描、细匀线条、具体色彩（赭红、青绿、矿物颜料）以及皴法无法判断等任何核心事实。"
+  }
+}

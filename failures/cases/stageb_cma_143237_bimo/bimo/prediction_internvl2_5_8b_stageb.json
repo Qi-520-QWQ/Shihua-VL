@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_143237_bimo",
+  "artwork_id": "cma_143237",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "d60a1e499c442694840b2917ae23128288e01769a99a0bdbc10227c5af274d98",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 37.4,
+  "peak_mem_gb": 10.76,
+  "answer": "这幅中国古画中的花瓣与叶片在轮廓、墨色和色彩层次上有以下特点：\n\n1. **轮廓**：花瓣的轮廓线条柔和流畅，叶片的轮廓则较为清晰，显示出细致的笔触。\n\n2. **墨色**：花瓣和叶片的墨色层次分明，花瓣的墨色较淡，叶片的墨色较浓，显示出浓淡相宜的效果。\n\n3. **色彩层次**：花瓣的颜色从白色到粉色渐变，叶片的颜色从绿色到深绿色渐变，色彩过渡自然，富有层次感。\n\n4. **用笔**：花瓣的用笔较为轻盈，线条细腻，叶片的用笔则较为有力，线条较为粗壮。\n\n5. **设色**：花瓣的设色采用淡彩，色彩柔和，叶片的设色则较为浓重，色彩饱满。\n\n这些特点体现了传统中国画中的细腻笔触和色彩运用，展现了画家的高超技艺。",
+  "error": "",
+  "ts_cst": "2026-11-21 23:41:15"
+}

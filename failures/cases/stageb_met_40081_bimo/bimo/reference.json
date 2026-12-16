@@ -1,0 +1,51 @@
+{
+  "id": "stageb_met_40081_bimo",
+  "answer": "人物轮廓、衣褶以细线勾出，衣色浅淡；建筑的梁柱、栏杆多用平直规整的线，柱梁墨色较重，屋檐轮廓有弧线，局部施淡绿、黄赭色。前景山石可见曲折的纹理线，青蓝设色醒目，石脚另见赭色。深色建筑框架衬出浅衣人物，前景山石遮挡台基而分出前后，右侧疏淡的水面与较密的亭石形成疏密对照。整体体现馆方所说刻意古拙的“青绿”风格，不宜按严格写实的空间理解；具体皴法和用笔干湿无法判断。",
+  "required_facts": [
+    "人物以细线勾勒。",
+    "人物衣着设色浅淡。",
+    "建筑梁柱和栏杆的线条多平直规整。",
+    "建筑柱梁的墨色较重。",
+    "屋檐轮廓有弧线。",
+    "建筑局部施淡绿、黄赭色。",
+    "前景山石可见曲折的纹理线。",
+    "前景山石的青蓝设色醒目。",
+    "石脚可见赭色。",
+    "深色建筑框架衬出浅衣人物。",
+    "前景山石遮挡台基。",
+    "疏淡水面与较密的亭石形成疏密对照。",
+    "馆方将本卷画法描述为刻意古拙的青绿风格。",
+    "馆方指出画家有意阻止对画面空间的写实解读。",
+    "具体皴法名称无法判断。",
+    "用笔干湿无法判断。"
+  ],
+  "forbidden_claims": [
+    "人物衣褶的线条比建筑柱梁更粗重。",
+    "建筑完全不设色，只用淡墨勾出。",
+    "屋檐轮廓全部平直，没有弧线。",
+    "前景山石没有青蓝设色，只以淡墨表现。",
+    "前景山石全部位于亭台后方，没有遮挡台基。",
+    "右侧水面以密集浓墨填满，与亭石没有疏密差别。",
+    "画面以严格统一的写实透视营造逼真的纵深。"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/40081",
+      "page": "Met 馆方页",
+      "quote": "Painted in his deliberately primitive \"blue-and-green\" style, this handscroll illustrates the story of Wang Xizhi ( 303 – 361), the calligraphy master of legendary fame and a practitioner of Daoist alchemy, who was said to derive inspiration from natural forms such as the graceful neck movements of geese."
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/40081",
+      "page": "Met 馆方页",
+      "quote": "In creating a dreamlike evocation of antiquity, the artist prevented a realistic reading of his picture space as a way of asserting the disjuncture he felt after the fall of the Song royal house."
+    }
+  ],
+  "accepted_variants": [
+    "人物细勾轮廓和衣纹、轻施淡色，与建筑较深的墨色相对。",
+    "亭台梁柱、栏杆的线条规整，屋檐带弧线，局部有淡绿和黄赭设色。",
+    "前景石块以曲折纹理线配青蓝色，石脚带赭色。",
+    "深墨框架凸显浅色人物，前景石块与台基的遮挡关系形成前后层次，疏淡水面又形成疏密变化。",
+    "这是馆方所述刻意古拙的青绿画法，有层次区分，却不宜视为严格写实的空间。",
+    "可辨线条和设色差异，但不能确认具体皴法或笔触干湿。"
+  ]
+}

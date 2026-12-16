@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_130361_yixiang",
+  "artwork_id": "cma_130361",
+  "dimension": "yixiang",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "b14e1b2ecb8210a3c870d6c65c6bba4ffaec7d6d077898078d07b574a6e0fcc1",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5096,
+  "max_new_tokens": 768,
+  "seconds": 26.8,
+  "peak_mem_gb": 9.88,
+  "answer": "这幅画给人一种宁静而深远的氛围。首先，山峦层叠，云雾缭绕，仿佛置身于仙境之中，给人一种超脱尘世的感觉。其次，水岸旁的树木错落有致，小岸边的小舟静止不动，似乎在等待着什么，这种静谧的场景让人感受到一种平和与安宁。整体画面布局宽广，给人一种开阔的空间感，同时细节处理细腻，使得整个画面充满了生机与活力。",
+  "error": "",
+  "ts_cst": "2026-11-30 21:55:40"
+}

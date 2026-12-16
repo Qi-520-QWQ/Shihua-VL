@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_147930_mingwu",
+  "artwork_id": "cma_147930",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "1ef9cdfd96a3f541531f8a8f60ad0d0e7980901404f8f5f71dc87912c6cf36db",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4960,
+  "max_new_tokens": 768,
+  "seconds": 21.4,
+  "peak_mem_gb": 10.95,
+  "answer": "画面下半部带孔洞、轮廓曲折的块状物是假山。它位于画面右下角，形状不规则，有多个凹凸不平的表面，这些特征表明它可能是用来模拟自然山水的一种造景工具。\n\n这种假山通常用于园林设计中，作为景观的一部分，以增加空间的层次感和趣味性。在古代园林中，假山常被用来营造山林之境，使观者仿佛置身于自然之中。假山的形状和质感可以模仿真实的山石，通过不同的角度和光线，展现出丰富的视觉效果。\n\n因此，这个带孔洞、轮廓曲折的块状物很可能是用来制造假山的材料之一，用于园林造景。",
+  "error": "",
+  "ts_cst": "2026-12-01 22:09:46"
+}

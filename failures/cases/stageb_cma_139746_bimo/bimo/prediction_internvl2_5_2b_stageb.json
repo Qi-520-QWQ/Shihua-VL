@@ -1,0 +1,19 @@
+{
+  "id": "stageb_cma_139746_bimo",
+  "artwork_id": "cma_139746",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "541d6e203ca5758eb549a8cb921e57320743a8b034910b9130e0498334f42c3e",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 13,
+  "max_new_tokens": 768,
+  "seconds": 18.4,
+  "peak_mem_gb": 7.17,
+  "answer": "这幅画展示了中国古画的书法作品，右侧部分为行书书法，线条粗细、墨色浓淡与疏密布局富有变化。\n\n1. **线条粗细**：\n   - 粗细变化明显。行书笔势连贯，粗细变化自然，使得整幅作品富有节奏感。\n\n2. **墨色浓淡**：\n   - 墨色有深浅变化，浓淡相宜。书法中的墨色浓淡分明，体现了书法家对墨韵的掌控力。\n\n3. **疏密布局**：\n   - 疏密有致，行距和字距安排得当，使得整幅作品在视觉上富有层次感。\n   - 密处笔力遒劲，疏处亦显得灵动。\n\n这些特点共同构成了书法作品的艺术魅力，体现了书法家深厚的功力和独特的风格。",
+  "error": "",
+  "ts_cst": "2026-11-19 09:43:02"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_130361_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：模型将横向木构步道断言为“连接两岸”的桥梁/码头，参考仅言扁平长条形木构步道、且明确无法确认是否为有顶廊桥，“连接两岸”与桥梁定性均无依据；且遗漏核心小亭。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到右侧近水处和长条形构筑物，但未识别小亭及其细节，并无依据地称其连接两岸、可能是桥梁或码头。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "仅模糊指认了画面右侧水面的长条状支撑结构（桥梁/码头），遗漏了核心的临水小亭及馆方描述、形制不确定性等绝大部分关键事实。"
+  }
+}

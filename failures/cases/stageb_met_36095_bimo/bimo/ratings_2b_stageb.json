@@ -1,0 +1,25 @@
+{
+  "id": "stageb_met_36095_bimo",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言左侧树冠“轮廓线条分明”、右侧山坡“整体较为模糊”，与参考相矛盾（树冠外缘由点簇聚散形成不规则起伏、并非连续粗线围出；山坡顺坡斜向长线较突出），属对轮廓与线条的具体错误断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "答对树冠较密较浓、山坡较疏较淡，但未提及点簇外缘、顺坡长线及局部深线，并无依据地补充树枝纹理、叶片层次和轮廓柔和模糊等细节。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "仅命中了树冠笔触密集墨深与山坡稀疏墨淡等基本对比，遗漏了细碎点状短笔、顺坡长线、点簇起伏外缘以及两处的局部深浅疏密变化等多数要点。"
+  }
+}

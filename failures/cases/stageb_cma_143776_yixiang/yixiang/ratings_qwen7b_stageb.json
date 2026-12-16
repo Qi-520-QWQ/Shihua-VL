@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_143776_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测称“水面的波纹细腻地描绘了水的流动感”，与参考“江面波涛翻卷”直接相悖（细腻波纹与翻卷波涛为相反的水面状态），属具体的特征错断；“静谧与和谐”亦与参考“雄浑、险急”的整体读解不符；遗漏山势陡峭、四人、船只、岸边的树只扣 strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到高耸山体、云雾和水面动态，但未命中高视点、山间云雾遮掩山形、翻滚波涛及险境小船等关键细节；将水面说成细腻波纹，并断言画面静谧和谐，缺乏参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "回答通篇为套话，完全遗漏了高视点、云雾遮掩山形、波涛翻滚以及船只渺小且遇险等关键画面细节与事实。"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_137207_mingwu",
+  "artwork_id": "cma_137207",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "14c998afd3aae42f054d390c599c1c31d6d15beef11035cdf1473ad84bd0299f",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 19.7,
+  "peak_mem_gb": 7.1,
+  "answer": "这幅画中的植物是一棵松树，位于画面的左侧。松树的枝条横展，主干曲折，这是中国画中常见的松树描绘方式。松树的形态和下方的山石、树木等物象，指向了中国画中的山水画题材。山水画是中国传统绘画中的一种重要形式，通常描绘自然景观，如山川、河流、树木等，强调自然的和谐与美感。这幅画通过松树、山石等元素，展现了中国画中对自然景物的描绘和对自然美的追求。",
+  "error": "",
+  "ts_cst": "2026-11-23 00:51:25"
+}

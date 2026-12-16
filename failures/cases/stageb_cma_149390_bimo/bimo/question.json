@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_149390_bimo",
+  "artwork_id": "cma_149390",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "人物衣褶与面部的线条在粗细、转折及墨色上有何特点，题字与人物之间的留白又怎样影响构图？无法辨明的部分可答“无法判断”。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1978.47.1",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1978.47.1/1978.47.1_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1978.47.1"
+  },
+  "catalogue_title": "White-Robed Guanyin"
+}

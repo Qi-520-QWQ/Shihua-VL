@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_159731_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：预测断言人居迹象“如房屋和桥梁”，参考的人居迹象为宅院、河岸、低丘与高松，并无桥梁，属无据的具体内容断言。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 1,
+    "notes": "提到山林与房屋所带来的宁静、隐逸和生活气息，但未命中河岸、低丘、高松及励杜纳两次出现等关键细节；桥梁和整体色调等说法无参考依据。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 0,
+    "proper_refusal": 0,
+    "notes": "回答通篇为泛化空话，未结合画作具体细节，清单中的九项必须事实均未命中。"
+  }
+}

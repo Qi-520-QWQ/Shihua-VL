@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_160133_yixiang",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：模型称留白在“竹叶之间的空隙、石块周围的空白区域”，与参考“飞鸟周围及画面左侧留白”位置不符；又称“竹枝挺拔”而参考只言竹枝斜向上伸；遗漏地面禽鸟低头抬头、石旁花草与工细纯水墨只扣strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "提到飞鸟、栖息鸟、留白及动静氛围，但未说明地面禽鸟低头与抬头、斜伸竹枝、裸枝、石旁花草及工细纯水墨；“竹枝挺拔”等表述缺乏依据，且将留白说在竹叶间、石块周围也非给定事实。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答提到了飞翔与栖息的鸟、黑白墨色表现及留白，但遗漏了枝头鸟、石旁地面抬头与低头鸟的具体细节、竹枝斜向上伸、画面左侧留白、裸露细枝等大量必须事实。"
+  }
+}

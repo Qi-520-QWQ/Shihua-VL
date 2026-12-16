@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_152556_mingwu",
+  "artwork_id": "cma_152556",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "dda1ce2be5e5cfe1c6187543e217f7ef9870570ad74072e9b988e21546e3d22f",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 5040,
+  "max_new_tokens": 768,
+  "seconds": 19.9,
+  "peak_mem_gb": 11.08,
+  "answer": "画中开浅色花的植物是杏花。主要分布在北方地区。\n\n根据花形、花蕾与枝态的描述，可以判断出这是杏花。杏花通常有五片花瓣，花蕾呈圆形，枝条细长且分叉较多。这些特征与画中的描述相符。杏花常被用来表现春天的景象，因此与传统花木题材中的“杏花春雨”相关联。在表现形式上，这种题材通常以工笔画的形式出现，注重细节和色彩的运用。",
+  "error": "",
+  "ts_cst": "2026-12-01 21:46:13"
+}

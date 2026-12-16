@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_132017_mingwu",
+  "artwork_id": "cma_132017",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "b7ee3c373452598b48d0d911d2d1f931fc06ecbaae1bd957b906d02da594dc81",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "quantization": "bf16",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4896,
+  "max_new_tokens": 768,
+  "seconds": 19.9,
+  "peak_mem_gb": 10.86,
+  "answer": "画面中下部林木间可辨认出两座人工构筑物。一座是位于画面右下方的亭子，另一座是位于画面左下方的房屋。根据可见细节，这两座构筑物都具有传统的中式建筑风格，屋顶均为翘角飞檐，墙体为灰白色，窗户较小且整齐排列。这些特征与古代中国的传统建筑相符，尤其是亭子通常用于供人休息观景，而房屋则可能是住宅或小型的公共建筑。",
+  "error": "",
+  "ts_cst": "2026-12-01 22:01:00"
+}

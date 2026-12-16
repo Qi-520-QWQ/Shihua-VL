@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_35994_mingwu",
+  "artwork_id": "met_35994",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "7e63fe3185051e8a6cbf3e43e4ffb45babc310b4b9a39c26c55b6472be4a690e",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 17.6,
+  "peak_mem_gb": 6.99,
+  "answer": "画面水域中的细长物象是一艘小船，位于画面的右下角。这艘小船的轮廓简洁，船身细长，船头微微翘起，船尾平直。船上有一人，似乎在划桨。这种小船在中国古代绘画中常见，通常用于表现悠闲的水乡生活或渔夫的日常生活。船的形制和船上人物的描绘，反映了中国古代对自然和田园生活的热爱，以及对宁静生活的向往。",
+  "error": "",
+  "ts_cst": "2026-11-29 09:33:19"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_137207_yixiang",
+  "artwork_id": "cma_137207",
+  "dimension": "yixiang",
+  "dimension_zh": "诗画意象",
+  "question": "画中物象的姿态、彼此关系与空白分布可能营造怎样的意境或象征意味？请结合画面依据作答，可提出多种合理解读。",
+  "split": "val",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1962.157.4",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1962.157.4/1962.157.4_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1962.157.4"
+  },
+  "catalogue_title": "Landscapes in Various Styles after Old Masters"
+}

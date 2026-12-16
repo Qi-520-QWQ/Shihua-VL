@@ -1,0 +1,19 @@
+{
+  "id": "stageb_met_754013_mingwu",
+  "artwork_id": "met_754013",
+  "dimension": "mingwu",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "1a33785520ce20c912000ccfed0a8fff80ace79e2645a9791f58aad25b6973ed",
+  "model": "OpenGVLab/InternVL2_5-2B",
+  "quantization": "bf16",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 8.6,
+  "peak_mem_gb": 5.95,
+  "answer": "画中花瓣层叠、伴有阔大叶片的植物是荷花。荷花在画中的位置居中偏上，花瓣层叠，从中心向外扩展。叶片宽大，呈绿色，从根部向上逐渐展开。这种植物组合在传统中国绘画中常见，特别是在以水墨为主题的题材中，象征着清雅、高洁的意象。",
+  "error": "",
+  "ts_cst": "2026-11-19 10:38:11"
+}

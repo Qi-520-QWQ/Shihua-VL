@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_72769_bimo",
+  "artwork_id": "met_72769",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "09f9aebf995a46a5b8648beb3f0d8356c831e6a68d282bbeb04f30a05b1a910b",
+  "model": "openbmb/MiniCPM-V-2_6-int4",
+  "quantization": "int4",
+  "tokenizer_source": "openbmb/MiniCPM-V-2_6-int4",
+  "max_num": 9,
+  "n_tiles": null,
+  "max_new_tokens": 768,
+  "seconds": 19.1,
+  "peak_mem_gb": 7.17,
+  "answer": "人物轮廓与成片植株在用线和墨色处理上有明显不同。人物轮廓主要使用了细而均匀的线条勾勒，线条清晰，轮廓分明，表现出人物的形态和姿态。而成片植株则采用了较为松散的线条和墨色处理，线条较为粗犷，墨色浓淡不一，表现出植物的自然生长状态和层次感。这种处理手法使得人物显得更加立体和生动，而植株则显得更加自然和随意。",
+  "error": "",
+  "ts_cst": "2026-11-23 01:06:50"
+}

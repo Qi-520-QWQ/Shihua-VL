@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_136464_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 1.0,
+    "adjudicated": true,
+    "correct_rater": "rater_a",
+    "adjudication_basis": "rater_a正确：“水牛正低头吃草”为无据的具体行为断言；其余位置不准与遗漏角形、旋毛、牧童与八哥只扣strict。"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "答对水牛在左下方、小牛较小且在右侧及田园农村场景，但遗漏角形、旋毛、牧童看护和八哥等事实，并无依据称水牛低头吃草、小牛在右下方且靠近大树。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 0,
+    "proper_refusal": 1,
+    "notes": "回答指出了水牛与小牛及其大致位置与田园生活，但遗漏了角形特征、母牛臀部旋毛、牧童具体位置与看护关系、身边的八哥以及水牛助耕等大量必须事实。"
+  }
+}

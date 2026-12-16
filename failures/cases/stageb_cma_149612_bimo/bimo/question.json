@@ -1,0 +1,17 @@
+{
+  "id": "stageb_cma_149612_bimo",
+  "artwork_id": "cma_149612",
+  "dimension": "bimo",
+  "dimension_zh": "笔墨技法",
+  "question": "画中线条的粗细、墨色的浓淡与设色如何配合，表现不同物象的质感？请举出可见依据，不能确认之处可答“无法判断”。",
+  "split": "train",
+  "source": {
+    "institution": "cma",
+    "object_url": "https://clevelandart.org/art/1979.27.1.6",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1979.27.1.6/1979.27.1.6_web.jpg",
+    "accessed_at": "2026-11-15",
+    "rights_statement": "CC0 1.0 Universal (CMA Open Access: share_license_status=CC0)",
+    "rights_evidence": "https://clevelandart.org/art/1979.27.1.6"
+  },
+  "catalogue_title": "Paintings after Ancient Masters: Lotus and Rocks"
+}

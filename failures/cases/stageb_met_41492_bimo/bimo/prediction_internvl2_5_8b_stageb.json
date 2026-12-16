@@ -1,0 +1,20 @@
+{
+  "id": "stageb_met_41492_bimo",
+  "artwork_id": "met_41492",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "01a25587fc833762f0b9f29c6b15a1cc0c3f344f29dda984bb17d9b6c4419b04",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 12,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 29.4,
+  "peak_mem_gb": 10.78,
+  "answer": "这幅画的右上花叶部分线条较为纤细，墨色较淡，排列较为密集。而画中的斜向长线则较为粗壮，墨色较浓，线条较为稀疏。下部块面的线条粗细不一，墨色较浓，线条较为密集。",
+  "error": "",
+  "ts_cst": "2026-11-24 23:00:25"
+}

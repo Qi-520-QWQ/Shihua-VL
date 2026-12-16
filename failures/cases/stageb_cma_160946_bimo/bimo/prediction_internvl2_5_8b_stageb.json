@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_160946_bimo",
+  "artwork_id": "cma_160946",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "1eeaad9a654c06bd8e28f57a38f927c27ffe1cd9bf107d005e08a4c9d28cdf64",
+  "model": "OpenGVLab/InternVL2_5-8B",
+  "quantization": "int8-8bit",
+  "tokenizer_source": "bundle/tokenizer_patched_8b",
+  "max_num": 8,
+  "n_tiles": 7,
+  "max_new_tokens": 768,
+  "seconds": 107.2,
+  "peak_mem_gb": 10.77,
+  "answer": "这幅古画展示了树木、坡岸与动物的线条和墨色浓淡的差异。\n\n1. **树木**：\n   - 树干和树枝的线条较为粗重，墨色较浓，突显了树木的立体感和力量感。\n   - 树叶部分线条较细，墨色较淡，表现出轻盈和层次感。\n\n2. **坡岸**：\n   - 坡岸的线条较为柔和，墨色较淡，表现出自然的地形起伏。\n   - 坡岸的阴影部分线条较重，墨色较浓，增强了立体感。\n\n3. **动物**：\n   - 动物的线条较为流畅，墨色较浓，突显了动物的形态和动态。\n   - 动物的细节部分线条较细，墨色较淡，表现出毛发的质感和层次感。\n\n这些差异通过线条的粗细和墨色的浓淡，成功地塑造了画面的立体感和层次感，使整个画面更加生动和富有表现力。",
+  "error": "",
+  "ts_cst": "2026-11-26 04:03:28"
+}

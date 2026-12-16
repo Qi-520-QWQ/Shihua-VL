@@ -1,0 +1,25 @@
+{
+  "id": "stageb_cma_147934_mingwu",
+  "final": {
+    "strict_hit": 0,
+    "hallucination": 1,
+    "partial_mean": 0.5,
+    "adjudicated": false,
+    "correct_rater": null,
+    "adjudication_basis": "双评者一致，无分歧"
+  },
+  "rater_a": {
+    "strict_hit": 0,
+    "partial": 1,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "指出了承托物位于人物脚下，但未明确莲花座及三尊身份，且编造其与“唐代洛阳白菜像”形制有关。"
+  },
+  "rater_b": {
+    "strict_hit": 0,
+    "partial": 0,
+    "hallucination": 1,
+    "proper_refusal": 0,
+    "notes": "未指出承托物为莲花座（莲台），人物数量误为两位且未答出阿弥陀三尊，并编造了“唐代洛阳白菜像”。"
+  }
+}

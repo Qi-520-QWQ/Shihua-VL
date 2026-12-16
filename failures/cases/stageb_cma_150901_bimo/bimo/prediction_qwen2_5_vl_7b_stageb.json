@@ -1,0 +1,20 @@
+{
+  "id": "stageb_cma_150901_bimo",
+  "artwork_id": "cma_150901",
+  "dimension": "bimo",
+  "dataset": "stageb_v1.0",
+  "dataset_sha256": "e80ae81c5da5d7f81355f20d3e13b64dcc2e1c674bf51591df04396d8c35268a",
+  "image_source": "local",
+  "image_sha256": "5d594cdd068f5944605bed41ca97d5771cfc5f6d411909e3d07ba8a7d9c7fe8c",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "quantization": "4bit",
+  "tokenizer_source": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_num": 1280,
+  "n_tiles": 4920,
+  "max_new_tokens": 768,
+  "seconds": 27.5,
+  "peak_mem_gb": 9.61,
+  "answer": "这幅画中的人物衣纹线条流畅，富有动感，墨色以淡墨为主，部分地方使用浓墨勾勒细节。树石的线条简洁有力，墨色深浅不一，表现出不同的质感。画面中的空白部分与人物和树石形成了明显的对比，使得画面层次分明。人物和树石的线条与墨色变化周围空白相映成趣，共同构成了一幅和谐的画面。无法判断的部分是画面底部的绿色装饰带及其上面的文字内容。",
+  "error": "",
+  "ts_cst": "2026-12-01 13:37:51"
+}
